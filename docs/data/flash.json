@@ -1,15 +1,137 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-29T05:25+01:00",
+ "updatedAt": "2026-11-29T06:25+01:00",
  "countries": {
   "jp": [],
-  "world": [],
-  "de": [],
-  "tr": []
+  "world": [
+   {
+    "time": "2026-11-29T05:17:43+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'nın Victoria eyaletindeki seçimlerde koalisyon çoğunluğu kazanırken İşçi Partisi tarihi bir yenilgiye uğradı.",
+     "de": "Bei der Parlamentswahl im australischen Bundesstaat Victoria hat die Koalition die Mehrheit gewonnen, während die Labor-Partei eine historische Niederlage erlitt."
+    }
+   }
+  ],
+  "de": [
+   {
+    "time": "2026-11-29T05:02:30+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/inland/klingbeil-verteidigt-schweitzers-rentenplaene-gegen-kritik-aus-der-union-accg-201726848.html",
+    "importance": 2,
+    "text": {
+     "tr": "SPD lideri Klingbeil, Çalışma Bakanı Schweitzer'in emeklilik reformu planlarını Birlik partilerinin eleştirilerine karşı savundu.",
+     "de": "SPD-Chef Klingbeil hat die Rentenpläne von Arbeitsminister Schweitzer gegen Kritik aus der Union verteidigt."
+    }
+   },
+   {
+    "time": "2026-11-29T04:44:00+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/vermischtes/article6b0ba9b97df78695bac97622/mike-love-frontmann-der-beach-boys-stirbt-an-folgen-einer-covid-erkrankung.html",
+    "importance": 2,
+    "text": {
+     "tr": "Beach Boys grubunun solisti Mike Love, Los Angeles'taki evinde Kovid-19 nedeniyle 85 yaşında hayatını kaybetti.",
+     "de": "Der Frontmann der Beach Boys, Mike Love, ist in Los Angeles im Alter von 85 Jahren an den Folgen einer Covid-Erkrankung gestorben."
+    }
+   },
+   {
+    "time": "2026-11-29T04:30:09+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/erstmals-leben-mehr-als-100-000-menschen-in-deutschland-mit-hiv-accg-201726834.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da ilk kez HIV ile yaşayan insan sayısı 100 binin üzerine çıktı, RKI daha fazla önlem çağrısında bulundu.",
+     "de": "Erstmals leben mehr als 100.000 Menschen in Deutschland mit HIV, wie das RKI mitteilte, das mehr Prävention fordert."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-11-29T07:51:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-29-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560335",
+    "importance": 2,
+    "text": {
+     "tr": "Meteoroloji Genel Müdürlüğü, çok sayıda il için kuvvetli sağanak, kar ve fırtına uyarısında bulundu.",
+     "de": "Das türkische Meteorologische Amt hat für zahlreiche Provinzen vor starkem Regen, Schnee und Stürmen gewarnt."
+    }
+   }
+  ]
  },
- "archive": {},
+ "archive": {
+  "jp": [],
+  "world": [
+   {
+    "time": "2026-11-29T05:17:43+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'nın Victoria eyaletindeki seçimlerde koalisyon çoğunluğu kazanırken İşçi Partisi tarihi bir yenilgiye uğradı.",
+     "de": "Bei der Parlamentswahl im australischen Bundesstaat Victoria hat die Koalition die Mehrheit gewonnen, während die Labor-Partei eine historische Niederlage erlitt."
+    }
+   }
+  ],
+  "de": [
+   {
+    "time": "2026-11-29T05:02:30+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/inland/klingbeil-verteidigt-schweitzers-rentenplaene-gegen-kritik-aus-der-union-accg-201726848.html",
+    "importance": 2,
+    "text": {
+     "tr": "SPD lideri Klingbeil, Çalışma Bakanı Schweitzer'in emeklilik reformu planlarını Birlik partilerinin eleştirilerine karşı savundu.",
+     "de": "SPD-Chef Klingbeil hat die Rentenpläne von Arbeitsminister Schweitzer gegen Kritik aus der Union verteidigt."
+    }
+   },
+   {
+    "time": "2026-11-29T04:44:00+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/vermischtes/article6b0ba9b97df78695bac97622/mike-love-frontmann-der-beach-boys-stirbt-an-folgen-einer-covid-erkrankung.html",
+    "importance": 2,
+    "text": {
+     "tr": "Beach Boys grubunun solisti Mike Love, Los Angeles'taki evinde Kovid-19 nedeniyle 85 yaşında hayatını kaybetti.",
+     "de": "Der Frontmann der Beach Boys, Mike Love, ist in Los Angeles im Alter von 85 Jahren an den Folgen einer Covid-Erkrankung gestorben."
+    }
+   },
+   {
+    "time": "2026-11-29T04:30:09+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/erstmals-leben-mehr-als-100-000-menschen-in-deutschland-mit-hiv-accg-201726834.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da ilk kez HIV ile yaşayan insan sayısı 100 binin üzerine çıktı, RKI daha fazla önlem çağrısında bulundu.",
+     "de": "Erstmals leben mehr als 100.000 Menschen in Deutschland mit HIV, wie das RKI mitteilte, das mehr Prävention fordert."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-11-29T07:51:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-29-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560335",
+    "importance": 2,
+    "text": {
+     "tr": "Meteoroloji Genel Müdürlüğü, çok sayıda il için kuvvetli sağanak, kar ve fırtına uyarısında bulundu.",
+     "de": "Das türkische Meteorologische Amt hat für zahlreiche Provinzen vor starkem Regen, Schnee und Stürmen gewarnt."
+    }
+   }
+  ]
+ },
  "seen": [
+  "https://mainichi.jp/articles/20261126/k00/00m/040/269000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/050/051000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/033000c",
-  "https://news.web.nhk/newsweb/na/nd-20261129de83151"
+  "https://news.web.nhk/newsweb/na/nd-20261129de83151",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83165",
+  "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-29-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560335",
+  "https://www.cumhuriyet.com.tr/turkiye/nevsehir-de-ayni-mahallede-pes-pese-yanginlar-cikti-2560336",
+  "https://www.faz.net/aktuell/gesellschaft/gesundheit/erstmals-leben-mehr-als-100-000-menschen-in-deutschland-mit-hiv-accg-201726834.html",
+  "https://www.faz.net/aktuell/politik/inland/klingbeil-verteidigt-schweitzers-rentenplaene-gegen-kritik-aus-der-union-accg-201726848.html",
+  "https://www.faz.net/podcasts/wirtschaftspodcast/karl-rudolf-korte-was-die-mitte-gegen-afd-aufstieg-tun-muss-201720602.html",
+  "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+  "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+  "https://www.welt.de/vermischtes/article6b0ba9b97df78695bac97622/mike-love-frontmann-der-beach-boys-stirbt-an-folgen-einer-covid-erkrankung.html"
  ]
 }
