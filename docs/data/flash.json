@@ -1,9 +1,40 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-29T10:26+01:00",
+ "updatedAt": "2026-11-29T11:26+01:00",
  "countries": {
-  "jp": [],
+  "jp": [
+   {
+    "time": "2026-11-29T19:02:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83253",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Kadın Milli Futbol Takımı, Hiroşima'da hazırlık maçında Brezilya ile 2-2 berabere kaldı.",
+     "de": "Japans Fußballerinnen trennten sich in Hiroshima im Testspiel gegen Brasilien mit 2:2."
+    }
+   }
+  ],
   "tr": [
+   {
+    "time": "2026-11-29T12:59:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/ekonomi/tasinmaz-satislarinda-yeni-donem-1-aralik-tan-itibaren-zorunlu-olacak-2560401",
+    "importance": 1,
+    "text": {
+     "tr": "Türkiye'de gayrimenkul alım satımlarında dolandırıcılığı önlemeyi amaçlayan Güvenli Ödeme Sistemi 1 Aralık'ta zorunlu hale geliyor.",
+     "de": "In der Türkei wird das Sichere Bezahlsystem bei Immobilienverkäufen ab dem 1. Dezember zur Pflicht."
+    }
+   },
+   {
+    "time": "2026-11-29T12:46:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/49-gun-sonra-beraat-eden-gazeteci-mustafa-balci-cezaevinde-yasadiklarini-anlatti-keske-bunu-yapmasaydim-dedigim-hicbir-sey-olmadi-2560398",
+    "importance": 1,
+    "text": {
+     "tr": "Sosyal medya paylaşımı nedeniyle 49 gün cezaevinde kalan gazeteci Mustafa Balcı mahkemece beraat ettirildi.",
+     "de": "Der wegen eines Social-Media-Beitrags 49 Tage inhaftierte türkische Journalist Mustafa Balcı ist freigesprochen worden."
+    }
+   },
    {
     "time": "2026-11-29T11:53:00+03:00",
     "source": "Cumhuriyet Son Dakika",
@@ -33,29 +64,19 @@
      "tr": "DİSK öncülüğünde yüzü aşkın örgütün katılımıyla Kartal'da adalet, ekmek ve özgürlük mitingi düzenleniyor.",
      "de": "In Istanbul-Kartal findet unter Führung der Gewerkschaft DİSK eine Kundgebung für Gerechtigkeit und Freiheit statt."
     }
-   },
-   {
-    "time": "2026-11-29T10:38:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/budo-nun-bugunku-tum-seferleri-iptal-edildi-2560362",
-    "importance": 1,
-    "text": {
-     "tr": "Bursa Deniz Otobüsleri, olumsuz hava koşulları nedeniyle Bursa ile İstanbul arasındaki 14 seferin iptal edildiğini duyurdu.",
-     "de": "Wegen schlechten Wetters wurden alle 14 Fährverbindungen zwischen Bursa und Istanbul von BUDO abgesagt."
-    }
-   },
-   {
-    "time": "2026-11-29T09:22:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/spor/fernando-muslera-futbolculuk-kariyerine-noktayi-koydu-2560339",
-    "importance": 2,
-    "text": {
-     "tr": "Galatasaray'ın eski kalecisi Fernando Muslera, 22 yıllık profesyonel futbolculuk kariyerini noktaladı.",
-     "de": "Der ehemalige Galatasaray-Torhüter Fernando Muslera hat seine 22-jährige Profifußballkarriere beendet."
-    }
    }
   ],
   "world": [
+   {
+    "time": "2026-11-29T17:47:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
+    "importance": 2,
+    "text": {
+     "tr": "Filipinler, kandırılarak Rus ordusuna katılan ve Ukrayna'da savaştırılan vatandaşlarını arıyor.",
+     "de": "Die Philippinen suchen nach Staatsbürgern, die getäuscht und für die russische Armee rekrutiert worden sein sollen."
+    }
+   },
    {
     "time": "2026-11-29T11:21:00+03:00",
     "source": "Evrensel",
@@ -67,6 +88,16 @@
     }
    },
    {
+    "time": "2026-11-29T11:00:15+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Yunan sahil güvenliği ve Frontex, Girit açıklarında iki günde yaklaşık 1.200 göçmeni kurtarıp yakaladı.",
+     "de": "Vor Kreta haben die griechische Küstenwache und Frontex binnen zwei Tagen rund 1.200 Migranten aufgegriffen."
+    }
+   },
+   {
     "time": "2026-11-29T10:14:56+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
@@ -74,26 +105,6 @@
     "text": {
      "tr": "Gürcistan'da on binlerce gösterici, hükümetin Rusya'ya yakınlaşma politikalarına karşı sokaklara döküldü.",
      "de": "In Georgien haben Zehntausende Menschen gegen eine Annäherung der Regierung an Russland protestiert."
-    }
-   },
-   {
-    "time": "2026-11-29T09:45:10+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail Başbakanı Netanyahu, koalisyon hükümeti kurmak amacıyla rakibi Gadi Eisenkot ile dönüşümlü başbakanlık için müzakerelere başladı.",
-     "de": "Israels Ministerpräsident Netanjahu hat mit seinem Rivalen Eisenkot Verhandlungen über eine Koalition mit rotierender Regierungsführung aufgenommen."
-    }
-   },
-   {
-    "time": "2026-11-29T09:42:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/russland-will-mehr-als-1000-drohnen-abgefangen-haben-ukraine-meldet-tote-und-verletzte-a-8c1c2b73-92d0-42e6-a3ac-f5c8bec4f71e#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Rusya bir gecede binden fazla Ukrayna İHA'sını düşürdüğünü duyururken, Ukrayna Saporijya'da can kayıpları bildirdi.",
-     "de": "Russland meldet den Abschuss von über 1000 ukrainischen Drohnen, während die Ukraine von Toten in Saporischschja berichtet."
     }
    },
    {
@@ -161,8 +172,29 @@
   ]
  },
  "archive": {
-  "jp": [],
+  "jp": [
+   {
+    "time": "2026-11-29T19:02:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83253",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Kadın Milli Futbol Takımı, Hiroşima'da hazırlık maçında Brezilya ile 2-2 berabere kaldı.",
+     "de": "Japans Fußballerinnen trennten sich in Hiroshima im Testspiel gegen Brasilien mit 2:2."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-11-29T17:47:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
+    "importance": 2,
+    "text": {
+     "tr": "Filipinler, kandırılarak Rus ordusuna katılan ve Ukrayna'da savaştırılan vatandaşlarını arıyor.",
+     "de": "Die Philippinen suchen nach Staatsbürgern, die getäuscht und für die russische Armee rekrutiert worden sein sollen."
+    }
+   },
    {
     "time": "2026-11-29T11:21:00+03:00",
     "source": "Evrensel",
@@ -174,6 +206,16 @@
     }
    },
    {
+    "time": "2026-11-29T11:00:15+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Yunan sahil güvenliği ve Frontex, Girit açıklarında iki günde yaklaşık 1.200 göçmeni kurtarıp yakaladı.",
+     "de": "Vor Kreta haben die griechische Küstenwache und Frontex binnen zwei Tagen rund 1.200 Migranten aufgegriffen."
+    }
+   },
+   {
     "time": "2026-11-29T10:14:56+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
@@ -181,6 +223,36 @@
     "text": {
      "tr": "Gürcistan'da on binlerce gösterici, hükümetin Rusya'ya yakınlaşma politikalarına karşı sokaklara döküldü.",
      "de": "In Georgien haben Zehntausende Menschen gegen eine Annäherung der Regierung an Russland protestiert."
+    }
+   },
+   {
+    "time": "2026-11-29T10:00:24+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de hükümetin Netflix gibi dijital yayın platformu abonelerine BBC yayın ücreti getirmeyi planladığı bildirildi.",
+     "de": "In Großbritannien plant die Regierung einem Bericht zufolge, die BBC-Rundfunkgebühr auch auf Streaming-Abonnenten auszuweiten."
+    }
+   },
+   {
+    "time": "2026-11-29T10:00:06+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+    "importance": 2,
+    "text": {
+     "tr": "Estonya Başbakanı Michal, Rus atletlerin uluslararası spor müsabakalarından tamamen menedilmesi için AB'ye çağrıda bulundu.",
+     "de": "Estlands Regierungschef Michal hat die Europäische Union aufgefordert, russische Athleten von Sportwettbewerben auszuschließen."
+    }
+   },
+   {
+    "time": "2026-11-29T09:50:51+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/video/saudi-gefuehrte-koalition-meldet-luftangriff-auf-ziele-im-jemen-201727210.html",
+    "importance": 2,
+    "text": {
+     "tr": "Suudi Arabistan öncülüğündeki koalisyon Yemen'deki hedeflere hava saldırısı düzenlerken, Riyad'a fırlatılan seyir füzesi engellendi.",
+     "de": "Die von Saudi-Arabien geführte Koalition flog Angriffe im Jemen, zudem wurde ein Marschflugkörper auf Riad abgewehrt."
     }
    },
    {
@@ -308,6 +380,26 @@
   ],
   "tr": [
    {
+    "time": "2026-11-29T12:59:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/ekonomi/tasinmaz-satislarinda-yeni-donem-1-aralik-tan-itibaren-zorunlu-olacak-2560401",
+    "importance": 1,
+    "text": {
+     "tr": "Türkiye'de gayrimenkul alım satımlarında dolandırıcılığı önlemeyi amaçlayan Güvenli Ödeme Sistemi 1 Aralık'ta zorunlu hale geliyor.",
+     "de": "In der Türkei wird das Sichere Bezahlsystem bei Immobilienverkäufen ab dem 1. Dezember zur Pflicht."
+    }
+   },
+   {
+    "time": "2026-11-29T12:46:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/49-gun-sonra-beraat-eden-gazeteci-mustafa-balci-cezaevinde-yasadiklarini-anlatti-keske-bunu-yapmasaydim-dedigim-hicbir-sey-olmadi-2560398",
+    "importance": 1,
+    "text": {
+     "tr": "Sosyal medya paylaşımı nedeniyle 49 gün cezaevinde kalan gazeteci Mustafa Balcı mahkemece beraat ettirildi.",
+     "de": "Der wegen eines Social-Media-Beitrags 49 Tage inhaftierte türkische Journalist Mustafa Balcı ist freigesprochen worden."
+    }
+   },
+   {
     "time": "2026-11-29T11:53:00+03:00",
     "source": "Cumhuriyet Son Dakika",
     "url": "https://www.cumhuriyet.com.tr/turkiye/murat-agirel-den-basin-konseyi-ne-mektup-kalemimi-namus-bilerek-gercegi-arastirdim-2560383",
@@ -345,6 +437,16 @@
     "text": {
      "tr": "Bursa Deniz Otobüsleri, olumsuz hava koşulları nedeniyle Bursa ile İstanbul arasındaki 14 seferin iptal edildiğini duyurdu.",
      "de": "Wegen schlechten Wetters wurden alle 14 Fährverbindungen zwischen Bursa und Istanbul von BUDO abgesagt."
+    }
+   },
+   {
+    "time": "2026-11-29T10:32:56+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/11/29/erdogandan-tasulas-ile-gorusmesinde-ege-ve-dogu-akdeniz-icin-baris-mesaji",
+    "importance": 2,
+    "text": {
+     "tr": "Cumhurbaşkanı Erdoğan, Yunanistan Başbakanı Tasulas ile İstanbul'da bir araya gelerek Ege ve Doğu Akdeniz'de barış mesajı verdi.",
+     "de": "Präsident Erdoğan empfing seinen griechischen Amtskollegen Tasoulas in Istanbul und sandte Friedenssignale für die Ägäis."
     }
    },
    {
@@ -386,11 +488,16 @@
   "https://mainichi.jp/articles/20261129/k00/00m/050/086000c",
   "https://mainichi.jp/articles/20261129/k00/00m/050/104000c",
   "https://mainichi.jp/articles/20261129/k00/00m/050/109000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/050/117000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/050/124000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/050/135000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/050/138000c",
   "https://mainichi.jp/articles/20261129/k00/00m/200/055000c",
   "https://mainichi.jp/articles/20261129/k00/00m/200/058000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/033000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/052000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/100000c",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83132",
   "https://news.web.nhk/newsweb/na/nd-20261129de83151",
   "https://news.web.nhk/newsweb/na/nd-20261129de83165",
   "https://news.web.nhk/newsweb/na/nd-20261129de83185",
@@ -402,10 +509,16 @@
   "https://news.web.nhk/newsweb/na/nd-20261129de83238",
   "https://news.web.nhk/newsweb/na/nd-20261129de83244",
   "https://news.web.nhk/newsweb/na/nd-20261129de83247",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83253",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83295",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83312",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83320",
   "https://tr.euronews.com/2026/11/29/avrupa-saraplari-iklim-degisikligiyle-tat-kaybediyor-rheingauda-uzum-baglarina-gunes-panel",
   "https://tr.euronews.com/2026/11/29/avrupanin-en-iyi-botelleri-tarihi-gemi-ve-yat-otellerinden-10u",
   "https://tr.euronews.com/2026/11/29/beach-boys-grubunun-kurucularindan-mike-love-85-yasinda-hayatini-kaybetti",
+  "https://tr.euronews.com/2026/11/29/beach-boysun-kurucularindan-mike-love-85-yasinda-hayatini-kaybetti",
   "https://tr.euronews.com/2026/11/29/beach-boysun-kurucularindan-solist-mike-love-85-yasinda-hayatini-kaybetti",
+  "https://tr.euronews.com/2026/11/29/erdogandan-tasulas-ile-gorusmesinde-ege-ve-dogu-akdeniz-icin-baris-mesaji",
   "https://tr.euronews.com/2026/11/29/gaudinin-son-vasiyeti-ortaya-cikti-tum-servetini-sagrada-familiaya-birakmis",
   "https://tr.euronews.com/2026/11/29/gta-6-etkisi-justicein-sarkisi-sekiz-gunde-90-milyon-kez-dinlendi",
   "https://tr.euronews.com/2026/11/29/italyada-ormanda-yasayan-ailenin-dosyasini-yuruten-sosyal-hizmet-uzmani-hakkinda-disiplin-",
@@ -414,6 +527,7 @@
   "https://tr.euronews.com/2026/11/29/muzede-yeni-donem-yapay-zeka-ziyaretcilere-rehberlik-ediyor",
   "https://tr.euronews.com/2026/11/29/netanyahu-ve-eisenkot-israilde-koalisyon-gorusmeleri-icin-pazar-gunu-bulusacak",
   "https://tr.euronews.com/2026/11/29/rusya-bir-gecede-1000in-uzerinde-ukrayna-ihasi-dusuruldu",
+  "https://tr.euronews.com/2026/11/29/yesilcamdan-yesil-setlere-sinemada-iklim-donusumu-mumkun-mu",
   "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
   "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
   "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
@@ -437,37 +551,50 @@
   "https://www.cumhuriyet.com.tr/dunya/gurcistan-da-hukumete-karsi-binlerce-kisi-sokakta-tiflis-te-ab-protestosu-2560350",
   "https://www.cumhuriyet.com.tr/dunya/hurmuz-bogazi-nda-petrol-tankeri-deniz-mayinina-carpti-2560351",
   "https://www.cumhuriyet.com.tr/dunya/israil-de-arap-lider-mansur-abbas-hamas-i-teror-orgutu-ilan-etti-2560379",
+  "https://www.cumhuriyet.com.tr/dunya/israilli-yerlesimciler-ispanyol-gazeteciye-saldirdi-2560405",
   "https://www.cumhuriyet.com.tr/dunya/netanyahu-nun-basbakanlik-hamlesi-israil-i-karistirdi-muhalefet-ikiye-bolundu-2560355",
   "https://www.cumhuriyet.com.tr/dunya/pentagon-da-siber-guvenlik-alarmi-abd-hava-kuvvetleri-nin-dijital-altyapisina-sizdilar-2560382",
   "https://www.cumhuriyet.com.tr/egitim/2026-ales-3-sinavi-saat-kacta-bitecek-sinav-kac-dakika-surecek-ales-3-sinav-sonuclari-ne-zaman-aciklanacak-2560366",
+  "https://www.cumhuriyet.com.tr/egitim/2026-ales-3-soru-kitapcigi-ve-cevap-anahtari-ne-zaman-erisime-acilacak-ales-3-soru-kitapcigi-ve-cevap-anahtari-nasil-goruntulenir-2560399",
+  "https://www.cumhuriyet.com.tr/ekonomi/tasinmaz-satislarinda-yeni-donem-1-aralik-tan-itibaren-zorunlu-olacak-2560401",
   "https://www.cumhuriyet.com.tr/gurme/pazar-kahvaltisina-ne-hazirlasam-diyenlere-patatesli-peynirli-tart-tarifi-2560363",
   "https://www.cumhuriyet.com.tr/magazin/cem-yigit-uzumoglu-kazim-koyuncu-rolu-icin-19-kilo-verdi-2560345",
   "https://www.cumhuriyet.com.tr/saglik/mantar-zehirlenmesinde-olum-tehlikesi-1-kisi-yasamini-yitirdi-1-hasta-nakil-oldu-2560354",
   "https://www.cumhuriyet.com.tr/saglik/turkiye-de-diyabet-alarmi-hasta-sayisi-15-yilda-yaklasik-uc-katina-cikti-2560352",
   "https://www.cumhuriyet.com.tr/spor/alperen-sengun-maca-damga-vurdu-rockets-76ers-i-38-sayi-farkla-maglup-etti-2560373",
+  "https://www.cumhuriyet.com.tr/spor/arsenal-manchester-city-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2560396",
   "https://www.cumhuriyet.com.tr/spor/bugun-hangi-maclar-var-saat-kacta-hangi-kanalda-29-kasim-pazar-gunu-mac-programi-2560346",
+  "https://www.cumhuriyet.com.tr/spor/crystal-palace-hull-city-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2560394",
   "https://www.cumhuriyet.com.tr/spor/fernando-muslera-futbolculuk-kariyerine-noktayi-koydu-2560339",
+  "https://www.cumhuriyet.com.tr/spor/galatasaray-dan-fernando-muslera-paylasimi-bir-kaleciden-cok-daha-fazlasi-oldun-2560404",
   "https://www.cumhuriyet.com.tr/spor/libertadores-kupasi-nda-sampiyon-palmeiras-2560356",
   "https://www.cumhuriyet.com.tr/spor/real-madrid-de-arda-guler-krizi-mourinho-elestirilere-yanit-verdi-2560385",
   "https://www.cumhuriyet.com.tr/spor/turkiye-izlanda-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2560365",
+  "https://www.cumhuriyet.com.tr/turkiye/49-gun-sonra-beraat-eden-gazeteci-mustafa-balci-cezaevinde-yasadiklarini-anlatti-keske-bunu-yapmasaydim-dedigim-hicbir-sey-olmadi-2560398",
   "https://www.cumhuriyet.com.tr/turkiye/akom-haftalik-hava-tahminini-acikladi-istanbul-a-sibirya-sogugu-geliyor-2560347",
   "https://www.cumhuriyet.com.tr/turkiye/antalya-da-gorme-engelli-3-kardesin-kaldirim-talebi-2560368",
   "https://www.cumhuriyet.com.tr/turkiye/budo-nun-bugunku-tum-seferleri-iptal-edildi-2560362",
   "https://www.cumhuriyet.com.tr/turkiye/catalca-da-saganak-etkili-oldu-dere-tasti-araclar-su-altinda-kaldi-2560378",
   "https://www.cumhuriyet.com.tr/turkiye/denizli-de-kendisini-karakola-goturmeye-gelen-polislere-bicakla-saldirdi-2560380",
   "https://www.cumhuriyet.com.tr/turkiye/eskisehir-de-torun-dehseti-anneannesine-kafa-atip-yaraladi-2560348",
+  "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-firtina-ve-yagis-etkili-oldu-bazi-seferler-iptal-edildi-2560400",
+  "https://www.cumhuriyet.com.tr/turkiye/kimlik-ve-ehliyet-sahiplerine-kritik-uyari-suresi-dolan-ceza-odeyecek-2560402",
+  "https://www.cumhuriyet.com.tr/turkiye/kirklareli-ve-edirne-nin-yuksek-kesimlerinde-kar-yagisi-2560397",
+  "https://www.cumhuriyet.com.tr/turkiye/masterchef-in-unlu-sefi-danilo-zanna-hakkinda-2-yila-kadar-hapis-istemiyle-dava-acildi-2560395",
   "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-29-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560335",
   "https://www.cumhuriyet.com.tr/turkiye/murat-agirel-den-basin-konseyi-ne-mektup-kalemimi-namus-bilerek-gercegi-arastirdim-2560383",
   "https://www.cumhuriyet.com.tr/turkiye/nevsehir-de-ayni-mahallede-pes-pese-yanginlar-cikti-2560336",
   "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremler-deprem-mi-oldu-29-kasim-2026-nerede-ne-zaman-deprem-oldu-2560337",
   "https://www.cumhuriyet.com.tr/tv-rehberi/daha-17-dizisinin-yeni-bolumu-ne-zaman-daha-17-dizisinin-son-bolumunde-ne-oldu-2560371",
   "https://www.cumhuriyet.com.tr/yasam/zihnin-sinirlari-sanildigindan-daha-farkli-beyin-ayni-anda-kac-seyi-dusunebilir-2560388",
+  "https://www.cumhuriyet.com.tr/yazarlar/ahmet-tan/saya-saya-sayim-suyum-2560403",
   "https://www.cumhuriyet.com.tr/yazarlar/ustun-dokmen/gogol-un-paltosu-2560389",
   "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280",
   "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974",
   "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740",
   "https://www.dw.com/tr/aslan-alarmı-sonrası-türkiye-kaçakçılık-ağında-nerede/a-80050919",
   "https://www.dw.com/tr/i̇spanya-sandık-başında-ab-de-solun-kalesi-düşüyor-mu/a-80051005",
+  "https://www.dw.com/tr/koalisyon-görüşmeleri-i̇srail-de-netanyahu-yeniden-mi-başbakan-olacak/a-80089739",
   "https://www.dw.com/tr/rusya-uzayda-atom-bombası-patlatırsa-ne-olur/a-80051158",
   "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
   "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-morning",
@@ -492,12 +619,23 @@
   "https://www.evrensel.net/haber/6011675/tugce-demirbilek-ten-danilo-zanna-hakkinda-suc-duyurusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011676/israil-de-birlik-hukumeti-cagrisi-eisenkot-tan-muzakere-daveti-muhalefetten-farkli-tepkiler?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011678/arnavutluk-ta-ofke-dinmiyor-rama-nin-protestolara-yaniti-polis-siddeti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011680/emep-milletvekili-bayhan-bakanlik-iscilerin-sorunlarina-somut-cozum-aciklamadi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011681/fenerbahce-ye-transferde-italyan-rakip-gozler-lille-in-genc-yildizinda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011682/bilim-koyu-gonulluleri-catisi-olmayan-kampuste-bilime-motive-oluyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011683/izmit-te-tramvay-duraginda-kadina-siddet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011684/tutuklu-gazeteci-murat-agirel-cezaevinde-hastalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011685/saganak-ve-firtina-marmara-yi-vurdu-dereler-tasti-araclar-su-altinda-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011687/buyukcekmece-de-is-makinesi-devrildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011688/kirklareli-ve-edirne-nin-yuksek-kesimlerinde-kar-yagisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011689/yeni-partili-ozgur-karabat-tan-faiz-elestirisi-ocak-ayinda-odenecek-faiz-anaparayi-asacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/familie/wie-scheidungskinder-die-trennung-erleben-meine-eltern-haben-es-nicht-besonders-gut-gemacht-accg-201670176.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/nach-seaworld-venice-holzingers-performerinnen-ueber-ihre-koerper-accg-201709172.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/beach-boys-mitgruender-mike-love-gestorben-accg-201726873.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/erstmals-leben-mehr-als-100-000-menschen-in-deutschland-mit-hiv-accg-201726834.html",
+  "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/verhandeln-im-job-wie-man-guten-konsens-statt-fauler-kompromisse-erreicht-accg-201701210.html",
   "https://www.faz.net/aktuell/politik/ausland/feindbild-deutschland-wie-der-kreml-propaganda-gegen-berlin-betreibt-accg-201648134.html",
   "https://www.faz.net/aktuell/politik/ausland/migration-auf-el-hierro-befeuert-den-wahlkampf-in-spanien-accg-201709135.html",
+  "https://www.faz.net/aktuell/politik/ausland/myanmars-voelkermord-die-rohingya-nicht-vergessen-201719036.html",
   "https://www.faz.net/aktuell/politik/inland/klingbeil-verteidigt-schweitzers-rentenplaene-gegen-kritik-aus-der-union-accg-201726848.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-dobrindt-warnt-vor-schattenfront-deutschland-wird-attackiert-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-haben-russisches-schiff-im-mittelmeer-ohne-absprache-angegriffen-faz-110683325.html",
@@ -509,18 +647,27 @@
   "https://www.faz.net/aktuell/sport/formel-1/flavio-briatore-und-die-formel-1-mehr-laerm-mehr-zylinder-201717458.html",
   "https://www.faz.net/aktuell/sport/formel-1/kimi-antonellis-kampf-um-die-vorfahrt-in-der-formel-1-accg-201726976.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/willi-orban-im-interview-was-plant-der-rb-leipzig-kapitaen-accg-201720674.html",
+  "https://www.faz.net/aktuell/sport/fussball/manchester-uniteds-krise-old-trafford-als-theatre-of-screams-accg-201727282.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/agit-kabayel-verteidigt-wbc-titel-in-duesseldorf-gegen-hysa-accg-201726740.html",
   "https://www.faz.net/aktuell/technik-motor/schlusslicht-die-lichter-brennen-accg-201716598.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/fresenius-chef-michael-sen-fordert-einen-neustart-in-der-gesundheitspolitik-accg-201710805.html",
+  "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wo-finanzchefs-bei-der-ki-genau-hinschauen-muessen-accg-201695261.html",
+  "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/diese-17-faktoren-schaden-der-gesundheit-am-meisten-viele-haben-wir-selbst-in-der-hand-accg-201709934.html",
   "https://www.faz.net/aktuell/wissen/netzraetsel/netzraetsel-zurueck-in-die-zeit-der-hartgummitasten-accg-201715424.html",
+  "https://www.faz.net/podcasts/f-a-z-buecher-podcast/buecher-podcast-ueber-janosch-201723946.html",
   "https://www.faz.net/podcasts/nico-lange/spritpreise-und-geopolitik-was-steckt-wirklich-hinter-dem-benzinpreis-201724795.html",
   "https://www.faz.net/podcasts/wirtschaftspodcast/karl-rudolf-korte-was-die-mitte-gegen-afd-aufstieg-tun-muss-201720602.html",
+  "https://www.faz.net/video/saudi-gefuehrte-koalition-meldet-luftangriff-auf-ziele-im-jemen-201727210.html",
   "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
   "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
   "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+  "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
   "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+  "https://www.france24.com/en/tv-shows/sports/20261129-senegal-s-abdallah-sima-scores-fives-as-heroic-lens-rally-past-angers",
   "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
   "https://www.japantimes.co.jp/community/2026/11/29/issues/jlpt-crunch-foreign-nationals/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/",
+  "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/south-korea-china-intelligence-taiwan/",
   "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/japan-controversy-censure-motion-defeat/",
   "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
@@ -533,6 +680,7 @@
   "https://www.spiegel.de/kultur/literatur/yang-shuang-zi-ich-wollte-darueber-schreiben-dass-frauen-ein-begehren-haben-a-cda24b5d-458d-4bfc-9f6d-3e9d94df8057#ref=rss",
   "https://www.spiegel.de/kultur/musik/beach-boys-saenger-mike-love-ist-tot-a-0737721a-1fa1-4070-8f01-71359fcfd010#ref=rss",
   "https://www.spiegel.de/netzwelt/apps/whatsapp-kinderkonto-diese-neue-whatsapp-funktion-sollten-eltern-kennen-a-38b84aae-dcf2-4716-a730-23abd8334d54#ref=rss",
+  "https://www.spiegel.de/panorama/leute/klopapier-wie-der-unternehmer-kaan-cagman-seinen-falsch-ausgesprochenen-namen-zur-marke-machte-a-61cd4426-0a4e-4da7-8095-c8fb7c8935e1#ref=rss",
   "https://www.spiegel.de/panorama/weihnachten-ehepaar-aus-oesterreich-haelt-weltrekord-mit-901-485-lichtern-a-e8825c56-e36a-49b2-a86e-fb53a80d829a#ref=rss",
   "https://www.spiegel.de/politik/deutschland/die-gruenen-vor-dem-parteitag-die-ex-vorsitzenden-ricarcda-lang-und-omid-nouripour-ringen-hinter-den-kulissen-um-den-kuenftigen-kurs-a-bb952939-20a5-4bf0-ba24-e1be35463d1a#ref=rss",
   "https://www.spiegel.de/politik/deutschland/luigi-pantisano-gruene-werfen-linkenchef-bankrotterklaerung-vor-a-03721067-e9f5-4a30-9a84-d962ec97aac2#ref=rss",
@@ -543,16 +691,20 @@
   "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
   "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
   "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+  "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
   "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+  "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
   "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
   "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
   "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+  "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
   "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
   "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
   "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+  "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
   "https://www.welt.de/debatte/plus6affe17039a3e8110f0e3318/volksparteien-wer-braucht-noch-union-und-spd.html",
   "https://www.welt.de/debatte/plus6b095a3946039c5f0be5c230/fuehrerschein-test-ab-65-ob-senioren-nochmal-die-fahrpruefung-machen-sollten-ich-neige-zu-einem-ja.html",
   "https://www.welt.de/debatte/plus6b095bb54f5d4fcd0acd3019/fuehrerschein-test-ab-65-fahrtauglichkeitspruefung-fuer-senioren-kommt-nicht-in-frage.html",
@@ -562,6 +714,7 @@
   "https://www.welt.de/kultur/plus6b082dff09772de37184fbb5/40-ueberraschende-geschenkideen-hier-finden-kulturliebhaber-die-besten-weihnachtsgeschenke.html",
   "https://www.welt.de/politik/ausland/article6b0bddec14a00a55640874f3/linksgerichteter-regierungschef-parlamentswahl-in-spanien-beginnt-sanchez-droht-die-abwahl.html",
   "https://www.welt.de/politik/ausland/article6b0bddec14a00a55640874f3/linksgerichteter-regierungschef-parlamentswahl-in-spanien-beginnt-sanchez-droht-rechtsruck-und-die-abwahl.html",
+  "https://www.welt.de/politik/ausland/article6b0bf3407df78695bac979c2/grossbritannien-nutzer-von-streaming-diensten-sollen-laut-times-auch-bbc-rundfunkgebuehr-zahlen.html",
   "https://www.welt.de/politik/ausland/plus6b05592439a3e8110f0e9d3c/parlamentswahl-no-pasaran-ploetzlich-klingt-spanien-als-haette-jemand-die-zeit-auf-1936-zurueckgedreht.html",
   "https://www.welt.de/politik/deutschland/article6b0bd2207df78695bac977ad/afd-chef-auch-ceos-von-daxunternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft.html",
   "https://www.welt.de/politik/deutschland/article6b0bd7ca741a4ef94784c1d6/zoff-im-duesseldorfer-landtag-cdu-ministerin-zeigt-der-spd-einen-vogel-partei-beschwert-sich-beim-nrw-landtagspraesidenten.html",
@@ -570,9 +723,12 @@
   "https://www.welt.de/politik/deutschland/plus6b08b9e71c4d5a00bfba0bdd/bundespraesidenten-kandidat-der-afd-weidels-weltmeister-im-verschwoerungsmodus.html",
   "https://www.welt.de/politik/deutschland/plus6b09687c3d0d9d6539f8f8a9/angela-merkel-gestichel-gekicher-und-der-eine-million-rekord.html",
   "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b09c021741a4ef94784aa68/borussia-dortmund-kovac-ricken-book-wie-der-bvb-an-die-spitze-zurueckkehrte.html",
+  "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0be7a3741a4ef94784c30f/fc-bayern-op-neuer-ausfall-krise-laesst-klub-in-puncto-wintereinkaeufe-neu-denken.html",
   "https://www.welt.de/sport/golf/article6b0bd18c7df78695bac9779f/golf-deutscher-von-dellingshausen-siegt-mit-fulminantem-albatros-in-australien.html",
   "https://www.welt.de/vermischtes/article6b0ba9b97df78695bac97622/mike-love-frontmann-der-beach-boys-stirbt-an-folgen-einer-covid-erkrankung.html",
+  "https://www.welt.de/wirtschaft/article6b094f5d09772de371851203/ende-der-deutschen-martinsgans-der-weihnachtsbraten-kommt-meist-aus-2-laendern.html",
   "https://www.welt.de/wirtschaft/article6b0be256741a4ef94784c27c/niedersachsen-ministerpraesident-lies-attackiert-vw-chefsim-tarifstreit-keine-art-des-umgangs.html",
+  "https://www.welt.de/wirtschaft/plus6b00154739a3e8110f0e3865/zeitarbeitsfirma-in-not-diese-schweren-vorwuerfe-erschuettern-office-people.html",
   "https://www.welt.de/wirtschaft/plus6b09956c3d0d9d6539f8ffbd/mythos-liquiditaet-das-ist-die-perfekte-cash-quote-so-optimieren-sie-ihre-finanzielle-unabhaengigkeit.html"
  ]
 }
