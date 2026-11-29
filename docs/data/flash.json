@@ -1,6 +1,6 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-29T19:26+01:00",
+ "updatedAt": "2026-11-29T20:26+01:00",
  "countries": {
   "tr": [
    {
@@ -56,6 +56,16 @@
   ],
   "de": [
    {
+    "time": "2026-11-29T19:44:09+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Birlik partileri meclis grup başkanı Frei, Çalışma Bakanlığının emeklilik taslağını eleştirerek nesiller arası adaletsizlik olduğunu belirtti.",
+     "de": "Unionsfraktionschef Frei kritisiert den Rentenentwurf des Arbeitsministeriums als ungenau und fordert generationengerechte Nachbesserungen."
+    }
+   },
+   {
     "time": "2026-11-29T19:19:36+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
@@ -76,6 +86,16 @@
     }
    },
    {
+    "time": "2026-11-29T18:58:22+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html",
+    "importance": 2,
+    "text": {
+     "tr": "FDP, aşırı sağcı AfD'ye yönelik parti içi 'güvenlik duvarı' kararını kaldırdı ve konuya göre oylama yapacağını açıkladı.",
+     "de": "Die FDP kippt ihren Beschluss zur Brandmauer gegen die AfD und künftig ein sachbezogenes Abstimmungsverhalten an."
+    }
+   },
+   {
     "time": "2026-11-29T18:23:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-schuster-bleibt-praesident-a-c4c8154c-2043-4d95-9f1f-78c1dc37f41e#ref=rss",
@@ -83,26 +103,6 @@
     "text": {
      "tr": "Josef Schuster, Almanya Yahudileri Merkez Konseyi başkanlığına yeniden seçildi.",
      "de": "Josef Schuster ist als Präsident des Zentralrats der Juden im Amt bestätigt worden."
-    }
-   },
-   {
-    "time": "2026-11-29T18:20:54+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/politik/inland/deutsche-katholiken-fuer-pruefung-eines-afd-verbotsverfahrens-201727745.html",
-    "importance": 1,
-    "text": {
-     "tr": "Alman Katolikler Merkez Komitesi, aşırı sağcı AfD için bir yasaklama sürecinin incelenmesini destekledi.",
-     "de": "Das Zentralkomitee der deutschen Katholiken unterstützt die ergebnisoffene Prüfung eines AfD-Verbotsverfahrens."
-    }
-   },
-   {
-    "time": "2026-11-29T17:57:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/rentenreform-spd-sieht-kompromiss-union-widerspricht-nicht-akzeptabel-a-0f01134d-58ea-416b-b7f6-5a3b81ef4972#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya'da SPD'nin rentenreform taslağı Birlik partileri tarafından reddedilirken taraflar arasında Rente mit 63 konusunda anlaşmazlık sürüyor.",
-     "de": "Die Union lehnt den Entwurf von Arbeitsminister Heil zur Rentenreform ab, während der Streit um die Rente mit 63 anhält."
     }
    }
   ],
@@ -160,6 +160,16 @@
   ],
   "world": [
    {
+    "time": "2026-11-29T19:17:17+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa, Twickenham'da oynanan Uluslar Şampiyonası finalinde Güney Afrika'yı 40-34 mağlup ederek şampiyon oldu.",
+     "de": "Frankreich besiegt Südafrika im Finale der Nations Championship in Twickenham mit 40:34."
+    }
+   },
+   {
     "time": "2026-11-29T17:47:00+09:00",
     "source": "The Japan Times",
     "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
@@ -177,16 +187,6 @@
     "text": {
      "tr": "Pakistan ordusu, Husilerin saldırılarına karşı savunmayı güçlendirmek amacıyla Suudi Arabistan'a asker göndereceğini açıkladı.",
      "de": "Pakistan wird Truppen nach Saudi-Arabien entsenden, um die Verteidigung gegen Houthi-Angriffe zu stärken."
-    }
-   },
-   {
-    "time": "2026-11-29T17:18:09+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-    "importance": 2,
-    "text": {
-     "tr": "Thames Water alacaklıları, kurtarma teklifi kapsamında İngiltere hükümetine 'altın hisse' teklif etmeye hazırlanıyor.",
-     "de": "Gläubiger von Thames Water wollen der britischen Regierung im Rahmen eines Rettungspakets eine goldene Aktie anbieten."
     }
    },
    {
@@ -295,6 +295,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-11-29T19:17:17+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa, Twickenham'da oynanan Uluslar Şampiyonası finalinde Güney Afrika'yı 40-34 mağlup ederek şampiyon oldu.",
+     "de": "Frankreich besiegt Südafrika im Finale der Nations Championship in Twickenham mit 40:34."
+    }
+   },
    {
     "time": "2026-11-29T17:47:00+09:00",
     "source": "The Japan Times",
@@ -538,6 +548,16 @@
   ],
   "de": [
    {
+    "time": "2026-11-29T19:44:09+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Birlik partileri meclis grup başkanı Frei, Çalışma Bakanlığının emeklilik taslağını eleştirerek nesiller arası adaletsizlik olduğunu belirtti.",
+     "de": "Unionsfraktionschef Frei kritisiert den Rentenentwurf des Arbeitsministeriums als ungenau und fordert generationengerechte Nachbesserungen."
+    }
+   },
+   {
     "time": "2026-11-29T19:19:36+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
@@ -555,6 +575,16 @@
     "text": {
      "tr": "SpaceX, İran'ın ABD birliklerine yönelik saldırılarda Starlink'e erişimi olduğu yönündeki iddiaları yalanladı.",
      "de": "SpaceX hat Berichte dementiert, wonach der Iran bei Angriffen auf US-Truppen Zugriff auf Starlink gehabt habe."
+    }
+   },
+   {
+    "time": "2026-11-29T18:58:22+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html",
+    "importance": 2,
+    "text": {
+     "tr": "FDP, aşırı sağcı AfD'ye yönelik parti içi 'güvenlik duvarı' kararını kaldırdı ve konuya göre oylama yapacağını açıkladı.",
+     "de": "Die FDP kippt ihren Beschluss zur Brandmauer gegen die AfD und künftig ein sachbezogenes Abstimmungsverhalten an."
     }
    },
    {
@@ -1033,6 +1063,7 @@
   "https://mainichi.jp/articles/20261129/k00/00m/050/146000c",
   "https://mainichi.jp/articles/20261129/k00/00m/050/147000c",
   "https://mainichi.jp/articles/20261129/k00/00m/050/177000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/200/041000c",
   "https://mainichi.jp/articles/20261129/k00/00m/200/055000c",
   "https://mainichi.jp/articles/20261129/k00/00m/200/058000c",
   "https://mainichi.jp/articles/20261129/k00/00m/200/157000c",
@@ -1109,6 +1140,7 @@
   "https://www.bbc.com/turkce/articles/cry49jezjy3go",
   "https://www.bbc.com/turkce/articles/cwrkg2z2re6lo",
   "https://www.cumhuriyet.com.tr/astroloji/30-kasim-pazartesi-burc-yorumlari-bugun-sizi-neler-bekliyor-2560442",
+  "https://www.cumhuriyet.com.tr/astroloji/her-ortamda-dengede-kalanlar-en-uyumlu-esnek-ve-cozum-odakli-5-burc-2560503",
   "https://www.cumhuriyet.com.tr/astroloji/tavsiye-istiyorlar-ama-bildiklerini-okuyorlar-soylenenin-tam-tersini-yapan-5-burc-2560471",
   "https://www.cumhuriyet.com.tr/astroloji/zorluklarin-ustunden-gelenler-en-dayanikli-azimli-ve-yilmayan-5-burc-2560494",
   "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/cumhuriyetin-zafer-aniti-2560387",
@@ -1129,6 +1161,7 @@
   "https://www.cumhuriyet.com.tr/dunya/hurmuz-bogazi-nda-petrol-tankeri-deniz-mayinina-carpti-2560351",
   "https://www.cumhuriyet.com.tr/dunya/ispanya-da-konut-krizi-erken-secime-goturdu-milyonlarca-kisi-sandik-basinda-2560451",
   "https://www.cumhuriyet.com.tr/dunya/israil-de-arap-lider-mansur-abbas-hamas-i-teror-orgutu-ilan-etti-2560379",
+  "https://www.cumhuriyet.com.tr/dunya/israil-de-eisenkot-netanyahu-arasindaki-koalisyon-gorusmesi-ne-sonuc-cikti-2560507",
   "https://www.cumhuriyet.com.tr/dunya/israilli-yerlesimciler-ispanyol-gazeteciye-saldirdi-2560405",
   "https://www.cumhuriyet.com.tr/dunya/malezya-basbakani-ndan-mossad-uyarisi-israil-istihbaratinin-faaliyetleri-4-kat-artti-2560449",
   "https://www.cumhuriyet.com.tr/dunya/netanyahu-nun-basbakanlik-hamlesi-israil-i-karistirdi-muhalefet-ikiye-bolundu-2560355",
@@ -1166,6 +1199,7 @@
   "https://www.cumhuriyet.com.tr/spor/crystal-palace-hull-city-maci-ne-zaman-saat-kacta-hangi-kanalda-sifresiz-mi-2560394",
   "https://www.cumhuriyet.com.tr/spor/deniz-oncu-moto2-nin-2026-sezonunu-17-sirada-tamamladi-2560469",
   "https://www.cumhuriyet.com.tr/spor/eczacibasi-peron-istanbul-galatasaray-daikin-e-set-vermedi-2560492",
+  "https://www.cumhuriyet.com.tr/spor/emre-belozoglu-ndan-galibiyet-aciklamasi-gelismesini-bekledigim-yerler-var-2560506",
   "https://www.cumhuriyet.com.tr/spor/fenerbahce-duyurdu-kojo-oppong-erzurumspor-maci-kadrosundan-cikarildi-2560455",
   "https://www.cumhuriyet.com.tr/spor/fernando-muslera-futbolculuk-kariyerine-noktayi-koydu-2560339",
   "https://www.cumhuriyet.com.tr/spor/galatasaray-dan-fernando-muslera-paylasimi-bir-kaleciden-cok-daha-fazlasi-oldun-2560404",
@@ -1173,8 +1207,12 @@
   "https://www.cumhuriyet.com.tr/spor/hull-city-deplasmanda-uc-puani-3-golle-aldi-2560485",
   "https://www.cumhuriyet.com.tr/spor/ilker-yagcioglu-ndan-derbi-oncesi-degerlendirme-bu-macta-oynarsa-kolay-kolay-2560407",
   "https://www.cumhuriyet.com.tr/spor/istifa-tezahuratlarinin-ardindan-burak-yilmaz-dan-corum-fk-taraftarina-flas-tepki-2560445",
+  "https://www.cumhuriyet.com.tr/spor/kayserispor-liderlik-sansini-90-2-de-kacirdi-2560509",
+  "https://www.cumhuriyet.com.tr/spor/kimi-antonelli-f1-katar-grand-prix-sinde-zirveyi-kimseye-birakmadi-2560510",
   "https://www.cumhuriyet.com.tr/spor/libertadores-kupasi-nda-sampiyon-palmeiras-2560356",
+  "https://www.cumhuriyet.com.tr/spor/londra-da-kazanan-cikmadi-arsenal-ile-manchester-city-puanlari-paylasti-2560504",
   "https://www.cumhuriyet.com.tr/spor/manuel-neuer-den-emeklilik-karari-tarih-verdi-2560475",
+  "https://www.cumhuriyet.com.tr/spor/mason-greenwood-dan-galibiyet-sozleri-fenerbahce-beni-bu-yuzden-getirdi-2560508",
   "https://www.cumhuriyet.com.tr/spor/merseyside-derbisi-nde-kazanan-cikmadi-everton-1-1-liverpool-2560460",
   "https://www.cumhuriyet.com.tr/spor/orduspor-un-efsanelerinden-52-orduspor-a-tam-destek-2560412",
   "https://www.cumhuriyet.com.tr/spor/raphinha-hat-trick-yapti-barcelona-deplasmanda-farkli-kazandi-2560495",
@@ -1212,6 +1250,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/kagithane-de-beton-mikseri-devrildi-kaza-ve-panik-anlari-kamerada-2560462",
   "https://www.cumhuriyet.com.tr/turkiye/kimlik-ve-ehliyet-sahiplerine-kritik-uyari-suresi-dolan-ceza-odeyecek-2560402",
   "https://www.cumhuriyet.com.tr/turkiye/kirklareli-ve-edirne-nin-yuksek-kesimlerinde-kar-yagisi-2560397",
+  "https://www.cumhuriyet.com.tr/turkiye/marketteki-isciyi-silahla-yaralamisti-polis-baskininda-intihar-etti-2560502",
   "https://www.cumhuriyet.com.tr/turkiye/masterchef-in-unlu-sefi-danilo-zanna-hakkinda-2-yila-kadar-hapis-istemiyle-dava-acildi-2560395",
   "https://www.cumhuriyet.com.tr/turkiye/menopoz-direksiyonda-da-etkisini-surduruyor-kadinlarin-trafikteki-kaygisi-artiyor-2560415",
   "https://www.cumhuriyet.com.tr/turkiye/mersin-de-136-kilo-kokain-ele-gecirildi-2560408",
@@ -1227,6 +1266,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/tez-koop-is-te-ozdemiroglu-yeniden-baskan-sozun-sinirlarina-hapsolmayi-reddettik-2560448",
   "https://www.cumhuriyet.com.tr/turkiye/tirin-freni-bosaldi-kirmizi-isikta-bekleyen-4-araca-carpti-2560501",
   "https://www.cumhuriyet.com.tr/turkiye/van-da-kar-yagisi-basladi-karabet-gecidi-trafige-kapatildi-2560481",
+  "https://www.cumhuriyet.com.tr/turkiye/yarali-halde-is-yerine-siginip-yardim-istedi-23-yasindaki-genc-hastanede-hayatini-kaybetti-2560505",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-izmir-de-sahaya-iniyor-sanayici-ciftci-ve-esnafin-sorunlari-dinlenecek-2560459",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-karabat-tan-iktidara-faiz-tepkisi-sadece-bir-ayda-yarim-trilyon-lira-faiz-2560447",
   "https://www.cumhuriyet.com.tr/tv-rehberi/daha-17-dizisinin-yeni-bolumu-ne-zaman-daha-17-dizisinin-son-bolumunde-ne-oldu-2560371",
@@ -1249,6 +1289,7 @@
   "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280",
   "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974",
   "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740",
+  "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650",
   "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867",
   "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986",
   "https://www.dw.com/tr/afganistan-da-kadınların-yeni-mücadelesi-hayatta-kalmak/a-80075197",
@@ -1343,6 +1384,10 @@
   "https://www.evrensel.net/haber/6011737/fenerbahce-den-erzurumspor-a-3-gollu-tarife-greenwood-farki-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011738/denizli-de-is-cinayeti-iskeleden-dusen-isci-yasamini-yitirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011739/smart-solar-iscilerinden-dayanisma-konseri?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011740/a-milli-takim-izlanda-karsisinda-yenilgiye-izin-vermedi-18-sayilik-fark?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011741/kartallar-26-kiloluk-babunlari-avliyor-olabilir-bilim-dunyasindaki-sinirlar-sorgulaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011742/adapazari-nda-bicakli-kavga-8-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011743/omer-faruk-kurhan-5-kultur-ve-sanat-bulusmalari-nda-bagimsiz-sanat-temasiyla-anilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/familie/wie-scheidungskinder-die-trennung-erleben-meine-eltern-haben-es-nicht-besonders-gut-gemacht-accg-201670176.html",
   "https://www.faz.net/aktuell/besser-leben/stil/roethlisberger-kollektion-beistelltisch-ligna-balanciert-das-unmoegliche-accg-201683466.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jean-luc-melenchon-zu-besuch-in-berlin-accg-201726634.html",
@@ -1365,6 +1410,7 @@
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-will-erstmals-palaestinenser-zum-tode-verurteilen-lassen-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/migration-auf-el-hierro-befeuert-den-wahlkampf-in-spanien-accg-201709135.html",
   "https://www.faz.net/aktuell/politik/ausland/myanmars-voelkermord-die-rohingya-nicht-vergessen-201719036.html",
+  "https://www.faz.net/aktuell/politik/ausland/radomir-saii-auf-diesen-mann-hoffen-serbiens-studenten-201727045.html",
   "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-hohe-wahlbeteiligung-zeichnet-sich-ab-accg-201728153.html",
   "https://www.faz.net/aktuell/politik/ausland/wahlen-die-taiwaner-lassen-sich-von-china-nicht-einschuechtern-201727168.html",
   "https://www.faz.net/aktuell/politik/inland/deutsche-katholiken-fuer-pruefung-eines-afd-verbotsverfahrens-201727745.html",
@@ -1394,6 +1440,7 @@
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/juan-amador-gestorben-drei-sterne-koch-stirbt-mit-57-jahren-accg-201727654.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ruesselsheim-neunjaehriger-rettet-sich-und-schwester-accg-201728397.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ungewoehnliche-gourmetkueche-in-der-provinz-zur-traube-in-meddersheim-accg-201715958.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/uni-marburg-wie-medizinstudenten-fuer-den-ernstfall-in-der-notaufnahme-trainieren-201711838.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/zu-viele-wildschweine-trotz-steigender-abschusszahlen-accg-201697713.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/zwei-tote-bei-unfall-im-odenwaldkreis-fahrer-schwer-verletzt-accg-201727614.html",
   "https://www.faz.net/aktuell/rhein-main/sattelzug-verliert-150-liter-diesel-nach-unfall-auf-der-a5-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
@@ -1406,11 +1453,14 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/sc-freiburg-nicht-erster-nach-2-2-gegen-rb-leipzig-in-fussball-bundesliga-accg-201304526.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/schalke-04-desaster-trainer-miron-muslic-verschaerft-die-krise-201727677.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/sg-dynamo-dresden-polizei-erklaert-einsatz-im-stadion-gegen-ultras-accg-201728273.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/tsg-1899-hoffenheim-verliert-0-4-gegen-fc-augsburg-in-bundesliga-201304533.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-zu-joshua-kimmich-fc-bayern-muenchen-und-konrad-laimer-201728391.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-accg-201727088.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/willi-orban-im-interview-was-plant-der-rb-leipzig-kapitaen-accg-201720674.html",
+  "https://www.faz.net/aktuell/sport/fussball/fc-arsenal-gegen-manchester-city-2-2-in-premier-league-topspiel-201728626.html",
   "https://www.faz.net/aktuell/sport/fussball/manchester-uniteds-krise-old-trafford-als-theatre-of-screams-accg-201727282.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/agit-kabayel-verteidigt-wbc-titel-in-duesseldorf-gegen-hysa-accg-201726740.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-gewinnt-fuenftes-duell-bei-schach-wm-gegen-gukesh-201728631.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-gukesh-ueberrascht-sindarov-mit-verblueffender-drohung-accg-201727418.html",
   "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-umbruch-bekommt-eine-neue-ordnung-accg-201727495.html",
   "https://www.faz.net/aktuell/sport/wintersport/biathlon-weltcup-coup-justus-strelow-zersaegt-den-franzosen-accg-201727587.html",
@@ -1445,6 +1495,7 @@
   "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
   "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
   "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+  "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller",
   "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
   "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
   "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
@@ -1498,6 +1549,7 @@
   "https://www.spiegel.de/panorama/leute/drei-sterne-koch-juan-amador-stirbt-ueberraschend-in-wien-a-3ba35263-d0cf-45c4-88c0-cf2207e81b6e#ref=rss",
   "https://www.spiegel.de/panorama/leute/klopapier-wie-der-unternehmer-kaan-cagman-seinen-falsch-ausgesprochenen-namen-zur-marke-machte-a-61cd4426-0a4e-4da7-8095-c8fb7c8935e1#ref=rss",
   "https://www.spiegel.de/panorama/weihnachten-ehepaar-aus-oesterreich-haelt-weltrekord-mit-901-485-lichtern-a-e8825c56-e36a-49b2-a86e-fb53a80d829a#ref=rss",
+  "https://www.spiegel.de/politik/bundeswehr-was-bringt-der-fragebogen-fuer-den-neuen-wehrdienst-wirklich-a-298fb26a-575c-410f-92d4-cb034832ba42#ref=rss",
   "https://www.spiegel.de/politik/deutschland/die-gruenen-vor-dem-parteitag-die-ex-vorsitzenden-ricarcda-lang-und-omid-nouripour-ringen-hinter-den-kulissen-um-den-kuenftigen-kurs-a-bb952939-20a5-4bf0-ba24-e1be35463d1a#ref=rss",
   "https://www.spiegel.de/politik/deutschland/luigi-pantisano-gruene-werfen-linkenchef-bankrotterklaerung-vor-a-03721067-e9f5-4a30-9a84-d962ec97aac2#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-cdu-und-spd-kaempfen-ums-ueberleben-a-87669976-2683-46fa-81d1-6eb8d7411e9a#ref=rss",
@@ -1507,10 +1559,12 @@
   "https://www.spiegel.de/politik/nrw-doofe-antworten-kopfhoerer-und-eine-ruepelhafte-geste-spd-beschwert-sich-ueber-cdu-a-cfe83743-37e2-4304-a497-c083813d4f3f#ref=rss",
   "https://www.spiegel.de/sport/bergsport-in-den-alpen-wenn-der-grossglockner-zur-mutprobe-fuer-teenager-wird-a-b1d1f6dc-e4c7-46f8-8f8a-b88cbeba2a99#ref=rss",
   "https://www.spiegel.de/sport/fc-bayern-muenchen-krise-beim-rekordmeister-wir-kriegen-auf-die-nase-a-cdc690b5-ab7a-4d24-9af7-60145983e9e9#ref=rss",
+  "https://www.spiegel.de/sport/formel1/formel-1-in-katar-kimi-antonelli-bietet-george-russell-den-sieg-an-bei-ferrari-klemmt-es-a-cce19e9a-efb4-468d-9bc2-ff108a6d3f69#ref=rss",
   "https://www.spiegel.de/sport/fussball/bundesliga-sc-freiburg-und-rb-leipzig-trennen-sich-2-2-a-54fb3012-7b1a-4aba-8367-eb6d619828a6#ref=rss",
   "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-relativiert-kimmichs-blackout-und-mahnt-zur-ruhe-a-9aab5ff9-9a8f-40c1-8ee8-d8904621c2eb#ref=rss",
   "https://www.spiegel.de/sport/fussball/hamburger-sv-mario-vuskovic-spricht-ueber-sein-comeback-nach-dopingsperre-a-3bf18755-c1d1-4292-9453-d3c5cef63834#ref=rss",
   "https://www.spiegel.de/sport/fussball/polizisten-durchsuchen-hunderte-fans-im-dresdner-ultrablock-kritik-von-fanhilfe-a-592e93de-94a8-4a1d-b070-a3c351b70dbd#ref=rss",
+  "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-dommaraju-gukesh-patzt-herausforderer-javokhir-sindarov-geht-in-fuehrung-a-a7c7a46a-4ec6-4d75-b5e7-250204b7bf3a#ref=rss",
   "https://www.spiegel.de/sport/wintersport/rodeln-deutsches-team-bei-heim-weltcup-in-winterberg-erstmals-sieglos-seit-1997-a-cbd9b199-8c24-4216-81bb-f99580814b4f#ref=rss",
   "https://www.spiegel.de/wirtschaft/geschenke-oder-festessen-wie-deutsche-an-weihnachten-sparen-wollen-a-989b8435-1791-4177-967a-ac21306bd628#ref=rss",
   "https://www.spiegel.de/wirtschaft/silicon-valley-diese-elite-moechte-die-zukunft-gestalten-aber-nicht-indem-sie-sie-besser-macht-a-aa4af0b5-7385-457c-99c7-e30ad976f001#ref=rss",
@@ -1531,6 +1585,7 @@
   "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
   "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
   "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
@@ -1538,6 +1593,7 @@
   "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+  "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
   "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
   "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
   "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
@@ -1558,6 +1614,7 @@
   "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
   "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
   "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+  "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
   "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
   "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
   "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
@@ -1568,6 +1625,7 @@
   "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
   "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
   "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+  "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
   "https://www.welt.de/debatte/plus6affe17039a3e8110f0e3318/volksparteien-wer-braucht-noch-union-und-spd.html",
   "https://www.welt.de/debatte/plus6b087d650df5a2a9b72888d7/strafverfolgung-berlin-und-sein-massives-sicherheitsrisiko.html",
   "https://www.welt.de/debatte/plus6b095a3946039c5f0be5c230/fuehrerschein-test-ab-65-ob-senioren-nochmal-die-fahrpruefung-machen-sollten-ich-neige-zu-einem-ja.html",
@@ -1595,6 +1653,7 @@
   "https://www.welt.de/politik/deutschland/article6b0c2ebb39d357ec27be2d6e/rente-union-laeuft-sturm-klingbeil-stellt-sich-hinter-schweitzer.html",
   "https://www.welt.de/politik/deutschland/article6b0c40ca7df78695bac9817a/sachsen-anhalt-spd-will-mit-sonderbussen-zum-anti-afd-protest-nach-sachsen-anhalt-fahren.html",
   "https://www.welt.de/politik/deutschland/article6b0c411839d357ec27be2e9d/sachsen-anhalt-was-fuer-eine-bodenlose-bankrotterklaerung-von-luigi-pantisano-kritisieren-die-gruenen.html",
+  "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html",
   "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b099f123d0d9d6539f900f6/berlin-judenhass-mit-gutem-gewissen.html",
   "https://www.welt.de/politik/deutschland/plus6b040959172877701c06f4f8/schleswig-holstein-ausgerechnet-eine-gruene-koennte-daniel-guenther-gefaehrlich-werden.html",
   "https://www.welt.de/politik/deutschland/plus6b058a85cd4642ba2eb16342/auswuechse-der-entwicklungshilfe-regenbogen-schule-in-vietnam-geschlechtergerechter-stadtverkehr-in-indien.html",
@@ -1605,6 +1664,7 @@
   "https://www.welt.de/politik/deutschland/plus6b0c14cf39d357ec27be2b33/brandmauer-debatte-ersten-schritt-auf-die-afd-zu-dieses-strategiepapier-verschaerft-den-richtungsstreit-der-fdp.html",
   "https://www.welt.de/sport/boxen/article6b0bee317df78695bac9797e/boxen-agit-kabayel-wollen-als-immigranten-in-deutschland-anerkennung.html",
   "https://www.welt.de/sport/fussball/2-bundesliga/article6b0c0ed539d357ec27be2abb/dynamo-dresden-beispielloser-polizeieinsatz-schwere-vorwuerfe-gegen-ultras.html",
+  "https://www.welt.de/sport/fussball/bundesliga/article6b0c26317df78695bac97f30/bundesliga-ticker-borussia-dortmund-bayer-leverkusen-live.html",
   "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b09c021741a4ef94784aa68/borussia-dortmund-kovac-ricken-book-wie-der-bvb-an-die-spitze-zurueckkehrte.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0bdc7614a00a55640874c8/fc-bayern-mega-krise-die-neuer-affaere-ist-gefaehrlicher-als-das-musiala-drama.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0be7a3741a4ef94784c30f/fc-bayern-op-neuer-ausfall-krise-laesst-klub-in-puncto-wintereinkaeufe-neu-denken.html",
