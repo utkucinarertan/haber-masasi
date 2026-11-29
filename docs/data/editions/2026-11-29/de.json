@@ -1,0 +1,583 @@
+{
+ "date": "2026-11-29",
+ "updatedAt": "2026-11-29T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "cfacfe8c12935547",
+   "overview": "Im Zentrum der deutschen Berichterstattung standen innenpolitische Debatten, wirtschaftliche Spannungen und Sportereignisse. Auf dem BSW-Parteitag sorgte der Streit um den Kurs gegenüber der AfD für heftige Diskussionen und Parteiaustritte, während die Rentenpläne von Arbeitsminister Schweitzer und ein geplanter Spritpreisdeckel in der Koalition für Unmut sorgten. Wirtschaftlich wuchs der Druck auf Volkswagen, und im Sport feierte Boxer Agit Kabayel in Düsseldorf einen historischen WM-Triumph vor zehntausend Fans.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "BSW-Parteitag: Streit um AfD-Kurs führt zu Austritten",
+     "summary": "Auf dem Bundesparteitag des BSW hat ein Antrag zur stärkeren Abgrenzung von der AfD keine Mehrheit gefunden. Die Entscheidung für einen offeneren Kurs gegenüber der AfD stieß auf heftige Kritik und führte zum Austritt von rund 30 Mitgliedern, darunter Mitgründer.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
+     "time": "2026-11-28T17:10:05+01:00"
+    },
+    {
+     "title": "Entwurf für Spritpreisdeckel liegt vor Kabinettbeschluss an",
+     "summary": "Die Bundesregierung hat einen Entwurf für einen Spritpreisdeckel vorgelegt, der ab Januar gelten soll. Dieser sieht einen werktags berechneten Höchstpreis sowie Bußgelder bei Verstößen vor und könnte am Mittwoch vom Kabinett beschlossen werden.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html",
+     "time": "2026-11-28T15:40:47+01:00"
+    },
+    {
+     "title": "Niedersachsens Ministerpräsident Olaf Lies attackiert VW im Tarifstreit",
+     "summary": "Niedersachsens Ministerpräsident Olaf Lies hat das Vorgehen von Volkswagen im Tarifstreit scharf kritisiert. Angesichts der Beteiligung des Landes an dem Autokonzern haben die Äußerungen des Regierungschefs in Wolfsburg erhebliches Gewicht.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
+     "time": "2026-11-29T04:57:00+01:00"
+    },
+    {
+     "title": "Kritik an Rentenplänen von Arbeitsminister Alexander Schweitzer",
+     "summary": "Der Alleingang von Bundesarbeitsminister Alexander Schweitzer bei der Vorlage seines Rentenentwurfs hat heftige Reaktionen ausgelöst. Vor allem der Umstand, dass die sogenannte Rente mit 63 im Kern erhalten bleiben soll, stößt beim Koalitionspartner und der Union auf scharfe Kritik.",
+     "category": "Sozialpolitik",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/rente-riskanter-alleingang-von-arbeitsminister-alexander-schweitzer-a-778dd4a2-450d-4c05-8c27-9a8603ce449b#ref=rss",
+     "time": "2026-11-27T23:40:00+01:00"
+    },
+    {
+     "title": "Kritik an elektronischer Patientenakte: „Es brennt bei der ePA“",
+     "summary": "Der ehemalige Bundesdatenschutzbeauftragte Ulrich Kelber hat gravierende Mängel bei der Einführung der elektronischen Patientenakte kritisiert. Er fordert stattdessen eine föderale Datenhaltung, um die Sicherheit und Kontrolle zu gewährleisten.",
+     "category": "Gesundheits-IT",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-28T15:51:00+01:00"
+    },
+    {
+     "title": "Kabayel verteidigt WM-Titel als erster Deutscher in der Heimat",
+     "summary": "Schwergewichtsboxer Agit Kabayel hat seinen WBC-Titel vor rund 50.000 Zuschauern in Düsseldorf durch einen technischen K.o. in der zweiten Runde gegen den Albaner Nelson Hysa verteidigt. Damit verteidigte erstmals seit Max Schmeling wieder ein deutscher Weltmeister seinen Titel in der Heimat.",
+     "category": "Boxen",
+     "topic": "spor",
+     "importance": 3,
+     "source": "FAZ Nachrichten",
+     "url": "https://www.faz.net/aktuell/sport/mehr-sport/kabayel-verteidigt-wm-titel-als-erster-deutscher-in-der-heimat-accg-201726716.html",
+     "time": "2026-11-29T02:00:36+00:00"
+    },
+    {
+     "title": "Union Berlin trennt sich von Trainer Mauro Lustrinelli",
+     "summary": "Nach der 1:2-Niederlage bei Mainz 05 hat sich Fußball-Bundesligist Union Berlin von Cheftrainer Mauro Lustrinelli getrennt. Der Schweizer hatte das Amt erst zu Saisonbeginn übernommen; zudem kündigte Geschäftsführer Horst Heldt seinen Abschied zum Saisonende an.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-mauro-lustrinelli-must-als-trainer-von-union-berlin-gehen-a-5a5a6ebe-47bf-4a23-bc25-efafd11d022a#ref=rss",
+     "time": "2026-11-28T23:24:00+01:00"
+    },
+    {
+     "title": "Puppenspieler und Comedian Michael Hatzius mit 44 Jahren gestorben",
+     "summary": "Der bekannte Puppenspieler und Comedian Michael Hatzius ist im Alter von 44 Jahren gestorben. Berühmt machten ihn vor allem seine Auftritte mit der Figur „Die Echse“, mit der er ein breites Publikum begeisterte.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/michael-hatzius-ist-tot-puppenspieler-und-comedian-mit-44-jahren-gestorben-a-ddfc894c-8769-4889-9982-ed630a21ed5f#ref=rss",
+     "time": "2026-11-28T09:39:00+01:00"
+    },
+    {
+     "title": "Nadja Scholz soll Intendantin des Deutschlandradios werden",
+     "summary": "Der Verwaltungsrat des Deutschlandradios schlägt Nadja Scholz als neue Intendantin vor. Sollte der Hörfunkrat zustimmen, könnte sie die künftige programmatische Ausrichtung des Senders maßgeblich mitbestimmen.",
+     "category": "Medienpolitik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/nadja-scholz-soll-intendantin-des-deutschlandradios-werden-accg-201725892.html",
+     "time": "2026-11-28T13:58:25+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "66630ab5abfd487a",
+   "overview": "Im Zentrum der Berichterstattung in der Türkei stehen Fondsermittlungen, strenge Sanktionen und Marktregulierungen des Kapitalmarktausschusses (SPK) sowie politische Debatten. Wirtschaftlich sorgen Zinssenkungen bei öffentlichen Schulden und neue EU-Quoten für türkische Hybridfahrzeuge für Gesprächsstoff, während im Technologie- und Sportbereich internationale Entwicklungen und Ligabegegnungen im Vordergrund stehen. Kulturelle Neuerscheinungen und Gedenkveranstaltungen runden das tagesaktuelle Geschehen ab.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Fezleke gegen Özgür Özel erstellt",
+     "summary": "Die Istanbuler Staatsanwaltschaft hat im Rahmen von Ermittlungen ein Fezleke zur Aufhebung der Immunität von fünf Abgeordneten der Yeni Parti, darunter Özgür Özel, vorbereitet. Die Akte wurde zur weiteren Bearbeitung nach Ankara übermittelt. Dieser Schritt sorgt in politischen Kreisen für großes Aufsehen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/özgür-özel-için-fezleke-hazırlığı-dosya-ankara-ya-iletildi/a-80084881",
+     "time": "2026-11-28T12:22:00+00:00"
+    },
+    {
+     "title": "Festnahmen im Zuge der Halk-TV-Ermittlungen",
+     "summary": "Im Rahmen der Ermittlungen gegen den Eigentümer von Halk TV, den Geschäftsmann Cafer Mahiroğlu, wurden neun Personen festgenommen. Zuvor waren am Freitag Festnahmeanordnungen gegen insgesamt zwölf Personen ergangen. Die Justizbehörden prüfen die Hintergründe des Falls.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+     "time": "2026-11-28T11:27:12+00:00"
+    },
+    {
+     "title": "Tahir Elçi zum 11. Jahrestag seiner Ermordung gedacht",
+     "summary": "Der im Distrikt Sur in Diyarbakır getötete ehemalige Präsident der Anwaltskammer Diyarbakır, Tahir Elçi, wurde zum elften Jahrestag seines Todes mit Märschen und Kundgebungen geehrt. Dabei wurde erneut gefordert, das Verbrechen vollständig aufzuklären. Kolleginnen und Kollegen sowie Politiker forderten Gerechtigkeit.",
+     "category": "Recht",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/mucadelesini-surdurecek-binlerce-meslektasi-var-42658",
+     "time": "2026-11-28T16:13:00+03:00"
+    },
+    {
+     "title": "70 Festnahmen bei Operationen im Rahmen von 'Ailem Güvende'",
+     "summary": "Im Rahmen der von der Oberstaatsanwaltschaft Ankara geleiteten Ermittlungen zu 'Ailem Güvende' wurden Razzien in 31 Provinzen durchgeführt. Dabei wurden insgesamt 70 Personen festgenommen. Die Ermittlungen dauern an.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/11/28/ailem-guvende-sorusturmasi-70-kisi-gozaltina-alindi/",
+     "time": "2026-11-28T15:08:53+00:00"
+    },
+    {
+     "title": "Vermisste Kinder in Bolu wohlbehaupt gefunden",
+     "summary": "Zehn minderjährige Mädchen im Alter zwischen 14 und 17 Jahren sowie drei Betreuer, die bei einem Ausflug in Bolu vermisst wurden, sind wieder aufgetaucht. Rettungskräfte machten die Gruppe ausfindig und bestätigten, dass alle wohlauf sind. Damit endete das bangen Warten.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/bolu-da-endişeli-bekleyiş-sona-erdi-10-kız-çocuğu-ve-üç-görevli-bulundu/a-80083677",
+     "time": "2026-11-28T08:29:00+00:00"
+    },
+    {
+     "title": "SPK verhängt strenge Sanktionen wegen Börsenmanipulation",
+     "summary": "Der Kapitalmarktausschuss (SPK) hat gegen Tera Portföy, Tera Yatırım Bankası und Tera Yatırım Holding ein zweijähriges Handelsverbot verhängt. Zudem wurden Strafanzeigen gegen zahlreiche Personen und administrative Geldstrafen in Millionenhöhe angekündigt. Diese Maßnahmen sorgen an den Märkten für großes Echo.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/borsa-manipulasyonuna-spk-kiskaci-tera-portfoy-e-2-yil-yasak-167-isim-yargiya-sevk-edildi-2560147",
+     "time": "2026-11-28T12:13:00+03:00"
+    },
+    {
+     "title": "Europäische Union setzt Quote für türkische Hybridfahrzeuge",
+     "summary": "Die Europäische Union hat Obergrenzen für den Verkauf von Hybridfahrzeugen aus der Türkei beschlossen. Die Zahl der importierten Fahrzeuge wird auf 126.320 begrenzt, während für China und Japan höhere Limits gelten. Diese Entscheidung sorgt in der Automobilbranche für Sorgenfalten.",
+     "category": "Automobil",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/turk-hibritine-avrupa-bariyeri-2086865",
+     "time": "2026-11-29T00:01:00+03:00"
+    },
+    {
+     "title": "Zinsen und Verzugszuschläge für öffentliche Schulden gesenkt",
+     "summary": "Angesichts von Zahlungsschwierigkeiten bei Unternehmen wurden die Zinssätze für öffentliche Schulden herabgesetzt. Der Stundungszins für öffentliche Forderungen wurde auf 29 Prozent und der monatliche Verzugszuschlag auf 3,2 Prozent gesenkt. Die Maßnahme soll Schuldner entlasten.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/odeme-guclugu-buyuyunce-oranlar-asagi-cekildi-kamu-borclarinda-tecil-faizi-gecikme-zammi-dustu-2560192",
+     "time": "2026-11-28T15:51:00+03:00"
+    },
+    {
+     "title": "SPK genehmigt Wiederaufnahme von 26 Investmentfonds",
+     "summary": "Der Kapitalmarktausschuss hat bekannt gegeben, dass 26 im September ausgesetzte Investmentfonds wieder zugelassen werden. Der Handel soll ab Montag über TEFAS und andere Vertriebskanäle gleichzeitig anlaufen. Damit beginnt eine neue Phase für Investoren.",
+     "category": "Investitionen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/tarih-belli-oldu-spk-den-26-yatirim-fonuna-yeniden-islem-izni-2560143",
+     "time": "2026-11-28T11:46:00+03:00"
+    },
+    {
+     "title": "HAK-İŞ ruft TÜRK-İŞ und DİSK zu gemeinsamem Mindestlohnamodell auf",
+     "summary": "Der Vorsitzende von HAK-İŞ, Mahmut Arslan, hat die anderen Gewerkschaftszusammenschlüsse zu einem gemeinsamen Modell für die Änderung der Struktur der Mindestlohnbekommission aufgerufen. Zudem forderte er gesetzliche Regelungen für Beschäftigte in kommunalen Betrieben. Die Probleme der Arbeitswelt wurden thematisiert.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/hak-is-baskani-mahmut-arslan-dan-turk-is-ve-disk-e-kritik-asgari-ucret-cagrisi-gelin-ortak-model-kuralim-2560240",
+     "time": "2026-11-28T17:52:00+03:00"
+    },
+    {
+     "title": "Verschlüsselungsalarm wegen künstlicher Intelligenz",
+     "summary": "Es wird vermutet, dass KI-Labore mathematische Durchbrüche erzielt haben könnten, die bestehende Verschlüsselungssysteme gefährden. Experten fordern Banken, Behörden und Unternehmen auf, ihre Sicherheitsinfrastrukturen umgehend anzupassen. Es wurde betont, dass die genauen Risiken noch unklar sind.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-icin-sifreleme-alarmi-bankalar-ve-devletler-hazirliksiz-yakalanabilir-2560206",
+     "time": "2026-11-28T16:04:00+03:00"
+    },
+    {
+     "title": "OpenAI verklagt Apple wegen Diebstahls von Geschäftsgeheimnissen",
+     "summary": "OpenAI hat Klage gegen Apple eingereicht und dem Konzern vorgeworfen, Geschäftsgeheimnisse erlangt und den Zugang zu Lieferketten sowie Ingenieurtalenten eingeschränkt zu haben. Demnach soll Apple Druck auf gemeinsame Zulieferer ausgeübt haben. Damit beginnt ein neuer Rechtsstreit zwischen Tech-Giganten.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/openai-harekete-gecti-apple-a-ticari-sir-davasi-2560107",
+     "time": "2026-11-28T09:42:00+03:00"
+    },
+    {
+     "title": "Durchbrüche durch künstliche Intelligenz in der Wissenschaft",
+     "summary": "Im November erlebte die Wissenschaftswelt Entwicklungen, bei denen Maschinen Lösungen jenseits des bisherigen menschlichen Verständnisses produzierten. Von jahrzehntelangen mathematischen Problemen bis hin zu Laborexperimenten beschleunigte KI die Prozesse. Forscher versuchen nun, die Ergebnisse zu interpretieren.",
+     "category": "Wissenschaft",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/bilimde-kasim-kirilmasi-makine-cozdu-insan-anlamaya-calisiyor-2560303",
+     "time": "2026-11-29T04:00:00+03:00"
+    },
+    {
+     "title": "Forschung zu Stuhltransplantationen und 'Super-Spendern'",
+     "summary": "Nur ein Bruchteil der Menschen erfüllt die strengen Kriterien für Spenden bei Stuhltransplantationen, die zur Behandlung bestimmter Darmerkrankungen eingesetzt werden. Wissenschaftler untersuchen gezielt ideale Spender, um die wirksamsten Therapien zu ermöglichen. Die Forschung konzentriert sich auf sogenannte Super-Spender.",
+     "category": "Gesundheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/diski-nakli-nedir-super-diski-bagiscilari-nasil-seciliyor-2560334",
+     "time": "2026-11-29T01:43:00+03:00"
+    },
+    {
+     "title": "Prognose für den Smartphone-Markt bis 2027",
+     "summary": "Es wird prognostiziert, dass der globale Smartphone-Markt auch 2027 schrumpfen wird. Während hohe Speicherkosten vor allem Android-Hersteller belasten dürften, könnte Apple seinen Marktanteil ausbauen. Die Branche stellt sich auf neue Herausforderungen ein.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/akilli-telefon-pazarinda-2027-tahmini-android-gerilerken-apple-buyuyebilir-2560145",
+     "time": "2026-11-28T12:03:00+03:00"
+    },
+    {
+     "title": "Niederlage für Real Madrid, Arda Güler in der Startelf",
+     "summary": "In der spanischen LaLiga hat Real Madrid zu Hause mit 1:2 gegen Alaves verloren. Bei der Begegnung, in der der türkische Nationalspieler Arda Güler in der Startelf stand, endete die Siegesserie der Madrider von zehn Spielen in Folge.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/spor-haberleri/real-madride-alaves-soku-10-maclik-galibiyet-serisi-sona-erdi-2086877",
+     "time": "2026-11-29T01:42:28+03:00"
+    },
+    {
+     "title": "Galatasaray gewinnt Basketball-Derbi in der Süper Lig",
+     "summary": "Im Spitzenspiel der türkischen Basketball-Süper Lig der Frauen hat Galatasaray Çağdaş Faktoring Fenerbahçe Tarfin mit 73:69 bezwungen. Die Begegnung war von großer Spannung geprägt.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/potadaki-derbide-kazanan-galatasaray-cagdas-faktoring-2560272",
+     "time": "2026-11-28T21:02:00+03:00"
+    },
+    {
+     "title": "Fans von Beşiktaş und Hapoel am Flughafen aufeinandergetroffen",
+     "summary": "Zwei Tage nach dem von Zwischenfällen überschatteten Europa-League-Spiel zwischen Beşiktaş und Hapoel trafen Anhänger beider Vereine an einem Flughafen in Georgien aufeinander. Sicherheitskräfte griffen ein, um die Lage zu beruhigen.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi/?utm_source=rss&utm_medium=rss&utm_campaign=besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi",
+     "time": "2026-11-28T21:04:39+00:00"
+    },
+    {
+     "title": "Auswärtssieg für Amed Sportif Faaliyetler",
+     "summary": "In der 13. Runde der Trendyol Süper Lig hat Amed Sportif Faaliyetler auswärts gegen Gaziantep FK mit 2:1 gewonnen. Für das Team aus Gaziantep war dies die achte Niederlage in Serie.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/gaziantep-fk-ust-uste-8-maglubiyetini-aldi-2560271",
+     "time": "2026-11-28T20:58:00+03:00"
+    },
+    {
+     "title": "George Russell sichert sich Pole-Position beim Katar-GP",
+     "summary": "Das Qualifying für den Großen Preis von Katar als 22. Lauf der Formel-1-Weltmeisterschaft ist abgeschlossen. Mercedes-Pilot George Russell fuhr dabei die schnellste Zeit und sicherte sich die Pole-Position.",
+     "category": "Motorsport",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/katar-grand-prix-sinde-pole-pozisyonu-george-russell-in-2560321",
+     "time": "2026-11-28T23:51:00+03:00"
+    },
+    {
+     "title": "Neuer Roman von Esra Kahya erschienen",
+     "summary": "Der neue Roman der Autorin Esra Kahya wurde veröffentlicht. Das Werk findet in der literarischen Welt Beachtung für seine ungewöhnliche Erzählweise und die thematisierte Geschichte von sozial unsichtbaren Menschen.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/kultur-sanat-haberleri/umut-veren-ozgun-bir-yazar-2086866",
+     "time": "2026-11-29T00:01:00+03:00"
+    },
+    {
+     "title": "Neue Kinofilme angelaufen: 'The Paper Tiger' und 'Buddy'",
+     "summary": "In dieser Woche starten das dramatische Thrillerwerk 'The Paper Tiger' und die fantastische schwarze Komödie 'Buddy' in den Kinos. Die Filme beleuchten familiäre Bindungen und gesellschaftliche Themen aus unterschiedlichen Blickwinkeln.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/dramatik-gerilim-kagittan-kaplan-ile-fantastik-kara-komedi-buddy-gosterimde-2560302",
+     "time": "2026-11-29T04:00:00+03:00"
+    },
+    {
+     "title": "Neue Erkenntnisse zur dunklen Vergangenheit ägyptischer Katzen",
+     "summary": "Untersuchungen an Katzenkàpfen aus dem Alten Ägypten haben bei zahlreichen Tieren Spuren von Verletzungen zutage gefördert. Die Ergebnisse deuten darauf hin, dass einige für religiöse Rituelle mumifizierte Katzen unter schlechten Bedingungen gehalten wurden und Gewalt erfuhren.",
+     "category": "Geschichte",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/11/28/antik-misirin-kedilerinin-karanlik-gecmisi-aslinda-eziyet-mi-gorduler",
+     "time": "2026-11-28T13:46:32+01:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "8504041063f25909",
+   "overview": "Weltweit stehen kritische politische Entwicklungen, Wahlen und internationale Gerichtsverfahren im Vordergrund. Während in Australien die Opposition einen historischen Wahlsieg errang, prägen richtungsweisende Abstimmungen in Spanien und Taiwan das globale Geschehen. Im Wirtschafts- und Technologiebereich sorgen derweil rechtliche Auseinandersetzungen um Rechenzentren und Unternehmensgeheimnisse für Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Duterte-Prozess vor Internationalem Strafgerichtshof beginnt",
+     "summary": "Der ehemalige philippinische Präsident Rodrigo Duterte muss sich wegen Verbrechen gegen die Menschlichkeit vor dem Internationalen Strafgerichtshof verantworten. Im Zusammenhang mit seinem blutigen Vorgehen im sogenannten Drogenkrieg ist der 81-jährige Ex-Machthaber der erste asiatische Staatschef vor diesem Gericht. Das Verfahren bietet tausenden Opfern eine lange ausstehende juristische Aufarbeitung.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "time": "2026-11-29T04:00:04+00:00"
+    },
+    {
+     "title": "Historische Niederlage der Labor Party bei Wahlen in Victoria",
+     "summary": "Bei den Wahlen im australischen Bundesstaat Victoria hat die regierende Labor Party eine historische Niederlage erlitten, während die Koalition unter Jess Wilson die Mehrheit gewann. Parteifreunde führen das katastrophale Ergebnis auf politische Hubris und gestörte Gewerkschaftsbeziehungen zurück. Das Ergebnis gilt landesweit als deutlicher Warnschuss.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+     "time": "2026-11-29T04:01:11+00:00"
+    },
+    {
+     "title": "Taiwanische Regierungspartei erzielt starkes Ergebnis bei Kommunalwahlen",
+     "summary": "Bei den Kommunalwahlen in Taiwan hat die regierende Demokratische Fortschrittspartei (DPP) ihre kontrollierten Wahlkreise fast verdoppelt und das beste Ergebnis seit einem Jahrzehnt eingefahren. In der Hauptstadt Taipei konnte die oppositionelle Kuomintang ihren Bürgermeisterposten in einem knappen Rennen verteidigen. Das Gesamtergebnis dürfte in Peking auf scharfe Kritik stoßen.",
+     "category": "Wahlen",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "time": "2026-11-28T14:35:57+00:00"
+    },
+    {
+     "title": "Netanyahu bietet Eisenkot rotierende Premierministerschaft an",
+     "summary": "Angesichts der anhaltenden Regierungsbildungskrise in Israel will der geschäftsführende Ministerpräsident Benjamin Netanyahu mit Oppositionsführer Gadi Eisenkot zusammentreffen. Netanyahu schlug vor, dass Eisenkot im Rahmen einer rotierenden Regierung das Amt des Regierungschefs zuerst übernehmen könnte. Eisenkot verbleibt nur noch eine Woche Zeit zur Regierungsbildung.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "time": "2026-11-28T16:52:58+00:00"
+    },
+    {
+     "title": "Schwere Überschwemmungen durch El Niño in Peru und Ecuador",
+     "summary": "Ein kräftiges El-Niño-Phänomen hat im Norden Perus und an der Küste Ecuadors zu massiven Überschwemmungen und Evakuierungen geführt. In Ecuador kosteten wochenlange Regenfälle mindestens 34 Menschen das Leben. Meteorologen warnen vor weiteren Unwettern in der Region.",
+     "category": "Katastrophen",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+     "time": "2026-11-28T21:47:53+00:00"
+    },
+    {
+     "title": "Spekulationen über Nachfolgekampf im LVMH-Luxusimperium",
+     "summary": "Um die Nachfolge von Bernard Arnault an der Spitze des LVMH-Konzerns gibt es Berichten zufolge Rivalitäten unter dessen Kindern. Die als moderne französische Königsfamilie bezeichnete Familie steht im Zentrum von Spekulationen über die künftige Führung des weltgrößten Luxusgüterimperiums. Der 77-jährige Milliardär hat sich bislang nicht zur Nachfolge geäußert.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+     "time": "2026-11-28T05:00:30+00:00"
+    },
+    {
+     "title": "Traditionsmetzgerei schließt nach 127 Jahren wegen steigender Kosten",
+     "summary": "Ein traditionsreicher Fleckereibetrieb in England hat nach 127 Jahren den Betrieb eingestellt, da steigende Energiepreise und Abgaben den Fortbestand unviabel machten. Der Inhaber klagte über drastische Kostensteigerungen im Zuge erhöhter Sozialabgaben. Die Schließung verdeutlicht die wirtschaftliche Notlage vieler kleiner Betriebe.",
+     "category": "Handel",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo",
+     "time": "2026-11-28T07:18:47+00:00"
+    },
+    {
+     "title": "OpenAI reicht Gegenklage gegen Apple wegen Geheimnisverrats ein",
+     "summary": "Der ChatGPT-Entwickler OpenAI hat seinerseits eine Klage gegen Apple eingereicht und dem iPhone-Konzern den Diebstahl von Geschäftsgeheimnissen über einen ehemaligen Mitarbeiter vorgeworfen. Dies geschieht wenige Monate nach einer ähnlichen Klage von Apple gegen das KI-Unternehmen. Der juristische Streit eskaliert zwischen den beiden Tech-Giganten.",
+     "category": "Technologie",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+     "time": "2026-11-28T14:05:25+01:00"
+    },
+    {
+     "title": "Google stoppt Bau von KI-Rechenzentrum in Belgien",
+     "summary": "Google hat die Bauarbeiten für ein umstrittenes KI-Rechenzentrum in Belgien vorerst gestoppt. Der juristische Streit erfolgt vor dem Hintergrund wachsender globaler Bedenken wegen des enormen Ressourcenverbrauchs solcher Anlagen. Umweltschützer hatten die Projekte kritisiert.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+     "time": "2026-11-29T02:28:05+00:00"
+    },
+    {
+     "title": "Pläne für KI-Rechenzentren im All stoßen auf Skepsis",
+     "summary": "SpaceX strebt die Genehmigung an, Millionen Satelliten für KI-Rechenzentren in den Orbit zu bringen. Experten reagieren skeptisch und verweisen auf ungeklärte Fragen bezüglich der Regulierung des Weltraums. Insbesondere die Frage nach der Verantwortung im Orbit steht im Raum.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-unknowns/a-80080166",
+     "time": "2026-11-28T12:09:00+00:00"
+    },
+    {
+     "title": "Real Madrid stolpert überraschend gegen Alavés",
+     "summary": "Real Madrid hat in der spanischen Liga eine unerwartete 1:2-Niederlage bei Deportivo Alavés hinnehmen müssen und damit die Siegesserie beendet. Tore von Toni Martínez und Ángel Pérez brachten die Gastgeber auf die Siegerstraße, während der Anschlusstreffer von Kylian Mbappé zu spät kam. Jude Bellingham sah zudem wegen einer Schwalbe die Rote Karte.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+     "time": "2026-11-28T22:35:08+00:00"
+    },
+    {
+     "title": "George Russell holt Poleposition beim Katar-GP",
+     "summary": "Mercedes-Pilot George Russell hat sich im Qualifying zum Großen Preis von Katar die Poleposition gesichert. Teamkollege Kimi Antonelli komplettierte die erste Startreihe für Mercedes auf dem zweiten Platz. Lando Norris fuhr hinter den Silberpfeilen auf Rang drei.",
+     "category": "Formel 1",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+     "time": "2026-11-28T19:41:59+00:00"
+    },
+    {
+     "title": "Agit Kabayel verteidigt WBC-Schwergewichtstitel",
+     "summary": "Agit Kabayel hat seinen WBC-Weltmeistertitel im Schwergewicht durch einen ungewöhnlichen Sieg in der zweiten Runde gegen Nelson Hysa in Düsseldorf verteidigt. Der Kampf endete vorzeitig, nachdem sich Hysa offenkundig am Ellenbogen verletzt hatte.",
+     "category": "Boxen",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo",
+     "time": "2026-11-28T23:28:16+00:00"
+    },
+    {
+     "title": "Take That landet zehntes Nummer-eins-Album in UK",
+     "summary": "Die britische Popband Take That hat mit ihrem neuen Album Dreamers erneut die Spitze der britischen Albumcharts erobert. Für die Musiker aus Manchester ist es bereits das zehnte Nummer-eins-Album ihrer Karriere. Die Band betonte, dass dieser Erfolg sich genau wie der erste anfühle.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go",
+     "time": "2026-11-28T12:45:19+00:00"
+    },
+    {
+     "title": "Irischer Schauspieler und Komiker PJ Gallagher gestorben",
+     "summary": "Der bekannte irische Schauspieler und Komiker PJ Gallagher ist im Alter von 51 Jahren gestorben. Er prägte die irische Fernsehlandschaft über zwei Jahrzehnte hinweg mit Sendungen wie Naked Camera und The Young Offenders. Zahlreiche Weggefährten würdigten sein Schaffen.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
+     "time": "2026-11-28T13:34:39+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "978132ccb0dc83ba",
+   "overview": "Die heutigen Nachrichten konzentrieren sich auf Entwicklungen in den Bereichen Innenpolitik, Wirtschaft und Sport in Japan. Im Fokus stehen die von der Regierung geplante Neugründung einer Bevölkerungsstrategiebehörde sowie neue Richtlinien für den Ausbau von Rechenzentren. Im Sportgeschehen sorgen zudem die MLB-Wechsel japanischer Baseballspieler und internationale Wettbewerbe für Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "LDP schlägt 10 Millionen Yen Prämie gegen Geburtenrückgang vor",
+     "summary": "Als Maßnahme gegen den rasanten Bevölkerungsrückgang hat die Liberaldemokratische Partei Japans einen Vorschlag für die Regierung erarbeitet. Dieser sieht eine Beihilfe von rund 10 Millionen Yen pro Kind für die Geburt des dritten und jedes weiteren Kindes sowie die Einrichtung einer zentralen Bevölkerungsstrategiebehörde vor.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83199",
+     "time": "2026-11-29T13:00:33+09:00"
+    },
+    {
+     "title": "Regierung plant neue Richtlinien für den Bau von Rechenzentren",
+     "summary": "Angesichts von Reibungen zwischen einigen Betreibern und Anwohnern im Zuge des landesweiten Ausbaus von Rechenzentren hat die japanische Regierung beschlossen, neue Richtlinien zu erarbeiten. Diese sollen von Betreibern, Kommunen und Elektrizitätsunternehmen bei künftigen Projekten eingehalten werden.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261128de82863",
+     "time": "2026-11-28T10:47:00+09:00"
+    },
+    {
+     "title": "Japanische Baseballstars wechseln in die MLB",
+     "summary": "Mehrere japanische Spitzenspieler haben Verträge bei Vereinen der nordamerikanischen Major League Baseball unterzeichnet. Die Chicago Cubs gaben die Einigung über einen Sechsjahresvertrag mit dem früheren Hanshin-Tigers-Star Teruaki Sato bekannt. Zudem verständigten sich die Toronto Blue Jays mit Kaima Taira auf einen Fünfjahresvertrag.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261128de82844",
+     "time": "2026-11-28T08:31:00+09:00"
+    },
+    {
+     "title": "Japanische Rugby-Nationalmannschaft unterliegt Wales zum Abschluss",
+     "summary": "Im Rahmen ihrer Europatournee hat die japanische Rugby-Nationalmannschaft das letzte Spiel der Nations Championship gegen Wales mit 10:40 verloren. Damit beendet Japan die Turnierserie sieglos und nimmt wichtige Aufgaben für die anstehende Weltmeisterschaft im kommenden Jahr mit.",
+     "category": "Rugby",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83106",
+     "time": "2026-11-29T11:03:26+09:00"
+    },
+    {
+     "title": "Pitcher Kosei Takahashi wechselt zu den Arizona Diamondbacks",
+     "summary": "Der japanische Baseball-Pitcher Kosei Takahashi, der von den Seibu Lions aus den USA den Sprung in die Major League anstrebte, hat sich mit den Arizona Diamondbacks auf einen Einjahresvertrag geeinigt. Der Wechsel wurde von dem MLB-Klub offiziell bekannt gegeben.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83161",
+     "time": "2026-11-29T10:08:40+09:00"
+    }
+   ]
+  }
+ ]
+}

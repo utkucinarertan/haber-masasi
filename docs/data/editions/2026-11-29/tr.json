@@ -1,0 +1,583 @@
+{
+ "date": "2026-11-29",
+ "updatedAt": "2026-11-29T05:15+01:00",
+ "lang": "tr",
+ "countries": [
+  {
+   "code": "de",
+   "key": "cfacfe8c12935547",
+   "overview": "Almanya gündeminde iç politika, ekonomi ve spor ön plandaydı. BSW partisinin kurultayında AfD ile işbirliği tartışmaları ve parti içi kopuşlar dikkat çekerken, emeklilik reformu ve olası akaryakıt tavan fiyatı uygulaması kabine ve koalisyon ortakları arasında gerilime yol açtı. Ekonomi alanında VW üzerindeki siyasi baskı artarken, spor dünyasında Agit Kabayel'in Düsseldorf'taki tarihi boks zaferi ve Bundesliga'daki çalkantılı hafta sonu öne çıktı.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "BSW Kurultayında AfD Tartışması ve İstifalar",
+     "summary": "Sahra Wagenknecht'in kurucusu olduğu BSW partisinin federal kurultayında, aşırı sağcı AfD ile işbirliğine mesafeli durulması yönündeki önerge reddedildi. Partinin AfD ile yakınlaşma arayışı parti içinde bölünmeye yol açarken, aralarında kurucu üyelerin de bulunduğu yaklaşık 30 kişi partiden istifa etti.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
+     "time": "2026-11-28T17:10:05+01:00"
+    },
+    {
+     "title": "Sprit Fiyatlarına Tavan Fiyat Düzenlemesi Yolda",
+     "summary": "Federal hükümet, akaryakıt fiyatlarındaki artışa karşı bir tavan fiyat taslağı hazırladı. Çalışma günlerine göre hesaplanacak azami fiyatın uygulanmasını ve uyulmaması durumunda para cezaları öngören tasarının çarşamba günü kabinede görüşülmesi bekleniyor.",
+     "category": "Politika",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entwurf-kabinett-100.html",
+     "time": "2026-11-28T15:40:47+01:00"
+    },
+    {
+     "title": "Aşırı Sağcı Parti Kurultayı ve VW Tarifesi Tepkisi",
+     "summary": "Aşırı sağcı parti kurultayı ve VW tartışmaları. Aşağı Saksonya Eyalet Başbakanı Olaf Lies, Volkswagen yönetiminin tarifeli görüşmelerdeki tutumunu sert bir şekilde eleştirdi. Eyaletin şirketteki hisse payı nedeniyle Lies'in açıklamaları Wolfsburg'da büyük ağırlık taşıyor.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
+     "time": "2026-11-29T04:57:00+01:00"
+    },
+    {
+     "title": "Çalışma Bakanı Schweitzer'in Emeklilik Tasarısına Tepki",
+     "summary": "Federal Çalışma Bakanı Alexander Schweitzer'in emeklilik reformu tasarısını bakanlıklar arası uzlaşıya sunmadan ilerletmesi koalisyon ortakları ve muhalefette tepki çekti. \"63 yaşında emeklilik\" uygulamasının özünü koruyan tasarı, Birlik partileri tarafından sert bir şekilde eleştiriliyor.",
+     "category": "Sosyal Güvenlik",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/rente-riskanter-alleingang-von-arbeitsminister-alexander-schweitzer-a-778dd4a2-450d-4c05-8c27-9a8603ce449b#ref=rss",
+     "time": "2026-11-27T23:40:00+01:00"
+    },
+    {
+     "title": "Elektronik Hasta Dosyasında Ciddi Güvenlik ve Altyapı Eleştirisi",
+     "summary": "Eski Veri Koruma Görevlisi Ulrich Kelber, elektronik hasta dosyasında (ePA) ciddi eksiklikler olduğunu belirterek sert eleştiriler yöneltti. Federal yapıda veri depolanmasını talep eden Kelber, sistemin mevcut haliyle büyük riskler barındırdığına dikkat çekti.",
+     "category": "Dijital Politika",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Kritik-an-elektronischer-Patientenakte-Es-brennt-bei-ePA-11541550.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-28T15:51:00+01:00"
+    },
+    {
+     "title": "Agit Kabayel'den Tarihi Dünya Şampiyonluğu Savunması",
+     "summary": "Ağır sıklet boksörü Agit Kabayel, Düsseldorf'ta yaklaşık 50.000 seyirci önünde çıktığı maçta Arnavut rakibi Nelson Hysa'yı ikinci rauntta teknik nakavtla mağlup etti. Kabayel, Max Schmeling'den bu yana Almanya'da ringe çıkıp dünya şampiyonluğunu savunan ilk Alman boksör oldu.",
+     "category": "Boks",
+     "topic": "spor",
+     "importance": 3,
+     "source": "FAZ Nachrichten",
+     "url": "https://www.faz.net/aktuell/sport/mehr-sport/kabayel-verteidigt-wm-titel-als-erster-deutscher-in-der-heimat-accg-201726716.html",
+     "time": "2026-11-29T02:00:36+00:00"
+    },
+    {
+     "title": "Union Berlin'de Teknik Direktör Mauro Lustrinelli Görevden Alındı",
+     "summary": "Bundesliga ekiplerinden Union Berlin, Mainz 05'e karşı alınan 1-2'lik yenilginin ardından teknik direktör Mauro Lustrinelli ile yollarını ayırdı. Sezon başında göreve gelen İsviçreli çalıştırıcının kötü performansı sonrası sportif direktör Horst Heldt de sezon sonunda ayrılacağını açıkladı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-mauro-lustrinelli-must-als-trainer-von-union-berlin-gehen-a-5a5a6ebe-47bf-4a23-bc25-efafd11d022a#ref=rss",
+     "time": "2026-11-28T23:24:00+01:00"
+    },
+    {
+     "title": "Ünlü Komedyen ve Kuklacı Michael Hatzius 44 Yaşında Hayatını Kaybetti",
+     "summary": "Almanya'nın tanınan kuklacı ve komedyenlerinden Michael Hatzius, 44 yaşında hayatını kaybetti. Sanatçı, özellikle \"Die Echse\" (Kertenkele) adlı mizahi kukla karakteriyle ülke çapında büyük bir şöhret kazanmıştı.",
+     "category": "Sahne Sanatları",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/michael-hatzius-ist-tot-puppenspieler-und-comedian-mit-44-jahren-gestorben-a-ddfc894c-8769-4889-9982-ed630a21ed5f#ref=rss",
+     "time": "2026-11-28T09:39:00+01:00"
+    },
+    {
+     "title": "Deutschlandradio'ya Yeni İntendant Adayı",
+     "summary": "Deutschlandradio'nun yönetim kurulu, kurumun yeni genel yayın yönetmeni (intendant) olarak Nadja Scholz'u önerdi. Hörfunkrat'ın (Radyo Konseyi) onay vermesi durumunda Scholz, kurumun program yapısındaki tartışmalı dönüşüm sürecini sürdürecek.",
+     "category": "Medya",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/nadja-scholz-soll-intendantin-des-deutschlandradios-werden-accg-201725892.html",
+     "time": "2026-11-28T13:58:25+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "66630ab5abfd487a",
+   "overview": "Türkiye gündeminde fon soruşturmaları, Sermaye Piyasası Kurulu'nun (SPK) piyasalara yönelik ağır yaptırım ve denetim kararları ile siyasi tartışmalar öne çıkmaktadır. Ekonomi alanında kamu borç faizlerindeki indirimler ve Avrupa Birliği'nin Türk hibrit araç satışlarına getirdiği kotalar dikkat çekerken, teknoloji ve spor dünyasında uluslararası gelişmeler ile lig maçları yakından takip edilmektedir. Kültür-sanat platformlarında ise edebiyat dünyasındaki yeni eserler ve anma etkinlikleri yer almaktadır.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Özgür Özel hakkında fezleke düzenlendi",
+     "summary": "İstanbul Cumhuriyet Başsavcılığı, Sarıgül soruşturması kapsamında Yeni Parti milletvekili Özgür Özel dahil beş isim hakkında dokunulmazlıklarının kaldırılması istemiyle fezleke hazırladı. Dosya, gerekli işlemler için Ankara'ya gönderildi. Gelişme siyasi kulislerde geniş yankı uyandırdı.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/özgür-özel-için-fezleke-hazırlığı-dosya-ankara-ya-iletildi/a-80084881",
+     "time": "2026-11-28T12:22:00+00:00"
+    },
+    {
+     "title": "Halk TV soruşturmasında gözaltılar",
+     "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında dokuz kişi gözaltına alındı. Cuma günü toplam 12 kişi hakkında gözaltı kararı verilmişti. Soruşturmanın detayları adli mercilerce inceleniyor.",
+     "category": "Adalet",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+     "time": "2026-11-28T11:27:12+00:00"
+    },
+    {
+     "title": "Tahir Elçi katledilişinin 11. yıl dönümünde anıldı",
+     "summary": "Diyarbakır'ın Sur ilçesinde katledilen dönemin Diyarbakır Barosu Başkanı Tahir Elçi, ölümünün 11. yıl dönümünde düzenlenen yürüyüş ve etkinliklerle anıldı. Etkinliklerde cinayetin tüm yönleriyle aydınlatılması çağrısı yinelendi. Meslektaşları ve siyasetçiler adaletin yerini bulmasını istedi.",
+     "category": "Hukuk",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/mucadelesini-surdurecek-binlerce-meslektasi-var-42658",
+     "time": "2026-11-28T16:13:00+03:00"
+    },
+    {
+     "title": "'Ailem Güvende' operasyonlarında 70 gözaltı",
+     "summary": "Ankara Cumhuriyet Başsavcılığı tarafından yürütülen 'Ailem Güvende' soruşturması kapsamında 31 ilde operasyonlar düzenlendi. Operasyonlarda toplam 70 kişi gözaltına alındı. Soruşturma çok yönlü olarak devam ediyor.",
+     "category": "Güvenlik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/11/28/ailem-guvende-sorusturmasi-70-kisi-gozaltina-alindi/",
+     "time": "2026-11-28T15:08:53+00:00"
+    },
+    {
+     "title": "Bolu'da kaybolan çocuklar sağ salim bulundu",
+     "summary": "Bolu'da doğa gezisinden dönerken kendilerinden haber alınamayan 14-17 yaşlarındaki 10 kız çocuğu ile üç görevliye ulaşıldı. Arama kurtarma ekiplerinin çalışmaları sonucunda grubun sağ salim bulunduğu açıklandı. Endişeli bekleyiş bu gelişmeyle sona erdi.",
+     "category": "Toplum",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/bolu-da-endişeli-bekleyiş-sona-erdi-10-kız-çocuğu-ve-üç-görevli-bulundu/a-80083677",
+     "time": "2026-11-28T08:29:00+00:00"
+    },
+    {
+     "title": "SPK'den borsa manipülasyonuna karşı ağır yaptırım paketi",
+     "summary": "Sermaye Piyasası Kurulu, fon soruşturmasının odağındaki Tera Portföy, Tera Yatırım Bankası ve Tera Yatırım Holding'e iki yıl işlem yasağı getirdi. Bültende ayrıca yüzlerce kişi hakkında suç duyurusunda bulunulduğu ve milyonlarca liralık idari para cezaları kesildiği açıklandı. Karar piyasalarda geniş yankı uyandırdı.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/borsa-manipulasyonuna-spk-kiskaci-tera-portfoy-e-2-yil-yasak-167-isim-yargiya-sevk-edildi-2560147",
+     "time": "2026-11-28T12:13:00+03:00"
+    },
+    {
+     "title": "Avrupa Birliği'nden Türk hibrit araçlarına kota engeli",
+     "summary": "Avrupa Birliği, Gümrük Birliği üyesi Türkiye'den yapılacak hibrit araç satışlarına sayı sınırı getirdi. Türkiye'den alınacak araç sayısı 126 bin 320 ile sınırlanırken, Çin ve Japonya için daha yüksek limitler belirlendi. Bu karar otomotiv sektöründe endişe yarattı.",
+     "category": "Otomotiv",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/turk-hibritine-avrupa-bariyeri-2086865",
+     "time": "2026-11-29T00:01:00+03:00"
+    },
+    {
+     "title": "Kamu borçlarında faiz ve gecikme zammı oranları düşürüldü",
+     "summary": "İşletmelerin yaşadığı ödeme güçlükleri nedeniyle kamu borçlarına uygulanan faiz oranlarında indirime gidildi. Amme alacaklarında tecil faizi yüzde 29'a, aylık gecikme zammı ise yüzde 3,2'ye çekildi. Düzenleme, borçluların yükünü hafifletmeyi amaçlıyor.",
+     "category": "Maliye",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/odeme-guclugu-buyuyunce-oranlar-asagi-cekildi-kamu-borclarinda-tecil-faizi-gecikme-zammi-dustu-2560192",
+     "time": "2026-11-28T15:51:00+03:00"
+    },
+    {
+     "title": "SPK'den 26 yatırım fonuna yeniden işlem izni",
+     "summary": "Sermaye Piyasası Kurulu, eylül ayında alım satım işlemleri durdurulan 26 yatırım fonunun yeniden işleme açılacağını duyurdu. Fonlarda işlemler pazartesi gününden itibaren TEFAS ve platform dışı kanallarda eş zamanlı olarak başlayacak. Yatırımcılar için yeni dönem başlıyor.",
+     "category": "Yatırım",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/tarih-belli-oldu-spk-den-26-yatirim-fonuna-yeniden-islem-izni-2560143",
+     "time": "2026-11-28T11:46:00+03:00"
+    },
+    {
+     "title": "HAK-İŞ'ten TÜRK-İŞ ve DİSK'e ortak asgari ücret modeli çağrısı",
+     "summary": "HAK-İŞ Genel Başkanı Mahmut Arslan, Asgari Ücret Tespit Komisyonu'nun yapısının değiştirilmesi için diğer konfederasyonlara ortak model kurulması çağrısında bulundu. Arslan ayrıca belediye şirket işçileri için yasal düzenleme talep etti. Çalışma hayatının sorunları masaya yatırıldı.",
+     "category": "Çalışma Hayatı",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/hak-is-baskani-mahmut-arslan-dan-turk-is-ve-disk-e-kritik-asgari-ucret-cagrisi-gelin-ortak-model-kuralim-2560240",
+     "time": "2026-11-28T17:52:00+03:00"
+    },
+    {
+     "title": "Yapay zeka güvenliği için şifreleme alarmı verildi",
+     "summary": "Yapay zeka laboratuvarlarının mevcut şifreleme sistemlerini etkileyebilecek matematiksel buluşlara ulaşmış olabileceği öne sürüldü. Uzmanlar bankalar, kamu kurumları ve şirketleri güvenlik altyapılarını hızla güncellemeye çağırdı. Risklerin henüz tam olarak bilinmediği vurgulandı.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-icin-sifreleme-alarmi-bankalar-ve-devletler-hazirliksiz-yakalanabilir-2560206",
+     "time": "2026-11-28T16:04:00+03:00"
+    },
+    {
+     "title": "OpenAI'dan Apple'a ticari sır davası",
+     "summary": "OpenAI, Apple'ın ticari sırlarını ele geçirdiği ve tedarik zinciri ile mühendislik yeteneklerine erişimi kısıtladığı iddiasıyla dava açtı. Şirket, Apple'ın ortak tedarikçilere baskı yaptığını öne sürdü. İki dev teknoloji şirketi hukuk mücadelesine başladı.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/openai-harekete-gecti-apple-a-ticari-sir-davasi-2560107",
+     "time": "2026-11-28T09:42:00+03:00"
+    },
+    {
+     "title": "Bilim dünyasında yapay zeka ve makine öğrenimi devri",
+     "summary": "Kasım ayında bilim dünyasında makinelerin insanlara henüz yabancı çözümler ürettiği gelişmeler yaşandı. Yıllardır çözülemeyen matematik problemlerinden laboratuvar deneylerine kadar yapay zeka süreçleri hızlandırdı. Bilim insanları makinelerin bulgularını anlamaya çalışıyor.",
+     "category": "Bilim",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/bilimde-kasim-kirilmasi-makine-cozdu-insan-anlamaya-calisiyor-2560303",
+     "time": "2026-11-29T04:00:00+03:00"
+    },
+    {
+     "title": "Tıp dünyasında dışkı nakli ve 'süper bağışçı' araştırmaları",
+     "summary": "Bazı bağırsak hastalıklarının tedavisinde kullanılan dışkı nakli için ideal bağışçı kriterlerini insanların çok az bir kesimi karşılıyor. Bilim insanları hastalıklara karşı en etkili tedaviyi sağlayacak ideal donörleri belirlemek için çalışmalar yürütüyor. Araştırmalar süper bağışçılara odaklanıyor.",
+     "category": "Sağlık",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/diski-nakli-nedir-super-diski-bagiscilari-nasil-seciliyor-2560334",
+     "time": "2026-11-29T01:43:00+03:00"
+    },
+    {
+     "title": "Akıllı telefon pazarında 2027 daralma beklentisi",
+     "summary": "Küresel akıllı telefon pazarının 2027 yılında da küçülmeye devam edeceği öngörülüyor. Yüksek bellek maliyetlerinin Android üreticilerini zorlaması beklenirken Apple'ın payını artırabileceği tahmin ediliyor. Sektör yeni döneme hazırlanıyor.",
+     "category": "Donanım",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/akilli-telefon-pazarinda-2027-tahmini-android-gerilerken-apple-buyuyebilir-2560145",
+     "time": "2026-11-28T12:03:00+03:00"
+    },
+    {
+     "title": "Real Madrid'in serisi sona erdi, Arda Güler ilk 11'de başladı",
+     "summary": "İspanya LaLiga'da Real Madrid, sahasında Alaves'e 2-1 mağlup oldu. Milli futbolcumuz Arda Güler'in ilk 11'de sahaya çıktığı maçta Madrid ekibinin 10 maçlık galibiyet serisi sona erdi.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/spor-haberleri/real-madride-alaves-soku-10-maclik-galibiyet-serisi-sona-erdi-2086877",
+     "time": "2026-11-29T01:42:28+03:00"
+    },
+    {
+     "title": "Kadınlar Basketbol Süper Ligi'nde derbiyi Galatasaray kazandı",
+     "summary": "Türkiye Halkbank Kadınlar Basketbol Süper Ligi derbi maçında Galatasaray Çağdaş Faktoring, sahasında Fenerbahçe Tarfin'i 73-69 mağlup etti. Karşılaşma büyük çekişmeye sahne oldu.",
+     "category": "Basketbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/potadaki-derbide-kazanan-galatasaray-cagdas-faktoring-2560272",
+     "time": "2026-11-28T21:02:00+03:00"
+    },
+    {
+     "title": "Beşiktaş ile Hapoel taraftarları havalimanında karşılaştı",
+     "summary": "UEFA Avrupa Ligi'ndeki olaylı Beşiktaş-Hapoel maçından iki gün sonra iki takımın taraftarları Gürcistan havalimanında yüz yüze geldi. Gerginlik üzerine güvenlik güçleri önlem aldı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi/?utm_source=rss&utm_medium=rss&utm_campaign=besiktas-hapoel-gerginligi-dinmiyor-taraftarlar-havalimaninda-yuz-yuze-geldi",
+     "time": "2026-11-28T21:04:39+00:00"
+    },
+    {
+     "title": "Amed Sportif Faaliyetler deplasmanda kazandı",
+     "summary": "Trendyol Süper Lig'in 13. haftasında Amed Sportif Faaliyetler, deplasmanda Gaziantep FK'yi 2-1 mağlup etti. Gaziantep ekibi bu sonuçla üst üste 8. yenilgisini aldı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/gaziantep-fk-ust-uste-8-maglubiyetini-aldi-2560271",
+     "time": "2026-11-28T20:58:00+03:00"
+    },
+    {
+     "title": "Katar Grand Prix'sinde pole pozisyonu George Russell'ın",
+     "summary": "Formula 1 Dünya Şampiyonası'nın 22. etabı olan Katar Grand Prix'sinde sıralama turları tamamlandı. Mercedes pilotu George Russell pole pozisyonunun sahibi oldu.",
+     "category": "Motor Sporları",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/katar-grand-prix-sinde-pole-pozisyonu-george-russell-in-2560321",
+     "time": "2026-11-28T23:51:00+03:00"
+    },
+    {
+     "title": "Esra Kahya'dan yeni roman: 'Bir İntihar Çok Ölüm'",
+     "summary": "Yazar Esra Kahya'nın İletişim Yayınları'ndan çıkan yeni romanı okurla buluştu. Eser, farklı kurgusu ve toplumsal olarak görünmeyenlerin hikayesini işleyen yapısıyla edebiyat dünyasında ilgi gördü.",
+     "category": "Edebiyat",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/kultur-sanat-haberleri/umut-veren-ozgun-bir-yazar-2086866",
+     "time": "2026-11-29T00:01:00+03:00"
+    },
+    {
+     "title": "Yeni filmler vizyonda: 'Kâğıttan Kaplan' ve 'Buddy'",
+     "summary": "Sinema salonlarında bu hafta dramatik gerilim türündeki 'Kâğıttan Kaplan' ile fantastik kara komedi 'Buddy' izleyiciyle buluştu. Filmler aile bağları ve toplumsal temaları farklı açılardan ele alıyor.",
+     "category": "Sinema",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/dramatik-gerilim-kagittan-kaplan-ile-fantastik-kara-komedi-buddy-gosterimde-2560302",
+     "time": "2026-11-29T04:00:00+03:00"
+    },
+    {
+     "title": "Antik Mısır'daki kedilerin bilinmeyen geçmişi araştırılıyor",
+     "summary": "Antik Mısır'dan kalan kedi kafatasları üzerinde yapılan incelemelerde çok sayıda hayvanda yaralanma izleri tespit edildi. Bulgular, dini ritüeller için mumyalanan bazı kedilerin sağlıksız koşullarda tutulduğunu ve şiddet gördüğünü ortaya koydu.",
+     "category": "Tarih",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/11/28/antik-misirin-kedilerinin-karanlik-gecmisi-aslinda-eziyet-mi-gorduler",
+     "time": "2026-11-28T13:46:32+01:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "8504041063f25909",
+   "overview": "Dünya genelinde kritik siyasi gelişmeler, seçim sonuçları ve uluslararası yargı süreçleri ön plana çıkıyor. Avustralya'daki eyalet seçimlerinde muhalefet tarihi bir zafer kazanırken, İspanya ve Tayvan'daki kritik oylamalar bölgesel dengeleri etkilemeye hazırlanıyor. Ekonomi ve teknoloji alanında ise veri merkezleri ve şirketler arası hukuki anlaşmazlıklar gündemi meşgul ediyor.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Duterte'nin Uluslararası Ceza Mahkemesi'ndeki Yargılaması Başlıyor",
+     "summary": "Filipinler'in eski Devlet Başkanı Rodrigo Duterte, binlerce kişinin ölümüne yol açan uyuşturucu savaşı nedeniyle insanlığa karşı suçlardan Uluslararası Ceza Mahkemesi'nde yargılanacak. 81 yaşındaki eski lider, UCM'de yargılanan ilk Asyalı lider olacak. Dava, yıllardır adalet bekleyen binlerce kurban için önemli bir dönüm noktası niteliği taşıyor.",
+     "category": "Adalet",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "time": "2026-11-29T04:00:04+00:00"
+    },
+    {
+     "title": "Avustralya'da Viktorya Eyalet Seçimlerinde İşçi Partisi Ağır Yenilgi Aldı",
+     "summary": "Avustralya'nın Viktorya eyaletinde yapılan seçimlerde iktidardaki İşçi Partisi tarihi bir yenilgiye uğrarken, koalisyon hükümeti çoğunluğu elde etti. Parti içi kaynaklar yenilginin kibre ve bozulan sendika ilişkilerine bağlandığını belirtirken, Liberal Parti lideri Jess Wilson hemen göreve başladı. Seçim sonuçları federal düzeyde de büyük bir uyarı olarak değerlendiriliyor.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+     "time": "2026-11-29T04:01:11+00:00"
+    },
+    {
+     "title": "Tayvan Yerel Seçimlerinde İktidardaki DPP Güç Kazandı",
+     "summary": "Tayvan'da gerçekleştirilen yerel seçimlerde iktidardaki Demokratik İlerici Parti kontrol ettiği bölge sayısını iki katına çıkararak son on yılın en iyi sonucunu elde etti. Başkent Taipei'de ise ana muhalefet adayı Chiang Wan-an kritik yarışı kazanarak belediye başkanlığını korudu. Seçim sonuçlarının Pekin yönetiminde rahatsızlık yaratması bekleniyor.",
+     "category": "Seçim",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "time": "2026-11-28T14:35:57+00:00"
+    },
+    {
+     "title": "İsrail'de Hükümet Krizi İçin Kritik Zirve",
+     "summary": "İsrail Başbakanı Binyamin Netanyahu, hükümet kurma sürecindeki tıkanıklığı aşmak amacıyla muhalefet lideri Gadi Eisenkot ile bir araya geliyor. Netanyahu, ülkenin varoluşsal tehditlerle karşı karşıya olduğunu belirterek dönüşümlü başbakanlık modelini teklif etti. Eisenkot'un yeni bir yönetim oluşturmak için bir haftalık süresi bulunuyor.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "time": "2026-11-28T16:52:58+00:00"
+    },
+    {
+     "title": "El Nino Etkisiyle Peru ve Ekvador'u Sel Vurdu",
+     "summary": "Güçlü El Nino hava olayı nedeniyle Peru ve Ekvador'da nehirler taştı, çok sayıda ev ve yol su altında kaldı. Ekvador'da şiddetli yağışlar ve seller nedeniyle en az 34 kişi hayatını kaybederken, yetkililer bölgede tahliye işlemlerini sürdürüyor. Meteoroloji uzmanları şiddetli yağışların devam edeceği konusunda uyarıda bulundu.",
+     "category": "Afet",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+     "time": "2026-11-28T21:47:53+00:00"
+    },
+    {
+     "title": "LVMH İmparatorluğunda Miras Kavgası İddiaları",
+     "summary": "Dünyanın en büyük lüks tüketim malları imparatorluğu LVMH'nin kurucusu Bernard Arnault'nun çocukları arasında taht kavgası yaşandığı öne sürüldü. Fransız medyasında modern dönemin kraliyet ailesi olarak anılan ailenin varisleri arasında halefiyet iddiaları dikkat çekiyor. 77 yaşındaki milyarderin şirket yönetimini kime devredeceği merak konusu.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+     "time": "2026-11-28T05:00:30+00:00"
+    },
+    {
+     "title": "127 Yıllık İngiliz Kasabı Artan Maliyetler Yüzünden Kapatıldı",
+     "summary": "İngiltere'nin Spalding kasabasında 127 yıldır hizmet veren tarihi kasap dükkanı, artan enerji ve ulusal sigorta primleri nedeniyle faaliyetlerine son verdi. İşletme sahibi, mevcut ekonomik koşullarda dükkanı ayakta tutmanın imkansız hale geldiğini belirtti. Bu kapanış, küçük esnafın yaşadığı mali baskıları bir kez daha gözler önüne serdi.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo",
+     "time": "2026-11-28T07:18:47+00:00"
+    },
+    {
+     "title": "OpenAI ve Apple Arasında Ticari Sır Hırsızlığı Davası",
+     "summary": "ChatGPT üreticisi OpenAI, teknoloji devi Apple'a karşı eski bir çalışanı aracılığıyla ticari sır hırsızlığı yaptığı gerekçesiyle karşı dava açtı. Bu hamle, Apple'ın daha önce OpenAI'a yönelik açtığı benzer davanın ardından geldi. İki dev şirket arasındaki hukuki gerilim teknoloji dünyasında yankı uyandırdı.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+     "time": "2026-11-28T14:05:25+01:00"
+    },
+    {
+     "title": "Google, Belçika'daki Yapay Zeka Veri Merkezi İnşaatını Durdurdu",
+     "summary": "Google, Belçika'da planlanan yapay zeka veri merkezi projesinin yasadışı olduğu iddia edilen inşaat çalışmalarını durdurdu. Küresel çapta artan veri merkezleri çevre kaygıları ve yasal uyuşmazlıklar nedeniyle protesto ediliyor. Söz konusu karar, teknoloji devlerinin altyapı projelerindeki çevresel baskıyla karşı karşıya kaldığını gösteriyor.",
+     "category": "Dijital Politika",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+     "time": "2026-11-29T02:28:05+00:00"
+    },
+    {
+     "title": "SpaceX'in Uzayda Yapay Zeka Veri Merkezi Planı Uzmanları Endişelendiriyor",
+     "summary": "SpaceX, yörüngeye milyonlarca uydu yerleştirerek uzayda yapay zeka veri merkezleri kurmak için onay arıyor. Uzmanlar ise uzayın mülkiyeti ve çözülmemiş pek çok soru işareti nedeniyle bu projeye şüpheyle yaklaşıyor. Planın hayata geçirilmesi durumunda yörünge kirliliğinin artmasından korkuluyor.",
+     "category": "Uzay",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-unknowns/a-80080166",
+     "time": "2026-11-28T12:09:00+00:00"
+    },
+    {
+     "title": "Real Madrid, Alaves Deplasmanında Şok Yaşadı",
+     "summary": "La Liga'da Real Madrid, deplasmanda Alaves'e 2-1 yenilerek bu sezon evinde ve tüm kulvarlardaki galibiyet serisini kaybetti. Karşılaşmada Toni Martinez ve Angel Perez'in golleriyle öne geçen Alaves galibiyeti koparırken, Kylian Mbappe'nin golü Real Madrid'e yetmedi. İngiliz futbolcu Jude Bellingham ise kendisini yere attığı gerekçesiyle kırmızı kartla cezalandırıldı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+     "time": "2026-11-28T22:35:08+00:00"
+    },
+    {
+     "title": "Katar Grand Prix'sinde Pole Pozisyonu George Russell'ın",
+     "summary": "Formula 1 Katar Grand Prix'si sıralama turlarında Mercedes pilotu George Russell pole pozisyonunun sahibi oldu. Takım arkadaşı Kimi Antonelli ikinci en iyi dereceyi elde ederek Mercedes'e ilk çizgiyi getirdi. Lando Norris ise seansı üçüncü sırada tamamladı.",
+     "category": "Motor Sporları",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+     "time": "2026-11-28T19:41:59+00:00"
+    },
+    {
+     "title": "Agit Kabayel Rakibini Mağlup Ederek Ağır Siklet Unvanını Korudu",
+     "summary": "Alman boksör Agit Kabayel, Düsseldorf'ta düzenlenen unvan maçında rakibi Nelson Hysa'yı mağlup etti. Hysa'nın dirsek sakatlığı geçirmesi üzerine ikinci rauntta durdurulan maç sonucunda Kabayel WBC ağır siklet dünya unvanını korumayı başardı. Müsabaka beklenmedik bir şekilde erken sona erdi.",
+     "category": "Boks",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo",
+     "time": "2026-11-28T23:28:16+00:00"
+    },
+    {
+     "title": "Take That Grubu Onuncu Kez İngiltere Albüm Listesinde Zirvede",
+     "summary": "Manchesterlı ünlü müzik grubu Take That, son albümleri Dreamers ile İngiltere albüm listesinde bir numaraya yükseldi. Grup üyeleri, elde ettikleri onuncu bir numaralı albüm başarısının kendileri için ilk günkü kadar özel olduğunu belirtti. Grup, onlarca yıldır müzik piyasasındaki gücünü korumaya devam ediyor.",
+     "category": "Müzik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyj7wy7j5go",
+     "time": "2026-11-28T12:45:19+00:00"
+    },
+    {
+     "title": "İrlandalı Komedyen ve Oyuncu PJ Gallagher 51 Yaşında Hayatını Kaybetti",
+     "summary": "İrlanda televizyonlarının tanınan ismi, komedyen ve oyuncu PJ Gallagher 51 yaşında hayatını kaybetti. Yıllardır 'Naked Camera' ve 'The Young Offenders' gibi yapımlarla ekranlarda yer alan Gallagher, ülkesinde sevilen bir kültürel figürdü. Sanat dünyasından pek çok isim ve hayranı sanatçı için taziye mesajları yayınladı.",
+     "category": "Televizyon",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
+     "time": "2026-11-28T13:34:39+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "978132ccb0dc83ba",
+   "overview": "Bugünün haber akışı, Japonya'da iç politika, ekonomi ve spor alanlarındaki gelişmelere odaklanıyor. İktidar partisinin nüfus düşüşüyle mücadele için açıkladığı yeni tedbirler ve veri merkezi projelerine yönelik hükümet düzenlemeleri gündemin öne çıkan başlıklarını oluşturuyor. Öte yandan spor dünyasında ise beyzbol oyuncularının MLB transferleri ve uluslararası müsabakalardaki sonuçlar dikkat çekiyor.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "İktidardan Nüfus Azalması İçin 10 Milyon Yen Öneri",
+     "summary": "Japonya'da iktidardaki Liberal Demokrat Parti, hızlı nüfus azalmasına karşı kapsamlı bir tedbir paketi hazırladı. Tasarıda, üçüncü ve sonraki çocukların doğumu için çocuk başına 10 milyon yen civarında ödeme yapılması ve \"Nüfus Strateji Ajansı\" kurulması yer alıyor.",
+     "category": "Politika",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83199",
+     "time": "2026-11-29T13:00:33+09:00"
+    },
+    {
+     "title": "Hükümetten Veri Merkezi Projeleri İçin Yeni Kılavuz",
+     "summary": "Japonya genelinde artan veri merkezi yatırımları nedeniyle bazı bölgelerde yaşanan anlaşmazlıklar üzerine hükümet yeni bir adım attı. Merkezi yönetim, işletmecilerin, yerel idarelerin ve elektrik şirketlerinin uyması gereken kuralları belirleyen bir kılavuz hazırlama kararı aldı.",
+     "category": "Enerji",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261128de82863",
+     "time": "2026-11-28T10:47:00+09:00"
+    },
+    {
+     "title": "Japon Beyzbol Yıldızlarından MLB'ye Transfer Dalgası",
+     "summary": "Japon profesyonel beysbol liginden ABD'ye geçiş yapan yıldız oyuncular için yeni anlaşmalar peş peşe duyuruldu. Cubs kulübü, Hanshin Tigers forması giyen ve üçlü taç kazanan Teruaki Sato ile 6 yıllık sözleşme imzaladığını açıkladı. Blue Jays de Seibu Lions'tan Kaima Taira ile 5 yıllığına anlaştı.",
+     "category": "Beyzbol",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261128de82844",
+     "time": "2026-11-28T08:31:00+09:00"
+    },
+    {
+     "title": "Rugby Japonya Milli Takımı Galler'e Mağlup Oldu",
+     "summary": "Avrupa'da turne düzenleyen Rugby Japonya Milli Takımı, Uluslar Şampiyonası son maçında Galler ile karşı karşıya geldi. Mücadeleyi 40-10 kaybeden Japonya, turnuvayı galibiyet alamadan tamamladı ve önümüzdeki yılki Dünya Kupası öncesi önemli eksiklerle karşı karşıya kaldı.",
+     "category": "Rugby",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83106",
+     "time": "2026-11-29T11:03:26+09:00"
+    },
+    {
+     "title": "Kosei Takahashi MLB'de Arizona Diamondbacks ile Anlaştı",
+     "summary": "Seibu Lions takımından ayrılarak ABD'de kariyerine devam etmek isteyen beyzbol atıcısı Kosei Takahashi, Arizona Diamondbacks ile 1 yıllık sözleşme imzaladığını açıkladı. Kulüp transferi resmi olarak duyurdu.",
+     "category": "Beyzbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83161",
+     "time": "2026-11-29T10:08:40+09:00"
+    }
+   ]
+  }
+ ]
+}
