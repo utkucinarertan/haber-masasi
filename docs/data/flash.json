@@ -1,7 +1,59 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-30T00:26+01:00",
+ "updatedAt": "2026-11-30T01:26+01:00",
  "countries": {
+  "jp": [
+   {
+    "time": "2026-11-30T09:14:36+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da sanayi üretimi ekim ayında bir önceki aya göre yüzde 1,6 gerileyerek iki ay sonra ilk kez düştü.",
+     "de": "Japans Industrieproduktion ist im Oktober um 1,6 Prozent gegenüber dem Vormonat gesunken und damit erstmals seit zwei Monaten rückläufig."
+    }
+   },
+   {
+    "time": "2026-11-30T01:39:12+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
+    "importance": 2,
+    "text": {
+     "tr": "Amerikan beysbol ligi oyuncusu Shota Imanaga, Rangers ile 3 yıllık sözleşme imzaladı.",
+     "de": "Der japanische Baseballspieler Shota Imanaga hat Medienberichten zufolge einen Dreijahresvertrag mit den Rangers vereinbart."
+    }
+   },
+   {
+    "time": "2026-11-29T22:59:36+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261129/k00/00m/030/196000c",
+    "importance": 2,
+    "text": {
+     "tr": "Pakistan ordusu, Husilerin saldırıları devam eden Suudi Arabistan'a savunmayı güçlendirmek amacıyla birlik gönderdi.",
+     "de": "Das pakistanische Militär hat Truppen nach Saudi-Arabien entsandt, um die Verteidigung angesichts anhaltender Huthi-Angriffe zu stärken."
+    }
+   },
+   {
+    "time": "2026-11-29T22:05:04+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+    "importance": 2,
+    "text": {
+     "tr": "NHK Kültür Merkezi, uğradığı siber saldırı sonucunda yaklaşık 1,21 milyon kişinin kişisel verilerinin sızdırıldığını açıkladı.",
+     "de": "Das NHK Kulturzentrum hat bekannt gegeben, dass bei einem Cyberangriff persönliche Daten von rund 1,21 Millionen Menschen abgeflossen sind."
+    }
+   },
+   {
+    "time": "2026-11-29T20:44:15+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261129/k00/00m/200/168000c",
+    "importance": 1,
+    "text": {
+     "tr": "Nagase Takuya, Shogi JT Kupası'nda ilk kez şampiyonluğa ulaştı.",
+     "de": "Takuya Nagase hat zum ersten Mal den Shogi JT Cup gewonnen."
+    }
+   }
+  ],
   "tr": [
    {
     "time": "2026-11-29T22:25:00+03:00",
@@ -54,6 +106,58 @@
     }
    }
   ],
+  "world": [
+   {
+    "time": "2026-11-30T00:01:22+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+    "importance": 1,
+    "text": {
+     "tr": "İngiltere'de ulusal müfredat reformuyla beş yaşından itibaren çocuklara dijital beceriler ve yanlış bilgiyi ayırt etme eğitimi verilecek.",
+     "de": "In England sollen Kinder im Rahmen einer Lehrplanreform ab einem Alter von fünf Jahren digitale Kompetenzen und Medienkompetenz erlernen."
+    }
+   },
+   {
+    "time": "2026-11-29T22:18:28+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+    "importance": 2,
+    "text": {
+     "tr": "Arnavutluk'un başkentinde Başbakan Edi Rama'nın istifasını isteyen protestocular ile polis arasında ikinci günde de çatışmalar çıktı.",
+     "de": "In Albaniens Hauptstadt kam es den zweiten Tag in Folge zu Zusammenstößen zwischen Polizei und Demonstranten gegen Premierminister Rama."
+    }
+   },
+   {
+    "time": "2026-11-29T21:49:11+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+    "importance": 3,
+    "text": {
+     "tr": "İspanya'daki genel seçimlerde sağ blok çoğunluğu kazanarak aşırı sağcı Vox partisinin Franco sonrasında ilk kez hükümete girmesinin önünü açtı.",
+     "de": "Das konservative Wahlbündnis in Spanien hat die Mehrheit gewonnen, womit die rechtspopulistische Vox voraussichtlich erstmals Regierungsverantwortung übernimmt."
+    }
+   },
+   {
+    "time": "2026-11-29T21:15:54+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+    "importance": 3,
+    "text": {
+     "tr": "İsrail hükümeti, Gazze Şeridi'nde Hamas'ı silahsızlandırmak amacıyla Uluslararası İstikrar Gücü'nün pilot konuşlandırılmasına onay verdi.",
+     "de": "Die israelische Regierung hat die Pilotentsendung einer internationalen Stabilisierungsforce in den Gazastreifen zur Entwaffnung der Hamas gebilligt."
+    }
+   },
+   {
+    "time": "2026-11-29T16:40:41+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+    "importance": 3,
+    "text": {
+     "tr": "İspanya'da erken genel seçimlerde katılım oranı yüzde 67,7'ye ulaşırken aşırı sağ iktidarı hedefliyor.",
+     "de": "Bei der Parlamentswahl in Spanien hat die Wahlbeteiligung einen Rekordwert erreicht, während die extreme Rechte auf Regierungsbeteiligung hofft."
+    }
+   }
+  ],
   "de": [
    {
     "time": "2026-11-30T00:07:00+03:00",
@@ -63,6 +167,16 @@
     "text": {
      "tr": "Almanya 1. Futbol Ligi'nde Bayer Leverkusen, deplasmanda Borussia Dortmund'u 2-1 mağlup etti.",
      "de": "Bayer Leverkusen schlägt Borussia Dortmund in der Fußball-Bundesliga auswärts mit 2:1."
+    }
+   },
+   {
+    "time": "2026-11-29T23:28:05+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
+    "importance": 1,
+    "text": {
+     "tr": "Martin Schindler, Players Championship Finalleri'ni kazanarak tarihte bir PDC Major turnuvası kazanan ilk Alman dart oyuncusu oldu.",
+     "de": "Martin Schindler hat als erster Deutscher ein PDC-Major-Turnier gewonnen und sich den Titel bei den Players Championship Finals gesichert."
     }
    },
    {
@@ -86,16 +200,6 @@
     }
    },
    {
-    "time": "2026-11-29T19:19:36+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-    "importance": 2,
-    "text": {
-     "tr": "İsviçre'de düzenlenen halk oylamasında, 36 batılı ülkeye silah ihracatının kurallarının gevşetilmesi kabul edildi.",
-     "de": "In einer Volksabstimmung haben die Schweizer für eine Lockerung der strengen Regeln bei Waffenexporten gestimmt."
-    }
-   },
-   {
     "time": "2026-11-29T19:15:29+00:00",
     "source": "Die Welt",
     "url": "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-laut-prognosen-vorn-machtwechsel-deutet-sich-an.html",
@@ -105,114 +209,20 @@
      "de": "Bei der Parlamentswahl in Spanien liegt die konservative Volkspartei PP ersten Prognosen zufolge mit ihrem Bündnis vorn."
     }
    }
-  ],
-  "jp": [
-   {
-    "time": "2026-11-30T01:39:12+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
-    "importance": 2,
-    "text": {
-     "tr": "Amerikan beysbol ligi oyuncusu Shota Imanaga, Rangers ile 3 yıllık sözleşme imzaladı.",
-     "de": "Der japanische Baseballspieler Shota Imanaga hat Medienberichten zufolge einen Dreijahresvertrag mit den Rangers vereinbart."
-    }
-   },
-   {
-    "time": "2026-11-29T22:59:36+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261129/k00/00m/030/196000c",
-    "importance": 2,
-    "text": {
-     "tr": "Pakistan ordusu, Husilerin saldırıları devam eden Suudi Arabistan'a savunmayı güçlendirmek amacıyla birlik gönderdi.",
-     "de": "Das pakistanische Militär hat Truppen nach Saudi-Arabien entsandt, um die Verteidigung angesichts anhaltender Huthi-Angriffe zu stärken."
-    }
-   },
-   {
-    "time": "2026-11-29T22:05:04+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
-    "importance": 2,
-    "text": {
-     "tr": "NHK Kültür Merkezi, uğradığı siber saldırı sonucunda yaklaşık 1,21 milyon kişinin kişisel verilerinin sızdırıldığını açıkladı.",
-     "de": "Das NHK Kulturzentrum hat bekannt gegeben, dass bei einem Cyberangriff persönliche Daten von rund 1,21 Millionen Menschen abgeflossen sind."
-    }
-   },
-   {
-    "time": "2026-11-29T20:44:15+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261129/k00/00m/200/168000c",
-    "importance": 1,
-    "text": {
-     "tr": "Nagase Takuya, Shogi JT Kupası'nda ilk kez şampiyonluğa ulaştı.",
-     "de": "Takuya Nagase hat zum ersten Mal den Shogi JT Cup gewonnen."
-    }
-   },
-   {
-    "time": "2026-11-29T20:41:04+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83339",
-    "importance": 2,
-    "text": {
-     "tr": "Golfçü Suzuki Ai, Japonya'daki sezon finali turnuvasında play-off ile üst üste ikinci kez şampiyon oldu.",
-     "de": "Golferin Ai Suzuki hat das Saisonfinale in Japan im Play-off gewonnen und verteidigte damit ihren Titel."
-    }
-   }
-  ],
-  "world": [
-   {
-    "time": "2026-11-29T22:18:28+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-    "importance": 2,
-    "text": {
-     "tr": "Arnavutluk'un başkentinde Başbakan Edi Rama'nın istifasını isteyen protestocular ile polis arasında ikinci günde de çatışmalar çıktı.",
-     "de": "In Albaniens Hauptstadt kam es den zweiten Tag in Folge zu Zusammenstößen zwischen Polizei und Demonstranten gegen Premierminister Rama."
-    }
-   },
-   {
-    "time": "2026-11-29T21:49:11+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
-    "importance": 3,
-    "text": {
-     "tr": "İspanya'daki genel seçimlerde sağ blok çoğunluğu kazanarak aşırı sağcı Vox partisinin Franco sonrasında ilk kez hükümete girmesinin önünü açtı.",
-     "de": "Das konservative Wahlbündnis in Spanien hat die Mehrheit gewonnen, womit die rechtspopulistische Vox voraussichtlich erstmals Regierungsverantwortung übernimmt."
-    }
-   },
-   {
-    "time": "2026-11-29T21:25:49+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-    "importance": 2,
-    "text": {
-     "tr": "Yemen'deki Husiler, Suudi Arabistan'ın Cidde limanı ile gaz tesislerini hedef aldıklarını açıkladı.",
-     "de": "Die Huthi-Miliz hat erklärt, sie habe saudi-arabische Gasanlagen und den Hafen von Dschidda ins Visier genommen."
-    }
-   },
-   {
-    "time": "2026-11-29T21:15:54+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-    "importance": 3,
-    "text": {
-     "tr": "İsrail hükümeti, Gazze Şeridi'nde Hamas'ı silahsızlandırmak amacıyla Uluslararası İstikrar Gücü'nün pilot konuşlandırılmasına onay verdi.",
-     "de": "Die israelische Regierung hat die Pilotentsendung einer internationalen Stabilisierungsforce in den Gazastreifen zur Entwaffnung der Hamas gebilligt."
-    }
-   },
-   {
-    "time": "2026-11-29T16:40:41+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-    "importance": 3,
-    "text": {
-     "tr": "İspanya'da erken genel seçimlerde katılım oranı yüzde 67,7'ye ulaşırken aşırı sağ iktidarı hedefliyor.",
-     "de": "Bei der Parlamentswahl in Spanien hat die Wahlbeteiligung einen Rekordwert erreicht, während die extreme Rechte auf Regierungsbeteiligung hofft."
-    }
-   }
   ]
  },
  "archive": {
   "jp": [
+   {
+    "time": "2026-11-30T09:14:36+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da sanayi üretimi ekim ayında bir önceki aya göre yüzde 1,6 gerileyerek iki ay sonra ilk kez düştü.",
+     "de": "Japans Industrieproduktion ist im Oktober um 1,6 Prozent gegenüber dem Vormonat gesunken und damit erstmals seit zwei Monaten rückläufig."
+    }
+   },
    {
     "time": "2026-11-30T01:39:12+09:00",
     "source": "NHK News",
@@ -295,6 +305,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-11-30T00:01:22+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+    "importance": 1,
+    "text": {
+     "tr": "İngiltere'de ulusal müfredat reformuyla beş yaşından itibaren çocuklara dijital beceriler ve yanlış bilgiyi ayırt etme eğitimi verilecek.",
+     "de": "In England sollen Kinder im Rahmen einer Lehrplanreform ab einem Alter von fünf Jahren digitale Kompetenzen und Medienkompetenz erlernen."
+    }
+   },
    {
     "time": "2026-11-29T22:18:28+01:00",
     "source": "Euronews",
@@ -635,6 +655,16 @@
     "text": {
      "tr": "Almanya 1. Futbol Ligi'nde Bayer Leverkusen, deplasmanda Borussia Dortmund'u 2-1 mağlup etti.",
      "de": "Bayer Leverkusen schlägt Borussia Dortmund in der Fußball-Bundesliga auswärts mit 2:1."
+    }
+   },
+   {
+    "time": "2026-11-29T23:28:05+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
+    "importance": 1,
+    "text": {
+     "tr": "Martin Schindler, Players Championship Finalleri'ni kazanarak tarihte bir PDC Major turnuvası kazanan ilk Alman dart oyuncusu oldu.",
+     "de": "Martin Schindler hat als erster Deutscher ein PDC-Major-Turnier gewonnen und sich den Titel bei den Players Championship Finals gesichert."
     }
    },
    {
@@ -1157,6 +1187,7 @@
   "https://mainichi.jp/articles/20261128/k00/00m/040/042000c",
   "https://mainichi.jp/articles/20261128/k00/00m/040/043000c",
   "https://mainichi.jp/articles/20261128/k00/00m/040/053000c",
+  "https://mainichi.jp/articles/20261128/k00/00m/310/027000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/085000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/136000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/187000c",
@@ -1236,6 +1267,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261129de83345",
   "https://news.web.nhk/newsweb/na/nd-20261129de83348",
   "https://news.web.nhk/newsweb/na/nd-20261129de83350",
+  "https://news.web.nhk/newsweb/na/nd-20261129de83362",
   "https://news.web.nhk/newsweb/na/nd-20261129de83364",
   "https://news.web.nhk/newsweb/na/nd-20261130de83390",
   "https://news.web.nhk/newsweb/na/nd-20261130de83395",
@@ -1243,6 +1275,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261130de83399",
   "https://news.web.nhk/newsweb/na/nd-20261130de83400",
   "https://news.web.nhk/newsweb/na/nd-20261130de83413",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83432",
   "https://tr.euronews.com/2026/11/29/abnin-euro-7-standardi-yeni-araclarda-fren-lastik-ve-batarya-omrune-sart",
   "https://tr.euronews.com/2026/11/29/avrupa-saraplari-iklim-degisikligiyle-tat-kaybediyor-rheingauda-uzum-baglarina-gunes-panel",
   "https://tr.euronews.com/2026/11/29/avrupanin-en-iyi-botelleri-tarihi-gemi-ve-yat-otellerinden-10u",
@@ -1690,6 +1723,7 @@
   "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
   "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
   "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
+  "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
   "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
   "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
   "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
@@ -1727,6 +1761,7 @@
   "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+  "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
   "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
   "https://www.japantimes.co.jp/sports/2026/11/29/tennis/elena-rybakina-french-open-goals/",
   "https://www.manager-magazin.de/finanzen/geldanlage/kunst-markt-warum-jean-michel-basquiat-der-verlaesslichste-bluechip-fuer-investoren-ist-a-21efc8ea-b00e-42b1-bc12-08d5b0ae6564#ref=rss",
@@ -1806,6 +1841,9 @@
   "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
   "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+  "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
   "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
   "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
@@ -1813,10 +1851,12 @@
   "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
   "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
   "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+  "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
   "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
   "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
   "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
   "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+  "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
   "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
   "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
   "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
@@ -1841,6 +1881,7 @@
   "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
   "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
   "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+  "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
   "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
   "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
   "https://www.welt.de/debatte/plus6affe17039a3e8110f0e3318/volksparteien-wer-braucht-noch-union-und-spd.html",
@@ -1875,6 +1916,7 @@
   "https://www.welt.de/politik/deutschland/article6b0c411839d357ec27be2e9d/sachsen-anhalt-was-fuer-eine-bodenlose-bankrotterklaerung-von-luigi-pantisano-kritisieren-die-gruenen.html",
   "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html",
   "https://www.welt.de/politik/deutschland/article6b0cb06aa31ad7ed7343e095/marcel-fratzscher-sozial-kontraproduktiv-diw-chef-kritisiert-schweitzers-rentenkonzept-scharf.html",
+  "https://www.welt.de/politik/deutschland/article6b0cb8f8741a4ef94784d16d/zusammenarbeit-mit-afd-anbiederung-an-das-voelkisch-nationale-bodo-ramelow-haelt-bsw-fuer-gescheitert.html",
   "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b099f123d0d9d6539f900f6/berlin-judenhass-mit-gutem-gewissen.html",
   "https://www.welt.de/politik/deutschland/plus6b040959172877701c06f4f8/schleswig-holstein-ausgerechnet-eine-gruene-koennte-daniel-guenther-gefaehrlich-werden.html",
   "https://www.welt.de/politik/deutschland/plus6b058a85cd4642ba2eb16342/auswuechse-der-entwicklungshilfe-regenbogen-schule-in-vietnam-geschlechtergerechter-stadtverkehr-in-indien.html",
@@ -1884,6 +1926,7 @@
   "https://www.welt.de/politik/deutschland/plus6b09687c3d0d9d6539f8f8a9/angela-merkel-gestichel-gekicher-und-der-eine-million-rekord.html",
   "https://www.welt.de/politik/deutschland/plus6b0c14cf39d357ec27be2b33/brandmauer-debatte-ersten-schritt-auf-die-afd-zu-dieses-strategiepapier-verschaerft-den-richtungsstreit-der-fdp.html",
   "https://www.welt.de/sport/boxen/article6b0bee317df78695bac9797e/boxen-agit-kabayel-wollen-als-immigranten-in-deutschland-anerkennung.html",
+  "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
   "https://www.welt.de/sport/fussball/2-bundesliga/article6b0c0ed539d357ec27be2abb/dynamo-dresden-beispielloser-polizeieinsatz-schwere-vorwuerfe-gegen-ultras.html",
   "https://www.welt.de/sport/fussball/bundesliga/article6b0c26317df78695bac97f30/bayern-patzer-nicht-genutzt-bvb-verliert-topspiel-gegen-leverkusen.html",
   "https://www.welt.de/sport/fussball/bundesliga/article6b0c26317df78695bac97f30/bundesliga-ticker-borussia-dortmund-bayer-leverkusen-live.html",
