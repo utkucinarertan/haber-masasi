@@ -1,10 +1,40 @@
 {
  "since": "2026-11-30T05:15+01:00",
- "updatedAt": "2026-11-30T05:23+01:00",
+ "updatedAt": "2026-11-30T06:23+01:00",
  "countries": {
-  "jp": [],
-  "tr": [],
+  "de": [
+   {
+    "time": "2026-11-30T05:43:40+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İspanya'daki genel seçimlerde muhafazakâr Halk Partisi birinci parti olurken, aşırı sağcı Vox partisi oy oranını artırdı.",
+     "de": "Bei den Wahlen in Spanien wurde die konservative Volkspartei stärkste Kraft, während die rechtspionale Vox stark zulegte."
+    }
+   },
+   {
+    "time": "2026-11-30T04:46:01+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/vermischtes/article6b0cfd16741a4ef94784d2e3/nach-los-angeles-erdbeben-der-staerke-7-4-tsunami-warnung-fuer-alaska.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alaska açıklarında meydana gelen 7,4 büyüklüğündeki deprem sonrasında yetkililer tsunami uyarısında bulundu.",
+     "de": "Nach einem Erdbeben der Stärke 7,4 vor Alaska gaben die Behörden eine Tsunami-Warnung heraus."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-11-30T06:20:22+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+    "importance": 3,
+    "text": {
+     "tr": "Kuzey Kore lideri Kim Jong-un, iktidara gelmesinden bu yana ilk kez Çin'e resmi bir devlet ziyaretinde bulunacak.",
+     "de": "Der nordkoreanische Machthaber Kim Jong-un reist zu einem Staatsbesuch nach China, dem ersten seit seinem Amtsantritt."
+    }
+   },
    {
     "time": "2026-11-30T05:21:13+01:00",
     "source": "tagesschau",
@@ -16,10 +46,53 @@
     }
    }
   ],
-  "de": []
+  "tr": [
+   {
+    "time": "2026-11-30T05:53:23+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/11/30/japonyada-imparatorluk-ailesinin-gelecegi-tartisiliyor-veliaht-prens-emeklilik-yasini-gund",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Veliaht Prensi Fumihito, imparatorluk ailesi üyeleri için belirli bir emeklilik yaşının getirilmesi gerektiğini belirtti.",
+     "de": "Der japanische Kronprinz Fumihito hat die Einführung eines Rentenalters für Mitglieder der kaiserlichen Familie gefordert."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-11-30T14:08:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+    "importance": 2,
+    "text": {
+     "tr": "Beyzbol oyuncusu Seiya Suzuki, ABD kulübü Padres ile 5 yıl için yaklaşık 175 milyon dolar değerinde bir sözleşme imzaladı.",
+     "de": "Der Baseballspieler Seiya Suzuki hat sich US-Medienberichten zufolge mit den Padres auf einen Fünfjahresvertrag geeinigt."
+    }
+   },
+   {
+    "time": "2026-11-30T13:31:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/crown-prince-akishino-retirement/",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Veliaht Prensi Akishino, imparatorluk ailesi üyeleri için bir emeklilik yaşının belirlenmesi çağrısında bulundu.",
+     "de": "Der japanische Kronprinz Akishino hat die Notwendigkeit eines Altersruhestands für Mitglieder der kaiserlichen Familie angesprochen."
+    }
+   }
+  ]
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-11-30T06:20:22+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+    "importance": 3,
+    "text": {
+     "tr": "Kuzey Kore lideri Kim Jong-un, iktidara gelmesinden bu yana ilk kez Çin'e resmi bir devlet ziyaretinde bulunacak.",
+     "de": "Der nordkoreanische Machthaber Kim Jong-un reist zu einem Staatsbesuch nach China, dem ersten seit seinem Amtsantritt."
+    }
+   },
    {
     "time": "2026-11-30T05:21:13+01:00",
     "source": "tagesschau",
@@ -30,11 +103,100 @@
      "de": "Vor dem Internationalen Strafgerichtshof hat der Prozess gegen den früheren philippinischen Präsidenten Duterte wegen Tausender Tötungen begonnen."
     }
    }
+  ],
+  "de": [
+   {
+    "time": "2026-11-30T05:43:40+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İspanya'daki genel seçimlerde muhafazakâr Halk Partisi birinci parti olurken, aşırı sağcı Vox partisi oy oranını artırdı.",
+     "de": "Bei den Wahlen in Spanien wurde die konservative Volkspartei stärkste Kraft, während die rechtspionale Vox stark zulegte."
+    }
+   },
+   {
+    "time": "2026-11-30T04:46:01+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/vermischtes/article6b0cfd16741a4ef94784d2e3/nach-los-angeles-erdbeben-der-staerke-7-4-tsunami-warnung-fuer-alaska.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alaska açıklarında meydana gelen 7,4 büyüklüğündeki deprem sonrasında yetkililer tsunami uyarısında bulundu.",
+     "de": "Nach einem Erdbeben der Stärke 7,4 vor Alaska gaben die Behörden eine Tsunami-Warnung heraus."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-11-30T05:53:23+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/11/30/japonyada-imparatorluk-ailesinin-gelecegi-tartisiliyor-veliaht-prens-emeklilik-yasini-gund",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Veliaht Prensi Fumihito, imparatorluk ailesi üyeleri için belirli bir emeklilik yaşının getirilmesi gerektiğini belirtti.",
+     "de": "Der japanische Kronprinz Fumihito hat die Einführung eines Rentenalters für Mitglieder der kaiserlichen Familie gefordert."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-11-30T14:08:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+    "importance": 2,
+    "text": {
+     "tr": "Beyzbol oyuncusu Seiya Suzuki, ABD kulübü Padres ile 5 yıl için yaklaşık 175 milyon dolar değerinde bir sözleşme imzaladı.",
+     "de": "Der Baseballspieler Seiya Suzuki hat sich US-Medienberichten zufolge mit den Padres auf einen Fünfjahresvertrag geeinigt."
+    }
+   },
+   {
+    "time": "2026-11-30T13:31:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/crown-prince-akishino-retirement/",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Veliaht Prensi Akishino, imparatorluk ailesi üyeleri için bir emeklilik yaşının belirlenmesi çağrısında bulundu.",
+     "de": "Der japanische Kronprinz Akishino hat die Notwendigkeit eines Altersruhestands für Mitglieder der kaiserlichen Familie angesprochen."
+    }
+   }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261128/k00/00m/040/032000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/030/112000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/030/125000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/010/070000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/040/080000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/050/072000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/050/079000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/310/017000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/310/074000c",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83512",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83558",
+  "https://tr.euronews.com/2026/11/30/avrupada-hiv-vakalarin-neredeyse-yarisinda-teshis-gec-konuyor",
   "https://tr.euronews.com/2026/11/30/ispanyada-halk-partisi-secimi-kazandi-asiri-sag-vox-ile-parlamentoda-cogunlugu-sagladi",
+  "https://tr.euronews.com/2026/11/30/japonyada-imparatorluk-ailesinin-gelecegi-tartisiliyor-veliaht-prens-emeklilik-yasini-gund",
+  "https://tr.euronews.com/2026/11/30/kuresel-piyasalar-kasimi-yukselisle-kapatmaya-hazirlaniyor-teknoloji-hisseleri-onde",
+  "https://tr.euronews.com/2026/11/30/netanyahu-ile-eisenkotun-hukumet-gorusmelerinden-sonuc-cikmadi",
+  "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-30-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560556",
+  "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+  "https://www.evrensel.net/haber/6011754/ispanya-da-secim-sonuclari-sag-ittifak-meclis-cogunlugunu-sagladi-irkci-vox-un-yukselisi-dikkat-cekti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011755/alaska-aciklarinda-74-buyuklugunde-deprem-tsunami-uyarisi-yapildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/kolumnen/richtig-essen/andreas-michalsen-zur-herzgesundheit-wirbel-um-fettreduzierte-produkte-war-irrtum-accg-201715442.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/merz-trifft-meloni-und-den-papst-faz-fruehdenker-201728754.html",
   "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/",
-  "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html"
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
+  "https://www.japantimes.co.jp/news/2026/11/30/japan/crown-prince-akishino-retirement/",
+  "https://www.spiegel.de/kultur/millennial-optimism-diese-vergangenheit-wollen-wir-nicht-zurueck-a-3900e4e7-3bed-4ab4-a553-c79dc63401d2#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-wahlniederlage-fuer-pedro-sanchez-das-bsw-will-mit-der-afd-zusammenarbeiten-prozessbeginn-gegen-philippinischen-ex-praesidenten-duterte-a-a1e76bc2-1458-4c7d-9e5d-da30994bd6d4#ref=rss",
+  "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html",
+  "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
+  "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+  "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+  "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
+  "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
+  "https://www.welt.de/politik/ausland/article6b0d03eb741a4ef94784d34b/pressestimmen-zur-wahl-spanien-waehlt-die-rechteste-regierung-seit-franco.html",
+  "https://www.welt.de/vermischtes/article6b0cfd16741a4ef94784d2e3/nach-los-angeles-erdbeben-der-staerke-7-4-tsunami-warnung-fuer-alaska.html"
  ]
 }
