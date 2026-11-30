@@ -1,6 +1,6 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-30T01:26+01:00",
+ "updatedAt": "2026-11-30T02:26+01:00",
  "countries": {
   "jp": [
    {
@@ -108,6 +108,16 @@
   ],
   "world": [
    {
+    "time": "2026-11-30T00:46:32+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'in uzay istasyonuna giden ilk yabancı uyruklu kişi olan Pakistanlı astronot, Dünya'ya döndü.",
+     "de": "Ein pakistanischer Astronaut kehrte nach einer historischen Mission zur chinesischen Raumstation zur Erde zurück."
+    }
+   },
+   {
     "time": "2026-11-30T00:01:22+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
@@ -115,16 +125,6 @@
     "text": {
      "tr": "İngiltere'de ulusal müfredat reformuyla beş yaşından itibaren çocuklara dijital beceriler ve yanlış bilgiyi ayırt etme eğitimi verilecek.",
      "de": "In England sollen Kinder im Rahmen einer Lehrplanreform ab einem Alter von fünf Jahren digitale Kompetenzen und Medienkompetenz erlernen."
-    }
-   },
-   {
-    "time": "2026-11-29T22:18:28+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-    "importance": 2,
-    "text": {
-     "tr": "Arnavutluk'un başkentinde Başbakan Edi Rama'nın istifasını isteyen protestocular ile polis arasında ikinci günde de çatışmalar çıktı.",
-     "de": "In Albaniens Hauptstadt kam es den zweiten Tag in Folge zu Zusammenstößen zwischen Polizei und Demonstranten gegen Premierminister Rama."
     }
    },
    {
@@ -305,6 +305,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-11-30T00:46:32+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'in uzay istasyonuna giden ilk yabancı uyruklu kişi olan Pakistanlı astronot, Dünya'ya döndü.",
+     "de": "Ein pakistanischer Astronaut kehrte nach einer historischen Mission zur chinesischen Raumstation zur Erde zurück."
+    }
+   },
    {
     "time": "2026-11-30T00:01:22+00:00",
     "source": "The Guardian World",
@@ -1183,6 +1193,7 @@
   "https://mainichi.jp/articles/20261127/k00/00m/310/156000c",
   "https://mainichi.jp/articles/20261127/k00/00m/310/298000c",
   "https://mainichi.jp/articles/20261127/k00/00m/310/310000c",
+  "https://mainichi.jp/articles/20261128/k00/00m/030/201000c",
   "https://mainichi.jp/articles/20261128/k00/00m/040/040000c",
   "https://mainichi.jp/articles/20261128/k00/00m/040/042000c",
   "https://mainichi.jp/articles/20261128/k00/00m/040/043000c",
@@ -1234,6 +1245,7 @@
   "https://mainichi.jp/articles/20261129/k00/00m/200/168000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/033000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/052000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/310/072000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/100000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/190000c",
   "https://mainichi.jp/articles/20261129/k00/00m/310/192000c",
@@ -1242,6 +1254,7 @@
   "https://mainichi.jp/articles/20261130/k00/00m/030/005000c",
   "https://mainichi.jp/articles/20261130/k00/00m/030/008000c",
   "https://mainichi.jp/articles/20261130/k00/00m/030/009000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/050/016000c",
   "https://news.web.nhk/newsweb/na/nd-20261129de83132",
   "https://news.web.nhk/newsweb/na/nd-20261129de83151",
   "https://news.web.nhk/newsweb/na/nd-20261129de83165",
@@ -1275,7 +1288,10 @@
   "https://news.web.nhk/newsweb/na/nd-20261130de83399",
   "https://news.web.nhk/newsweb/na/nd-20261130de83400",
   "https://news.web.nhk/newsweb/na/nd-20261130de83413",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83421",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83424",
   "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83442",
   "https://tr.euronews.com/2026/11/29/abnin-euro-7-standardi-yeni-araclarda-fren-lastik-ve-batarya-omrune-sart",
   "https://tr.euronews.com/2026/11/29/avrupa-saraplari-iklim-degisikligiyle-tat-kaybediyor-rheingauda-uzum-baglarina-gunes-panel",
   "https://tr.euronews.com/2026/11/29/avrupanin-en-iyi-botelleri-tarihi-gemi-ve-yat-otellerinden-10u",
@@ -1303,6 +1319,7 @@
   "https://www.11freunde.de/bundesliga/fc-schalke-04-debakel-in-paderborn-zerstoert-schalker-glaubenssaetze-a-84b8efa4-aff5-4338-b434-61a82b9d4e0d#ref=rss",
   "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
   "https://www.bbc.co.uk/news/articles/c6174pld80rko",
+  "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
   "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
   "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
   "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
@@ -1327,6 +1344,7 @@
   "https://www.cumhuriyet.com.tr/astroloji/her-ortamda-dengede-kalanlar-en-uyumlu-esnek-ve-cozum-odakli-5-burc-2560503",
   "https://www.cumhuriyet.com.tr/astroloji/tavsiye-istiyorlar-ama-bildiklerini-okuyorlar-soylenenin-tam-tersini-yapan-5-burc-2560471",
   "https://www.cumhuriyet.com.tr/astroloji/zorluklarin-ustunden-gelenler-en-dayanikli-azimli-ve-yilmayan-5-burc-2560494",
+  "https://www.cumhuriyet.com.tr/bilim-teknoloji/beynimiz-ayni-anda-birden-cok-isi-yapmaya-uygun-degil-2560555",
   "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/cumhuriyetin-zafer-aniti-2560387",
   "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/dagda-unutulanlar-yilki-atlari-2560367",
   "https://www.cumhuriyet.com.tr/cumhuriyet-pazar/gercegi-biliyoruz-ama-bilmiyormus-gibi-yapiyoruz-2560370",
@@ -1476,6 +1494,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/yarali-halde-is-yerine-siginip-yardim-istedi-23-yasindaki-genc-hastanede-hayatini-kaybetti-2560505",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-izmir-de-sahaya-iniyor-sanayici-ciftci-ve-esnafin-sorunlari-dinlenecek-2560459",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-karabat-tan-iktidara-faiz-tepkisi-sadece-bir-ayda-yarim-trilyon-lira-faiz-2560447",
+  "https://www.cumhuriyet.com.tr/turkiye/yuksek-yerilim-hatti-30-kasim-2026-2560528",
   "https://www.cumhuriyet.com.tr/tv-rehberi/daha-17-dizisinin-yeni-bolumu-ne-zaman-daha-17-dizisinin-son-bolumunde-ne-oldu-2560371",
   "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-kim-elendi-masterchef-te-yarismaya-veda-eden-yarismaci-kim-2560549",
   "https://www.cumhuriyet.com.tr/tv-rehberi/omur-usta-dizisinin-yeni-bolumu-ne-zaman-omur-usta-dizisinin-son-bolumunde-ne-oldu-2560489",
@@ -1489,6 +1508,16 @@
   "https://www.cumhuriyet.com.tr/yasam/yavuz-bingol-ameliyat-olamadi-esi-saglik-durumunu-acikladi-2560411",
   "https://www.cumhuriyet.com.tr/yasam/zihnin-sinirlari-sanildigindan-daha-farkli-beyin-ayni-anda-kac-seyi-dusunebilir-2560388",
   "https://www.cumhuriyet.com.tr/yazarlar/ahmet-tan/saya-saya-sayim-suyum-2560403",
+  "https://www.cumhuriyet.com.tr/yazarlar/ayse-emel-mesci/gercek-bir-devlet-adaminin-ardindan-2560527",
+  "https://www.cumhuriyet.com.tr/yazarlar/baris-terkoglu/merkeze-cekilen-validen-aldigim-mesaj-2560519",
+  "https://www.cumhuriyet.com.tr/yazarlar/ergin-yildizoglu/baris-uzerine-spekulatif-dusunceler-2560525",
+  "https://www.cumhuriyet.com.tr/yazarlar/guven-baykan/kastamonu-da-bir-hafta-sonu-ve-saramago-nun-canlari-2560529",
+  "https://www.cumhuriyet.com.tr/yazarlar/hilmi-turkay/herkes-farkinda-2560526",
+  "https://www.cumhuriyet.com.tr/yazarlar/mehmet-ali-guller/trump-koridoru-sorunu-2560523",
+  "https://www.cumhuriyet.com.tr/yazarlar/mine-esen/karadelik-yama-tutmaz-2560517",
+  "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/diploma-davasinda-yargi-darbesi-prof-dr-hikmet-sami-turk-2560515",
+  "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/kimin-demokrasisi-kaan-eroguz-2560516",
+  "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen/ozel-ve-komisyon-2560521",
   "https://www.cumhuriyet.com.tr/yazarlar/ustun-dokmen/gogol-un-paltosu-2560389",
   "https://www.cumhuriyet.com.tr/yerel-gundem/antalya-alanya-belediyesi-gift-shop-u-yasama-gecirdi-2560452",
   "https://www.dw.com/de/guatemala-ex-oberst-wegen-ermordung-von-indigenen-festgenommen/a-80089965",
@@ -1713,6 +1742,7 @@
   "https://www.faz.net/video/saudi-gefuehrte-koalition-meldet-luftangriff-auf-ziele-im-jemen-201727210.html",
   "https://www.faz.net/video/vorgezogene-wahl-rechtsextreme-koennten-erstmals-seit-franco-mitregieren-201727451.html",
   "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+  "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
   "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
   "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
   "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
@@ -1752,6 +1782,7 @@
   "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
   "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande",
   "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+  "https://www.japantimes.co.jp/business/2026/11/30/tech/us-chip-controls-china-hassett/",
   "https://www.japantimes.co.jp/community/2026/11/29/issues/jlpt-crunch-foreign-nationals/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
@@ -1761,7 +1792,10 @@
   "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+  "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/man-arrest-murder-tokyo/",
+  "https://www.japantimes.co.jp/news/2026/11/30/world/eisenkot-netanyahu-unity-government-halt/",
   "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
+  "https://www.japantimes.co.jp/news/2026/11/30/world/politics/israel-foreign-peacekeepers-gaza/",
   "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
   "https://www.japantimes.co.jp/sports/2026/11/29/tennis/elena-rybakina-french-open-goals/",
   "https://www.manager-magazin.de/finanzen/geldanlage/kunst-markt-warum-jean-michel-basquiat-der-verlaesslichste-bluechip-fuer-investoren-ist-a-21efc8ea-b00e-42b1-bc12-08d5b0ae6564#ref=rss",
@@ -1840,6 +1874,7 @@
   "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
   "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+  "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
   "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
@@ -1906,6 +1941,7 @@
   "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-holt-die-absolute-mehrheit-sozialist-sanchez-abgewaehlt.html",
   "https://www.welt.de/politik/ausland/article6b0c794ca31ad7ed7343de32/wahl-in-spanien-rechtsbuendnis-laut-prognosen-vorn-machtwechsel-deutet-sich-an.html",
   "https://www.welt.de/politik/ausland/article6b0ca2b9a31ad7ed7343e019/wahl-in-spanien-er-hat-verloren-oh-das-ist-eine-gute-sache-trump-freut-sich-ueber-wahlniederlage-von-sanchez.html",
+  "https://www.welt.de/politik/ausland/article6b0cc74da31ad7ed7343e0e6/druck-aus-usa-israels-kabinett-billigt-entsendung-einer-friedenstruppe-nach-gaza.html",
   "https://www.welt.de/politik/ausland/plus6afdb210a0547afb26e78c2e/justiz-sie-nennen-es-veraechtlich-wiener-bataillon-wo-die-wut-auf-kriminelle-ukrainer-waechst.html",
   "https://www.welt.de/politik/ausland/plus6b05592439a3e8110f0e9d3c/parlamentswahl-no-pasaran-ploetzlich-klingt-spanien-als-haette-jemand-die-zeit-auf-1936-zurueckgedreht.html",
   "https://www.welt.de/politik/deutschland/article6b0bd2207df78695bac977ad/afd-chef-auch-ceos-von-daxunternehmen-chrupalla-berichtet-von-neuen-afd-kontakten-in-die-wirtschaft.html",
