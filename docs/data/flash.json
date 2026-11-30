@@ -1,6 +1,6 @@
 {
  "since": "2026-11-29T05:15+01:00",
- "updatedAt": "2026-11-30T03:26+01:00",
+ "updatedAt": "2026-11-30T04:26+01:00",
  "countries": {
   "jp": [
    {
@@ -160,6 +160,26 @@
   ],
   "de": [
    {
+    "time": "2026-11-30T04:13:22+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail, Gazze Şeridi'nde ateşkesi güvence altına almak amacıyla uluslararası bir istikrar gücünün konuşlandırılmasını ilk kez onayladı.",
+     "de": "Israel hat erstmals der Stationierung einer internationalen Stabilisierungstruppe zugestimmt, um die Waffenruhe im Gazastreifen abzusichern."
+    }
+   },
+   {
+    "time": "2026-11-30T04:05:42+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "FDP yönetimi, parti üyelerinin oylamalarda aşırı sağcı AfD ile birlikte hareket etmesine yönelik eski kararı yürürlükten kaldırdı.",
+     "de": "Der FDP-Vorstand hat einen alten Beschluss gekippt, wodurch Mandatsträger der Partei bei Abstimmungen nun auch mit der AfD stimmen dürfen."
+    }
+   },
+   {
     "time": "2026-11-30T00:07:00+03:00",
     "source": "Cumhuriyet Son Dakika",
     "url": "https://www.cumhuriyet.com.tr/spor/bayer-leverkusen-borussia-dortmund-un-serisine-dur-dedi-2560547",
@@ -170,16 +190,6 @@
     }
    },
    {
-    "time": "2026-11-29T23:28:05+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
-    "importance": 1,
-    "text": {
-     "tr": "Martin Schindler, Players Championship Finalleri'ni kazanarak tarihte bir PDC Major turnuvası kazanan ilk Alman dart oyuncusu oldu.",
-     "de": "Martin Schindler hat als erster Deutscher ein PDC-Major-Turnier gewonnen und sich den Titel bei den Players Championship Finals gesichert."
-    }
-   },
-   {
     "time": "2026-11-29T22:08:20+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html",
@@ -187,16 +197,6 @@
     "text": {
      "tr": "İspanya'da yapılan parlamento seçimlerinde muhafazakar Halk Partisi birinci parti olurken, sağcı Vox ile birlikte mutlak çoğunluğu elde etti.",
      "de": "Bei der Parlamentswahl in Spanien hat die konservative Volkspartei die absolute Mehrheit zusammen mit der rechtspopulistischen Vox errungen."
-    }
-   },
-   {
-    "time": "2026-11-29T19:44:09+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Birlik partileri meclis grup başkanı Frei, Çalışma Bakanlığının emeklilik taslağını eleştirerek nesiller arası adaletsizlik olduğunu belirtti.",
-     "de": "Unionsfraktionschef Frei kritisiert den Rentenentwurf des Arbeitsministeriums als ungenau und fordert generationengerechte Nachbesserungen."
     }
    },
    {
@@ -697,6 +697,26 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-11-30T04:13:22+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail, Gazze Şeridi'nde ateşkesi güvence altına almak amacıyla uluslararası bir istikrar gücünün konuşlandırılmasını ilk kez onayladı.",
+     "de": "Israel hat erstmals der Stationierung einer internationalen Stabilisierungstruppe zugestimmt, um die Waffenruhe im Gazastreifen abzusichern."
+    }
+   },
+   {
+    "time": "2026-11-30T04:05:42+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "FDP yönetimi, parti üyelerinin oylamalarda aşırı sağcı AfD ile birlikte hareket etmesine yönelik eski kararı yürürlükten kaldırdı.",
+     "de": "Der FDP-Vorstand hat einen alten Beschluss gekippt, wodurch Mandatsträger der Partei bei Abstimmungen nun auch mit der AfD stimmen dürfen."
+    }
+   },
    {
     "time": "2026-11-30T00:07:00+03:00",
     "source": "Cumhuriyet Son Dakika",
@@ -1243,7 +1263,9 @@
   "https://mainichi.jp/articles/20261128/k00/00m/040/053000c",
   "https://mainichi.jp/articles/20261128/k00/00m/100/141000c",
   "https://mainichi.jp/articles/20261128/k00/00m/310/027000c",
+  "https://mainichi.jp/articles/20261128/k00/00m/310/041000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/085000c",
+  "https://mainichi.jp/articles/20261129/k00/00m/010/093000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/136000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/187000c",
   "https://mainichi.jp/articles/20261129/k00/00m/010/194000c",
@@ -1304,6 +1326,7 @@
   "https://mainichi.jp/articles/20261130/k00/00m/030/022000c",
   "https://mainichi.jp/articles/20261130/k00/00m/030/030000c",
   "https://mainichi.jp/articles/20261130/k00/00m/050/016000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/310/033000c",
   "https://news.web.nhk/newsweb/na/nd-20261129de83132",
   "https://news.web.nhk/newsweb/na/nd-20261129de83151",
   "https://news.web.nhk/newsweb/na/nd-20261129de83165",
@@ -1343,6 +1366,11 @@
   "https://news.web.nhk/newsweb/na/nd-20261130de83432",
   "https://news.web.nhk/newsweb/na/nd-20261130de83442",
   "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83487",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83495",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83512",
+  "https://news.web.nhk/newsweb/na/nd-20261130de83555",
   "https://tr.euronews.com/2026/11/29/abnin-euro-7-standardi-yeni-araclarda-fren-lastik-ve-batarya-omrune-sart",
   "https://tr.euronews.com/2026/11/29/avrupa-saraplari-iklim-degisikligiyle-tat-kaybediyor-rheingauda-uzum-baglarina-gunes-panel",
   "https://tr.euronews.com/2026/11/29/avrupanin-en-iyi-botelleri-tarihi-gemi-ve-yat-otellerinden-10u",
@@ -1371,14 +1399,19 @@
   "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
   "https://www.bbc.co.uk/news/articles/c6174pld80rko",
   "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+  "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
   "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+  "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
   "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
   "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
   "https://www.bbc.co.uk/news/articles/cmge320wven1o",
   "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
   "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
   "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+  "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
   "https://www.bbc.co.uk/news/videos/cke8905v712no",
+  "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+  "https://www.bbc.co.uk/news/videos/cm205vl77x57o",
   "https://www.bbc.com/turkce/articles/c6gm3xv9vlxno",
   "https://www.bbc.com/turkce/articles/c6lywr2w8lrzo",
   "https://www.bbc.com/turkce/articles/c8g46rglpyd3o",
@@ -1687,6 +1720,9 @@
   "https://www.evrensel.net/haber/6011746/david-fincher-dan-emeklilik-sinyali-bu-son-filmim-olabilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011747/egitim-sen-aydin-subesi-13-olagan-genel-kurulu-yapildi-sinif-mucadelesini-buyutmeliyiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011748/milli-tenisci-ipek-oz-arjantin-de-wta-125-sampiyonu-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011749/meteoroloji-uyarmisti-istanbul-da-kuvvetli-ruzgar-ve-yagis-etkisini-surduruyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011750/kucukcekmece-de-zincirleme-kaza-10-arac-birbirine-girdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011751/budo-ya-firtina-engeli-iptal-edilen-seferler-aciklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/familie/wie-scheidungskinder-die-trennung-erleben-meine-eltern-haben-es-nicht-besonders-gut-gemacht-accg-201670176.html",
   "https://www.faz.net/aktuell/besser-leben/stil/roethlisberger-kollektion-beistelltisch-ligna-balanciert-das-unmoegliche-accg-201683466.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jean-luc-melenchon-zu-besuch-in-berlin-accg-201726634.html",
@@ -1764,6 +1800,7 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/uli-hoeness-zu-joshua-kimmich-fc-bayern-muenchen-und-konrad-laimer-201728391.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-accg-201727088.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/willi-orban-im-interview-was-plant-der-rb-leipzig-kapitaen-accg-201720674.html",
+  "https://www.faz.net/aktuell/sport/fussball/dfb-frauen-verlieren-gegen-argentinien-erste-niederlage-2025-accg-201728922.html",
   "https://www.faz.net/aktuell/sport/fussball/fc-arsenal-gegen-manchester-city-2-2-in-premier-league-topspiel-201728626.html",
   "https://www.faz.net/aktuell/sport/fussball/manchester-uniteds-krise-old-trafford-als-theatre-of-screams-accg-201727282.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/agit-kabayel-verteidigt-wbc-titel-in-duesseldorf-gegen-hysa-accg-201726740.html",
@@ -1794,6 +1831,7 @@
   "https://www.faz.net/video/saudi-gefuehrte-koalition-meldet-luftangriff-auf-ziele-im-jemen-201727210.html",
   "https://www.faz.net/video/vorgezogene-wahl-rechtsextreme-koennten-erstmals-seit-franco-mitregieren-201727451.html",
   "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+  "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
   "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
   "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
   "https://www.france24.com/en/economy-s-p-revises-france-s-outlook-from-stable-to-negative",
@@ -1807,6 +1845,7 @@
   "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
   "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
   "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
+  "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
   "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
   "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
   "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
@@ -1836,10 +1875,13 @@
   "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
   "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande",
   "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+  "https://www.japantimes.co.jp/business/2026/11/30/companies/daiichi-life-challenger-bid-raise/",
+  "https://www.japantimes.co.jp/business/2026/11/30/economy/blackrock-japan-upbeat-jgbs/",
   "https://www.japantimes.co.jp/business/2026/11/30/economy/industrial-production-october/",
   "https://www.japantimes.co.jp/business/2026/11/30/tech/us-chip-controls-china-hassett/",
   "https://www.japantimes.co.jp/community/2026/11/29/issues/jlpt-crunch-foreign-nationals/",
   "https://www.japantimes.co.jp/culture/2026/11/30/books/kenji-miyazawa-night-on-the-galactic-railroad-english-translation/",
+  "https://www.japantimes.co.jp/environment/2026/11/30/climate-change/prosecco-vines-climate-resilience/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
   "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
@@ -1848,8 +1890,10 @@
   "https://www.japantimes.co.jp/news/2026/11/29/japan/science-health/south-koreans-buy-mounjaro-in-japan/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
   "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+  "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/",
   "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/myanmar-nationalists-un-genocide/",
   "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/man-arrest-murder-tokyo/",
+  "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/yokohama-kidnapping-social-media/",
   "https://www.japantimes.co.jp/news/2026/11/30/japan/okinawa-boy-wartime-diary/",
   "https://www.japantimes.co.jp/news/2026/11/30/world/eisenkot-netanyahu-unity-government-halt/",
   "https://www.japantimes.co.jp/news/2026/11/30/world/politics/europe-spain-sanchez-defeated/",
@@ -1861,6 +1905,9 @@
   "https://www.japantimes.co.jp/sports/2026/11/29/soccer/spain-morocco-world-cup-final-2030/",
   "https://www.japantimes.co.jp/sports/2026/11/29/tennis/elena-rybakina-french-open-goals/",
   "https://www.japantimes.co.jp/sports/2026/11/30/baseball/mlb/shota-imanaga-texas-rangers/",
+  "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/france-south-africa-nations-championship/",
+  "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/lewis-hamilton-season-end/",
+  "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/marc-marquez-final-race/",
   "https://www.manager-magazin.de/finanzen/geldanlage/kunst-markt-warum-jean-michel-basquiat-der-verlaesslichste-bluechip-fuer-investoren-ist-a-21efc8ea-b00e-42b1-bc12-08d5b0ae6564#ref=rss",
   "https://www.spiegel.de/ausland/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink-a-271c9733-a810-4314-9281-ad1378139573#ref=rss",
   "https://www.spiegel.de/ausland/israel-und-usa-warum-sich-junge-amerikanische-juden-abwenden-a-4e5924af-b483-408a-9162-9e0c759f56db#ref=rss",
@@ -1888,6 +1935,7 @@
   "https://www.spiegel.de/panorama/katharina-thalbach-schauspielerin-findet-sich-als-privatperson-relativ-uninteressant-a-b9e0bf0e-80bf-420e-9cb9-987ba8ab1f11#ref=rss",
   "https://www.spiegel.de/panorama/kelly-osbourne-nach-tod-ihres-vaters-ich-sehe-meinen-dad-jeden-tag-laecheln-ist-das-nicht-wunderschoen-a-095917c3-d3e3-41e3-98cf-2449fb75b11e#ref=rss",
   "https://www.spiegel.de/panorama/leute/drei-sterne-koch-juan-amador-stirbt-ueberraschend-in-wien-a-3ba35263-d0cf-45c4-88c0-cf2207e81b6e#ref=rss",
+  "https://www.spiegel.de/panorama/leute/judi-dench-ueber-kris-jenner-facelifts-und-das-geheimnis-eines-langen-lebens-a-aee9c879-81f7-413b-876f-d9de0a1428ca#ref=rss",
   "https://www.spiegel.de/panorama/leute/klopapier-wie-der-unternehmer-kaan-cagman-seinen-falsch-ausgesprochenen-namen-zur-marke-machte-a-61cd4426-0a4e-4da7-8095-c8fb7c8935e1#ref=rss",
   "https://www.spiegel.de/panorama/weihnachten-ehepaar-aus-oesterreich-haelt-weltrekord-mit-901-485-lichtern-a-e8825c56-e36a-49b2-a86e-fb53a80d829a#ref=rss",
   "https://www.spiegel.de/politik/bundeswehr-was-bringt-der-fragebogen-fuer-den-neuen-wehrdienst-wirklich-a-298fb26a-575c-410f-92d4-cb034832ba42#ref=rss",
@@ -1916,6 +1964,7 @@
   "https://www.spiegel.de/wirtschaft/silicon-valley-diese-elite-moechte-die-zukunft-gestalten-aber-nicht-indem-sie-sie-besser-macht-a-aa4af0b5-7385-457c-99c7-e30ad976f001#ref=rss",
   "https://www.spiegel.de/wissenschaft/natur/haustiere-ein-hund-kann-deine-angst-riechen-das-stimmt-wirklich-a-75a5e3eb-f317-4bc1-ab1c-0ac275ca2265#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+  "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
   "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
   "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
   "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
@@ -1933,6 +1982,7 @@
   "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
   "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
@@ -1942,6 +1992,7 @@
   "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
   "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
   "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
   "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
@@ -1981,6 +2032,7 @@
   "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
   "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
   "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+  "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
   "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
   "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
   "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
