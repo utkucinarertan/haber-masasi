@@ -1,0 +1,763 @@
+{
+ "date": "2026-11-30",
+ "updatedAt": "2026-11-30T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "80fa9e78a019f7bf",
+   "overview": "Im Zentrum der deutschen Berichterstattung stehen heute scharfe innenpolitische Debatten, Koalitionsspannungen um die geplante Rentenreform und die Diskussionen über den Umgang mit dem rechten Lager. Während die FDP das Abstimmungsverbot mit der AfD kippt und das BSW interne Krisen durchläuft, stehen wirtschaftlich die Herausforderungen auf dem Arbeitsmarkt sowie das veränderte Konsumverhalten im Fokus. Im Sport sorgte der historische Darts-Major-Triumph von Martin Schindler für Schlagzeilen, während die DFB-Frauen eine Testspielniederlage hinnehmen mussten.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "FDP-Vorstand kippt Brandmauer",
+     "summary": "Der FDP-Vorstand hat den bisherigen Beschluss gekippt, der Mandatsträgern Abstimmungen mit der AfD untersagte. Parteichef Kubicki verteidigte den Schritt als Anpassung an die Realität. Eine direkte Zusammenarbeit oder Koalition sei damit jedoch nicht verbunden.",
+     "category": "Innenpolitik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
+     "time": "2026-11-30T04:05:42+01:00"
+    },
+    {
+     "title": "Klaus Ernst wirft Wagenknecht Strategie vor",
+     "summary": "Nach seinem Austritt aus dem BSW wirft Klaus Ernst Parteichefin Sahra Wagenknecht eine gezielte Öffnung zur AfD vor. Die Partei habe damit ihr eigenes Grab geschaufelt. Auch andere linke Politiker übten scharfe Kritik an der Ausrichtung.",
+     "category": "Parteien",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/politik/article6b0c5e517df78695bac983a1/bsw-das-eigene-grab-geschaufelt-klaus-ernst-wirft-wagenknecht-lang-geplante-afd-strategie-vor.html",
+     "time": "2026-11-30T04:00:44+00:00"
+    },
+    {
+     "title": "Union kritisiert Rentenentwurf",
+     "summary": "Der von Arbeitsminister Schweitzer vorgelegte Entwurf zur Rentenreform stößt bei der Unionsfraktion auf scharfe Kritik. Fraktionschef Frei bemängelt das Fehlen wesentlicher Punkte für eine generationengerechte Finanzierung. Die SPD verteidigt die Pläne hingegen als Kompromiss.",
+     "category": "Sozialpolitik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+     "time": "2026-11-29T19:44:09+01:00"
+    },
+    {
+     "title": "Schuster bleibt Ratspräsident",
+     "summary": "Josef Schuster ist für eine vierte Amtszeit als Präsident des Zentralrats der Juden in Deutschland wiedergewählt worden. Angesichts des zunehmenden Antisemitismus betonte er, in schwierigen Zeiten nicht von seinem Posten weichen zu wollen.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
+     "time": "2026-11-29T17:56:34+01:00"
+    },
+    {
+     "title": "Kritik an vorzeitiger Rente",
+     "summary": "Ökonomen warnen vor den Folgen des Vorruhestands, der den akuten Fachkräftemangel weiter verschärft. Insbesondere die deutsche Automobilindustrie nutzt diesen Weg zum Stellenabbau. Experten fordern dringend ein Umdenken bei den Arbeitsmarktreformen.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
+     "time": "2026-11-29T17:11:15+01:00"
+    },
+    {
+     "title": "Sparsamkeit bei Weihnachtsgeschenken",
+     "summary": "Umfragen zufolge schränken viele Menschen in Deutschland ihr Budget für Weihnachtsgeschenke in diesem Jahr ein. Beim traditionellen Festessen zeigen sich die Verbraucher hingegen großzügiger und wollen weniger sparen.",
+     "category": "Konsum",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/weihnachten-geschenke-oder-festessen-wie-deutsche-an-den-feiertagen-sparen-wollen-a-989b8435-1791-4177-967a-ac21306bd628#ref=rss",
+     "time": "2026-11-29T08:14:00+01:00"
+    },
+    {
+     "title": "Olaf Lies kritisiert VW im Tarifstreit",
+     "summary": "Niedersachsens Ministerpräsident Olaf Lies hat sich im laufenden Tarifstreit scharf zu Volkswagen geäußert. Angesichts der Beteiligung des Landes an dem Konzern haben seine Worte in Wolfsburg erhebliches Gewicht.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
+     "time": "2026-11-29T04:57:00+01:00"
+    },
+    {
+     "title": "Ausfall bei handyticket.de stört Apps",
+     "summary": "Ein technischer Ausfall beim Dienst handyticket.de hat zu Störungen bei zahlreichen Fahrkarten-Apps geführt. Viele Nutzer konnten ihre gebuchten Tickets vorübergehend nicht digital aufrufen.",
+     "category": "Digitalisierung",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-29T15:49:00+01:00"
+    },
+    {
+     "title": "Neue WhatsApp-Funktion für Kinderkonten",
+     "summary": "WhatsApp führt eine neue Funktion ein, die Eltern mehr Kontrolle über die Kontakte ihrer Kinder ermöglichen soll. Damit soll die digitale Sicherheit im Kinderzimmer erhöht werden.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/apps/whatsapp-kinderkonto-diese-neue-whatsapp-funktion-sollten-eltern-kennen-a-38b84aae-dcf2-4716-a730-23abd8334d54#ref=rss",
+     "time": "2026-11-29T09:52:00+01:00"
+    },
+    {
+     "title": "Martin Schindler schreibt Darts-Geschichte",
+     "summary": "Martin Schindler hat die Players Championship Finals gewonnen und damit den bisher größten Erfolg der deutschen Darts-Historie errungen. Der 30-Jährige ist der erste deutsche Sieger bei einem PDC-Major-Turnier.",
+     "category": "Darts",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
+     "time": "2026-11-29T23:28:05+00:00"
+    },
+    {
+     "title": "DFB-Frauen verlieren in Argentinien",
+     "summary": "Zum Auftakt ihrer WM-Vorbereitung in Südamerika haben die deutschen Fußballerinnen überraschend mit 1:2 gegen Argentinien verloren. Gegen disziplinierte Gastgeberinnen tat sich das Team von Bundestrainer Wück schwer.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/ndr/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
+     "time": "2026-11-30T03:00:57+01:00"
+    },
+    {
+     "title": "Leverkusen fügt Dortmund erste Saisonniederlage zu",
+     "summary": "Bayer Leverkusen hat Borussia Dortmund im Bundesliga-Topspiel mit 2:1 bezwungen und dem BVB damit die erste Niederlage der laufenden Saison zugefügt. Trainer Niko Kovac äußerte sich danach verärgert über Schiedsrichterentscheidungen.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/sport/formel1/fussball-bundesliga-bayer-leverkusen-fuegt-borussia-dortmund-erste-saisonniederlage-zu-a-e2ee8575-6cb0-4a1f-b57e-62bd743881aa#ref=rss",
+     "time": "2026-11-29T22:17:00+01:00"
+    },
+    {
+     "title": "»Polizeiruf 110« über toxische Männlichkeit",
+     "summary": "Die neue Episode des »Polizeiruf 110« mit Gisa Flake widmete sich intensiv dem Thema Femizid und den brutalen Auswüchsen toxischer Männlichkeit. Das Drama wurde von Kritikern als sehenswert eingestuft.",
+     "category": "Fernsehen",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/tv/polizeiruf-heute-mit-gisa-flake-stalker-ueber-toxische-maennlichkeit-a-7517162d-df84-4ce2-a566-97c177fba43c#ref=rss",
+     "time": "2026-11-29T16:40:00+01:00"
+    },
+    {
+     "title": "Beach-Boys-Sänger Mike Love gestorben",
+     "summary": "Der Mitgründer und Sänger der Beach Boys, Mike Love, ist im Alter von 85 Jahren gestorben. Er prägte mit Welthits wie »Surfin’ USA« eine ganze musikalische Generation.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/musik/beach-boys-saenger-mike-love-ist-tot-a-0737721a-1fa1-4070-8f01-71359fcfd010#ref=rss",
+     "time": "2026-11-29T06:32:00+01:00"
+    },
+    {
+     "title": "Harry-Potter-Weihnachtsmarkt in München eröffnet",
+     "summary": "Der weltweit erste Harry-Potter-Weihnachtsmarkt in München hat am Wochenende zehntausende Besucher angelockt. Wegen des großen Andrangs bildeten sich vor den Eingängen lange Warteschlangen.",
+     "category": "Veranstaltungen",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/harry-potter-weihnachtsmarkt-in-muenchen-vor-dem-eingang-bilden-sich-schlangen-des-schreckens-a-ab46ae7d-18a4-43d6-a3e9-bf9cc6d66f61#ref=rss",
+     "time": "2026-11-29T20:44:00+01:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "71b46eb6153fa397",
+   "overview": "Die türkische Presselandschaft konzentriert sich heute auf wichtige außenpolitische Entwicklungen, Wetterkapriolen und innenpolitische Themen. Bei den Kontakten von Staatspräsident Erdoğan mit griechischen Vertretern stand die Betonung des regionalen Friedens im Vordergrund, während Stürme und Schneefälle in verschiedenen Teilen des Landes das Leben beeinträchtigten. Im Wirtschaftsressort dominierten steigende Kosten sowie neue Vorschriften für Zahlungen und Steuern, während im Kultursektor internationale Ausstellungen und Veranstaltungen in Istanbul große Resonanz fanden.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Erdoğan sendet Friedensbotschaft für Ägäis und östliches Mittelmeer",
+     "summary": "Beim Treffen von Staatspräsident Recep Tayyip Erdoğan mit seinem griechischen Amtskollegen Tasulas in Istanbul wurden die bilateralen Beziehungen erörtert. Dabei standen die Stabilität in der Ägäis und im östlichen Mittelmeer sowie die Minderheitenfrage im Vordergrund. Die Führungspersönlichkeiten sandten eine Botschaft des Friedens für die Region.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/11/29/erdogandan-tasulas-ile-gorusmesinde-ege-ve-dogu-akdeniz-icin-baris-mesaji",
+     "time": "2026-11-29T10:32:56+01:00"
+    },
+    {
+     "title": "Meteorologie warnt vor Schnee und Sturm: Temperaturen sinken",
+     "summary": "In den nördlichen, inneren und westlichen Regionen werden die Temperaturen um fünf Grad sinken, während an den Westküsten Stürme mit Geschwindigkeiten von bis zu 90 Stundenkilometern erwartet werden. Für mehrere Provinzen, darunter Istanbul und Izmir, wurde eine Warnung der Warnstufe Gelb herausgegeben.",
+     "category": "Wetter",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/meteorolojiden-kar-ve-firtina-uyarisi-sicakliklar-5-derece-dusuyor-14-2086999",
+     "time": "2026-11-30T07:16:00+03:00"
+    },
+    {
+     "title": "Tausende Arbeiter halten gemeinsame Kundgebung in Istanbul ab",
+     "summary": "Tausende Arbeiter versammelten sich auf dem Kartal-Platz in Istanbul zu einer von der DİSK initiierten Kundgebung, an der sich über 130 Arbeitsorganisationen beteiligten. Auf der Kundgebung wurden Forderungen nach einem Stopp von Arbeitsunfällen und nach gesicherten Arbeitsbedingungen laut.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/insanca-yasam-guvenceli-is-orgutlu-mucadele-42661",
+     "time": "2026-11-29T20:04:00+03:00"
+    },
+    {
+     "title": "Die Türkei als Route im Wildtierhandel",
+     "summary": "Nach dem Löwen-Vorfall in Istanbul zeigen internationale Aufzeichnungen, dass die Türkei ein wichtiger Ausgangs- und Transitpunkt für den Schmuggel von Wildtieren ist. Es wird betont, dass die Kontrollen in diesem Bereich verschärft werden müssen.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/aslan-alarmı-sonrası-türkiye-kaçakçılık-ağında-nerede/a-80050919",
+     "time": "2026-11-29T07:02:00+00:00"
+    },
+    {
+     "title": "Überschwemmungskatastrophe in Çatalca: 66 Menschen gerettet",
+     "summary": "Starke Regenfälle im Istanbuler Stadtteil Çatalca führten zu Überschwemmungen. 66 Personen, die eingeschlossen waren, wurden durch das Eingreifen von Einsatzkräften gerettet.",
+     "category": "Katastrophen",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/11/29/catalcada-sel-mahsur-kalan-66-kisi-kurtarildi/",
+     "time": "2026-11-29T15:52:04+00:00"
+    },
+    {
+     "title": "Sicheres Zahlungssystem für Immobilienverkäufe wird zur Pflicht",
+     "summary": "Das sichere Zahlungssystem bei Immobilientransaktionen wird ab dem 1. Dezember verbindlich vorgeschrieben. Damit sollen Zahlungsstreitigkeiten zwischen Käufern und Verkäufern verhindert werden.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/tasinmaz-satislarinda-yeni-donem-1-aralik-tan-itibaren-zorunlu-olacak-2560401",
+     "time": "2026-11-29T12:59:00+03:00"
+    },
+    {
+     "title": "Restaurants erwarten Preiserhöhungen von bis zu 40 Prozent im neuen Jahr",
+     "summary": "Gastronomen, deren Mieten und Lebensmittelkosten gestiegen sind, rechnen im neuen Jahr mit Preissteigerungen von bis zu 40 Prozent auf den Speisekarten. Betreiber geben an, die Kosten nicht vollständig an die Kunden weitergeben zu können.",
+     "category": "Inflation",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/2026-yilinda-dort-kez-zam-yapan-lokantalar-yeni-yilda-yuzde-40-a-varan-artis-bekliyor-2560541",
+     "time": "2026-11-30T04:00:00+03:00"
+    },
+    {
+     "title": "Verfahren zur Restrukturierung und Ratenzahlung von Steuerschulden im Fokus",
+     "summary": "Die Antragsbedingungen und die Anzahl der Raten für die Restrukturierung und Ratenzahlung von Steuerschulden werden von den Steuerpflichtigen geprüft. Die Einzelheiten des Prozesses zeichnen sich ab.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/2026-vergi-borcu-taksitlendirme-basvurulari-ne-zaman-basliyor-vergi-borcu-odemeleri-kac-taksit-olacak-2560453",
+     "time": "2026-11-29T16:17:00+03:00"
+    },
+    {
+     "title": "Elon Musk äußert sich zu Rechenkapazitäten für Künstliche Intelligenz",
+     "summary": "SpaceX-Chef Elon Musk erklärte, dass Google weitere Verarbeitungskapazitäten von SpaceX für seine KI-Modelle mieten könne. Die Äußerung fand in der Tech-Welt Beachtung.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/musk-google-in-yapay-zeka-modelleri-icin-spacex-ten-daha-fazla-islem-kapasitesi-kiralayabilecegini-belirtti-2560554",
+     "time": "2026-11-30T03:44:00+03:00"
+    },
+    {
+     "title": "Anzahl der auf Steam gesperrten Spieleseiten gestiegen",
+     "summary": "Die Zahl der von der Türkei aus gesperrten Spieleseiten auf der Plattform Steam ist im letzten Monat um 67 Prozent auf 1281 gestiegen. Die Blockaden sorgen unter Spielern für Diskussionen.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/steamde-1281-oyun-sayfasina-erisim-engeli/?utm_source=rss&utm_medium=rss&utm_campaign=steamde-1281-oyun-sayfasina-erisim-engeli",
+     "time": "2026-11-29T16:48:14+00:00"
+    },
+    {
+     "title": "Ergin Ataman äußert sich zur Nationalmannschaft",
+     "summary": "Der Cheftrainer der türkischen Basketball-Nationalmannschaft der Männer, Ergin Ataman, äußerte sich nach dem 101:83-Sieg gegen Island. Ataman betonte, dass die Mannschaft nun eine siegreiche Identität angenommen habe.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/ergin-ataman-dan-galibiyet-aciklamasi-artik-kazanan-bir-milli-takim-haline-geldi-2560522",
+     "time": "2026-11-29T22:56:00+03:00"
+    },
+    {
+     "title": "Türkische Tennisspielerin İpek Öz holt Meisterschaft in Argentinien",
+     "summary": "Die türkische Tennisspielerin İpek Öz gewann gemeinsam mit ihrer italienischen Partnerin Nuria Brancaccio den Titel im Doppel beim WTA-125-Turnier in Argentinien. Das Duo gewann das Finale und hob den Pokal empor.",
+     "category": "Tennis",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/ipek-oz-ile-nuria-brancaccio-arjantin-de-ciftler-sampiyonu-2560543",
+     "time": "2026-11-30T00:02:00+03:00"
+    },
+    {
+     "title": "Unterstützung für Kerem Aktürkoğlu von Emre Belözoğlu",
+     "summary": "Fenerbahçe-Cheftrainer Emre Belözoğlu äußerte in einer Erklärung nach einem Spiel seine Unterstützung für Kerem Aktürkoğlu. Belözoğlu erklärte, dass er in der Vergangenheit ähnliche Wege gegangen sei.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/emre-belozoglu-ndan-kerem-akturkoglu-na-destek-ayni-yollardan-gectim-2560524",
+     "time": "2026-11-29T23:03:00+03:00"
+    },
+    {
+     "title": "Verborgene Schätze von Byzanz in Istanbul in Ausstellung",
+     "summary": "Vierzig Werke aus dem Ikonenschatz des Ökumenischen Patriarchats von Fener werden in einer neuen Ausstellung erstmals umfassend der Öffentlichkeit präsentiert. Die Ausstellung zieht Kunstliebhaber an.",
+     "category": "Ausstellung",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/11/29/istanbulun-sakli-bizans-hazineleri-ilk-kez-kapsamli-bir-sergide",
+     "time": "2026-11-29T16:05:51+01:00"
+    },
+    {
+     "title": "Roman von Defne Suman auf Armenisch veröffentlicht",
+     "summary": "Das Buch 'Emanet Zaman' der Autorin Defne Suman wurde vom Edge-Verlag ins Armenische übersetzt. Die Autorin stellte ihr Buch auf einem internationalen Festival in Jerewan vor.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/defne-sumanin-emanet-zamani-ermenicede-42655",
+     "time": "2026-11-29T12:34:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "3ba3e728f5690a11",
+   "overview": "Im internationalen Nachrichtenüberblick dominiert der Wahlsieg von Konservativen und Rechten bei den Parlamentswahlen in Spanien, der die achtjährige Ära von Ministerpräsident Pedro Sánchez beendet und in ganz Europa Wellen schlägt. Im Nahen Osten prägen die Huthi-Angriffe und die Entsendung pakistanischer Truppen zur Verteidigung Saudi-Arabiens die regionale Sicherheitsarchitektur, während die verheerende Ebola-Epidemie in der Demokratischen Republik Kongo und die Grenzschließung Estlands gegenüber Russland internationale Krisenherde markieren. In der Kulturwelt trauert man um Mike Love, den Mitbegründer der Beach Boys.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Rechtsbündnis siegt bei Spanien-Wahlen: Ära Sánchez beendet",
+     "summary": "Bei den vorgezogenen Parlamentswahlen in Spanien haben die konservative Volkspartei und die rechtsextreme Vox-Partei eine parlamentarische Mehrheit errungen und damit die achtjährige Regierungszeit des sozialistischen Ministerpräsidenten Pedro Sánchez beendet. Rechte Führungspersönlichkeiten in ganz Europa feierten das Wahlergebnis als Signal für eine patrioische Welle auf dem Kontinent.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+     "time": "2026-11-30T03:17:40+00:00"
+    },
+    {
+     "title": "Ebola-Toll in DR Kongo übersteigt 6.000 Tote bei schwerstem Ausbruch",
+     "summary": "In der Demokratischen Republik Kongo hat die Zahl der Todesopfer durch den bisher schwersten Ebola-Ausbruch des Landes offiziell die Marke von 6.025 überschritten. Gesundheitsbehörden verzeichneten zudem 12.254 Infektionen, wobei humanitäre Organisationen warnen, dass anhaltende Konflikte die Nachverfolgung von Patienten stark behindern.",
+     "category": "Gesundheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+     "time": "2026-11-30T03:51:47+00:00"
+    },
+    {
+     "title": "Estland schließt Grenze zu Russland nach angeblichem Sabotageakt",
+     "summary": "Estland hat nach einem vereitelten Brandanschlag auf eine Drohnenfabrik nahe Tallinn die Grenze zu Russland für mindestens sechs Monate geschlossen. Die Grenz- und Fußgängerübergänge, darunter in Narva, wurden am späten Nachmittag für den Reiseverkehr abgeriegelt.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+     "time": "2026-11-30T03:36:43+00:00"
+    },
+    {
+     "title": "Pakistan entsendet Truppen zur Verteidigung Saudi-Arabiens",
+     "summary": "Angesichts verstärkter Angriffe der Huthi-Milizen auf Saudi-Arabien hat Pakistan beschlossen, Truppen zur Unterstützung der saudi-arabischen Verteidigung zu entsenden. Dieser Schritt markiert eine wesentliche Entwicklung in der regionalen Sicherheitsarchitektur.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+     "time": "2026-11-29T12:34:50+01:00"
+    },
+    {
+     "title": "Israel genehmigt Testeinsatz internationaler Stabilisierungstruppe in Gaza",
+     "summary": "Die israelische Übergangsregierung hat grünes Licht für einen Pilotseinsatz einer internationalen Stabilisierungstruppe im Gazastreifen gegeben. Die multinationale Truppe ist Teil des von den USA vermittelten Waffenstillstandsabkommens mit dem erklärten Mandat zur Entwaffnung der Hamas.",
+     "category": "Konflikt",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "time": "2026-11-29T21:15:54+00:00"
+    },
+    {
+     "title": "Großbritannien: Haushalte sollen Energiepreise vor Januar-Erhöhung festlegen",
+     "summary": "Angesichts einer bevorstehenden deutlichen Erhöhung der Preisobergrenze im Januar bereitet die britische Regierung eine dringende Empfehlung an die Haushalte vor. Verbraucher sollen demnach ihre Energietarife fixieren, um sich vor den steigenden Kosten zu schützen.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+     "time": "2026-11-30T04:09:56+00:00"
+    },
+    {
+     "title": "IEA-Chef warnt vor noch höheren Energiepreisen bei strengem Winter",
+     "summary": "Der Chef der Internationalen Energieagentur, Fatih Birol, hat gewarnt, dass ein harter Winter in Europa die Energiepreise noch weiter nach oben treiben könnte. Es sei unvorstellbar, dass das Energiesystem jemals wieder in den Vorkriegszustand zurückkehre.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+     "time": "2026-11-29T08:54:20+00:00"
+    },
+    {
+     "title": "Studierende aus ärmeren Verhältnissen verdienen im Berufsleben deutlich weniger",
+     "summary": "Absolventen aus benachteiligten Verhältnissen müssen laut einer Studie der Resolution Foundation zehn Jahre nach dem Studienabschluss einen Einkommensnachteil von 13 Prozent hinnehmen. Die Untersuchung verdeutlicht anhaltende strukturelle Lücken bei Absolventengehältern.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
+     "time": "2026-11-30T00:02:13+00:00"
+    },
+    {
+     "title": "Wer profitiert vom Reichtum des KI-Goldenen Zeitalters?",
+     "summary": "Die enormen Börsengänge im Bereich der Künstlichen Intelligenz bescheren den Gründern gigantische Vermögen und werfen Fragen über die Zukunft der wirtschaftlichen Ungleichheit auf. Während Kleinbetriebe von Produktivitätssteigerungen profitieren könnten, droht eine Konzentration des Kapitals bei wenigen Akteuren.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "time": "2026-11-29T11:00:07+00:00"
+    },
+    {
+     "title": "Millionen Steuerzahler erhalten Steuercodes künftig digital",
+     "summary": "In Großbritannien wird die Zustellung von Steuercodes ab Februar von Postversand auf digitale Kanäle umgestellt. Millionen Bürger erhalten ihre Dokumente künftig elektronisch, um Verwaltungsprozesse zu modernisieren.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
+     "time": "2026-11-30T00:01:31+00:00"
+    },
+    {
+     "title": "Italien besiegt Spanien im Doppel-Krimi und gewinnt vierten Davis Cup in Folge",
+     "summary": "Angeführt von Lorenzo Musetti und Andrea Vavassori hat Italien das entscheidende Doppel gegen die spanische Auswahl um Carlos Alcaraz gewonnen. Damit verteidigt Italien den Davis-Cup-Titel und feiert den vierten Gesamtsieg in Serie.",
+     "category": "Tennis",
+     "topic": "spor",
+     "importance": 2,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o",
+     "time": "2026-11-29T23:53:23+00:00"
+    },
+    {
+     "title": "Frankreich schlägt Südafrika im dramatischer Nations-Championship-Finale",
+     "summary": "Mit einem späten Versuch von Théo Attissogbe in den Schlusssekunden hat Frankreich das Endspiel der Nations Championship gegen Südafrika in Twickenham für sich entschieden. Die Springboks kritisierten nach der Partie strittige Schiedsrichterentscheidungen.",
+     "category": "Rugby",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/rugby-union-nations-championship-south-africa-france-coach-claims-officials-missed-illegal-tackle",
+     "time": "2026-11-29T21:16:19+00:00"
+    },
+    {
+     "title": "Mikaela Shiffrin feiert 100. Weltcup-Podestplatz im Slalom in Killington",
+     "summary": "Mikaela Shiffrin ist als erste Skirennläuferin die Marke von 100 Podestplätzen in einer einzigen Weltcup-Disziplin gelungen. Beim Slalom in Killington belegte sie den dritten Rang, während die Schweizerin Camille Rast den Sieg holte.",
+     "category": "Skisport",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington",
+     "time": "2026-11-30T01:30:00+00:00"
+    },
+    {
+     "title": "Barcelona feiert klaren Auswärtssieg gegen Deportivo La Coruña",
+     "summary": "Angeführt von einem Hattrick von Raphinha in der zweiten Halbzeit hat der FC Barcelona Deportivo A Coruña mit 5:1 deklassiert. Damit baut das Team von Trainer Hansi Flick die Tabellenführung in La Liga aus.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+     "time": "2026-11-29T23:09:40+00:00"
+    },
+    {
+     "title": "Sirius feiert ersten schwedischen Meistertitel der Vereinsgeschichte",
+     "summary": "Am dramatischen Schlusstag der schwedischen Allsvenskan hat sich der Fußballverein Sirius zum ersten Mal in seiner 119-jährigen Geschichte den Meistertitel gesichert. Der Erfolg stellt einen historischen Meilenstein für den Club dar.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo",
+     "time": "2026-11-29T21:46:15+00:00"
+    },
+    {
+     "title": "Beach-Boys-Mitbegründer Mike Love mit 85 Jahren gestorben",
+     "summary": "Mike Love, der Mitbegründer und Leadsänger der legendären US-Band The Beach Boys, ist im Alter von 85 Jahren gestorben. Er prägte weltbekannte Hits wie „Surfin USA“, „California Girls“ und „Good Vibrations“ maßgeblich.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+     "time": "2026-11-29T09:10:55+01:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "6865dbe6f54de577",
+   "overview": "Im Zentrum der japanischen Berichterstattung stehen heute Signale der Notenbank für geldpolitische Schritte sowie die Dynamik an den Finanzmärkten. Im Sportbereich prägen vor allem die Wechselschlachten japanischer Baseballstars in den US-amerikanischen Ligen sowie die erfolgreiche Weltmeisterschaftsqualifikation der Basketball-Nationalmannschaft das Geschehen. Gleichzeitig sorgen schwere Datenskandale im Technologiesektor und strategische KI-Investitionen für breite Aufmerksamkeit und nationale Diskussionen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Erdbeben der Stärke 7.5 bei den Aleuten",
+     "summary": "Nahe den Rat-Inseln im Archipel der Aleuten hat sich ein schweres Erdbeben der Stärke 7.5 ereignet. Die japanische Wetterbehörde teilte mit, dass es zwar zu leichten Gezeitenänderungen kommen kann, jedoch keine Schäden zu befürchten sind.",
+     "category": "Naturkatastrophe",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83571",
+     "time": "2026-11-30T12:46:00+09:00"
+    },
+    {
+     "title": "Kultusminister Seki hielt im vergangenen Jahr 13 Spendenpartys ab",
+     "summary": "Die politischen Einnahmen- und Ausgabenberichte des japanischen Ministers für Bildung, Kultur, Sport, Wissenschaft und Technologie wurden veröffentlicht. Demnach hat der Minister im vergangenen Jahr insgesamt 13 politische Spendengalas veranstaltet.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83512",
+     "time": "2026-11-30T11:59:04+09:00"
+    },
+    {
+     "title": "Nordkoreanischer Machthaber Kim reist nach China",
+     "summary": "Chinesischen Staatsmedien zufolge wird der nordkoreanische Machthaber Kim Jong-un zu einem offiziellen Besuch nach China reisen. Die Visite findet vor dem Hintergrund internationaler diplomatischer Bemühungen und bevorstehender US-chinesischer Gipfeltreffen statt.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83446",
+     "time": "2026-11-30T11:48:00+09:00"
+    },
+    {
+     "title": "Kriegstagebuch eines Jungen beleuchtet Luftangriffe auf Okinawa",
+     "summary": "Ein Tagebuch, das Shosuke Shiroma ab April 1941 über rund 76 Jahre hinweg führte, dokumentiert die Luftangriffe auf Okinawa und das Bildungswesen während des Krieges. Die Aufzeichnungen bieten seltene Einblicke in den Alltag der damaligen Zivilbevölkerung.",
+     "category": "Geschichte",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/okinawa-boy-wartime-diary/",
+     "time": "2026-11-30T10:55:00+09:00"
+    },
+    {
+     "title": "BOJ-Gouverneur Ueda: Zinserhöhungen werden bei jeder Sitzung geprüft",
+     "summary": "Der Gouverneur der Bank of Japan, Kazuo Ueda, erklärte bei einer Rede in Nagoya, dass die geldpolitischen Bedingungen weiterhin locker sind und inflationstreibende Drücke anhalten. Zinserhöhungen würden daher von Sitzung zu Sitzung angemessen geprüft.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
+     "time": "2026-11-30T12:01:00+09:00"
+    },
+    {
+     "title": "Sakana AI gründet auf Verteidigung spezialisierte Tochtergesellschaft",
+     "summary": "Das auf generative KI spezialisierte Start-up Sakana AI hat die Gründung einer auf den Verteidigungssektor spezialisierten Tochtergesellschaft angekündigt. Damit will das Unternehmen sein Geschäft in diesem Bereich deutlich ausbauen.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Asahi Shimbun Business",
+     "url": "https://www.asahi.com/articles/ASVCZ1498VCZULFA001M.html?ref=rss",
+     "time": "2026-11-30T13:01:12+09:00"
+    },
+    {
+     "title": "Japanische Industrieproduktion im Oktober erstmals seit zwei Monaten rückläufig",
+     "summary": "Der saisonbereinigte Index der Industrieproduktion sank im Oktober im Monatsvergleich um 1.6 Prozent auf 102.2 Punkte. Dies ist der erste Rückgang seit zwei Monaten, wie das Ministerium für Wirtschaft, Handel und Industrie bekannt gab.",
+     "category": "Industrie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83432",
+     "time": "2026-11-30T09:14:00+09:00"
+    },
+    {
+     "title": "Lebensmittelpreise: 167 Produkte werden im Dezember teuer",
+     "summary": "Daten eines Forschungsinstituts zeigen, dass im Dezember 167 Lebensmittelpreise steigen, was einen Rückgang im Jahresvergleich bedeutet. Experten warnen jedoch vor einer neuen Welle von Preissteigerungen zu Beginn des kommenden Jahres.",
+     "category": "Inflation",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83487",
+     "time": "2026-11-30T11:43:00+09:00"
+    },
+    {
+     "title": "Japanische Fabrikproduktion sinkt nach Bestandsaufbau unerwartet",
+     "summary": "Der Rückgang der Industrieproduktion sorgt bei den Behörden für Vorsicht hinsichtlich der Konjunkturaussichten, da die Nachhaltigkeit der KI-gestützten Nachfrage geprüft wird. Die Zahlen spiegeln Anpassungen nach vorherigem Bestandsaufbau wider.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/11/30/economy/industrial-production-october/",
+     "time": "2026-11-30T10:51:00+09:00"
+    },
+    {
+     "title": "Unbefugter Zugriff auf ZOZOTOWN-Entwicklungsumgebung: Bestelldaten von Millionen Nutzern betroffen",
+     "summary": "Beim Online-Moderiesen ZOZOTOWN ist es zu einem unbefugten Zugriff auf die Entwicklungsumgebung gekommen. Dabei könnten Bestelldaten von maximal rund 5.94 Millionen Benutzern aus früheren Datensätzen abgeflossen sein.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+     "time": "2026-11-30T12:22:02+09:00"
+    },
+    {
+     "title": "Cyberangriff auf NHK Kulturzentrum: Daten von 1.21 Millionen Nutzern kompromittiert",
+     "summary": "Das NHK Kulturzentrum hat bekannt gegeben, dass seine Website Ziel eines unbefugten Zugriffs wurde. Dabei wurden persönliche Daten von rund 1.21 Millionen Kursteilnehmern entwendet; die Online-Dienste wurden vorübergehend ausgesetzt.",
+     "category": "Datenschutz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+     "time": "2026-11-30T11:17:30+09:00"
+    },
+    {
+     "title": "Sicherheitslücke in Mynumber-App entdeckt",
+     "summary": "In der japanischen Mynumber-Identifikationsanwendung wurde eine Sicherheitslücke identifiziert, die Angreifer ausnutzen könnten, um Nutzer über manipulierte Links auf Phishing-Websites zu leiten. Die Behörden raten zu sofortigen Updates.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
+     "time": "2026-11-30T12:21:16+09:00"
+    },
+    {
+     "title": "Sakura Internet stellt neuen KI-Dienst zu Festpreisen vor",
+     "summary": "Das Technologieunternehmen Sakura Internet hat auf einer Konferenz in Tokio einen neuen Dienst namens „Simple AI“ präsentiert. Dieser bietet künstliche Intelligenz zu monatlichen Festpreisen an und richtet sich vor allem an Geschäftskunden.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+     "time": "2026-11-30T11:00:49+09:00"
+    },
+    {
+     "title": "Kioxia und NVIDIA kooperieren zur Bewältigung von KI-Systemproblemen",
+     "summary": "Der japanische Halbleiterspezialist Kioxia arbeitet künftig mit NVIDIA zusammen, um technische Herausforderungen bei modernen KI-Systemen zu bewältigen. Im Fokus stehen dabei hochentwickelte Speichertechnologien und SSDs.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+     "time": "2026-11-30T12:00:00+09:00"
+    },
+    {
+     "title": "Seiya Suzuki einigt sich mit den Padres auf Fünfjahresvertrag",
+     "summary": "Der japanische Baseball-Profi Seiya Suzuki wechselt US-Medienberichten zufolge zu den San Diego Padres. Der Vertrag mit dem Outfielder hat Medienangaben zufolge eine Laufzeit von fünf Jahren und ein Volumen von rund 110 Millionen Dollar.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+     "time": "2026-11-30T12:57:21+09:00"
+    },
+    {
+     "title": "Japans Basketballer qualifizieren sich für die Weltmeisterschaft",
+     "summary": "Die japanische Basketball-Nationalmannschaft hat sich durch einen 84:73-Sieg gegen Katar in der Asien-Qualifikation zum dritten Mal in Folge für die Weltmeisterschaft qualifiziert.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83396",
+     "time": "2026-11-30T05:31:56+09:00"
+    },
+    {
+     "title": "Shota Imanaga wechselt zu den Texas Rangers",
+     "summary": "Der japanische MLB-Pitcher Shota Imanaga hat sich US-Medienberichten zufolge mit den Texas Rangers auf einen Dreijahresvertrag geeinigt. Der Free Agent verlässt damit die Chicago Cubs.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
+     "time": "2026-11-30T01:39:12+09:00"
+    },
+    {
+     "title": "Pitcher Hiroki Tokoda bleibt bei den Hiroshima Carp",
+     "summary": "Der japanische Baseballspieler Hiroki Tokoda hat sich trotz Nutzung seines Inlands-Free-Agent-Status dazu entschieden, bei den Hiroshima Carp zu bleiben.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83501",
+     "time": "2026-11-30T12:15:00+09:00"
+    },
+    {
+     "title": "Japanische Frauen-Nationalmannschaft spielt unentschieden gegen Brasilien",
+     "summary": "Die japanische Frauen-Fußballnationalmannschaft hat das erste Testspiel der Serie gegen Brasilien in Hiroshima mit 2:2 beendet. Die Partie war von umkämpften Szenen auf dem Platz geprägt.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261129de83253",
+     "time": "2026-11-29T23:15:37+09:00"
+    },
+    {
+     "title": "Hikaru Utada schreibt neuen Song für SixTones",
+     "summary": "Mit dem Titel „Closer“ hat die J-Pop-Größe Hikaru Utada erstmals einen Song für einen anderen Interpreten geschrieben. Die Zusammenarbeit mit der Boygroup SixTones sorgt in der Musikszene für große Aufmerksamkeit.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/culture/2026/11/30/music/hikaru-utada-closer-sixtones/",
+     "time": "2026-11-30T13:13:00+09:00"
+    },
+    {
+     "title": "Shogi-Spieler Takuya Nagase gewinnt Japan Series zum ersten Mal",
+     "summary": "Der Shogi-Großmeister Takuya Nagase hat zum ersten Mal das prestigeträchtige Shogi Japan Series-Turnier gewonnen und damit eine alte Niederlage aus Kinderklasseturnieren wettgemacht.",
+     "category": "Shogi",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCY3TMKVCYUCVL00TM.html?ref=rss",
+     "time": "2026-11-29T20:52:56+09:00"
+    },
+    {
+     "title": "Neue englische Übersetzung für Kenji Miyazawas Klassiker",
+     "summary": "Kenji Miyazawas berühmtes Werk „Nacht auf der Galaktischen Eisenbahn“ erscheint am 8. Dezember in einer neuen englischen Übersetzung von David Boyd und Asa Yoneda. Damit wird der Klassiker international neu zugänglich gemacht.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/culture/2026/11/30/books/kenji-miyazawa-night-on-the-galactic-railroad-english-translation/",
+     "time": "2026-11-30T10:45:00+09:00"
+    },
+    {
+     "title": "Tokyo Filmex zeichnet „Das Leben der Lüge“ aus",
+     "summary": "Das Internationale Filmfestival Tokyo Filmex ist zu Ende gegangen. Der Hauptpreis des Wettbewerbs wurde an den Film „Das Leben der Lüge“ vergeben.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCY2VW6VCYUCVL02PM.html?ref=rss",
+     "time": "2026-11-29T18:03:46+09:00"
+    },
+    {
+     "title": "Brüderpaar qualifiziert sich für Asahi-Amateur-Shogi-Turnier",
+     "summary": "Beim landesweiten Asahi-Amateur-Shogi-Turnier haben sich die Zeni Moto-Brüder für die nationale Endrunde qualifiziert. Es ist selten, dass Geschwister gemeinsam diesen Erfolg erreichen.",
+     "category": "Shogi",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCY42FGVCYUCVL00WM.html?ref=rss",
+     "time": "2026-11-29T21:26:28+09:00"
+    }
+   ]
+  }
+ ]
+}
