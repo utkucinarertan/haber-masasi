@@ -1,8 +1,48 @@
 {
  "since": "2026-12-01T05:15+01:00",
- "updatedAt": "2026-12-01T07:24+01:00",
+ "updatedAt": "2026-12-01T08:24+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-01T08:00:18+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Savunma Bakanı Boris Pistorius, Litvanya'daki Alman tugayında görev yapan askerleri ziyaret etti.",
+     "de": "Verteidigungsminister Pistorius ist zu einem Truppenbesuch bei der deutschen Panzerbrigade in Litauen eingetroffen."
+    }
+   },
+   {
+    "time": "2026-12-01T07:54:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Cumhurbaşkanı Emmanuel Macron, ABD Başkanı Donald Trump'tan Fransa'daki seçimlere müdahale etmemesini istedi.",
+     "de": "Emmanuel Macron fordert den US-Präsidenten Trump auf, sich aus dem französischen Wahlkampf herauszuhalten."
+    }
+   },
+   {
+    "time": "2026-12-01T07:33:19+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+    "importance": 1,
+    "text": {
+     "tr": "Zayıf geçen Kasım ayının ardından yatırımcılar Almanya'da DAX endeksinde yıl sonu rallisi bekliyor.",
+     "de": "Nach einer schwachen Bilanz im November hoffen Anleger beim DAX zum Jahresende auf eine leichte Erholung."
+    }
+   },
+   {
+    "time": "2026-12-01T07:04:17+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/wm-qualifikation-deutschlands-basketballer-verlieren-gegen-polen-accg-201732740.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya basketbol milli takımı, Dünya Kupası elemelerinde Polonya'ya mağlup oldu.",
+     "de": "Deutschlands Basketballer haben ihr WM-Qualifikationsspiel gegen Polen verloren."
+    }
+   },
    {
     "time": "2026-12-01T07:00:00+01:00",
     "source": "Der Spiegel",
@@ -12,29 +52,49 @@
      "tr": "Rassistische Äußerungen von AfD-Mitgliedern führen dazu, dass eine EU-Behörde den Status und die Fördergelder der Parteienfamilie prüft.",
      "de": "Rassistische Äußerungen von AfD-Mitgliedern führen dazu, dass eine EU-Behörde den Status und die Fördergelder der Parteienfamilie prüft."
     }
-   },
-   {
-    "time": "2026-12-01T06:02:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
-    "importance": 1,
-    "text": {
-     "tr": "Berlin'deki SPD üyeleri, sol ve yeşillerle koalisyon kurulmasını savunan açık bir mektup yayımladı.",
-     "de": "Berliner SPD-Mitglieder werben in einem offenen Brief für eine Koalition mit Linken und Grünen."
-    }
-   },
-   {
-    "time": "2026-12-01T06:00:32+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/deutschland/plus6b0dc1ba741a4ef94784e8e0/rentenreform-jetzt-geht-es-um-die-eigenen-altersbezuege-und-in-der-union-waechst-der-aerger.html",
-    "importance": 2,
-    "text": {
-     "tr": "Arbeitsminister Schweitzer hat einen Entwurf zur Rentenreform vorgelegt, der in der Union für erheblichen Widerstand sorgt.",
-     "de": "Arbeitsminister Schweitzer hat einen Entwurf zur Rentenreform vorgelegt, der in der Union für erheblichen Widerstand sorgt."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-01T10:21:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/ozgur-akkol-kimdir-koc-holding-in-yeni-ceo-su-ozgur-burak-akkol-kac-yasinda-nereli-2560942",
+    "importance": 2,
+    "text": {
+     "tr": "Koç Holding CEO'su Levent Çakıroğlu emekliye ayrılırken, yerine Özgür Akkol atandı.",
+     "de": "Özgür Akkol folgt auf den in den Ruhestand gehenden Levent Çakıroğlu als neuer CEO der Koç Holding."
+    }
+   },
+   {
+    "time": "2026-12-01T10:14:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/ekonomi/turkiye-nin-ekonomik-buyume-rakamlari-belli-oldu-tuketim-artti-yatirimlar-dustu-2560934",
+    "importance": 2,
+    "text": {
+     "tr": "TÜİK verilerine göre Türkiye ekonomisinde tüketim artarken yatırımlar düştü.",
+     "de": "Den neuen Daten zufolge stieg in der türkischen Wirtschaft der Konsum, während die Investitionen zurückgingen."
+    }
+   },
+   {
+    "time": "2026-12-01T10:00:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011939/yeni-nesil-cetelere-yonelik-yasal-duzenleme-hazirligi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil çetelere yönelik ceza ve infaz koşullarını ağırlaştıracak yasal düzenleme hazırlandığını açıkladı.",
+     "de": "Innenminister Çiftçi kündigte verschärfte Gesetze und Haftbedingungen gegen neue kriminelle Banden an."
+    }
+   },
+   {
+    "time": "2026-12-01T09:50:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011941/milyonlarca-arac-sahibini-ilgilendiriyor-trafik-sigortasi-primlerine-zam-geldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Zorunlu trafik sigortası primleri aralık ayında yüzde 1 oranında artırıldı.",
+     "de": "Die Prämien für die Pflicht-Kfz-Versicherung wurden im Dezember landesweit um ein Prozent erhöht."
+    }
+   },
    {
     "time": "2026-12-01T07:41:00+03:00",
     "source": "Evrensel",
@@ -43,16 +103,6 @@
     "text": {
      "tr": "Türkiye'de akaryakıt fiyatlarına yapılan zamla benzinin litresi 75 TL'yi, motorin ise 91 TL'yi aştı.",
      "de": "In der Türkei sind die Kraftstoffpreise gestiegen, wodurch Benzin 75 TL und Diesel 91 TL pro Liter überschritten hat."
-    }
-   },
-   {
-    "time": "2026-12-01T05:54:19+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/01/abdde-1961den-bu-yana-ilk-askeri-infaz-karari-gecici-olarak-durduruldu",
-    "importance": 2,
-    "text": {
-     "tr": "ABD'de bir mahkeme, 2009'daki Fort Hood saldırısının faili Nidal Hasan'ın idam kararını geçici olarak durdurdu.",
-     "de": "Ein US-Gericht hat die für Donnerstag geplante Hinrichtung des Attentäters Nidal Hasan vorübergehend gestoppt."
     }
    }
   ],
@@ -78,6 +128,26 @@
     }
    },
    {
+    "time": "2026-12-01T07:00:17+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
+    "importance": 1,
+    "text": {
+     "tr": "TG Jones mağazalarının sahibi Modella Capital, karlı bir iş modeli için 100'den fazla şubenin kapanabileceğini belirtti.",
+     "de": "Der Eigentümer von TG Jones, Modella Capital, erwägt die Schließung von mehr als 100 Filialen zur Restrukturierung."
+    }
+   },
+   {
+    "time": "2026-12-01T06:41:45+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da polis memurunu öldüren firari zanlıya yardım ettikleri iddiasıyla üç eyalette sekiz kişi tutuklandı.",
+     "de": "In Australien wurden acht Personen in drei Bundesstaaten festgenommen, weil sie einem flüchtigen Polizistenmörder geholfen haben sollen."
+    }
+   },
+   {
     "time": "2026-12-01T05:44:09+01:00",
     "source": "Euronews",
     "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
@@ -86,29 +156,29 @@
      "tr": "Nvidia CEO'su Jensen Huang, casusluk skandalı iddiaları üzerine ABD Kongresi'nde ifade veriyor.",
      "de": "Nvidia-Chef Jensen Huang stellt sich im US-Kongress den Fragen zu einem Spionageskandal."
     }
-   },
-   {
-    "time": "2026-12-01T05:18:58+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "BM Genel Sekreteri Guterres'in halefini belirlemek için yapılan onuncu deneme oylamasında da bir sonuca ulaşılamadı.",
-     "de": "Nach der zehnten Probeabstimmung im Rennen um die Nachfolge von UN-Generalsekretär Guterres gibt es weiterhin kein Ergebnis."
-    }
-   },
-   {
-    "time": "2026-12-01T05:03:43+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
-    "importance": 2,
-    "text": {
-     "tr": "Avustralya'nın Victoria eyaletindeki seçimlerde İşçi Partisi'nin oyunun düşmesiyle Yeşiller ilk kez resmi muhalefet oldu.",
-     "de": "In Australien wurden die Grünen nach Stimmverlusten der Labor-Partei erstmals offizielle Opposition in Victoria."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-01T16:00:46+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84315",
+    "importance": 2,
+    "text": {
+     "tr": "Nükleer Silahların Yasaklanması Anlaşması'nın ilk gözden geçirme konferansı başladı; Hiroşimalı hibakusha Setsuko Thurlow da çağrıda bulundu.",
+     "de": "Die erste Überprüfungskonferenz des Atomwaffenverbotsvertrags hat begonnen, bei der auch die Hibakusha Setsuko Thurlow sprach."
+    }
+   },
+   {
+    "time": "2026-12-01T15:42:17+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84304",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da taksi ve otobüs şoförlerinin, müşteri tacizi (kasuhara) yapan yolcuların binişini reddetmesine izin veren yeni yönetmelik yürürlüğe girdi.",
+     "de": "Das japanische Verkehrsministerium erlaubt Taxi- und Busunternehmen nach neuen Regeln die Beförderungsverweigerung bei Belästigungen."
+    }
+   },
    {
     "time": "2026-12-01T14:04:21+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -144,6 +214,26 @@
     }
    },
    {
+    "time": "2026-12-01T07:00:17+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
+    "importance": 1,
+    "text": {
+     "tr": "TG Jones mağazalarının sahibi Modella Capital, karlı bir iş modeli için 100'den fazla şubenin kapanabileceğini belirtti.",
+     "de": "Der Eigentümer von TG Jones, Modella Capital, erwägt die Schließung von mehr als 100 Filialen zur Restrukturierung."
+    }
+   },
+   {
+    "time": "2026-12-01T06:41:45+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da polis memurunu öldüren firari zanlıya yardım ettikleri iddiasıyla üç eyalette sekiz kişi tutuklandı.",
+     "de": "In Australien wurden acht Personen in drei Bundesstaaten festgenommen, weil sie einem flüchtigen Polizistenmörder geholfen haben sollen."
+    }
+   },
+   {
     "time": "2026-12-01T05:44:09+01:00",
     "source": "Euronews",
     "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
@@ -175,6 +265,46 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-01T08:00:18+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Savunma Bakanı Boris Pistorius, Litvanya'daki Alman tugayında görev yapan askerleri ziyaret etti.",
+     "de": "Verteidigungsminister Pistorius ist zu einem Truppenbesuch bei der deutschen Panzerbrigade in Litauen eingetroffen."
+    }
+   },
+   {
+    "time": "2026-12-01T07:54:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Cumhurbaşkanı Emmanuel Macron, ABD Başkanı Donald Trump'tan Fransa'daki seçimlere müdahale etmemesini istedi.",
+     "de": "Emmanuel Macron fordert den US-Präsidenten Trump auf, sich aus dem französischen Wahlkampf herauszuhalten."
+    }
+   },
+   {
+    "time": "2026-12-01T07:33:19+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+    "importance": 1,
+    "text": {
+     "tr": "Zayıf geçen Kasım ayının ardından yatırımcılar Almanya'da DAX endeksinde yıl sonu rallisi bekliyor.",
+     "de": "Nach einer schwachen Bilanz im November hoffen Anleger beim DAX zum Jahresende auf eine leichte Erholung."
+    }
+   },
+   {
+    "time": "2026-12-01T07:04:17+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/wm-qualifikation-deutschlands-basketballer-verlieren-gegen-polen-accg-201732740.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya basketbol milli takımı, Dünya Kupası elemelerinde Polonya'ya mağlup oldu.",
+     "de": "Deutschlands Basketballer haben ihr WM-Qualifikationsspiel gegen Polen verloren."
+    }
+   },
    {
     "time": "2026-12-01T07:00:00+01:00",
     "source": "Der Spiegel",
@@ -208,6 +338,46 @@
   ],
   "tr": [
    {
+    "time": "2026-12-01T10:21:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/ozgur-akkol-kimdir-koc-holding-in-yeni-ceo-su-ozgur-burak-akkol-kac-yasinda-nereli-2560942",
+    "importance": 2,
+    "text": {
+     "tr": "Koç Holding CEO'su Levent Çakıroğlu emekliye ayrılırken, yerine Özgür Akkol atandı.",
+     "de": "Özgür Akkol folgt auf den in den Ruhestand gehenden Levent Çakıroğlu als neuer CEO der Koç Holding."
+    }
+   },
+   {
+    "time": "2026-12-01T10:14:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/ekonomi/turkiye-nin-ekonomik-buyume-rakamlari-belli-oldu-tuketim-artti-yatirimlar-dustu-2560934",
+    "importance": 2,
+    "text": {
+     "tr": "TÜİK verilerine göre Türkiye ekonomisinde tüketim artarken yatırımlar düştü.",
+     "de": "Den neuen Daten zufolge stieg in der türkischen Wirtschaft der Konsum, während die Investitionen zurückgingen."
+    }
+   },
+   {
+    "time": "2026-12-01T10:00:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011939/yeni-nesil-cetelere-yonelik-yasal-duzenleme-hazirligi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil çetelere yönelik ceza ve infaz koşullarını ağırlaştıracak yasal düzenleme hazırlandığını açıkladı.",
+     "de": "Innenminister Çiftçi kündigte verschärfte Gesetze und Haftbedingungen gegen neue kriminelle Banden an."
+    }
+   },
+   {
+    "time": "2026-12-01T09:50:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011941/milyonlarca-arac-sahibini-ilgilendiriyor-trafik-sigortasi-primlerine-zam-geldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Zorunlu trafik sigortası primleri aralık ayında yüzde 1 oranında artırıldı.",
+     "de": "Die Prämien für die Pflicht-Kfz-Versicherung wurden im Dezember landesweit um ein Prozent erhöht."
+    }
+   },
+   {
     "time": "2026-12-01T07:41:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -230,6 +400,26 @@
   ],
   "jp": [
    {
+    "time": "2026-12-01T16:00:46+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84315",
+    "importance": 2,
+    "text": {
+     "tr": "Nükleer Silahların Yasaklanması Anlaşması'nın ilk gözden geçirme konferansı başladı; Hiroşimalı hibakusha Setsuko Thurlow da çağrıda bulundu.",
+     "de": "Die erste Überprüfungskonferenz des Atomwaffenverbotsvertrags hat begonnen, bei der auch die Hibakusha Setsuko Thurlow sprach."
+    }
+   },
+   {
+    "time": "2026-12-01T15:42:17+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84304",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da taksi ve otobüs şoförlerinin, müşteri tacizi (kasuhara) yapan yolcuların binişini reddetmesine izin veren yeni yönetmelik yürürlüğe girdi.",
+     "de": "Das japanische Verkehrsministerium erlaubt Taxi- und Busunternehmen nach neuen Regeln die Beförderungsverweigerung bei Belästigungen."
+    }
+   },
+   {
     "time": "2026-12-01T14:04:21+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261201/k00/00m/010/099000c",
@@ -242,9 +432,13 @@
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261130/k00/00m/310/066000c",
   "https://mainichi.jp/articles/20261201/k00/00m/010/058000c",
   "https://mainichi.jp/articles/20261201/k00/00m/010/099000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/010/137000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/030/063000c",
   "https://mainichi.jp/articles/20261201/k00/00m/030/072000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/030/143000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/043000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/057000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/088000c",
@@ -254,11 +448,15 @@
   "https://mainichi.jp/articles/20261201/k00/00m/200/056000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/080000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/102000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/155000c",
   "https://news.web.nhk/newsweb/na/nd-20261201de84148",
   "https://news.web.nhk/newsweb/na/nd-20261201de84260",
   "https://news.web.nhk/newsweb/na/nd-20261201de84303",
+  "https://news.web.nhk/newsweb/na/nd-20261201de84304",
   "https://news.web.nhk/newsweb/na/nd-20261201de84311",
+  "https://news.web.nhk/newsweb/na/nd-20261201de84315",
   "https://news.web.nhk/newsweb/na/nd-20261201de84348",
+  "https://tr.euronews.com/2026/12/01/ab-abdnin-cine-yonelik-cip-kisitlamalarini-avrupaya-dayatmasina-karsi-cikti",
   "https://tr.euronews.com/2026/12/01/abdde-1961den-bu-yana-ilk-askeri-infaz-karari-gecici-olarak-durduruldu",
   "https://tr.euronews.com/2026/12/01/budapeste-prag-munih-avrupanin-en-uygun-fiyatli-noel-pazarlari",
   "https://tr.euronews.com/2026/12/01/casusluk-skandali-nvidia-ceosu-jensen-huang-abd-kongresinde-sorgulanacak",
@@ -268,13 +466,26 @@
   "https://tr.euronews.com/2026/12/01/mars-yolculugu-calisma-astronotlarin-kalbinin-mars-yercekiminde-normal-calisabildigini-gos",
   "https://tr.euronews.com/2026/12/01/oatly-ve-yuzde-89-projesi-yulaf-sutu-kutulariyla-siyasetcilere-iklim-baskisi",
   "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+  "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
   "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
+  "https://www.cumhuriyet.com.tr/astroloji/yilin-son-ayinda-gokyuzu-hareketleniyor-aralik-ayinda-burclari-neler-bekliyor-2560936",
+  "https://www.cumhuriyet.com.tr/cumhuriyet-in-egesi/6-herakleitos-ve-ioanna-kucuradi-felsefe-gunleri-basliyor-2560940",
+  "https://www.cumhuriyet.com.tr/cumhuriyet-in-egesi/konak-belediyesi-nde-ucretsiz-ve-gizli-hiv-testi-ile-erken-teshis-imkani-2560932",
   "https://www.cumhuriyet.com.tr/dunya/los-angeles-icin-firtina-uyarisi-acil-durum-ilan-edildi-2560901",
+  "https://www.cumhuriyet.com.tr/egitim/2026-ales-3-sonuclari-ne-zaman-aciklanacak-ales-3-sinav-sonuclari-nereden-ve-nasil-sorgulanir-2560933",
   "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+  "https://www.cumhuriyet.com.tr/ekonomi/turkiye-nin-ekonomik-buyume-rakamlari-belli-oldu-tuketim-artti-yatirimlar-dustu-2560934",
+  "https://www.cumhuriyet.com.tr/turkiye/12-yil-2-ay-hapis-cezasiyla-araniyordu-elbistan-da-yakalandi-2560938",
+  "https://www.cumhuriyet.com.tr/turkiye/2-aile-arasinda-9-yil-sonra-beyazperdeye-donuyor-unlu-isimler-galada-bulustu-2560941",
+  "https://www.cumhuriyet.com.tr/turkiye/bozcaada-aciklarinda-gemide-rahatsizlanan-personel-tahliye-edildi-2560943",
   "https://www.cumhuriyet.com.tr/turkiye/cezaevlerine-uzanan-uyusturucu-hatti-desifre-edildi-9-ilcede-operasyon-2560896",
   "https://www.cumhuriyet.com.tr/turkiye/diyarbakir-da-tefecilik-operasyonu-4-tutuklama-2560899",
   "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-1-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2560898",
+  "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-deniz-ulasimina-hava-engeli-iptal-edilen-seferler-aciklandi-2560939",
+  "https://www.cumhuriyet.com.tr/turkiye/kar-yagisi-etkili-oldu-3-ilcede-egitime-ara-verildi-2560935",
+  "https://www.cumhuriyet.com.tr/turkiye/levent-cakiroglu-kimdir-koc-holding-in-ceo-su-levent-cakiroglu-neden-gorevini-birakiyor-2560937",
   "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-1-aralik-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560895",
+  "https://www.cumhuriyet.com.tr/turkiye/ozgur-akkol-kimdir-koc-holding-in-yeni-ceo-su-ozgur-burak-akkol-kac-yasinda-nereli-2560942",
   "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremler-deprem-mi-oldu-1-aralik-2026-nerede-ne-zaman-deprem-oldu-2560897",
   "https://www.dw.com/tr/tüi̇k-e-göre-5-5-milyon-kişi-neden-işsiz-sayılmıyor/a-80099626",
   "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
@@ -286,38 +497,80 @@
   "https://www.evrensel.net/haber/6011927/dsi-izmir-ve-manisa-da-61-tasinmazi-satisa-cikardi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011928/los-angeles-icin-siddetli-firtina-uyarisi-acil-durum-ilan-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6011929/fransa-da-kamu-emekcileri-ucret-artisi-icin-greve-cikiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011936/trump-ve-aliyev-den-stratejik-ortaklik-anlasmasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011937/zapatist-heyeti-yasam-icin-yolculuk-kapsaminda-baskente-ulasti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011938/onur-air-hakkinda-ucuncu-kez-iflas-karari-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011939/yeni-nesil-cetelere-yonelik-yasal-duzenleme-hazirligi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011940/kirklareli-nde-kar-yagisi-nedeniyle-3-ilcede-egitime-ara-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011941/milyonlarca-arac-sahibini-ilgilendiriyor-trafik-sigortasi-primlerine-zam-geldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011942/imamoglu-nun-yeni-diplomasi-yok-un-tanima-belgesi-ortaya-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011943/44-yil-sonra-ilk-devlet-ziyareti-kim-jong-un-si-cinping-ile-gorusmek-icin-cin-de?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011944/cop31-esyalari-ikinci-el-sitelerinde-satisa-sunuldu-45-bin-tl-ye-kadar-fiyatlar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011945/afyon-da-ev-yangini-1-i-cocuk-2-kisi-oldu-1-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011946/cia-kennedy-suikastina-iliskin-bilgileri-60-yil-boyunca-gizlemekle-suclaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011947/herakleitos-ve-ioanna-kucuradi-felsefe-gunleri-5-6-aralik-ta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/gesundheit/warum-frauen-eine-sterilisation-erwaegen-gynaekologin-klaert-ueber-den-eingriff-auf-accg-201270964.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html",
+  "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-knesset-stimmt-in-erster-lesung-fuer-einschraenkung-der-justizreform-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/inland/dobrindt-oder-kaniber-wer-beerbt-ilse-aigner-in-oberbayern-accg-201729260.html",
+  "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-berliner-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-faz-110093143.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-macron-fordert-zurueckhaltung-von-trump-vor-wahl-faz-19444916.html",
+  "https://www.faz.net/aktuell/reise/fuenf-reisebuecher-die-uns-ganz-weit-weg-fuehren-accg-201654960.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-u-bahn-stationen-sollen-sauber-und-sicher-werden-accg-201730366.html",
+  "https://www.faz.net/aktuell/rhein-main/wirtschaft/flughafen-frankfurt-wie-der-betrieb-am-terminal-3-organisiert-wird-accg-201687294.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/wm-qualifikation-deutschlands-basketballer-verlieren-gegen-polen-accg-201732740.html",
   "https://www.faz.net/aktuell/sport/wintersport/jeremie-heitz-freeride-skifahrer-an-der-grenze-des-moeglichen-accg-201708913.html",
+  "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/bahnstrecke-frankfurt-berlin-warum-2027-beide-routen-gesperrt-werden-accg-201720920.html",
   "https://www.faz.net/aktuell/wirtschaft/immobilienpreise-in-hamburg-mitte-fallen-deutlich-accg-201732647.html",
+  "https://www.faz.net/aktuell/wirtschaft/ruestungsausgaben-als-schuldenfalle-wachstumsimpuls-bleibt-aus-201730727.html",
   "https://www.faz.net/aktuell/wirtschaft/ruestungsausgaben-in-der-eu-kaum-wachstum-aber-steigende-schulden-accg-201729932.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-spacex-scheidet-bei-software-auftrag-fuer-us-raketenabwehr-aus-faz-200452404.html",
   "https://www.faz.net/aktuell/wissen/ab-in-die-botanik/biodiversitaet-warum-die-natur-den-menschen-braucht-accg-201720246.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-fuehrt-kuenftig-die-demokraten-im-us-senat-f-a-z-fruehdenker-201732212.html",
+  "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+  "https://www.japantimes.co.jp/business/2026/12/01/democrats-trump-tariffs/",
   "https://www.japantimes.co.jp/business/2026/12/01/markets/beijing-sliding-stocks/",
   "https://www.japantimes.co.jp/environment/2026/12/01/climate-change/scientists-un-climate-reports/",
   "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+  "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/modi-expand-india-parliament/",
   "https://www.japantimes.co.jp/news/2026/12/01/japan/society/japan-buzzword-2026-figure-skating/",
   "https://www.japantimes.co.jp/news/2026/12/01/world/aid-cuts-afghan-families-hungry/",
   "https://www.japantimes.co.jp/sports/2026/12/01/more-sports/panthers-bucs-mnf/",
   "https://www.japantimes.co.jp/sports/2026/12/01/soccer/pochettino-man-utd-transfers/",
   "https://www.manager-magazin.de/unternehmen/pharma/merck-kgaa-neuer-ceo-startet-mit-milliardenuebernahme-als-angreifer-ins-amt-a-f9865c9b-382d-40f7-acfd-c3b3f5dac61a#ref=rss",
+  "https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet-a-63615dd8-9ba5-462a-ad26-62ebea73793f#ref=rss",
   "https://www.spiegel.de/kultur/literatur/unsere-leser-haben-entschieden-welches-sind-die-tollsten-bibliotheken-der-welt-a-ff19b5f6-487b-4051-be34-f55f3122a27c#ref=rss",
+  "https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss",
   "https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss",
   "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss",
+  "https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss",
+  "https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot-a-552c30ba-48c5-4069-8f71-723fcee906d1#ref=rss",
   "https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss",
+  "https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
   "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+  "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+  "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
   "https://www.tagesschau.de/investigativ/ndr/fake-aerzte-100.html",
+  "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+  "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
   "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+  "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
   "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
   "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
   "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse",
+  "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
   "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+  "https://www.welt.de/finanzen/plus6b0d71b08ded4969bbad5754/27-prozent-pro-jahr-der-perfekte-moment-fuer-die-neue-nvidia-wette.html",
+  "https://www.welt.de/geschichte/article6b0d3cf639eb86163fa22ffa/deutsche-einheit-warum-die-mauer-auch-36-jahre-nach-ihrem-abriss-weiter-existiert.html",
+  "https://www.welt.de/iconist/partnerschaft/plus6b0d96aef34ccb2b1eb4d4bb/partnerschaft-wie-viel-schwiegermutter-vertraegt-die-beziehung.html",
+  "https://www.welt.de/kultur/literarischewelt/plus6afeab02a3767a11a0be9b79/tatsaechlich-wurde-die-statistik-groesstenteils-von-gluecksspielern-und-beamten-entwickelt.html",
+  "https://www.welt.de/kultur/plus6b084cfe09772de37185010b/oben-schutz-unten-alarm-die-erstaunliche-logik-unserer-koerperhaare.html",
+  "https://www.welt.de/politik/ausland/article6b0e646839eb86163fa24eda/ukraine-krieg-selenskyj-plant-offenbar-deal-mit-lukaschenko-estland-schliesst-grenze-zu-russland.html",
+  "https://www.welt.de/politik/deutschland/article6b0e64d0741a4ef94784f468/pflege-bis-zu-5300-euro-im-monat-krankenkasse-rechnet-mit-drastisch-hoeherem-eigenanteil-im-pflegeheim.html",
+  "https://www.welt.de/politik/deutschland/article6b0e6a2139eb86163fa2606b/warnung-vor-afd-regierung-man-kann-nur-den-kopf-schuetteln-wie-unzureichend-die-innenminister-vorbereitet-sind-warnen-gruene.html",
   "https://www.welt.de/politik/deutschland/plus6b0dc1ba741a4ef94784e8e0/rentenreform-jetzt-geht-es-um-die-eigenen-altersbezuege-und-in-der-union-waechst-der-aerger.html"
  ]
 }
