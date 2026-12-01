@@ -1,8 +1,28 @@
 {
  "since": "2026-11-30T05:15+01:00",
- "updatedAt": "2026-12-01T01:23+01:00",
+ "updatedAt": "2026-12-01T02:23+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-01T10:10:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/tech/samsung-heavy-floating-data-center/",
+    "importance": 1,
+    "text": {
+     "tr": "Samsung Heavy Industries, deniz veya nehir suyuyla soğutulacak dünyanın ilk büyük yüzen veri merkezini inşa etmeyi hedefliyor.",
+     "de": "Samsung Heavy Industries plant den Bau des weltweit ersten großen schwimmenden Rechenzentrums, das mit Meer- oder Flusswasser gekühlt werden soll."
+    }
+   },
+   {
+    "time": "2026-12-01T09:02:58+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84092",
+    "importance": 2,
+    "text": {
+     "tr": "Japon vatandaşı Yoshitaka Yamauchi, Uluslararası Ceza Mahkemesi (UCM) hakimciliğine seçildi.",
+     "de": "Der japanische Staatsbürger Yoshitaka Yamauchi wurde zum Richter am Internationalen Strafgerichtshof gewählt."
+    }
+   },
    {
     "time": "2026-12-01T07:27:11+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -32,29 +52,19 @@
      "tr": "Japon gıda devi House Foods Group, CoCo Ichibanya restoran zincirini yürüten bağlı ortaklığını Amerikan yatırım fonu KKR'ye satacak.",
      "de": "Der Lebensmittelkonzern House Foods Group verkauft seine Tochtergesellschaft, die die Curry-Kette CoCo Ichibanya betreibt, an den US-Fonds KKR."
     }
-   },
-   {
-    "time": "2026-11-30T20:31:36+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261130/k00/00m/020/220000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Merkez Bankası Başkanı, Aralık ayı toplantısı dahil faiz artırımı konusunda uygun adımları atacaklarını bildirdi.",
-     "de": "Der Gouverneur der Bank von Japan erklärte, er werde über Zinserhöhungen einschließlich der Dezembereinheit angemessen entscheiden."
-    }
-   },
-   {
-    "time": "2026-11-30T20:16:01+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261130/k00/00m/010/210000c",
-    "importance": 2,
-    "text": {
-     "tr": "İktidardaki LDP'nin çalışma grubu, savunma harcamalarının GSYİH'nin yüzde 2'sine çıkarılarak 5 yılda 67 trilyon yen olmasını önerdi.",
-     "de": "Eine Arbeitsgruppe der japanischen LDP hat gefordert, die Verteidigungsausgaben in fünf Jahren auf 67 Billionen Yen zu erhöhen."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-01T04:00:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/aym-konkordato-surecinde-verilen-tedbir-kararlarina-karsi-kanun-yolu-yasagini-iptal-etti-konkordatoda-yargi-denetimi-2560812",
+    "importance": 2,
+    "text": {
+     "tr": "Anayasa Mahkemesi, konkordato süreçlerindeki tedbir kararlarına karşı kanun yolu yasağını oybirliğiyle iptal etti.",
+     "de": "Das türkische Verfassungsgericht hat das gesetzliche Verbot von Rechtsmitteln gegen einstweilige Anordnungen in Insolvenzverfahren einstimmig aufgehoben."
+    }
+   },
    {
     "time": "2026-12-01T01:00:00+03:00",
     "source": "Evrensel",
@@ -93,16 +103,6 @@
     "text": {
      "tr": "Nvidia, İsrail'de 200 binin üzerinde ileri teknoloji çipin kullanılacağı bir yapay zeka fabrikası kuracağını duyurdu.",
      "de": "Nvidia kündigte den Bau einer Fabrik für künstliche Intelligenz in Israel an, in der über 200.000 Chips eingesetzt werden."
-    }
-   },
-   {
-    "time": "2026-11-30T20:17:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/siyaset/chp-nin-kurultay-davasinda-gerekceli-karar-aciklandi-2560830",
-    "importance": 2,
-    "text": {
-     "tr": "Ekrem İmamoğlu'nun da aralarında bulunduğu 9 sanığın hapis cezasına çarptırıldığı CHP'nin 38. Olağan Kurultayı davasında gerekçeli karar açıklandı.",
-     "de": "Die begründete Entscheidung im Prozess zum 38. CHP-Parteitag, bei dem Ekrem İmamoğlu und acht weitere Personen zu Haftstrafen verurteilt wurden, liegt vor."
     }
    }
   ],
@@ -160,6 +160,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-01T00:59:27+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b0e1994741a4ef94784eb41/praesidenten-wahl-macron-verbietet-trump-einmischung-in-franzoesischen-wahlkampf.html",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Cumhurbaşkanı Emmanuel Macron, ABD Başkanı Donald Trump'ı ülkesindeki cumhurbaşkanlığı seçimlerine karışmamaya çağırdı.",
+     "de": "Der französische Präsident Emmanuel Macron hat US-Präsident Donald Trump aufgefordert, sich nicht in die französische Präsidentschaftswahl einzumischen."
+    }
+   },
+   {
     "time": "2026-11-30T23:01:03+01:00",
     "source": "Euronews",
     "url": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
@@ -167,16 +177,6 @@
     "text": {
      "tr": "Kolombiya'da tüp taşıyan bir geminin infilak etmesi sonucu 6 kişi kayboldu, 15 kişi yaralandı.",
      "de": "Bei einer Explosion auf einem Schiff mit Gasflaschen in Kolumbien wurden 15 Menschen verletzt und sechs weitere werden vermisst."
-    }
-   },
-   {
-    "time": "2026-11-30T22:54:55+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
-    "importance": 2,
-    "text": {
-     "tr": "Amerikalı bir federal yargıç, 13 kişinin ölümüne yol açan Fort Hood saldırganının idam mangasıyla infazını durdurdu.",
-     "de": "Ein Bundesrichter in den USA hat die für den Fort-Hood-Attentäter geplante Hinrichtung vorerst gestoppt."
     }
    },
    {
@@ -213,6 +213,16 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-01T00:59:27+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b0e1994741a4ef94784eb41/praesidenten-wahl-macron-verbietet-trump-einmischung-in-franzoesischen-wahlkampf.html",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Cumhurbaşkanı Emmanuel Macron, ABD Başkanı Donald Trump'ı ülkesindeki cumhurbaşkanlığı seçimlerine karışmamaya çağırdı.",
+     "de": "Der französische Präsident Emmanuel Macron hat US-Präsident Donald Trump aufgefordert, sich nicht in die französische Präsidentschaftswahl einzumischen."
+    }
+   },
    {
     "time": "2026-11-30T23:01:03+01:00",
     "source": "Euronews",
@@ -948,6 +958,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-01T04:00:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/aym-konkordato-surecinde-verilen-tedbir-kararlarina-karsi-kanun-yolu-yasagini-iptal-etti-konkordatoda-yargi-denetimi-2560812",
+    "importance": 2,
+    "text": {
+     "tr": "Anayasa Mahkemesi, konkordato süreçlerindeki tedbir kararlarına karşı kanun yolu yasağını oybirliğiyle iptal etti.",
+     "de": "Das türkische Verfassungsgericht hat das gesetzliche Verbot von Rechtsmitteln gegen einstweilige Anordnungen in Insolvenzverfahren einstimmig aufgehoben."
+    }
+   },
+   {
     "time": "2026-12-01T01:00:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6011915/abd-savunma-bakani-yla-gorusen-bakan-guler-turk-amerikan-savunma-iliskileri-icin-tarihi-firsata-sahibiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1230,6 +1250,26 @@
   ],
   "jp": [
    {
+    "time": "2026-12-01T10:10:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/tech/samsung-heavy-floating-data-center/",
+    "importance": 1,
+    "text": {
+     "tr": "Samsung Heavy Industries, deniz veya nehir suyuyla soğutulacak dünyanın ilk büyük yüzen veri merkezini inşa etmeyi hedefliyor.",
+     "de": "Samsung Heavy Industries plant den Bau des weltweit ersten großen schwimmenden Rechenzentrums, das mit Meer- oder Flusswasser gekühlt werden soll."
+    }
+   },
+   {
+    "time": "2026-12-01T09:02:58+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84092",
+    "importance": 2,
+    "text": {
+     "tr": "Japon vatandaşı Yoshitaka Yamauchi, Uluslararası Ceza Mahkemesi (UCM) hakimciliğine seçildi.",
+     "de": "Der japanische Staatsbürger Yoshitaka Yamauchi wurde zum Richter am Internationalen Strafgerichtshof gewählt."
+    }
+   },
+   {
     "time": "2026-12-01T07:27:11+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261201/k00/00m/030/005000c",
@@ -1386,7 +1426,9 @@
   "https://mainichi.jp/articles/20261130/k00/00m/040/209000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/225000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/232000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/040/233000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/236000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/040/243000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/244000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/246000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/251000c",
@@ -1394,7 +1436,9 @@
   "https://mainichi.jp/articles/20261130/k00/00m/050/072000c",
   "https://mainichi.jp/articles/20261130/k00/00m/050/079000c",
   "https://mainichi.jp/articles/20261130/k00/00m/050/106000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/050/253000c",
   "https://mainichi.jp/articles/20261130/k00/00m/100/014000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/100/237000c",
   "https://mainichi.jp/articles/20261130/k00/00m/200/120000c",
   "https://mainichi.jp/articles/20261130/k00/00m/200/130000c",
   "https://mainichi.jp/articles/20261130/k00/00m/200/172000c",
@@ -1420,10 +1464,14 @@
   "https://mainichi.jp/articles/20261130/k00/00m/310/198000c",
   "https://mainichi.jp/articles/20261130/k00/00m/310/202000c",
   "https://mainichi.jp/articles/20261130/k00/00m/310/203000c",
+  "https://mainichi.jp/articles/20261130/k00/00m/310/205000c",
   "https://mainichi.jp/articles/20261130/k00/00m/310/221000c",
   "https://mainichi.jp/articles/20261130/k00/00m/310/254000c",
   "https://mainichi.jp/articles/20261201/k00/00m/030/005000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/006000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/009000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/016000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/025000c",
   "https://news.web.nhk/newsweb/na/nd-20261130de83446",
   "https://news.web.nhk/newsweb/na/nd-20261130de83448",
   "https://news.web.nhk/newsweb/na/nd-20261130de83450",
@@ -1459,6 +1507,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261201de84039",
   "https://news.web.nhk/newsweb/na/nd-20261201de84052",
   "https://news.web.nhk/newsweb/na/nd-20261201de84060",
+  "https://news.web.nhk/newsweb/na/nd-20261201de84092",
   "https://news.web.nhk/newsweb/na/nd-20261201de84096",
   "https://tr.euronews.com/2026/11/30/2027-luks-seyahati-rezervasyonu-en-hizli-artan-bes-ulke",
   "https://tr.euronews.com/2026/11/30/2027-takvimi-yuzyilin-tutulmasi-ve-dort-dunya-kupasi-icin-seyahat",
@@ -1501,6 +1550,7 @@
   "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
   "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
   "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
+  "https://www.bbc.co.uk/news/articles/ck9d762pew2zo",
   "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo",
   "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
   "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo",
@@ -1511,7 +1561,10 @@
   "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
   "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
   "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+  "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
   "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo",
+  "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo",
+  "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
   "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
   "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o",
   "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
@@ -1527,6 +1580,7 @@
   "https://www.bbc.com/turkce/articles/cjp3vxe706e9o",
   "https://www.bbc.com/turkce/articles/ckedq668edqvo",
   "https://www.bbc.com/turkce/articles/cm7029xw17kwo",
+  "https://www.bbc.com/turkce/articles/cm7927yqvpgwo",
   "https://www.bbc.com/turkce/articles/cmge3r8983wno",
   "https://www.bbc.com/turkce/articles/cmlydkewzk5ro",
   "https://www.bbc.com/turkce/articles/cmn0dg5j1e4xo",
@@ -1552,6 +1606,7 @@
   "https://www.cumhuriyet.com.tr/dunya/cin-tayvan-in-dogusunda-sahil-guvenlik-devriyesi-yapti-2560759",
   "https://www.cumhuriyet.com.tr/dunya/hamas-tan-israil-e-ateskes-uyarisi-anlasmadan-cekilmek-ihtimal-disi-degil-2560590",
   "https://www.cumhuriyet.com.tr/dunya/iran-abd-nin-gonderdigi-starlink-cihazlarina-el-koydugunu-acikladi-2560708",
+  "https://www.cumhuriyet.com.tr/dunya/ispanya-da-sagin-yukselisi-sandiga-yansidi-katalonya-da-sol-birinci-sag-yukseliste-2560889",
   "https://www.cumhuriyet.com.tr/dunya/ispanya-da-secim-sonuclari-trump-i-sevindirdi-kaybetmeyi-hak-etti-2560587",
   "https://www.cumhuriyet.com.tr/dunya/ispanya-secimlerini-kim-kazandi-ispanya-baskani-kim-oldu-ispanya-secim-sonuclari-2560584",
   "https://www.cumhuriyet.com.tr/dunya/meksika-da-6-8-buyuklugunde-deprem-baskentte-alarm-verildi-2560796",
@@ -1651,11 +1706,18 @@
   "https://www.cumhuriyet.com.tr/turkiye/adana-laiklik-meclisi-nden-baskanlik-rejimi-ve-yeni-anayasa-paneli-2560820",
   "https://www.cumhuriyet.com.tr/turkiye/antalya-da-erkek-dehseti-esine-bicakla-saldirdi-kadinin-durumu-kritik-2560838",
   "https://www.cumhuriyet.com.tr/turkiye/antalya-ya-mevsimin-ilk-kari-dustu-tahtali-dagi-beyaza-burundu-2560683",
+  "https://www.cumhuriyet.com.tr/turkiye/atakum-belediyesi-iscilerinden-dayanisma-cagrisi-umutla-inatla-direniyorlar-2560888",
+  "https://www.cumhuriyet.com.tr/turkiye/atm-den-limitin-uzerinde-para-cekildiginde-komisyon-aliyorlar-yurttas-bankalarin-insafina-kaldi-2560804",
+  "https://www.cumhuriyet.com.tr/turkiye/aym-konkordato-surecinde-verilen-tedbir-kararlarina-karsi-kanun-yolu-yasagini-iptal-etti-konkordatoda-yargi-denetimi-2560812",
   "https://www.cumhuriyet.com.tr/turkiye/ayni-binada-3-cocuk-pes-pese-hayatini-kaybetti-dosya-22-yil-sonra-acildi-suphelilerin-ifadeleri-ortaya-cikti-2560815",
+  "https://www.cumhuriyet.com.tr/turkiye/bakan-guler-test-icin-kasim-ayina-isaret-etmisti-42-bin-librelik-guchan-motorundan-ses-yok-2560808",
+  "https://www.cumhuriyet.com.tr/turkiye/baskin-secimden-kasim-ayina-ve-2028-e-uzanan-olasiliklar-masada-secim-takviminde-uc-senaryo-2560814",
   "https://www.cumhuriyet.com.tr/turkiye/besiktas-ta-10-katli-binanin-catisinda-yangin-2560772",
   "https://www.cumhuriyet.com.tr/turkiye/budo-nun-12-seferi-iptal-edildi-2560847",
   "https://www.cumhuriyet.com.tr/turkiye/bursa-da-27-yasindaki-genc-fidanlikta-olu-bulundu-2560720",
   "https://www.cumhuriyet.com.tr/turkiye/depremzedeler-ile-adalet-bakanligi-arasinda-kritik-randevu-2560686",
+  "https://www.cumhuriyet.com.tr/turkiye/dilek-yarimadasi-nda-kacak-av-iddiasi-avcilara-milli-park-personelinin-eslik-ettigi-memura-baski-yapildigi-one-suruldu-2560805",
+  "https://www.cumhuriyet.com.tr/turkiye/emekli-ve-emekcinin-sorulari-her-gecen-gun-biraz-daha-agirlasiyor-memur-cozum-paketi-istiyor-2560811",
   "https://www.cumhuriyet.com.tr/turkiye/eski-yok-baskani-ozcan-a-adli-kontrol-haftada-14-kez-imza-atacak-2560758",
   "https://www.cumhuriyet.com.tr/turkiye/fon-sorusturmasinda-yeni-gelisme-2-supheli-tutuklandi-2560848",
   "https://www.cumhuriyet.com.tr/turkiye/gokceada-ve-bozcaada-ya-yarin-feribot-seferleri-yapilamayacak-2560850",
@@ -1670,6 +1732,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/kasadaki-parayi-vermeyen-calisani-vurmustu-soygun-suphelisi-intihar-etti-2560559",
   "https://www.cumhuriyet.com.tr/turkiye/kasim-ayi-aclik-ve-yoksulluk-siniri-belli-oldu-yoksulluk-siniri-128-bin-690-lira-2560651",
   "https://www.cumhuriyet.com.tr/turkiye/kentsel-donusum-kapsaminda-yikiliyordu-binada-erkek-cesedi-bulundu-2560827",
+  "https://www.cumhuriyet.com.tr/turkiye/kilicdaroglu-da-bahceli-de-ozel-in-dokunulmazligina-karsi-cikti-akp-den-oy-kaybi-yasatir-uyarisi-2560810",
   "https://www.cumhuriyet.com.tr/turkiye/konya-da-feci-kaza-iki-arac-carpisti-5-yarali-2560866",
   "https://www.cumhuriyet.com.tr/turkiye/maltepe-de-kadin-cinayeti-bosanma-asamasindaki-esini-bicaklayarak-oldurdu-2560648",
   "https://www.cumhuriyet.com.tr/turkiye/manisa-da-plastik-fabrikasinda-yangin-sondurme-calismalari-suruyor-2560846",
@@ -1680,10 +1743,12 @@
   "https://www.cumhuriyet.com.tr/turkiye/patronu-dolandiriciliktan-hapis-cezasi-almisti-sirketine-dev-ihale-2560589",
   "https://www.cumhuriyet.com.tr/turkiye/sehir-hatlari-duyurdu-istanbul-da-bazi-vapur-seferleri-iptal-edildi-2560557",
   "https://www.cumhuriyet.com.tr/turkiye/serap-belovacikli-sozcu-tv-den-ayrildigini-duyurdu-2560755",
+  "https://www.cumhuriyet.com.tr/turkiye/sigorta-sahteciliklerini-engelleme-burosu-nun-verileri-ortaya-koydu-vurup-kacti-ya-devam-2560890",
   "https://www.cumhuriyet.com.tr/turkiye/silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-sinemada-yakalandilar-2560837",
   "https://www.cumhuriyet.com.tr/turkiye/sobadan-sizan-gazdan-zehirlenen-13-yasindaki-fatih-oldu-2-si-cocuk-3-kisi-hastaneye-kaldirildi-2560706",
   "https://www.cumhuriyet.com.tr/turkiye/sozcu-gazetesi-avrupa-baskisi-yayin-hayatini-sonlandirdi-2560561",
   "https://www.cumhuriyet.com.tr/turkiye/tahliyesine-6-ay-kalmisti-28-yasindaki-genc-cezaevinde-intihar-etti-2560851",
+  "https://www.cumhuriyet.com.tr/turkiye/tekke-ve-zaviyelerin-kapatilmasinin-101-yildonumunde-cemaatler-guclendirildi-cemaatler-vakiflasti-ve-holdinglesti-2560807",
   "https://www.cumhuriyet.com.tr/turkiye/tunceli-de-beyaz-esaret-kar-nedeniyle-21-koy-yolu-ulasima-kapandi-2560678",
   "https://www.cumhuriyet.com.tr/turkiye/turkiye-de-kaybolmustu-yunan-kesis-dort-ay-sonra-ailesine-kavustu-2560816",
   "https://www.cumhuriyet.com.tr/turkiye/turkiye-nin-ekim-2026-hak-ihlalleri-raporu-aciklandi-218-kisi-yasamini-yitirdi-2560616",
@@ -1693,6 +1758,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/yem-deposu-alev-aldi-yaklasik-500-balya-saman-yandi-2560878",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-iptalini-istemisti-fon-krizinin-ardindan-cikarilan-yasa-aym-nin-gundeminde-2560703",
   "https://www.cumhuriyet.com.tr/turkiye/yer-arnavutkoy-trafik-tartismasi-bicakli-kavgaya-donustu-2-gozalti-2560795",
+  "https://www.cumhuriyet.com.tr/turkiye/yesil-alana-tasan-tas-ocagi-genisletilmek-istendi-sirket-76-donum-arazi-istedi-ormani-yutan-mermer-2560887",
   "https://www.cumhuriyet.com.tr/tv-rehberi/alti-ustu-istanbul-dizisinin-son-bolumunde-ne-oldu-alti-ustu-istanbul-dizisinin-yeni-bolumu-ne-zaman-2560779",
   "https://www.cumhuriyet.com.tr/tv-rehberi/evlilik-guzeldir-dizisi-yeni-bolumu-ne-zaman-evlilik-guzeldir-dizisinin-son-bolumunde-ne-oldu-2560653",
   "https://www.cumhuriyet.com.tr/tv-rehberi/karpuz-kabugundan-gemiler-yapmak-filminin-konusu-ne-karpuz-kabugundan-gemiler-yapmak-filminin-oyunculari-kim-2560799",
@@ -2027,11 +2093,13 @@
   "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
   "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
   "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case",
+  "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election",
   "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
   "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
   "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
   "https://www.france24.com/en/sarkozy-libya-trial-foreign-election-financing-undermines-voter-sovereignty-democratic-integrity",
   "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+  "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
   "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
   "https://www.france24.com/en/tv-shows/arts24/20261130-in-plural-form-bravinsan-s-tamil-language-love-letter-to-his-roots",
   "https://www.france24.com/en/tv-shows/business/20261130-spain-s-conservatives-inherit-fast-growing-economy-vow-to-fix-housing-crisis",
@@ -2077,6 +2145,8 @@
   "https://www.japantimes.co.jp/business/2026/11/30/companies/prudential-life-sales-first/",
   "https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/",
   "https://www.japantimes.co.jp/business/2026/12/01/tech/cyber-firms-hack-victims-ai-attacks/",
+  "https://www.japantimes.co.jp/business/2026/12/01/tech/samsung-heavy-floating-data-center/",
+  "https://www.japantimes.co.jp/business/2026/12/01/us-china-supply-chains/",
   "https://www.japantimes.co.jp/commentary/2026/11/30/japan/language-infrastructure-foreign-workers/",
   "https://www.japantimes.co.jp/commentary/2026/11/30/world/ai-destroy-global-village/",
   "https://www.japantimes.co.jp/commentary/2026/11/30/world/demography-dictatorships-achilles-heel/",
@@ -2098,6 +2168,7 @@
   "https://www.japantimes.co.jp/news/2026/11/30/japan/society/kinder-book-100-years/",
   "https://www.japantimes.co.jp/news/2026/11/30/world/estonia-border-russia-tensions/",
   "https://www.japantimes.co.jp/news/2026/12/01/japan/history/japan-times-gone-by-december-2026/",
+  "https://www.japantimes.co.jp/news/2026/12/01/world/politics/le-pen-presidential-bid-court/",
   "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/nfl-roundup-49ers-seahawks/",
   "https://www.manager-magazin.de/unternehmen/industrie/nivea-in-der-krise-beiersdorf-chef-rudert-bei-beauty-strategie-zurueck-a-83dad27c-b44e-4947-ab5f-cd4adb19c8b3#ref=rss",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-tochter-iav-verkauft-accenture-uebernimmt-samt-abbau-von-2000-stellen-a-80781415-fb2b-4c02-9be2-99062f7ece93#ref=rss",
@@ -2114,6 +2185,7 @@
   "https://www.spiegel.de/ausland/spanien-die-aera-des-pedro-sanchez-ist-vorbei-was-ist-sein-vermaechtnis-a-feabfa79-2985-4f39-a1b9-f374049b1b19#ref=rss",
   "https://www.spiegel.de/ausland/spanien-wahl-pedro-sanchez-tritt-als-sozialistischer-parteichef-zurueck-a-ef60ac3b-2fd0-4d44-b548-34b3e9990c1b#ref=rss",
   "https://www.spiegel.de/ausland/spanien-wie-weit-rueckt-das-land-unter-alberto-nunez-feijoo-nach-rechts-a-45484aed-1cb1-4e46-b0b3-16dd5c4e00db#ref=rss",
+  "https://www.spiegel.de/ausland/trump-regierung-warnt-us-firmen-vor-neuen-gefahren-in-china-a-db937eb9-4444-49fb-bd40-85df31685c67#ref=rss",
   "https://www.spiegel.de/kultur/millennial-optimism-diese-vergangenheit-wollen-wir-nicht-zurueck-a-3900e4e7-3bed-4ab4-a553-c79dc63401d2#ref=rss",
   "https://www.spiegel.de/kultur/musik/auf-der-bruecke-a-e3c1ac56-5be3-4ea8-bafc-5551d50ccb4d#ref=rss",
   "https://www.spiegel.de/kultur/tv/peter-hajek-gestorben-kommissar-rex-erfinder-und-apropos-film-macher-a-7ea85c31-15f8-4a27-823e-b74a7698aad8#ref=rss",
@@ -2139,6 +2211,7 @@
   "https://www.spiegel.de/politik/klimaschutz-umweltverband-klagt-gegen-fossile-vorhaben-der-bundesregierung-a-a8219faa-9932-43ac-af16-d849e4d0036d#ref=rss",
   "https://www.spiegel.de/politik/spd-manuela-schwesig-oder-boris-pistorius-einer-von-beiden-muss-die-kopflose-partei-retten-meinung-a-ce58b1ca-17a2-438d-a073-815e32b24b6b#ref=rss",
   "https://www.spiegel.de/psychologie/kinder-neid-und-zigaretten-ich-bin-dann-mal-abhaengig-a-a38565a3-067c-4633-9c58-429fc9d7db6b#ref=rss",
+  "https://www.spiegel.de/sport/basketball/new-york-knicks-widerstand-gegen-besuch-bei-us-praesident-donald-trump-a-dd035ce4-238a-4844-b566-484b79d0984e#ref=rss",
   "https://www.spiegel.de/sport/formel1/formel-1-in-katar-unverschaemte-dominanz-von-mercedes-die-pressestimmen-a-81003ce7-38fc-4ce9-a62f-0bf0e089a1b7#ref=rss",
   "https://www.spiegel.de/sport/fussball/dynamo-dresden-kriminelle-vereinigung-debatte-um-verhaeltnismaessigkeit-der-razzia-a-b187567e-4b07-422e-822c-54315818adc1#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-bundesliga-jess-thorup-soll-union-berlin-vor-dem-abstieg-retten-a-08ec0b62-ff94-4488-b199-2366835603ad#ref=rss",
@@ -2300,6 +2373,7 @@
   "https://www.welt.de/politik/ausland/article6b0dc20e741a4ef94784e8e6/israel-militaerstaatsanwaltschaft-beantragt-erstmals-todesstrafe-fuer-palaestinenser.html",
   "https://www.welt.de/politik/ausland/article6b0dd98c741a4ef94784e9f0/schweden-kristersson-bleibt-regierungschef-und-verspricht-wachstum-und-wohlstand.html",
   "https://www.welt.de/politik/ausland/article6b0df10639eb86163fa245a2/griechenland-tausende-migranten-kommen-in-kurzer-zeit-auf-kreta-an-unterkuenfte-ueberfuellt.html",
+  "https://www.welt.de/politik/ausland/article6b0e1994741a4ef94784eb41/praesidenten-wahl-macron-verbietet-trump-einmischung-in-franzoesischen-wahlkampf.html",
   "https://www.welt.de/politik/ausland/plus6accb77e917c96cff556d90e/ukraine-krieg-die-ukrainer-haben-es-geschafft-das-momentum-zu-drehen-das-neue-szenario-fuer-ein-kriegsende.html",
   "https://www.welt.de/politik/ausland/plus6b09903483a96bc174605522/sabotage-charakter-eines-unkonventionellen-krieges-das-ausmass-der-russischen-attacken-auf-europa.html",
   "https://www.welt.de/politik/ausland/plus6b09903483a96bc174605522/sabotage-russland-nutzt-die-angriffe-gezielt-um-sich-auf-eine-ausweitung-des-krieges-vorzubereiten.html",
@@ -2335,6 +2409,7 @@
   "https://www.welt.de/vermischtes/article6b0dcadc8ded4969bbad6155/nrw-kinder-sollen-in-chatgruppe-toetung-von-klassenkameradin-geplant-haben.html",
   "https://www.welt.de/vermischtes/article6b0df34739eb86163fa245bb/hannover-professor-an-hochschule-lebensgefaehrlich-verletzt-taeter-auf-der-flucht.html",
   "https://www.welt.de/vermischtes/article6b0e00e739eb86163fa24626/alkoholisiert-am-steuer-zwei-autofahrer-mit-fast-vier-promille-erst-durch-unfaelle-gestoppt.html",
+  "https://www.welt.de/vermischtes/article6b0e145a39eb86163fa24663/anklage-in-las-vegas-bestattungsunternehmer-liess-hunderte-eingeaescherte-leichen-in-der-wueste-verstreuen.html",
   "https://www.welt.de/vermischtes/plus6b09b637741a4ef94784a99b/carnival-cruises-sechs-tage-karibik-kreuzfahrt-fuer-711-euro-was-soll-schon-passieren.html",
   "https://www.welt.de/wirtschaft/article6b0d3e4a39eb86163fa23036/kritik-an-koalition-enttaeuschung-ist-riesig-unternehmen-stellen-bundesregierung-desastroeses-zeugnis-aus.html",
   "https://www.welt.de/wirtschaft/article6b0d405739eb86163fa23083/pendelverkehr-jetzt-muss-die-deutsche-bahn-auf-uralte-zuege-zurueckgreifen.html",
