@@ -1,8 +1,18 @@
 {
  "since": "2026-12-01T05:15+01:00",
- "updatedAt": "2026-12-01T23:24+01:00",
+ "updatedAt": "2026-12-02T00:24+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-01T23:21:11+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
+    "importance": 3,
+    "text": {
+     "tr": "Berkshire Hathaway'in efsanevi CEO'su ve milyarder yatırımcı Warren Buffett 96 yaşında hayatını kaybetti.",
+     "de": "Der legendäre Investor und ehemalige Berkshire-Hathaway-CEO Warren Buffett ist im Alter von 96 Jahren gestorben."
+    }
+   },
    {
     "time": "2026-12-01T22:28:00+01:00",
     "source": "Der Spiegel",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Birleşmiş Milletler raporunda, İsrail'in Lübnan'daki eylemlerinde savaş suçları işlediğine dair makul gerekçeler bulunduğu açıklandı.",
      "de": "Ein UN-Bericht wirft Israel Kriegsverbrechen und Massenvertreibungen im Libanon vor, was die israelische Regierung dementiert."
-    }
-   },
-   {
-    "time": "2026-12-01T16:02:10+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
-    "importance": 3,
-    "text": {
-     "tr": "Yemen ile Suudi Arabistan sınırına yakın bir bölgede Husilerin düzenlediği füze saldırısında en az 60 asker hayatını kaybetti.",
-     "de": "Bei einem Raketenangriff der Huthi-Rebellen nahe der saudi-arabischen Grenze wurden mindestens 60 jemenitische Soldaten getötet."
     }
    }
   ],
@@ -213,6 +213,16 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-01T23:21:11+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
+    "importance": 3,
+    "text": {
+     "tr": "Berkshire Hathaway'in efsanevi CEO'su ve milyarder yatırımcı Warren Buffett 96 yaşında hayatını kaybetti.",
+     "de": "Der legendäre Investor und ehemalige Berkshire-Hathaway-CEO Warren Buffett ist im Alter von 96 Jahren gestorben."
+    }
+   },
    {
     "time": "2026-12-01T22:28:00+01:00",
     "source": "Der Spiegel",
@@ -601,16 +611,6 @@
     "text": {
      "tr": "TG Jones mağazalarının sahibi Modella Capital, karlı bir iş modeli için 100'den fazla şubenin kapanabileceğini belirtti.",
      "de": "Der Eigentümer von TG Jones, Modella Capital, erwägt die Schließung von mehr als 100 Filialen zur Restrukturierung."
-    }
-   },
-   {
-    "time": "2026-12-01T06:41:45+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
-    "importance": 2,
-    "text": {
-     "tr": "Avustralya'da polis memurunu öldüren firari zanlıya yardım ettikleri iddiasıyla üç eyalette sekiz kişi tutuklandı.",
-     "de": "In Australien wurden acht Personen in drei Bundesstaaten festgenommen, weil sie einem flüchtigen Polizistenmörder geholfen haben sollen."
     }
    }
   ],
@@ -1609,6 +1609,7 @@
   "https://mainichi.jp/articles/20261201/k00/00m/030/318000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/043000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/057000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/073000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/088000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/171000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/178000c",
@@ -1629,6 +1630,8 @@
   "https://mainichi.jp/articles/20261201/k00/00m/200/232000c",
   "https://mainichi.jp/articles/20261201/k00/00m/200/239000c",
   "https://mainichi.jp/articles/20261201/k00/00m/200/284000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/023000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/026000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/078000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/080000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/102000c",
@@ -1647,6 +1650,7 @@
   "https://mainichi.jp/articles/20261201/k00/00m/310/270000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/288000c",
   "https://mainichi.jp/articles/20261201/k00/00m/310/290000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/030/005000c",
   "https://news.web.nhk/newsweb/na/nd-20261201de84123",
   "https://news.web.nhk/newsweb/na/nd-20261201de84148",
   "https://news.web.nhk/newsweb/na/nd-20261201de84167",
@@ -1736,6 +1740,7 @@
   "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo",
   "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
   "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+  "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
   "https://www.bbc.co.uk/news/articles/cmn907005893o",
   "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo",
   "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
@@ -2135,6 +2140,8 @@
   "https://www.evrensel.net/haber/6012091/emep-genel-baskani-aslan-dan-10-aydir-tutuklu-olan-esp-liler-icin-tahliye-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012092/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012093/hangi-illerde-okullar-tatil-2-aralik-carsamba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012094/mourinho-dan-arda-guler-elestirilerine-yanit-saygi-duyuyorum-ama-karari-ben-veririm?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012095/tbb-engelli-haklari-komisyonu-ndan-otv-duzenlemesine-karsi-durusmaya-katilim-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/gesundheit/warum-frauen-eine-sterilisation-erwaegen-gynaekologin-klaert-ueber-den-eingriff-auf-accg-201270964.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/boris-schumatskys-roman-die-seine-fliesst-ins-schwarze-meer-201633422.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/die-philosophin-lisz-hirn-plaediert-fuer-mehr-gehorsam-201666896.html",
@@ -2182,6 +2189,7 @@
   "https://www.faz.net/aktuell/politik/ausland/zypern-erfuellt-alle-auflagen-eu-kommission-empfiehlt-schengen-beitritt-201735290.html",
   "https://www.faz.net/aktuell/politik/inland/die-zufriedenheit-mit-boris-rhein-in-hessen-sinkt-accg-201713691.html",
   "https://www.faz.net/aktuell/politik/inland/dobrindt-oder-kaniber-wer-beerbt-ilse-aigner-in-oberbayern-accg-201729260.html",
+  "https://www.faz.net/aktuell/politik/inland/geplante-kuerzungen-duerfen-wissenschaft-nicht-kaputtsparen-201734111.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-berliner-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-spd-politikerin-klose-deutet-kompromiss-bei-rentenreform-an-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/trier-kommilitonen-sollen-hinweise-auf-verdaechtiges-video-gegeben-haben-accg-201730702.html",
@@ -2255,18 +2263,24 @@
   "https://www.faz.net/video/proteste-in-spanien-nach-wahlsieg-der-pp-201734872.html",
   "https://www.faz.net/video/us-demokraten-waehlen-neuen-mehrheitsfuehrer-201732968.html",
   "https://www.france24.com/en/advances-in-hiv-treatment-allow-patients-to-live-a-normal-healthy-life",
+  "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies",
   "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
   "https://www.france24.com/en/asia-pacific/20261201-on-the-ground-and-from-paris-20-years-france-24-reporting-iran",
+  "https://www.france24.com/en/china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
   "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+  "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
   "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
   "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia",
   "https://www.france24.com/en/france/20261201-france-to-recieve-two-new-pandas-from-china-in-january",
+  "https://www.france24.com/en/ghana-banks-hit-by-cyber-attacks",
   "https://www.france24.com/en/media/20261201-20-years-of-france-24-read-our-prize-winning-web-documentaries",
   "https://www.france24.com/en/michael-caine-cinema-s-coolest-cockney-passes-away-at-93",
   "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
   "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
   "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+  "https://www.france24.com/en/tv-shows/a-propos/20261201-china-espionage-whether-not-nvidia-was-aware-it-must-be-held-accountable-expert-says",
   "https://www.france24.com/en/tv-shows/arts24/20261201-jeremy-dutcher-the-multi-award-winning-indigenous-artist-reshaping-canada-s-musical-story",
+  "https://www.france24.com/en/tv-shows/business/20261201-nearly-one-in-two-new-cars-sold-in-france-is-electric",
   "https://www.france24.com/en/tv-shows/down-to-earth/20261201-toxic-cocktail-scientists-warn-of-microplastics-and-chemicals-shed-by-car-tyres",
   "https://www.france24.com/en/tv-shows/entre-nous/20261201-sign-of-the-times-why-paris-is-removing-hundreds-of-road-signs",
   "https://www.france24.com/en/tv-shows/focus/20261201-afghan-girls-continue-education-in-secret-thanks-to-underground-school-network",
@@ -2378,6 +2392,7 @@
   "https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss",
   "https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss",
   "https://www.spiegel.de/sport/fussball/bundesliga-drei-spiele-sperre-fuer-joshua-kimmich-nach-taetlichkeit-a-9a24cf1e-db3b-4e35-a8a9-c6c1dff4b262#ref=rss",
+  "https://www.spiegel.de/sport/fussball/dfb-pokal-6-1-bayern-muenchen-schlaegt-hertha-bsc-michael-olise-und-aleksandar-pavlovic-ueberragen-a-8a3ddd7e-6eb0-4688-8b1e-4b26ed9a8af5#ref=rss",
   "https://www.spiegel.de/sport/fussball/dfb-pokal-im-liveticker-fc-bayern-muenchen-gegen-hertha-bsc-a-560dc9ff-549b-49f3-8ab1-f554561dfe95#ref=rss",
   "https://www.spiegel.de/sport/fussball/dfb-pokal-koeln-kommt-in-kiel-von-einem-0-2-zurueck-und-scheidet-trotzdem-aus-a-ae480341-176d-4353-a64c-63334fbcc61f#ref=rss",
   "https://www.spiegel.de/sport/fussball/dfb-pokal-so-sehen-sie-die-achtelfinalspiele-live-im-tv-a-d80554cb-3959-4efa-b3c1-865f3117451e#ref=rss",
@@ -2487,9 +2502,12 @@
   "https://www.theguardian.com/us-news/2026/dec/01/funeral-director-charged-remains-315-people-found-nevada-desert",
   "https://www.theguardian.com/us-news/2026/dec/01/grand-theft-auto-dc-carjacking-thanksgiving",
   "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
+  "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+  "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
   "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
   "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county",
   "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+  "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
   "https://www.theguardian.com/us-news/2026/dec/01/ohio-drag-ban-dolly-parton",
   "https://www.theguardian.com/us-news/2026/dec/01/ohio-teen-raylan-drake-saves-man-pinned-suv",
   "https://www.theguardian.com/us-news/2026/dec/01/pokemon-card-theft-florida",
@@ -2576,6 +2594,8 @@
   "https://www.welt.de/vermischtes/article6b0ef16bdc1375407706e22e/leben-nach-dem-ulmen-skandal-ich-haette-nicht-damit-gerechnet-dass-ich-so-extrem-durch-die-sch-muss-sagt-fernandes.html",
   "https://www.welt.de/vermischtes/article6b0f01da886684c1f15f2a16/englischer-star-schauspieler-michael-caine-im-alter-von-93-jahren-gestorben.html",
   "https://www.welt.de/vermischtes/article6b0f39b4741a4ef94785b6a8/ermittlungen-in-massachusetts-nach-ungeklaertem-todesfall-familie-von-kyle-kennedy-aeussert-sich-zur-todesursache.html",
+  "https://www.welt.de/vermischtes/article6b0f4eb939eb86163fa3295d/hollywood-star-nach-rassismus-vorwuerfen-john-wayne-flughafen-wird-umbenannt.html",
+  "https://www.welt.de/vermischtes/article6b0f4f7c741a4ef94785b746/huw-edwards-doku-ueber-wegen-kinderpornografie-verurteiltem-bbc-moderator-zurueckgezogen.html",
   "https://www.welt.de/wirtschaft/article6b0e924939eb86163fa2b543/ford-stellt-fahrzeugproduktion-in-koeln-bis-2028-komplett-ein-tausende-jobs-betroffen.html",
   "https://www.welt.de/wirtschaft/article6b0e9302886684c1f15ecad2/offener-brief-es-bleibt-nicht-mehr-die-zeit-112-forscher-fordern-die-verbrenner-wende.html",
   "https://www.welt.de/wirtschaft/article6b0eaff4dc13754077069530/trump-erwaegt-offenbar-staatsbeteiligung-an-nvidia.html",
