@@ -1,10 +1,52 @@
 {
  "since": "2026-12-01T05:15+01:00",
- "updatedAt": "2026-12-01T05:24+01:00",
+ "updatedAt": "2026-12-01T06:24+01:00",
  "countries": {
-  "de": [],
-  "tr": [],
+  "de": [
+   {
+    "time": "2026-12-01T06:02:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Berlin'deki SPD üyeleri, sol ve yeşillerle koalisyon kurulmasını savunan açık bir mektup yayımladı.",
+     "de": "Berliner SPD-Mitglieder werben in einem offenen Brief für eine Koalition mit Linken und Grünen."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-01T07:41:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye'de akaryakıt fiyatlarına yapılan zamla benzinin litresi 75 TL'yi, motorin ise 91 TL'yi aştı.",
+     "de": "In der Türkei sind die Kraftstoffpreise gestiegen, wodurch Benzin 75 TL und Diesel 91 TL pro Liter überschritten hat."
+    }
+   },
+   {
+    "time": "2026-12-01T05:54:19+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/01/abdde-1961den-bu-yana-ilk-askeri-infaz-karari-gecici-olarak-durduruldu",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de bir mahkeme, 2009'daki Fort Hood saldırısının faili Nidal Hasan'ın idam kararını geçici olarak durdurdu.",
+     "de": "Ein US-Gericht hat die für Donnerstag geplante Hinrichtung des Attentäters Nidal Hasan vorübergehend gestoppt."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-12-01T05:44:09+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, casusluk skandalı iddiaları üzerine ABD Kongresi'nde ifade veriyor.",
+     "de": "Nvidia-Chef Jensen Huang stellt sich im US-Kongress den Fragen zu einem Spionageskandal."
+    }
+   },
    {
     "time": "2026-12-01T05:18:58+01:00",
     "source": "tagesschau",
@@ -14,12 +56,43 @@
      "tr": "BM Genel Sekreteri Guterres'in halefini belirlemek için yapılan onuncu deneme oylamasında da bir sonuca ulaşılamadı.",
      "de": "Nach der zehnten Probeabstimmung im Rennen um die Nachfolge von UN-Generalsekretär Guterres gibt es weiterhin kein Ergebnis."
     }
+   },
+   {
+    "time": "2026-12-01T05:03:43+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'nın Victoria eyaletindeki seçimlerde İşçi Partisi'nin oyunun düşmesiyle Yeşiller ilk kez resmi muhalefet oldu.",
+     "de": "In Australien wurden die Grünen nach Stimmverlusten der Labor-Partei erstmals offizielle Opposition in Victoria."
+    }
    }
   ],
-  "jp": []
+  "jp": [
+   {
+    "time": "2026-12-01T14:04:21+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261201/k00/00m/010/099000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Temsilciler Meclisi, orantılı temsil milletvekili sayısının 31 azaltılmasına ilişkin yasa tasarısını kabul etti.",
+     "de": "Das japanische Unterhaus hat einen Gesetzentwurf zur Reduzierung von 31 Sitzen bei der Verhältniswahl verabschiedet."
+    }
+   }
+  ]
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-01T05:44:09+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, casusluk skandalı iddiaları üzerine ABD Kongresi'nde ifade veriyor.",
+     "de": "Nvidia-Chef Jensen Huang stellt sich im US-Kongress den Fragen zu einem Spionageskandal."
+    }
+   },
    {
     "time": "2026-12-01T05:18:58+01:00",
     "source": "tagesschau",
@@ -28,12 +101,105 @@
     "text": {
      "tr": "BM Genel Sekreteri Guterres'in halefini belirlemek için yapılan onuncu deneme oylamasında da bir sonuca ulaşılamadı.",
      "de": "Nach der zehnten Probeabstimmung im Rennen um die Nachfolge von UN-Generalsekretär Guterres gibt es weiterhin kein Ergebnis."
+    }
+   },
+   {
+    "time": "2026-12-01T05:03:43+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'nın Victoria eyaletindeki seçimlerde İşçi Partisi'nin oyunun düşmesiyle Yeşiller ilk kez resmi muhalefet oldu.",
+     "de": "In Australien wurden die Grünen nach Stimmverlusten der Labor-Partei erstmals offizielle Opposition in Victoria."
+    }
+   }
+  ],
+  "de": [
+   {
+    "time": "2026-12-01T06:02:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Berlin'deki SPD üyeleri, sol ve yeşillerle koalisyon kurulmasını savunan açık bir mektup yayımladı.",
+     "de": "Berliner SPD-Mitglieder werben in einem offenen Brief für eine Koalition mit Linken und Grünen."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-01T07:41:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye'de akaryakıt fiyatlarına yapılan zamla benzinin litresi 75 TL'yi, motorin ise 91 TL'yi aştı.",
+     "de": "In der Türkei sind die Kraftstoffpreise gestiegen, wodurch Benzin 75 TL und Diesel 91 TL pro Liter überschritten hat."
+    }
+   },
+   {
+    "time": "2026-12-01T05:54:19+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/01/abdde-1961den-bu-yana-ilk-askeri-infaz-karari-gecici-olarak-durduruldu",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de bir mahkeme, 2009'daki Fort Hood saldırısının faili Nidal Hasan'ın idam kararını geçici olarak durdurdu.",
+     "de": "Ein US-Gericht hat die für Donnerstag geplante Hinrichtung des Attentäters Nidal Hasan vorübergehend gestoppt."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-01T14:04:21+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261201/k00/00m/010/099000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Temsilciler Meclisi, orantılı temsil milletvekili sayısının 31 azaltılmasına ilişkin yasa tasarısını kabul etti.",
+     "de": "Das japanische Unterhaus hat einen Gesetzentwurf zur Reduzierung von 31 Sitzen bei der Verhältniswahl verabschiedet."
     }
    }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261201/k00/00m/010/058000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/010/099000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/030/072000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/043000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/057000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/088000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/050/010000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/200/056000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/080000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/102000c",
+  "https://news.web.nhk/newsweb/na/nd-20261201de84148",
   "https://news.web.nhk/newsweb/na/nd-20261201de84260",
-  "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html"
+  "https://news.web.nhk/newsweb/na/nd-20261201de84311",
+  "https://tr.euronews.com/2026/12/01/abdde-1961den-bu-yana-ilk-askeri-infaz-karari-gecici-olarak-durduruldu",
+  "https://tr.euronews.com/2026/12/01/giritte-artan-gocmen-akini-yunanistan-siginma-basvurularini-durdurabilir",
+  "https://tr.euronews.com/2026/12/01/kanada-hukumeti-yapay-zeka-destekli-siber-saldirinin-hedefi-oldugunu-acikladi",
+  "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+  "https://www.dw.com/tr/tüi̇k-e-göre-5-5-milyon-kişi-neden-işsiz-sayılmıyor/a-80099626",
+  "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+  "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
+  "https://www.evrensel.net/haber/6011922/akaryakitta-yeni-zam-motorin-91-tl-yi-benzin-75-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6011923/cd-ve-dvd-teknolojisinin-oncusu-james-t-russell-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/besser-leben/gesundheit/warum-frauen-eine-sterilisation-erwaegen-gynaekologin-klaert-ueber-den-eingriff-auf-accg-201270964.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html",
+  "https://www.faz.net/aktuell/politik/inland/dobrindt-oder-kaniber-wer-beerbt-ilse-aigner-in-oberbayern-accg-201729260.html",
+  "https://www.faz.net/aktuell/sport/wintersport/jeremie-heitz-freeride-skifahrer-an-der-grenze-des-moeglichen-accg-201708913.html",
+  "https://www.faz.net/aktuell/wirtschaft/ruestungsausgaben-in-der-eu-kaum-wachstum-aber-steigende-schulden-accg-201729932.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-fuehrt-kuenftig-die-demokraten-im-us-senat-f-a-z-fruehdenker-201732212.html",
+  "https://www.japantimes.co.jp/business/2026/12/01/markets/beijing-sliding-stocks/",
+  "https://www.japantimes.co.jp/news/2026/12/01/japan/society/japan-buzzword-2026-figure-skating/",
+  "https://www.japantimes.co.jp/sports/2026/12/01/more-sports/panthers-bucs-mnf/",
+  "https://www.japantimes.co.jp/sports/2026/12/01/soccer/pochettino-man-utd-transfers/",
+  "https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss",
+  "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+  "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+  "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+  "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
+  "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election"
  ]
 }
