@@ -1,0 +1,1013 @@
+{
+ "date": "2026-12-01",
+ "updatedAt": "2026-12-01T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "f3cc084fe1158a70",
+   "overview": "Im Zentrum der deutschen Nachrichten stehen heute schwere innenpolitische Auseinandersetzungen in der Koalition. Während um die Rentenreform und ein großes Energiepaket gerungen wird, sorgte eine kurzzeitige Gefährdungslage am Weihnachtsmarkt in Trier für bundesweite Aufmerksamkeit und einen Großeinsatz der Polizei. Wirtschaftlich brachte der Rückgang der Inflation auf 2,6 Prozent im November eine leichte Entlastung, während aussenpolitisch die Gespräche von Bundeskanzler Friedrich Merz in Rom im Fokus standen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Sicherheitslage in Trier: Gesuchter Mann festgenommen",
+     "summary": "Nach einer stundenlangen Gefährdungslage und der Räumung des Weihnachtsmarktes in Trier hat die Polizei den gesuchten Verdächtigen festgenommen. Bei dem Festgenommenen handelt es sich um einen 22-jährigen Studenten aus Jordanien.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+     "time": "2026-11-30T19:57:56+01:00"
+    },
+    {
+     "title": "Rentengespräche im Kanzleramt ohne neuen Stand",
+     "summary": "Die schwarz-rote Koalition ringt weiterhin um eine Lösung im Rentenstreit. Auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand, während die Fraktionschefs beider Seiten zu Kompromissen aufrufen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+     "time": "2026-12-01T02:29:49+01:00"
+    },
+    {
+     "title": "Bundeskanzler Merz in Rom: Treffen mit Meloni und Papst",
+     "summary": "Bundeskanzler Friedrich Merz traf nach einer Audienz bei Papst Leo in Rom mit Italiens Ministerpräsidentin Meloni zusammen. Einigkeit bestand in Sicherheitsfragen und der Ukraine-Hilfe, während beim EU-Haushalt Differenzen blieben.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+     "time": "2026-11-30T18:48:59+01:00"
+    },
+    {
+     "title": "BGH entscheidet über Haftung für Corona-Impfschäden",
+     "summary": "Der Bundesgerichtshof hat entschieden, dass der Staat bei ärztlichen Fehlern während der Corona-Impfungen haftet. Nun wurde geklärt, wie sich die Verantwortung zwischen Bund und Ländern aufteilt.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+     "time": "2026-11-30T18:23:05+01:00"
+    },
+    {
+     "title": "Proteste gegen geplante AfD-Ministerpräsidentenwahl in Sachsen-Anhalt",
+     "summary": "Angesichts der möglichen Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt planen SPD, Linke und Grüne Proteste vor Ort. Die Parteien wollen ein Zeichen gegen das Bündnis setzen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+     "time": "2026-11-30T10:45:51+01:00"
+    },
+    {
+     "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+     "summary": "Die Verbraucherpreise in Deutschland sind im November um 2,6 Prozent im Vergleich zum Vorjahresmonat gestiegen. Im Vormonat Oktober hatte die Teuerungsrate noch bei 2,8 Prozent gelegen.",
+     "category": "Inflation",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+     "time": "2026-11-30T15:27:43+01:00"
+    },
+    {
+     "title": "Koalition erzielt Einigung bei XXL-Energiepaket",
+     "summary": "Nach monatelangem Ringen hat sich die Bundesregierung auf ein großes Energiepaket geeinigt. Bundeswirtschaftsministerin Reiche musste dabei einige Kompromisse eingehen, während neue politische Auseinandersetzungen drohen.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d#ref=rss",
+     "time": "2026-11-30T22:11:00+01:00"
+    },
+    {
+     "title": "Direkte ICE-Verbindung zwischen Berlin und Paris startet wieder",
+     "summary": "Die direkte Zugverbindung zwischen Berlin und Paris wird ab Mitte Dezember reaktiviert. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg in die französische Hauptstadt.",
+     "category": "Verkehr",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
+     "time": "2026-11-30T14:43:37+01:00"
+    },
+    {
+     "title": "Importpreise steigen so stark wie seit Jahren nicht",
+     "summary": "Die Einfuhrpreise für die deutsche Wirtschaft haben im Oktober den stärksten Anstieg seit fast vier Jahren verzeichnet. Hauptursache für den Anstieg waren vor allem die gestiegenen Kosten für Energie.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/importpreise-steigen-so-stark-wie-seit-fast-vier-g年から-nicht-mehr-a-1b9661f3-c6d3-4597-880e-2553ade1f2ec#ref=rss",
+     "time": "2026-11-30T08:43:00+01:00"
+    },
+    {
+     "title": "Ökonomen kritisieren Rentenkonzept von Minister Schweitzer",
+     "summary": "Das von Bundesarbeitsminister Alexander Schweitzer vorgelegte Rentenkonzept stößt bei Wirtschaftsexperten auf scharfe Kritik. Die geplanten Reformen gehen vielen Ökonomen nicht weit genug, um das System langfristig zu sichern.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
+     "time": "2026-11-30T13:49:24+01:00"
+    },
+    {
+     "title": "Hinweise auf Cyberattacke: Deutschlandticket-App offline",
+     "summary": "Zahlreiche Fahrkarten-Apps, darunter auch die für das Deutschlandticket, zeigen seit Tagen Fehlfunktionen und bleiben offline. Grund für die Störungen dürften gezielte Cyberattacken sein.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-30T22:24:00+01:00"
+    },
+    {
+     "title": "Großer Netztest für Deutschland offenbart klaren Sieger",
+     "summary": "Ein aktueller Mobilfunktest zeigt deutliche Qualitätsunterschiede zwischen den Anbietern Telekom, Vodafone, O2 und 1&1 in Deutschland. Insbesondere der Vergleich auf Bahnstrecken und Landstraßen lieferte überraschende Ergebnisse.",
+     "category": "Telekommunikation",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/wirtschaft/plus6b09923c83a96bc17460557b/connect-mobilfunktest-der-grosse-netztest-fuer-deutschland-fuer-ueberraschend-klaren-sieger.html",
+     "time": "2026-11-30T23:37:24+00:00"
+    },
+    {
+     "title": "Störungen bei Banking-Apps von Sparkasse, ING und weiteren Banken",
+     "summary": "Nutzer zahlreicher deutscher Banken und Sparkassen klagen über massive technische Probleme. In den Apps lassen sich derzeit weder Kontostände abrufen noch Transaktionen durchführen.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Stoerungen-bei-zahlreichen-Banking-Apps-11542992.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-30T14:21:00+01:00"
+    },
+    {
+     "title": "Raspberry Pi OS stellt auf tägliche Downloads für mehr Sicherheit um",
+     "summary": "Aufgrund der hohen Anzahl neuer Sicherheitslücken stellen die Entwickler von Raspberry Pi künftig täglich frische Image-Dateien bereit. Damit soll die Systemsicherheit deutlich erhöht werden.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Raspberry-Pi-OS-taeglich-frische-Downloads-fuer-hoeheren-Sicherheit-11543407.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-30T18:00:00+01:00"
+    },
+    {
+     "title": "EU-Kommission will 36 Gigawatt Rechenkapazität bis 2030 aufbauen",
+     "summary": "Getrieben durch den KI-Boom plant die EU-Kommission den massiven Ausbau europäischer Rechenkapazitäten. Bis 2030 sollen ehrgeizige Ziele zur Stärkung der digitalen Infrastruktur und Halbleiterfertigung erreicht werden.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543417.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-11-30T18:43:00+01:00"
+    },
+    {
+     "title": "Deutsche Basketballer verabschieden sich mit Niederlage gegen Polen",
+     "summary": "Nach der erfolgreichen WM-Qualifikation haben sich die deutschen Basketballer mit einer Niederlage gegen Polen aus dem Länderspiel-Jahr verabschiedet. Die Aufholjagd des Welt- und Europameisters kam im letzten Abschnitt zu spät.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/basketball/nationalmannschaft/deutschlands-aufholjagd-kommt-gegen-polen-zo-spaet,wm-qualifikation-dbb-polen-100.html",
+     "time": "2026-11-30T23:50:10+01:00"
+    },
+    {
+     "title": "Füchse Berlin siegen dank Gidsel-Gala deutlich gegen Hannover",
+     "summary": "Handball-Pokalsieger Füchse Berlin hat seine Siegesserie in der Bundesliga fortgesetzt. Angeführt von einem glänzend aufgelegten Mathias Gidsel bezwang der Hauptstadtklub Hannover-Burgdorf klar mit 35:27.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/rbb/rbb-handball-fuechse-siegen-dank-gidsel-gala-deutlich-gegen-hannover-100.html",
+     "time": "2026-11-30T21:04:33+01:00"
+    },
+    {
+     "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
+     "summary": "Auf der Mitgliederversammlung hat der Bundesligist Mainz 05 einen neuen Umsatzrekord vermeldet. Durch die Teilnahme an der Conference League schloss der Verein das Geschäftsjahr positiv ab.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel#omrss",
+     "time": "2026-11-30T20:08:44+00:00"
+    },
+    {
+     "title": "Tim Stützle trifft beim Auswärtssieg der Ottawa Senators",
+     "summary": "Dank eines starken Auftritts und eines Treffers des deutschen Stars Tim Stützle haben die Ottawa Senators ihr NHL-Gastspiel bei den Nashville Predators nach einem Rückstand noch gedreht.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/stuetzle-schliesst-eiskalt-ab-senators-denken-monday-night-game-1276699/video#omrss",
+     "time": "2026-11-30T22:08:54+00:00"
+    },
+    {
+     "title": "Machbare Auftaktaufgaben für deutsche Dartsprofis bei der WM",
+     "summary": "Bei der Auslosung für die Darts-WM in London haben die deutschen Profis überwiegend lösbare Aufgaben erhalten. Erstmals in der Geschichte des Turniers gehen neun deutsche Spieler an den Start.",
+     "category": "Darts",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/darts/loesbare-auftaktaufgaben-fuer-deutsche-profis,auslosung-wm-108.html",
+     "time": "2026-11-30T19:28:02+01:00"
+    },
+    {
+     "title": "Jörg Pilawa gewinnt wichtigen Prozess gegen Burda-Verlag",
+     "summary": "In einem Rechtsstreit mit dem Burda-Verlag hat Moderator Jörg Pilawa einen wichtigen Erfolg errungen. Das Gericht urteilte, dass das Persönlichkeitsrecht auch durch fotomontierte Umgebungen verletzt werden kann.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/fotomontage-joerg-pilawa-gewinnt-gegen-burda-verlag-201731158.html",
+     "time": "2026-11-30T17:38:51+00:00"
+    },
+    {
+     "title": "Peter Hajek ist tot: »Kommissar Rex«-Erfinder gestorben",
+     "summary": "Der bekannte Filmemacher, Journalist und Schöpfer der Erfolgsserie „Kommissar Rex“, Peter Hajek, ist im Alter von 85 Jahren gestorben. Er prägte jahrzehntelang die Fernseh- und Filmlandschaft.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/kultur/tv/peter-hajek-gestorben-kommissar-rex-erfinder-und-apropos-film-macher-a-7ea85c31-15f8-4a27-823e-b74a7698aad8#ref=rss",
+     "time": "2026-11-30T12:23:00+01:00"
+    },
+    {
+     "title": "Gericht stoppt Reform des Deutschlandfunks nicht",
+     "summary": "Ein juristischer Versuch, die umstrittene Reform von Fachmagazinen beim Deutschlandfunk zu stoppen, ist gescheitert. Das Gericht wies entsprechende Anträge ab, womit die Verantwortlichen vorerst freie Hand haben.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/gericht-stoppt-deutschlandfunk-reform-nicht-201730734.html",
+     "time": "2026-11-30T17:19:26+00:00"
+    },
+    {
+     "title": "Unternehmen wie Bayer und Evonik lösen ihre Kunstsammlungen auf",
+     "summary": "Eigene Kunstsammlungen galten lange als Prestigeprojekte großer Unternehmen. Nach Bayer lässt nun auch Evonik bedeutende Bestände versteigern, da solche Sammlungen nicht mehr als zeitgemäß gelten.",
+     "category": "Kunst",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/auktionen-in-koeln-warum-stossen-unternehmen-wie-bayer-oder-evonik-ihre-kunstsammlungen-ab-201708586.html",
+     "time": "2026-11-30T19:31:05+00:00"
+    },
+    {
+     "title": "Heino und die Neuauflage des Marschlieds „Erika“",
+     "summary": "Die Neuaufnahme eines Wehrmacht-Marschlieds durch den Sänger Heino sorgt für anhaltende Kritik. Während der Musiker angibt, das Lied reinwaschen zu wollen, sehen Kritiker darin kalkulierte Provokation.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/heino-und-erika-warum-der-remix-das-ns-lied-nicht-reinwaescht-201731023.html",
+     "time": "2026-11-30T16:13:20+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "d3a1e093468e7ee4",
+   "overview": "Im Zentrum der politischen Agenda in der Türkei standen heute die Debatten um den an einer belgischen Universität erworbenen Hochschulabschluss des Istanbuler Bürgermeisteramtsinhabers Ekrem İmamoğlu und die Äußerungen des Parteivorsitzenden Özgür Özel dazu. Im Wirtschaftsbericht ragten die neue, mit einer Auslösequote von fünf Prozent versehene Obergrenze für Kursunterbrechungen an der Börsen Istanbul sowie die Verlängerung des Erdgasliefervertrags zwischen BOTAŞ und Gazprom um drei Jahre heraus. Im Sport trennten sich Beşiktaş und Galatasaray im Derby mit einem 1:1-Unentschieden, während im Kultursektor die bevorstehenden, reichhaltigen Festival- und Veranstaltungsprogramme in Istanbul Aufmerksamkeit erregten.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Imamoğlus Diplom und die Debatte um die Präsidentschaftskandidatur",
+     "summary": "Der Vorsitzende der Yeni-Partei, Özgür Özel, gab bekannt, dass der inhaftierte Istanbuler Bürgermeister Ekrem İmamoğlu einen Bachelor-Abschluss an einer Universität in Belgien erworben hat. Özel erklärte, dass mit diesem Diplom kein rechtliches Hindernis mehr für eine Präsidentschaftskandidatur İmamoğlus bestehe. Die Universitätsleitung bestätigte, dass die akademischen Standards gewahrt wurden und der Prozess regelkonform verlief.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cjp3vxe706e9o",
+     "time": "2026-11-30T16:58:01+00:00"
+    },
+    {
+     "title": "Minister Güler sendet F-35-Botschaft im Pentagon",
+     "summary": "Der Minister für Nationale Verteidigung, Yaşar Güler, traf im Rahmen seiner Washington-Kontakte im Pentagon mit seinem US-Amtskollegen Pete Hegseth zusammen. Güler betonte, dass die Wiedereingliederung der Türkei in das F-35-Programm und die Erfüllung der Bestellung von 100 Flugzeugen gemäß den ursprünglichen Vertragsbedingungen eine strategische Priorität darstellen.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/bakan-gulerden-pentagonda-f-35-mesaji-100-ucaklik-siparis-stratejik-2087234",
+     "time": "2026-12-01T02:30:44+03:00"
+    },
+    {
+     "title": "Meteorologie gibt Gelbwarnung für 18 Provinzen heraus",
+     "summary": "Das Amt für Meteorologie hat wegen erwarteter heftiger Niederschläge und Stürme eine Gelbwarnung für 18 Provinzen herausgegeben. Während für die inneren und westlichen Regionen sinkende Temperaturen prognostiziert werden, wird an den Küsten von Marmara und der Ägäis mit Windgeschwindigkeiten von bis zu 90 Stundenkilometern gerechnet.",
+     "category": "Wetter",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/meteorolojiden-18-il-icin-sari-kodlu-uyari-kuvvetli-yagis-yogun-kar-ve-2087241",
+     "time": "2026-12-01T07:07:00+03:00"
+    },
+    {
+     "title": "Gerichtsentscheidung über Justizaufsicht im Halk-TV-Ermittlungsverfahren",
+     "summary": "Die im Rahmen der Ermittlungen gegen den Besitzer von Halk TV, Cafer Mahiroğlu, festgenommenen Verdächtigen wurden an das Gericht überstellt. Im Zuge des Verfahrens wurden gegen einige Personen, darunter bekannte Namen, Auflagen zur richterlichen Kontrolle verhängt.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+     "time": "2026-12-01T01:02:03+00:00"
+    },
+    {
+     "title": "Fähr- und Seebusverbindungen wegen Sturm abgesagt",
+     "summary": "Die Verbindungen der Bursa-Seebusse (BUDO) sowie die Fährüberfahrten in der Dardanellen-Straße wurden aufgrund ungünstiger Witterungsbedingungen und Stürme gestrichen. Die Behörden forderten die Bürger auf, sich vor Reisen über die Abfahrtszeiten zu informieren.",
+     "category": "Verkehr",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/budo-ve-canakkalede-feribot-seferleri-iptal/?utm_source=rss&utm_medium=rss&utm_campaign=budo-ve-canakkalede-feribot-seferleri-iptal",
+     "time": "2026-11-30T21:02:00+00:00"
+    },
+    {
+     "title": "Neue Handelsregel an der Börse Istanbul: Aufwärtsgerichteter Unterbrecher",
+     "summary": "Eine neue Regelung für Aktien, die am Aktienmarkt der Börse Istanbul im fortlaufenden Handel gehandelt werden, ist zum 1. Dezember in Kraft getreten. Gemäß der offiziellen Bekanntmachung wird ein aufwärtsgerichteter Handelsunterbrechungsmechanismus mit einer Auslösequote von fünf Prozent auf Aktienbasis angewendet.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/borsa-istanbuldan-v-islem-kurali-yukari-yonlu-devre-kesici-devrede-2087242",
+     "time": "2026-12-01T07:16:00+03:00"
+    },
+    {
+     "title": "Erdgasabkommen zwischen der Türkei und Russland verlängert",
+     "summary": "Möglicherweise zufolge Moskauer Angaben wurden die Erdgaslieferverträge zwischen dem russischen Energiekonzern Gazprom und dem türkischen Staatsunternehmen BOTAŞ um drei Jahre verlängert. Darüber hinaus wurde bekannt gegeben, dass der russische Produzent Novatek im Januar Lieferungen in die Türkei aufnehmen wird.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Euronews Türkçe İş",
+     "url": "https://tr.euronews.com/2026/11/30/rusya-turkiye-gaz-anlasmasi-uc-yil-uzatildi-ab-rus-gazini-asamali-olarak-birakiyor",
+     "time": "2026-11-30T15:20:15+01:00"
+    },
+    {
+     "title": "Parlamentsarbeit zur Streichung von Krankenversicherungsschulden beginnt",
+     "summary": "Auf der Agenda der Großen Nationalversammlung der Türkei stehen in der neuen Woche wichtige Regelungen in den Bereichen soziale Sicherheit und Energie. Mit den zu erörternden Gesetzesentwürfen ist geplant, die Schulden der Allgemeinen Krankenversicherung zu streichen, was rund zwei Millionen Menschen betrifft.",
+     "category": "Arbeitswelt",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/gss-borclarinin-silinmesi-icin-meclis-mesaisi-basliyor-2-milyon-kisiyi-ilgilendiriyor",
+     "time": "2026-11-30T16:53:00+03:00"
+    },
+    {
+     "title": "Erwarteter Preisanstieg bei Kraftstoffen aufgrund von Verbrauchssteuern",
+     "summary": "Es wird erwartet, dass die Benzin- und Dieselpreise aufgrund von Anpassungen der Verbrauchssteuer steigen werden. Es wird prognostiziert, dass die zuletzt gesunkenen Dieselpreise durch den neuen Aufschlag wieder steigen werden.",
+     "category": "Kraftstoff",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-bu-gece-degisecek-2560642",
+     "time": "2026-11-30T11:48:00+03:00"
+    },
+    {
+     "title": "Verfassungsgerichtsentscheidung zur Abfindungsobergrenze",
+     "summary": "Das Verfassungsgericht hat den Antrag auf Aufhebung der Obergrenze für Abfindungszahlungen abgelehnt und die Beibehaltung der bisherigen Praxis beschlossen. Die Gerichtsentscheidung betrifft Millionen von Arbeitnehmern direkt.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/kidem-tazminatinda-milyonlarca-calisani-ilgilendiren-karar-ust-sinir-yururlukte-kalacak-2560675",
+     "time": "2026-11-30T12:45:00+03:00"
+    },
+    {
+     "title": "Übertragungsrechte-Ausschreibung für Süper Lig und 1. Liga abgeschlossen",
+     "summary": "Der vom Türkischen Fußballverband durchgeführte Ausschreibungsprozess für die Übertragungsrechte der Süper Lig und der 1. Liga wurde abgeschlossen. Die offiziellen Ergebnisse wurden der Öffentlichkeit mitgeteilt.",
+     "category": "Medien",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/super-lig-1-lig-yayin-ihalesi-sonuclandi-h229672.html",
+     "time": "2026-11-30T17:30:28+03:00"
+    },
+    {
+     "title": "Türkischer Preis für den in Bursa produzierten Dacia Striker bekannt gegeben",
+     "summary": "Die türkischen Preise für das Modell Dacia Striker, das im Oyak-Renault-Werk in Bursa produziert werden soll, sind in der Kasko-Liste aufgetaucht. Der Einstiegspreis des Fahrzeugs, das voraussichtlich im Dezember auf den Markt kommen wird, wurde festgelegt.",
+     "category": "Automobil",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/dacia-striker-in-fiyati-belli-oldu-h229702.html",
+     "time": "2026-11-30T17:25:10+03:00"
+    },
+    {
+     "title": "GTA-VI-Effekt kurbelt Verkäufe anderer Rockstar-Spiele an",
+     "summary": "Nach der Veröffentlichung des neuen Spiels von Rockstar Games verzeichnet das Unternehmen dank des erneuten Erwerbs älterer Titel durch PC-Spieler einen Umsatzschub. Spieler zeigen wieder vermehrt Interesse an früheren Produktionen.",
+     "category": "Gaming",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/gta-vi-etkisiyle-diger-rockstar-oyunlarinin-satislari-ivmeleniyor-2560825",
+     "time": "2026-11-30T19:56:00+03:00"
+    },
+    {
+     "title": "Wissenschaftler warnen vor künstlichem Licht und Fledermauspopulationen",
+     "summary": "Eine in Großbritannien durchgeführte Studie hat gezeigt, dass künstliche Beleuchtung Stressreaktionen bei Fledermäusen auslöst und mit genetischen Veränderungen zusammenhängt. Experten wiesen darauf hin, dass Lichtverschmutzung Populationen gefährden kann.",
+     "category": "Wissenschaft",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/turkiye/yapay-isik-yarasalarin-genetik-yapisini-etkiliyor-bilim-insanlarindan-uyari-2560718",
+     "time": "2026-11-30T14:48:00+03:00"
+    },
+    {
+     "title": "Handelsministerium verhängt Strafe für irreführende Werbung",
+     "summary": "Der Werbeaussschuss des Handelsministeriums stufte die Werbung einer Website für einen schnellen Fahrzeugverkauf als irreführend ein. Das Gremium verhängte eine Werbeverbotsstrafe gegen das betreffende Unternehmen.",
+     "category": "Digitales",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/arabam-com-un-90-dakikada-arac-satisi-reklamina-ceza-h229699.html",
+     "time": "2026-11-30T17:15:31+03:00"
+    },
+    {
+     "title": "Beşiktaş und Galatasaray trennen sich im Süper-Lig-Derby 1:1",
+     "summary": "Im großen Derby des 13. Spieltags der Trendyol Süper Lig trennten sich Beşiktaş und Galatasaray mit einem 1:1-Unentschieden. Während die Punkte durch Tore von Barış Alper Yılmaz und Dusan Vlahovic geteilt wurden, verpasste Beşiktaş die Chance, den Punkte Rückstand zu verkürzen.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/g-saray-one-gecti-besiktas-yakalazi-derbide-puanlar-paylasildi-1-1-lerini-asamadilar-2560891",
+     "time": "2026-12-01T04:00:00+03:00"
+    },
+    {
+     "title": "Trabzonspor besiegt Göztepe auswärts",
+     "summary": "Trabzonspor gelang in der Süper Lig ein 1:0-Auswärtssieg gegen Göztepe durch ein Tor von Muçi. Mit diesem Sieg gewannen die Bordo-Mavililer ihr achtes Spiel in Folge und verkürzten den Rückstand auf Tabellenführer Galatasaray auf einen Punkt.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/trabzon-goztepe-yi-yendi-lider-g-saray-la-fark-1-e-indi-zirveyi-goz-luyor-2560892",
+     "time": "2026-12-01T04:00:00+03:00"
+    },
+    {
+     "title": "Tragischer Vorfall beim Beşiktaş-Galatasaray-Derby",
+     "summary": "Ein Anhänger von Beşiktaş, der ins Stadion gekommen war, um die Begegnung gegen Galatasaray zu verfolgen, verstarb vor dem Spiel infolge eines Herzinfarkts. Der Verein Beşiktaş veröffentlichte eine Beileidsbekundung für den verstorbenen Fan.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/spor-haberleri/derbiden-aci-haber-kalp-geciren-taraftar-hayatini-kaybetti-2087230",
+     "time": "2026-12-01T01:15:38+03:00"
+    },
+    {
+     "title": "Theaterstück mit Tilbe Saran in der Hauptrolle wird aufgeführt",
+     "summary": "ENKA Arts bringt das Stück „Künstler unbekannt* Ivi war hier“, das beim 30. Istanbuler Theaterfestival uraufgeführt wurde, auf die Bühne. Das Stück behandelt das Leben der griechischen Malerin Ivi Stangali, die Istanbul 1964 verlassen musste.",
+     "category": "Theater",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-tiyatro-festivali-onur-odulune-deger-gorulen-usta-oyuncu-tilbe-saran-ile-oyunu-uzerine-konustuk-yarim-kalmis-tablolar-isimsiz-bir-yasam-2560893",
+     "time": "2026-12-01T04:00:00+03:00"
+    },
+    {
+     "title": "Kultur- und kunst reiche Woche beginnt in Istanbul",
+     "summary": "Istanbul ist zwischen dem 1. und 6. Dezember Gastgeber einer ereignisreichen Woche mit Theateraufführungen, weltweiten Konzerten, Ballettaufführungen und Kunstmessen. Zahlreiche Veranstaltungen werden in der ganzen Stadt Kunstliebhaber erreichen.",
+     "category": "Veranstaltungen",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-kultur-ve-sanat-dolu-bir-hafta-lang-lang-ve-dakhabrakha-konserlerinden-7-iaaf-sanat-fuari-na-2560829",
+     "time": "2026-11-30T20:54:00+03:00"
+    },
+    {
+     "title": "Tage des griechischen Films beginnen in Istanbul",
+     "summary": "Die zum fünften Mal veranstaltenden Tage des griechischen Films werden im Pera-Museum bei kostenlosen Vorführungen Filmfans begegnen. Das Programm umfasst neben Spielfilmen auch Kurzfilmwettbewerbe und Gespräche.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/yunanistan-sinemasinin-ustalari-ve-yeni-kusaklari-istanbulda-42670",
+     "time": "2026-11-30T14:00:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "d9d05dfbe744f9a2",
+   "overview": "Die internationalen Nachrichten werden maßgeblich von KI-gestützten Cyberangriffen und Fragen der Technologiesicherheit geprägt, während Regierungen und Institutionen neue Schutzmaßnahmen ergreifen. Gleichzeitig beeinflussen diplomatische Beziehungen, hochrangige Staatsbesuche und regionale Wahlergebnisse das globale Gefüge. Im wirtschaftlichen Bereich stehen Lieferketten, Halbleiterbeschränkungen und Entwicklungen auf den Energiemärkten im Fokus.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Iran verurteilt Bloggerin wegen Raketenfoto zum Tode",
+     "summary": "Eine iranische Bloggerin, die wirtschaftliche Schwierigkeiten in Videoblogs dokumentiert hatte, wurde zum Tod verurteilt, weil sie ein Foto eines Raketeneinschlagsorts an Medien im Ausland weitergegeben hatte. Menschenrechtsorganisationen zufolge hat der oberste Gerichtshof des Landes das Urteil bestätigt. Sevda Ebrahimi war im September wegen Korruption auf Erden schuldig gesprochen worden.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+     "time": "2026-11-30T22:47:11+00:00"
+    },
+    {
+     "title": "Libanon verhaftet früheren syrischen General wegen Chemiewaffenprogramms",
+     "summary": "Die libanesischen Behörden haben den früheren syrischen General Bassam al-Hassan festgenommen, der das Chemiewaffenprogramm des Landes beaufsichtigt hatte und ein leitender Berater des gestürzten Präsidenten Baschar al-Assad gewesen war. Al-Hassan wurde wegen Verbrechen gegen die Menschlichkeit und im Zusammenhang mit dem Verschwinden des US-Journalisten Austin Tice gesucht.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+     "time": "2026-11-30T19:37:09+00:00"
+    },
+    {
+     "title": "Macron warnt Trump vor Einmischung in französische Präsidentschaftswahl",
+     "summary": "Frankreichs Staatspräsident Emmanuel Macron hat US-Präsident Donald Trump aufgefordert, sich nicht in die französische Präsidentschaftswahl einzumischen, bei der die rechtsextreme Politikerin Marine Le Pen als Favoritin gilt. Macron betonte, die Achtung der Wahlen anderer Länder sei unerlässlich. Umfragen zufolge könnte Le Pen in einer Stichwahl auf den Linkspolitiker Jean-Luc Mélenchon treffen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election",
+     "time": "2026-12-01T01:02:45+00:00"
+    },
+    {
+     "title": "Nordkoreas Machthaber Kim Jong Un reist zu Staatsbesuch nach China",
+     "summary": "Der nordkoreanische Machthaber Kim Jong Un ist auf Einladung von Staatspräsident Xi Jinping zu einem Staatsbesuch nach China aufgebrochen. Es ist das zweite Treffen der beiden Politiker in diesem Jahr nach dem Besuch von Xi in Pyongyang im Juni. Bei den Gesprächen soll die Zusammenarbeit beider Länder vertieft werden.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+     "time": "2026-12-01T01:11:55+00:00"
+    },
+    {
+     "title": "US-Militär tötet sechs Menschen bei Bootsschlag in der Karibik",
+     "summary": "Das US-Militär hat bei einem Einsatz gegen ein mutmaßliches Drogenhändlerboot in der Karibik sechs Menschen getötet. Das zuständige US-Südkommando bezeichnete die Operation als tödlichen kinetischen Schlag. Unter der Regierung von US-Präsident Trump haben ähnliche Einsätze gegen Verdächtige bereits mehr als 240 Todesopfer gefordert.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+     "time": "2026-12-01T02:30:40+00:00"
+    },
+    {
+     "title": "USA sprechen seltene Warnung vor Geschäften in China aus",
+     "summary": "Die US-Regierung hat eine ungewöhnliche Warnung vor den Risiken geschäftlicher Aktivitäten in China herausgegeben. Dieser Schritt erfolgt trotz der Tatsache, dass US-Präsident Donald Trump wiederholt seine engen Beziehungen zu seinem chinesischen Amtskollegen Xi Jinping betont hat. Beobachter werten dies als Zeichen anhaltender wirtschaftlicher Spannungen.",
+     "category": "Handel",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
+     "time": "2026-12-01T01:55:03+00:00"
+    },
+    {
+     "title": "EU kritisiert US-Pläne für Beschränkungen bei Chipverkäufen nach China",
+     "summary": "Die Europäische Union hat Washington aufgefordert, geplante Gesetze zu überdenken, die den niederländischen Halbleiter-Ausrüster ASML zu Einschränkungen beim Verkauf nach China zwingen würden. EU-Handelsminister besprachen den Vorschlag mit dem US-Handelsbeauftragten Jamieson Greer. Dabei wurden gemeinsame Sorgen über den Missbrauch fortschrittlicher Technologien betont.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+     "time": "2026-12-01T00:18:47+00:00"
+    },
+    {
+     "title": "Russland verlängert Gasliefervertrag mit der Türkei",
+     "summary": "Moskau hat bekannt gegeben, dass der Gasliefervertrag zwischen dem russischen Gazprom-Konzern und dem türkischen Unternehmen BOTAŞ um drei Jahre verlängert wurde. Darüber hinaus soll der russische LNG-Produzent Novatek ab Januar Lieferungen in die Türkei aufnehmen. Der Schritt erfolgt zu einer Zeit, in der die EU russische Importe schrittweise einschränkt.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports",
+     "time": "2026-11-30T15:19:03+01:00"
+    },
+    {
+     "title": "Kalifornien untersucht Private-Equity-Investitionen in Jugendsport",
+     "summary": "Die Verbraucherschutzbehörde des US-Bundesstaates Kalifornien hat eine Untersuchung eingeleitet, um zu prüfen, ob milliardenschwere Private-Equity-Investitionen in den Jugendsport zu höheren Kosten für Familien führen und einkommensärmere Kinder verdrängen. Der US-Jugendsportmarkt hat ein Volumen von rund 40 Milliarden Dollar.",
+     "category": "Investitionen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+     "time": "2026-11-30T16:00:01+00:00"
+    },
+    {
+     "title": "Eisenbahngesellschaft East Midlands Railway wird im Mai verstaatlicht",
+     "summary": "Im Rahmen des staatlichen Programms zur Übernahme von Passagierbahnverbindungen in öffentliche Hand wird die East Midlands Railway ab Mai in staatliches Eigentum übergehen. Die Maßnahme ist Teil der Bemühungen der Regierung, den Schienenverkehr effizienter zu gestalten und unter zentraler Kontrolle zu bündeln.",
+     "category": "Verkehr",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o",
+     "time": "2026-11-30T18:28:22+00:00"
+    },
+    {
+     "title": "Kanadische Regierung meldet KI-gestützten Cyberangriff",
+     "summary": "Die kanadische Regierung hat bekannt gegeben, dass ihre digitalen Netzwerke Ziel eines Angriffs unter Einsatz künstlicher Intelligenz geworden sind. Die Behörden warnten, dass einige öffentliche Websites vorübergehend offline gehen könnten, da Angreifer KI nutzen, um Sicherheitslücken schneller auszunutzen. Dies folgt auf einen ähnlichen Vorfall bei der Europäischen Kommission.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+     "time": "2026-12-01T05:02:49+01:00"
+    },
+    {
+     "title": "Valve sagt Steam Next Fest wegen Flut von KI-Demos ab",
+     "summary": "Die Spieleplattform Valve hat das für Februar geplante Steam Next Fest abgesagt. Als Grund nannte das Unternehmen, dass der Überprüfungsprozess mit der massiven Zunahme von KI-generierten Spielen und Demos nicht mehr Schritt halten könne. Der Schritt verdeutlicht die Regulierungsprobleme durch automatisierte Inhalte in der Gaming-Branche.",
+     "category": "Gaming",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "time": "2026-11-30T22:19:21+00:00"
+    },
+    {
+     "title": "Chinas neue Exportregeln könnten US-Zugang zu Robotik-Hardware blockieren",
+     "summary": "Die neuen Exportbestimmungen Chinas könnten US-Unternehmen den Zugriff auf wichtige Robotik-Hardware erschweren. Firmen wie Tesla sind stark von Chinas Lieferketten in diesem Sektor abhängig. Experten warnen, dass dies zu erheblichen Verzögerungen und Engpässen in der amerikanischen Technologieproduktion führen könnte.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "time": "2026-11-30T22:07:30+00:00"
+    },
+    {
+     "title": "Amazon bringt neue Produktivitätssoftware mit KI-Agenten auf den Markt",
+     "summary": "Amazon hat eine neue Produktivitätssoftware vorgestellt, die auf autonome KI-Agenten setzt. Diese Agenten sollen in der Lage sein, eigenständig Bearbeitungen vorzunehmen und Kommentare in Dokumenten, Tabellen und Präsentationen zu hinterlassen. Damit baut das Unternehmen seine Präsenz im Bereich digitaler Büroanwendungen aus.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "time": "2026-11-30T20:13:36+00:00"
+    },
+    {
+     "title": "US-FCC-Chef will TV-Sender trotz richterlicher Niederlage weiter sanktionieren",
+     "summary": "Der Vorsitzende der US-Kommunikationsbehörde FCC, Brendan Carr, hat sich von einem Gerichtserfolg des Senders ABC unbeeindruckt gezeigt und angekündigt, Fernsehsender weiter ins Visier zu nehmen. Die Behörde gehe auf zahlreichen verschiedenen Ebenen gegen Rundfunkveranstalter vor, so Carr. Der Schritt sorgt für anhaltende Spannungen in der Medienpolitik.",
+     "category": "Medienpolitik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+     "time": "2026-11-30T19:38:05+00:00"
+    },
+    {
+     "title": "Schach-WM: Herausforderer Sindarov baut Führung gegen Gukesh aus",
+     "summary": "Bei der Schach-Weltmeisterschaft in Genf hat der usbekische Herausforderer Javokhir Sindarov mit den schwarzen Figuren in 25 Hamis gegen Titelverteidiger Gukesh Dommaraju gewonnen. Nach zwei Siegen in Folge führt Sindarov nun mit 4 zu 2 Punkten. Die nächste Partie folgt nach einem Ruhetag am Dienstag.",
+     "category": "Schach",
+     "topic": "spor",
+     "importance": 3,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989",
+     "time": "2026-11-30T18:29:00+00:00"
+    },
+    {
+     "title": "US-Fahrer gesteht tödlichen Unfall von NHL-Star Johnny Gaudreau und dessen Bruder",
+     "summary": "Der Autofahrer, der für den Tod des Eishockeystars Johnny Gaudreau und seines Bruders Matthew in New Jersey verantwortlich ist, hat sich in zwei Anklagepunkten wegen fahrlässiger Tötung schuldig bekannt. Sean Higgins räumte ein, unter Alkoholeinfluss und rücksichtslos gefahren zu sein. Ihm drohen bis zu 20 Jahre Haft.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+     "time": "2026-12-01T01:56:47+00:00"
+    },
+    {
+     "title": "Super-Bowl-Sieger und Ravens-Legende Haloti Ngata stirbt mit 42 Jahren",
+     "summary": "Der frühere American-Football-Profi Haloti Ngata ist im Alter von 42 Jahren gestorben. Der fünfmalige Pro-Bowler galt als einer der herausragenden Defensive Tackles seiner Generation. Eine Todesursache wurde zunächst nicht genannt; sein ehemaliger Verein Baltimore Ravens zeigte sich bestürzt über den plötzlichen Verlust.",
+     "category": "American Football",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/30/haloti-ngata-ravens-legend-and-super-bowl-champion-dies-at-age-of-42",
+     "time": "2026-12-01T02:50:49+00:00"
+    },
+    {
+     "title": "Denver Broncos trauern um Defensive-Line-Coach Jamar Cain",
+     "summary": "Die Denver Broncos aus der NFL haben den plötzlichen Tod ihres Defensive-Line-Coaches Jamar Cain im Alter von 46 Jahren bekannt gegeben. Das Team würdigte ihn als begabten Trainer und hervorragenden Pädagogen. Die gesamte Organisation zeigte sich tief erschüttert über das Ableben des Coaches.",
+     "category": "American Football",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/30/denver-broncos-devastated-by-death-of-defensive-line-coach-jamar-cain",
+     "time": "2026-11-30T19:52:20+00:00"
+    },
+    {
+     "title": "Frankreichs Rugbystar Louis Bielle-Biarrey droht lange Pause",
+     "summary": "Der französische Flügelspieler Louis Bielle-Biarrey hat sich im Finale der Nations Championship gegen Südafrika eine Verdacht auf Wadenbeinbruch zugezogen und fällt möglicherweise für das anstehende Six-Nations-Turnier aus. Der 23-Jährige musste in der ersten Hälfte der Partie ausgewechselt werden.",
+     "category": "Rugby",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/nov/30/louis-bielle-biarrey-suspected-fractured-fibula-france-south-africa-nations-championship-final-rugby-union",
+     "time": "2026-11-30T17:17:37+00:00"
+    },
+    {
+     "title": "Oxford Dictionary kürt Wort des Jahres 2026: „Slopaganda“",
+     "summary": "Die Oxford University Press hat das Wort „Slopaganda“ zum Wort des Jahres 2026 ernannt. Der Begriff beschreibt minderwertige, mithilfe von künstlicher Intelligenz erzeugte Propaganda, die im Internet verbreitet wird. Der Ausdruck spiegelt die zunehmenden Bedenken hinsichtlich automatisierter Desinformation in digitalen Medien wider.",
+     "category": "Kulturpolitik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo",
+     "time": "2026-11-30T22:02:59+00:00"
+    },
+    {
+     "title": "Erster Trailer zu „Star Wars: Starfighter“ mit Ryan Gosling veröffentlicht",
+     "summary": "Disney hat den ersten Teaser zum kommenden Film „Star Wars: Starfighter“ aus dem bekannten Science-Fiction-Universum veröffentlicht. Unter der Regie von Shawn Levy spielt Ryan Gosling einen abtrünnigen Piloten. Zum weiteren Ensemble des neuen Kinoprojekts gehören unter anderem Amy Adams und Matt Smith.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+     "time": "2026-11-30T18:43:33+00:00"
+    },
+    {
+     "title": "U2-Langzeitmanager Paul McGuinness mit 75 Jahren gestorben",
+     "summary": "Paul McGuinness, der die irische Rockband U2 über 35 Jahre lang gemanagt hat, ist im Alter von 75 Jahren gestorben. Die Musiker würdigten seinen Tod als unberechenbaren Verlust für die Bandgeschichte. McGuinness hatte maßgeblich zum weltweiten Erfolg der Gruppe beigetragen.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o",
+     "time": "2026-11-30T22:33:20+00:00"
+    },
+    {
+     "title": "Premierminister äußert sich zur Finanzierung der BBC",
+     "summary": "Nach Medienberichten über mögliche neue Rundfunkgebühren für Streamingdienste wie Netflix hat sich der britische Premierminister zur Zukunft der BBC geäußert. Er betonte, dass die Finanzierung des Senders für alle Beteiligten fair sein müsse. Die Debatte über die Rundfunkabgabe sorgt im Land weiterhin für Diskussionen.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno",
+     "time": "2026-11-30T17:50:11+00:00"
+    },
+    {
+     "title": "Schauspieler Pedro Pascal spricht über den Tod seiner Mutter",
+     "summary": "Der Schauspieler Pedro Pascal hat in einem Interview offen über den Verlust seiner Mutter und den Umgang mit seiner Trauer gesprochen. Er erklärte, dass ihn der Schmerz fast sein ganzes Leben begleitet habe und er sich dabei auch therapeutische Hilfe gesucht habe.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
+     "time": "2026-11-30T15:24:17+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "66c1e56e6904e618",
+   "overview": "Im heutigen Nachrichtenstrom stehen nach einem tödlichen Vorfall an einem Bahnhof in Tokio Sicherheitsmaßnahmen und der Ausbau von Bahnsteigtüren im Vordergrund. Im Wirtschaftsbericht fallen steigende Hypothekenzinsen, Unternehmensinvestitionen sowie Entwicklungen an den Märkten auf. In der Sportwelt dominieren die Wechsel und Neuverpflichtungen japanischer Baseballspieler in den US-amerikanischen Ligen die Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Minister Ibayashi fordert Ausbau von Bahnsteigtüren",
+     "summary": "Nach dem tödlichen Zwischenfall am Bahnhof Bakurocho in Tokio hat Verkehrsminister Ibayashi die Bahnunternehmen aufgefordert, den Einbau von Bahnsteigtüren zügig voranzutreiben. Das Ministerium kündigte an, die Betreiber bei diesen Sicherheitsmaßnahmen zu unterstützen.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84260",
+     "time": "2026-12-01T13:15:16+09:00"
+    },
+    {
+     "title": "Forderungen nach höheren Verteidigungsausgaben",
+     "summary": "Im Zuge der anstehenden Überarbeitung der drei sicherheitspolitischen Dokumente trat eine Arbeitsgruppe der Liberaldemokratischen Partei und der Ishin-Partei zusammen. Dabei wurden Stimmen laut, die eine deutliche Aufstockung des Verteidigungshaushalts auf 70 bis 80 Billionen Yen fordern.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84203",
+     "time": "2026-12-01T13:11:40+09:00"
+    },
+    {
+     "title": "Yumio Yamauchi zum IStGH-Richter gewählt",
+     "summary": "Der Japaner Yumio Yamauchi wurde zum Richter am Internationalen Strafgerichtshof (IStGH) gewählt, der über Kriegsverbrechen und andere schwere Verbrechen urteilt. Er wird sein Amt im März 2027 antreten.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84092",
+     "time": "2026-12-01T11:34:21+09:00"
+    },
+    {
+     "title": "Meteorologen warnen vor Tornados in Aomori",
+     "summary": "Die japanische Wetterbehörde hat gemeldet, dass in der Region Tsugaru in der Präfektur Aomori vermutlich ein Tornado oder schwere Sturmböen aufgetreten sind. Wegen anhaltender atmosphärischer Instabilität wurde eine Wetterwarnung herausgegeben.",
+     "category": "Katastrophen",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84096",
+     "time": "2026-12-01T13:11:19+09:00"
+    },
+    {
+     "title": "Zunahme gefälschter japanischer Accounts in sozialen Medien",
+     "summary": "Auf ausländischen Social-Media-Konten werden seit einigen Monaten massenhaft gefälschte Erfahrungsberichte veröffentlicht, die angeblich von japanischen Bürgern stammen. Ermittlungen legen nahe, dass diese Inhalte mittels künstlicher Intelligenz zu kommerziellen Zwecken erstellt wurden und teilweise diskriminierende Aussagen enthalten.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
+     "time": "2026-12-01T11:37:00+09:00"
+    },
+    {
+     "title": "House Foods Group verkauft Curry-Kette CoCoICHI an US-Fonds KKR",
+     "summary": "Der Lebensmittelgigant House Foods Group hat angekündigt, seine Tochtergesellschaft, die die bekannte Curry-Restaurantkette CoCoICHI betreibt, an den US-Finanzinvestor KKR zu veräußern. Das Transaktionsvolumen beläuft sich Berichten zufolge auf umgerechnet rund 1,1 Milliarden US-Dollar.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Asahi Shimbun Business",
+     "url": "https://www.asahi.com/articles/ASVCZ3SYBVCZPLFA00KM.html?ref=rss",
+     "time": "2026-11-30T20:47:48+09:00"
+    },
+    {
+     "title": "BOJ-Gouverneur Ueda signalisiert fortlaufende Zinsentscheidungen",
+     "summary": "Der Gouverneur der Bank of Japan, Kazuo Ueda, erklärte bei einer Rede in Nagoya, dass das wirtschaftliche Umfeld weiterhin locker bleibe und preisstützender Druck anhalte. Er bekräftigte, dass Zinserhöhungen bei jeder Sitzung, einschließlich der kommenden, geprüft würden.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83490",
+     "time": "2026-11-30T16:22:24+09:00"
+    },
+    {
+     "title": "Baufinanzierung 'Flat 35' erreicht historischen Höchstwert",
+     "summary": "Der Zinssatz für das festverzinsliche Baudarlehen 'Flat 35' ist im Dezember auf den Rekordwert von 3,85 Prozent gestiegen. Damit verteuern sich die Finanzierungskosten für Immobilienkäufer in Japan weiter.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Asahi Shimbun Business",
+     "url": "https://www.asahi.com/articles/ASVD10VSSVD1ULFA01SM.html?ref=rss",
+     "time": "2026-12-01T12:02:16+09:00"
+    },
+    {
+     "title": "Japan und VAE vereinbaren Verdreifachung der Ölreservekapazität",
+     "summary": "Die japanische Regierung hat mit den Vereinigten Arabischen Emiraten vereinbart, die Kapazität zur Lagerung von Rohöl in japanischen Tanks auf das Dreifache zu erhöhen. Die Regelung sieht vor, dass Japan in Notsituationen vorrangigen Zugriff auf diese Bestände erhält.",
+     "category": "Handel",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83474",
+     "time": "2026-11-30T22:50:05+09:00"
+    },
+    {
+     "title": "Arbeitsmarktindex in Japan bleibt im Oktober stabil",
+     "summary": "Das Verhältnis von offenen Stellen zu Bewerbern lag im Oktober im nationalen Durchschnitt unverändert bei 1,19. Das Ministerium für Gesundheit, Arbeit und Wohlbefinden erklärte, dass trotz vereinzelter Planänderungen im Einzelhandel der Arbeitskräftemangel insgesamt anhalte.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84009",
+     "time": "2026-12-01T08:31:00+09:00"
+    },
+    {
+     "title": "Neuentwicklung für japanische DBS-Datenbank nach Sicherheitsmängeln",
+     "summary": "Nachdem in der Software für das sogenannte japanische DBS-System – das Arbeitgebern die Überprüfung von Sexualstraftaten bei Personen, die mit Kindern arbeiten, ermöglichen soll – Sicherheitslücken entdeckt wurden, hat die Behörde eine vollständige Neuentwicklung angekündigt. Der Start des Systems verzögert sich dadurch um rund ein Jahr.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+     "time": "2026-12-01T11:15:38+09:00"
+    },
+    {
+     "title": "Startschuss für japanisches Satellitennetzwerk 'J-LEO'",
+     "summary": "Das von Rakuten Mobile und dem US-Unternehmen AST SpaceMobile gegründete Gemeinschaftsunternehmen Rakuten AST hat mit dem Aufbau des Satellitennetzes für den Direktkommunikationsdienst 'J-LEO' begonnen. Das vom Ministerium mitfinanzierte Vorhaben ist auf knapp zweieinhalb Jahre angelegt.",
+     "category": "Telekommunikation",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+     "time": "2026-12-01T10:00:00+09:00"
+    },
+    {
+     "title": "Anthropic verschiebt Training von KI-Modellen aus Sicherheitsgründen",
+     "summary": "Das US-amerikanische KI-Unternehmen Anthropic hat bekannt gegeben, das Vortraining für seine nächste Modellgeneration um mindestens sechs Wochen zu verschieben. CEO Dario Amodei erklärte, dieser Schritt diene der Verbesserung von Sicherheits- und Ausrichtungsstandards.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2160685.html",
+     "time": "2026-12-01T10:22:26+09:00"
+    },
+    {
+     "title": "Apple schließt Medienverträge für 'Siri AI' ab",
+     "summary": "Apple hat kommerzielle Partnerschaften mit internationalen Nachrichtenorganisationen wie AP, CNN, BBC und Chosun Ilbo vereinbart, um Inhalte in den Antworten des Assistenten 'Siri AI' zu nutzen. Antworten sollen künftig mit Quellenlinks versehen werden; eine Ausweitung auf japanische Medien wird für die Zukunft in Aussicht gestellt.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+     "time": "2026-12-01T08:31:38+09:00"
+    },
+    {
+     "title": "Möglicher Datenleck bei E-Mail-Systemen von IIJ",
+     "summary": "Internet Initiative Japan (IIJ) hat unbefugte Zugriffe auf E-Mail-Systeme gemeldet, die von regionalen Providern genutzt werden. Möglicherweise sind bis zu 300.000 E-Mail-Adressen und Passwörter abgeflossen, weshalb betroffene Unternehmen ihre Nutzer zur Änderung der Zugangsdaten auffordern.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
+     "time": "2026-12-01T08:06:15+09:00"
+    },
+    {
+     "title": "Kaima Taira will bei Blue Jays um Cy Young Award kämpfen",
+     "summary": "Der japanische Pitcher Kaima Taira, der einen Fünfjahresvertrag bei den Toronto Blue Jays in der MLB unterschrieben hat, äußerte sich auf einer Pressekonferenz zu seinen Ambitionen. Er möchte sich zu einem Werfer entwickeln, der jedes Jahr im Rennen um den Cy Young Award mitspielt.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84047",
+     "time": "2026-12-01T07:29:00+09:00"
+    },
+    {
+     "title": "Teruaki Sato bei Vorstellung von Cubs als Neuzugang",
+     "summary": "Der neue Cubs-Spieler Teruaki Sato erklärte bei seiner offiziellen Vorstellungsbesprechung nach dem Abschluss eines Sechsjahresvertrags, dass die Chicago Cubs ihn am meisten gebraucht hätten. Sein oberstes Ziel sei es, mit dem Team zu gewinnen.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84046",
+     "time": "2026-12-01T06:41:00+09:00"
+    },
+    {
+     "title": "Seiya Suzuki wechselt Medienberichten zufolge zu den Padres",
+     "summary": "US-Medienberichten zufolge hat sich der Outfielder Seiya Suzuki, der zuvor bei den Cubs unter Vertrag stand, auf einen Fünfjahresvertrag über 110 Millionen US-Dollar mit den San Diego Padres geeinigt.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83507",
+     "time": "2026-11-30T14:08:03+09:00"
+    },
+    {
+     "title": "Shingo Kunieda wird Botschafter für regionale Sportclubs",
+     "summary": "Angesichts des demografischen Wandels und der Umstrukturierung von Schulklubs in lokale Sportvereine wurde der ehemalige Rollstuhltennis-Champion Shingo Kunieda zum Botschafter ernannt. Ziel der Initiative ist es, das sportliche Angebot für Jugendliche aufrechtzuerhalten.",
+     "category": "Tennis",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83837",
+     "time": "2026-11-30T18:35:00+09:00"
+    },
+    {
+     "title": "PL Gakuen stellt Rekrutierung an allen Schulen ein",
+     "summary": "Der Schulträger aus Osaka, der vor allem durch seine traditionsreiche High-School-Baseballmannschaft bekannt wurde, hat bekannt gegeben, ab dem Schuljahr 2028 an allen betriebenen Bildungseinrichtungen keine neuen Schüler mehr aufzunehmen.",
+     "category": "Schulsport",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83450",
+     "time": "2026-11-30T14:24:00+09:00"
+    },
+    {
+     "title": "Netflix startet Anime-Hub zur Förderung japanischer Produktionen",
+     "summary": "Netflix hat ein neues Zentrum namens 'Home of Anime' ins Leben gerufen, um das weltweite Wachstum japanischer Unterhaltungsinhalte zu unterstützen. Damit will der Streaming-Dienst japanische Animationen noch gezielter einem internationalen Publikum zugänglich machen.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/culture/2026/12/01/entertainment-news/netflix-anime-hub/",
+     "time": "2026-12-01T12:03:00+09:00"
+    },
+    {
+     "title": "Jahres-Bestsellerliste in Japan angeführt von Ratgeber",
+     "summary": "Die Verkaufszahlen für das abgelaufene Jahr wurden veröffentlicht: Angeführt wird die japanische Bestsellerliste vom Werk 'Sugoi Shukan Daikyakka', gefolgt von zwei Romanen auf den Plätzen zwei und drei.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCZ251RVCZUCVL01XM.html?ref=rss",
+     "time": "2026-12-01T06:00:00+09:00"
+    },
+    {
+     "title": "ONE-PIECE-Figuren für Wiederaufbauprojekt nach Erdbeben in Kumamoto",
+     "summary": "Im Rahmen eines Projekts zur Unterstützung der vom Erdbeben betroffenen Region Kumamoto sollen Statuen von Charakteren aus dem bekannten Manga 'ONE PIECE' aufgestellt werden. Damit soll der Tourismus gestärkt und das Gemeinschaftsgefühl gefördert werden.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCZ35PXVCZTLVB001M.html?ref=rss",
+     "time": "2026-11-30T20:30:00+09:00"
+    },
+    {
+     "title": "Verleihung des Sakuya-Kono-Hana-Preises in Osaka",
+     "summary": "Der traditionelle Kulturpreis der Stadt Osaka, mit dem herausragende künstlerische Leistungen gewürdigt werden, geht unter anderem an den Akutagawa-Preisträger Ushio Hatakeyama. Die offizielle Preisverleihung ist für Februar geplant.",
+     "category": "Auszeichnungen",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVCZ1FD3VCZUCVL032M.html?ref=rss",
+     "time": "2026-11-30T14:00:00+09:00"
+    }
+   ]
+  }
+ ]
+}
