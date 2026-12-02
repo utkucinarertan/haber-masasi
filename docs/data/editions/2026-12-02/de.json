@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-02",
+ "updatedAt": "2026-12-02T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "88a6934f32eb7cdb",
+   "overview": "Im Zentrum der aktuellen Berichterstattung für Deutschland stehen wirtschaftliche Herausforderungen und innenpolitische Weichenstellungen. Die Entscheidung von Ford, die Produktion in Köln einzustellen, trifft die deutsche Automobilindustrie hart, während in Berlin über Rentenreformen und Spritpreisdeckel beraten wird. Sicherheitsfragen prägen das Bild durch die Terrorwarnung in Trier und die Anklage gegen mutmaßliche russische Spione, während im Sport der FC Bayern im DFB-Pokal glänzte.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Terrorverdacht in Trier: Offenbar keine reale Gefahr",
+     "summary": "Nach der Ankündigung eines Anschlags durch einen 22-jährigen Jordanier befand sich Trier vorübergehend im Ausnahmezustand. Am Tag nach der Ergreifung des Verdächtigen erklärten Behörden, dass offenbar keine reale Gefahr bestanden habe. Die Weihnachtsmärkte waren zuvor aus Sicherheitsgründen geschlossen worden.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
+     "time": "2026-12-01T13:29:46+01:00"
+    },
+    {
+     "title": "Zwei mutmaßliche Russland-Spione in Bayern angeklagt",
+     "summary": "Die Bundesanwaltschaft hat Anklage gegen zwei mutmaßliche russische Spione erhoben, die einen bayerischen Drohnenunternehmer ins Visier genommen haben sollen. Ihnen wird die Vorbereitung einer geheimdienstlichen Tötungsoperation vorgeworfen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html",
+     "time": "2026-12-01T20:42:17+01:00"
+    },
+    {
+     "title": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden",
+     "summary": "Beim Treffen des Bundeskabinetts wird über den Spritpreisdeckel zur Dämpfung hoher Benzinpreise diskutiert. Mehrere Agenturen meldeten eine Einigung zwischen Union und SPD. Details wurden zunächst nicht genannt.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html",
+     "time": "2026-12-02T04:56:58+01:00"
+    },
+    {
+     "title": "Koalition wohl einig bei abschlagsfreier Frührente",
+     "summary": "Die Koalition hat sich offenbar auf eine Beibehaltung der abschlagsfreien Frührente nach 45 Beitragsjahren geeinigt. Langjährig Versicherte sollen jedoch ab 2047 nur noch ein Jahr früher in Rente gehen können.",
+     "category": "Soziales",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+     "time": "2026-12-01T15:12:44+01:00"
+    },
+    {
+     "title": "Welt-Aids-Tag: HIV-Infektionen in Deutschland trotz guter Therapien noch ein Tabu",
+     "summary": "In Deutschland leben laut Robert Koch-Institut rund 100.000 Menschen mit einer HIV-Infektion. Zwar lässt sich der Ausbruch der Krankheit inzwischen verhindern, doch das Thema ist für viele weiterhin mit einem Tabu behaftet.",
+     "category": "Gesundheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
+     "time": "2026-12-01T15:17:59+01:00"
+    },
+    {
+     "title": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
+     "summary": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion im Jahr 2028 in Köln ein. Etwa 2.300 Arbeitsplätze sind von dem Schritt betroffen, mit dem die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland endet.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+     "time": "2026-12-01T12:35:39+01:00"
+    },
+    {
+     "title": "Inflation in der Eurozone auf 3,7 Prozent gesunken",
+     "summary": "Dank Entspannung an den Energiemärkten ist die Teuerungsrate in der Eurozone auf 3,7 Prozent zurückgegangen. Die stark unterschiedliche wirtschaftliche Entwicklung in den Mitgliedsstaaten belastet jedoch die EZB.",
+     "category": "Konjunktur",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
+     "time": "2026-12-01T16:49:47+01:00"
+    },
+    {
+     "title": "Fast jeder dritte Personaler verzichtet auf die Einstellung von Berufseinsteigern",
+     "summary": "Die Jobsuche für junge Menschen gestaltet sich schwieriger, da fast ein Drittel der Personaler bei Neueinstellungen auf Berufseinsteiger verzichtet. Dabei spielen neben wirtschaftlichen Faktoren auch Automatisierung und KI eine Rolle.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
+     "time": "2026-12-01T13:00:43+01:00"
+    },
+    {
+     "title": "DAX nimmt zu Monatsbeginn Erholungskurs wieder auf",
+     "summary": "Nachdem sich die Unruhe im Technologiesektor etwas gelegt hat, zeigt sich zum Auftakt des neuen Monats wieder Schwung an den Börsen. Der DAX konnte seinen Erholungskurs fortsetzen.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+     "time": "2026-12-01T18:20:42+01:00"
+    },
+    {
+     "title": "Pekin greift nach anhaltenden Kursverlusten in Aktienmärkte ein",
+     "summary": "Angesichts seit Monaten fallender Kurse an den chinesischen Börsen hat die Führung in Pekin mit ungewöhnlichen Anordnungen in den Markt eingegriffen, um einen größeren Flächenbrand zu verhindern.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
+     "time": "2026-12-01T13:52:04+01:00"
+    },
+    {
+     "title": "Bundesregierung zieht erste Bilanz zu neuen Meldepflichten des Cyber Resilience Act",
+     "summary": "Die Bundesregierung hat eine erste Zwischenbilanz zu den Meldevorgaben des Cyber Resilience Act vorgelegt. Demnach laufen die Prozesse an, doch bei Prüfstellen und Kapazitäten bestehen weiterhin Baustellen.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Cyber-Resilience-Act-Bundesregierung-zieht-erste-Bilanz-zu-neuen-Meldepflichten-11544400.html",
+     "time": "2026-12-01T13:01:00+01:00"
+    },
+    {
+     "title": "Drogerie dm räumt Datenleck bei externem Dienstleister ein",
+     "summary": "Die Drogeriemarktkette dm hat einen Cyberangriff auf einen Dienstleister für Produktbewertungen bestätigt. Bei dem Vorfall verschafften sich Angreifer Zugriff auf gespeicherte Kundendaten.",
+     "category": "Datenschutz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Datenleck-bei-dm-Dienstleister-fuer-Produktbewertungen-11544556.html",
+     "time": "2026-12-01T14:11:00+01:00"
+    },
+    {
+     "title": "Neuer Verein entwickelt Vorlagen für Cybersicherheitsanleitungen",
+     "summary": "Ab Dezember 2027 müssen Hersteller digitale Produkte mit Cybersicherheitsanleitungen versehen. Um Unternehmen bei dieser Pflicht zu unterstützen, wurde nun ein neuer Verein zur Erstellung von Vorlagen gegründet.",
+     "category": "Regulierung",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/CRA-Pflicht-2027-Neuer-Verein-entwickelt-Vorlagen-fuer-Sicherheitsanleitungen-11544488.html",
+     "time": "2026-12-01T14:23:00+01:00"
+    },
+    {
+     "title": "Anthropic entdeckt Angriffsmethode auf Post-Quanten-Verschlüsselung",
+     "summary": "Das Unternehmen Anthropic hat einen theoretischen Ansatz vorgestellt, um Post-Quanten-Verschlüsselung anzugreifen. Konkrete und reale Auswirkungen auf gegenwärtige Systeme hat diese Methode jedoch nicht.",
+     "category": "Sicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html",
+     "time": "2026-12-01T07:14:00+01:00"
+    },
+    {
+     "title": "Wikipedia veröffentlicht Meistgeklickte des Jahres 2026",
+     "summary": "Die Zugriffszahlen von Wikipedia spiegeln die Ereignisse des Jahres 2026 wider. Neben Sportereignissen und politischen Themen schafften es in Deutschland auch bestimmte Kinofilme in die Top-Ten der meistgelesenen Artikel.",
+     "category": "Netzwelt",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/web/wikipedia-curacao-epstein-siegmund-diese-artikel-haben-2026-besonders-viele-klicks-gesammelt-a-e1f1409b-2fe0-45f9-9aa5-b91ba2299891",
+     "time": "2026-12-01T13:02:00+01:00"
+    },
+    {
+     "title": "FC Bayern schlägt Hertha BSC mit 6:1 im DFB-Pokal",
+     "summary": "Mit einem deutlichen 6:1-Erfolg gegen Hertha BSC ist der FC Bayern München ins Viertelfinale des DFB-Pokals eingezogen. Überragende Akteure beim Kantersieg waren der dreifache Torschütze Aleksandar Pavlović und Rückkehrer Michael Olise.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/dfbpokal/fc-bayern-muenchen-hertha-bsc-dfb-pokal-highlights,highlights-fc-bayern-muenchen-hertha-bsc-100.html",
+     "time": "2026-12-02T00:14:54+01:00"
+    },
+    {
+     "title": "Darmstadt wirft Borussia Mönchengladbach aus dem DFB-Pokal",
+     "summary": "Im Achtelfinale des DFB-Pokals hat Zweitligist Darmstadt 98 für eine Überraschung gesorgt und Borussia Mönchengladbach aus dem Wettbewerb geworfen. Damit verschärft sich die sportliche Krise der Fohlenelf drastisch.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/dfbpokal/darmstadt-wirft-moenchengladbach-aus-dem-pokal,spielbericht-dfb-pokal-borussia-moenchengladbach-sv-darmstadt-100.html",
+     "time": "2026-12-01T22:40:20+01:00"
+    },
+    {
+     "title": "DFB sperrt Bayern-Kapitän Joshua Kimmich für drei Ligaspiele",
+     "summary": "Nach seiner Roten Karte wurde Bayern-Mittelfeldspieler Joshua Kimmich vom DFB-Sportgericht für drei Bundesligaspiele gesperrt. Der FC Bayern hat angekündigt, Einspruch gegen das Strafmaß einzulegen.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "kicker",
+     "url": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel#omrss",
+     "time": "2026-12-01T22:15:00+00:00"
+    },
+    {
+     "title": "Holstein Kiel fertigt den 1. FC Köln im DFB-Pokal ab",
+     "summary": "Zweitligist Holstein Kiel hat im DFB-Pokal für eine Überraschung gesorgt und den Bundesligisten 1. FC Köln klar bezwungen. Dank einer starken Offensivleistung zieht Kiel verdient in die nächste Runde ein.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html",
+     "time": "2026-12-01T22:00:56+01:00"
+    },
+    {
+     "title": "Flensburg-Handewitt zieht als Gruppensieger in nächste Runde ein",
+     "summary": "Handball-Bundesligist SG Flensburg-Handewitt hat auch sein sechstes Gruppenspiel in der European League gewonnen. Damit sichern sich die Norddeutschen den Gruppensieg und eine günstige Ausgangslage für die K.o.-Phase.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/ndr/Handball-SG-Flensburg-Handewitt,flensburg-handewitt-436.html",
+     "time": "2026-12-01T21:40:25+01:00"
+    },
+    {
+     "title": "Britischer Schauspieler Michael Caine mit 93 Jahren gestorben",
+     "summary": "Der zweifache Oscar-Preisträger Michael Caine ist im Alter von 93 Jahren verstorben. In seiner jahrzehntelangen Karriere prägte der britische Mime das internationale Kino in mehr als 160 Filmrollen.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278",
+     "time": "2026-12-01T18:27:00+01:00"
+    },
+    {
+     "title": "Willem Dafoe übernimmt Jury-Vorsitz der Berlinale 2027",
+     "summary": "Der bekannte US-Schauspieler Willem Dafoe wird der nächste Jurypräsident des internationalen Wettbewerbsprogramms bei der kommenden Berlinale sein.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33",
+     "time": "2026-12-01T15:01:00+01:00"
+    },
+    {
+     "title": "Italienisches Gericht verurteilt Netflix zu Geldbuße nach Witz über David-Statue",
+     "summary": "Wegen einer despektierlichen Filmszene im Bezug auf Michelangelos David-Statue hat ein Gericht in Italien die beteiligten Produktionsfirmen zu einer Geldstrafe verurteilt.",
+     "category": "Medienpolitik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/tv/netflix-muss-420-000-euro-fuer-einen-penis-scherz-zahlen-szene-vor-michelangelo-statue-a-448e22fb-379a-4ea6-9597-adb297117dee",
+     "time": "2026-12-01T13:30:00+01:00"
+    },
+    {
+     "title": "UNESCO nimmt 15 Bräuche als immaterielles Kulturerbe auf",
+     "summary": "Die UNESCO hat neue Traditionen wie handwerkliches Können und historische Feste in ihre Liste des immateriellen Kulturerbes aufgenommen, um diese Bräuche für künftige Generationen zu schützen.",
+     "category": "Kulturpolitik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/unesco-nimmt-15-braeuche-als-immaterielles-kulturerbe-auf-201735312.html",
+     "time": "2026-12-01T19:54:12+00:00"
+    },
+    {
+     "title": "Frühere Rundfunkratschefin äußert sich im Schlesinger-Prozess",
+     "summary": "Im Verfahren um den RBB-Skandal hat die ehemalige Rundfunkratschefin ausgesagt. Die Verteidigung sieht sich in ihrer Linie bestärkt, dass Gremien von den Sonderzahlungen für die Senderspitze wussten.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/ex-rundfunkratschefin-sagt-in-schlesinger-prozess-aus-201734365.html",
+     "time": "2026-12-01T15:45:06+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "9605c90183499977",
+   "overview": "Im heutigen Nachrichtenstrom stehen außenpolitische und sicherheitsrelevante Entwicklungen für die Türkei, wirtschaftliche Erwartungen und kulturelle Funde im Vordergrund. Die Äußerungen von US-Präsident Donald Trump über einen möglichen F-35-Verkauf an die Türkei unter der Bedingung der S-400-Affäre sowie der Schritt der Organisation der Turkstaaten zur gemeinsamen Schalterabfertigung am Flughafen Istanbul prägten die diplomatische Agenda. Im Wirtschaftsbereich standen die Wachstumsdaten des TÜİK, die Debatte um den Mindestlohn und die Regeländerungen der Börse Istanbul für Edelmetalle im Fokus der Anleger. In der Kultur- und Kunstwelt sorgten archäologische DNA-Forschungen zur Vorgeschichte Anatoliens und neue Statuenfunde in Perge für Aufmerksamkeit.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Trump zu F-35: Jets werden bei Verzicht auf S-400 übergeben",
+     "summary": "US-Präsident Donald Trump hat in einer Erklärung im Oval Office der Türkei grünes Licht für den Erwerb von F-35-Kampfjets signalisiert. Trump betonte jedoch, dass Voraussetzung für den Verkauf sei, dass Ankara sich bereit erkläre, die S-400-Flugabwehrsysteme abzugeben.",
+     "category": "Außenpolitik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/12/01/donald-trump-turkiyeye-f-35leri-verecegiz/",
+     "time": "2026-12-01T19:43:24+00:00"
+    },
+    {
+     "title": "Privilegierte Einreise für OTS-Bürger am Flughafen Istanbul",
+     "summary": "Für Bürger der Mitgliedstaaten der Organisation der Turkstaaten (OTS) wird am Flughafen Istanbul ein gemeinsamer Schalter eingerichtet. Passagiere können künftig direkt die Kontrollpunkte für türkische Staatsbürger nutzen, ohne in langen Warteschlangen zu stehen.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/tdt-ortak-kontuar-uygulamasi-hangi-havalimanlarinda-var-tdt-2087454",
+     "time": "2026-12-02T02:41:00+03:00"
+    },
+    {
+     "title": "Türkei startet mit Kälte und Niederschlag in den letzten Monat des Jahres",
+     "summary": "Während eine sibirische Kältewelle und starker Nordostwind die Türkei erfassen, hat das meteorologische Amt für 21 Provinzen eine Gelbe Warnung herausgegeben. Wegen des schlechten Wetters wurde in einigen Städten der Unterricht ausgesetzt, in höheren Lagen Istanbuls fiel Schnee.",
+     "category": "Wetter",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/turkiye-yilin-son-ayina-soguk-ve-yagisla-basladi-2087460",
+     "time": "2026-12-02T06:57:00+03:00"
+    },
+    {
+     "title": "Journalisten Gözde Şeker und İbrahim Kahveci freigesprochen",
+     "summary": "Die Journalisten Gözde Şeker und İbrahim Kahveci, die aufgrund ihrer Berichterstattung über den Mord an Sinan Ateş nach einer Beschwerde von MHP-Chef Devlet Bahçeli vor Gericht standen, wurden freigesprochen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/12/01/gazeteciler-gozde-seker-ve-ibrahim-kahvecinin-beraatine-karar-verildi/",
+     "time": "2026-12-01T19:01:38+00:00"
+    },
+    {
+     "title": "YENİ-Partei nennt Mindestlohnvorschlag und kündigt landesweite Aktionen an",
+     "summary": "Der Vorsitzende der YENİ-Partei, Özgür Özel, gab in einer Fraktionssitzung bekannt, dass der Vorschlag seiner Partei für den Mindestlohn bei 50.500 Lira liege. Zudem kündigte er an, wegen der Probleme von Fonds-Geschädigten in 81 Provinzen aktiv zu werden.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/ozel-asgari-ucret-teklifimiz-50-bin-500-lira-fon-magdurlari-icin-81-ilde-sahaya-cikiyoruz-42675",
+     "time": "2026-12-01T14:40:00+03:00"
+    },
+    {
+     "title": "Wirtschaftswachstumsdaten der Türkei veröffentlicht",
+     "summary": "Den TÜİK-Daten zufolge stieg der Konsum in der türkischen Wirtschaft, während die Investitionen zurückgingen. Während der Agrarsektor beim Wachstum hervortrat, fiel die schwache Entwicklung in Industrie und Außenhandel auf.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/turkiye-nin-ekonomik-buyume-rakamlari-belli-oldu-tuketim-artti-yatirimlar-dustu-2560934",
+     "time": "2026-12-01T10:14:00+03:00"
+    },
+    {
+     "title": "November-Inflationsdaten für Istanbul bekannt gegeben",
+     "summary": "Daten der Handelskammer Istanbul zeigen, dass die Inflation bei Wohn- und Nahrungsmittelausgaben im November anhielt. Die Wohnungsbaukosten nahmen den ersten Platz bei den Preiserhöhungen ein.",
+     "category": "Inflation",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/istanbul-un-enflasyonu-aciklandi-kasim-ayi-zam-sampiyonlari-belli-oldu-2561022",
+     "time": "2026-12-01T13:15:00+03:00"
+    },
+    {
+     "title": "Borsa Istanbul ändert Regeln für Gold- und Silbermarkt",
+     "summary": "Die Börse Istanbul hat eine neue Regelung zur Änderung der Handelsklauseln auf dem Edelmetallmarkt angekündigt. Die Maßnahme wird Bereiche von Gold- und Silbertransaktionen bis hin zu Auslieferungsprozessen in Tresoren neu gestalten.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/altin-ve-gumus-piyasasinda-yeni-donem-borsa-istanbul-islem-kurallarini-degistirdi-2560924",
+     "time": "2026-12-01T09:58:00+03:00"
+    },
+    {
+     "title": "Türkische Fluggesellschaft Onur Air insolvent, Liquidationsverfahren gestartet",
+     "summary": "Für die ehemalige private Fluggesellschaft Onur Air hat offiziell das Insolvenz- und Liquidationsverfahren begonnen. Die angesammelten Schulden des Unternehmens und ausstehende Arbeitnehmerforderungen rückten erneut in den Fokus.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/turk-havacilik-sirketi-onur-air-iflas-etti-varliklar-icin-tasfiye-sureci-basladi-2560997",
+     "time": "2026-12-01T12:30:00+03:00"
+    },
+    {
+     "title": "Preissenkung bei LPG erwartet",
+     "summary": "Infolge des Rückgangs der Energiepreise wird eine Senkung der LPG-Preise erwartet. Mit der am Mittwoch an den Zapfsäulen erwarteten Vergünstigung werden auch die Kraftstoffpreise in den drei großen Städten angepasst.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
+     "time": "2026-12-01T11:57:00+03:00"
+    },
+    {
+     "title": "Vollständig elektrischer Mercedes-Benz GLA 200+ AMG in der Türkei gestartet",
+     "summary": "Der speziell für den türkischen Markt entworfene und 218 PS starke vollelektrische Mercedes-Benz GLA 200+ AMG ist auf den Markt gekommen. Das Fahrzeug zieht mit einer Reichweite von 619 Kilometern und Schnellladefunktionen die Aufmerksamkeit auf sich.",
+     "category": "Automotive",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/mercedes-benz-gla-200-amg-ozellikleri-fiyati-h229741",
+     "time": "2026-12-01T16:57:30+03:00"
+    },
+    {
+     "title": "KI- und Sensor-Ära im Gesundheitswesen",
+     "summary": "Experten betonen, dass sich das Gesundheitssystem von einer reaktiven zu einer präventiven Struktur wandelt, bei der Sensoren und Künstliche Intelligenz den menschlichen Körper in Echtzeit überwachen. Diese Technologien können altersbedingte Gesundheitsrisiken frühzeitig erkennen.",
+     "category": "Gesundheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/teknoloji-haberleri/yapay-zeka-tipta-nasil-kullaniliyor-kisiye-ozel-tedavi-mumkun-mu-2087455",
+     "time": "2026-12-02T03:04:00+03:00"
+    },
+    {
+     "title": "Anthropic meldet Durchbruch bei Quantenverschlüsselung",
+     "summary": "Das KI-Unternehmen Anthropic hat die Entdeckung eines neuen Algorithmus bekannt gegeben, der fortschrittliche Verschlüsselungsstandards gegen Quantencomputerangriffe theoretisch knacken kann. Das Unternehmen erklärte, die Ergebnisse stellten noch keine praktische Bedrohung dar.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/anthropic-ten-siber-guvenlik-dunyasini-sarsan-aciklama-kuantum-sonrasi-sifrelemeyi-teorik-olarak-kirabilen-algoritma-bulundu-2560930",
+     "time": "2026-12-01T10:10:00+03:00"
+    },
+    {
+     "title": "Kaffeekonsum-Gewohnheiten in der Türkei veröffentlicht",
+     "summary": "Laut einer von Arçelik zum Welttag des türkischen Kaffees am 5. Dezember veröffentlichten Studie konsumiert jede Person in der Türkei durchschnittlich 10 Tassen türkischen Kaffee pro Woche.",
+     "category": "Studie",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/kahve-arastirmasi-sonuclari-aciklandi-kisi-basina-haftada-ortalama-10-fincan-turk-kahvesi-2561169",
+     "time": "2026-12-01T19:40:00+03:00"
+    },
+    {
+     "title": "KI-Riesen fordern Verlangsamung der Entwicklung",
+     "summary": "Die Branchenpioniere Anthropic und OpenAI haben gefordert, neue Einschränkungen und Entwicklungspausen einzuführen, damit fortgeschrittene KI-Modelle unter menschlicher Kontrolle bleiben.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-devlerinden-yavaslama-cagris-anthropic-modeli-erteledi-openai-kisitlama-istedi-2560920",
+     "time": "2026-12-01T09:48:00+03:00"
+    },
+    {
+     "title": "Jose Mourinho äußert sich zu Arda Güler",
+     "summary": "Real-Madrid-Trainer Jose Mourinho hat auf die Reaktionen der Fans reagiert, nachdem Nationalspieler Arda Güler im Spiel gegen Alaves ausgewechselt worden war. Mourinho erklärte, er respektiere die Fans, treffe aber die endgültigen Entscheidungen im Team.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/jose-mourinho-dan-arda-guler-tepkilerine-yanit-taraftara-saygi-duyuyorum-ancak-2561152",
+     "time": "2026-12-01T18:19:00+03:00"
+    },
+    {
+     "title": "Beşiktaş und Galatasaray an Disziplinarkomitee verwiesen",
+     "summary": "Der türkische Fußballverband hat bekannt gegeben, dass sowohl Beşiktaş als auch Galatasaray wegen hässlicher Fangesänge und Vorkommnisse im Stadion während des Derbys an das Professionelle Fußball-Disziplinarkomitee überwiesen wurden.",
+     "category": "Disziplin",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/derbinin-ardindan-besiktas-ile-galatasaray-pfdk-ye-sevk-edildi-2561174",
+     "time": "2026-12-01T20:00:00+03:00"
+    },
+    {
+     "title": "VAR-Aufzeichnungen für den 13. Spieltag der Süper Lig veröffentlicht",
+     "summary": "Der türkische Fußballverband hat die Audioaufzeichnungen des Video-Assistenten (VAR) für die Spiele des 13. Spieltags der Trendyol Süper Lig veröffentlicht.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/super-lig-de-13-haftanin-var-kayitlari-yayimlandi-2561186",
+     "time": "2026-12-01T21:08:00+03:00"
+    },
+    {
+     "title": "Konyaspor zieht in die 5. Runde des türkischen Pokals ein",
+     "summary": "Im Spiel der 4. Runde des Ziraat Türkiye Kupası besiegte Konyaspor seinen Gegner Karabük İdmanyurdu mit 2:0 und zog in die nächste Runde ein.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/konyaspor-turkiye-kupasi-nda-turu-son-anlarda-kapti-2561239",
+     "time": "2026-12-01T23:35:00+03:00"
+    },
+    {
+     "title": "Gaziantep FK gewinnt deutlich im Pokal",
+     "summary": "Gaziantep FK besiegte Aliağa FK in der 4. Runde des türkischen Pokals mit 6:0 und schaffte den Einzug in die nächste Runde.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/gaziantep-fk-turkiye-kupasi-nda-6-golle-turladi-2561149",
+     "time": "2026-12-01T17:56:00+03:00"
+    },
+    {
+     "title": "Antike DNA-Forschung beleuchtet Anatoriens Vorgeschichte",
+     "summary": "Eine unter Federführung der Hacettepe-Universität und der Technischen Universität des Nahen Ostens mit Forschern aus zwölf Ländern durchgeführte Studie hat neue Erkenntnisse zur Vorgeschichte Anatoliens erbracht. Die Untersuchung erhellt die genetische und kulturelle Vergangenheit der Region.",
+     "category": "Archäologie",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/antik-dna-arastirmasi-anadolu-nun-karanlik-caglarina-isik-tuttu-antik-dna-da-son-bulus-2561229",
+     "time": "2026-12-02T04:00:00+03:00"
+    },
+    {
+     "title": "1800 Jahre alte Frauenstatue in der antiken Stadt Perge entdeckt",
+     "summary": "Bei Ausgrabungen in der antiken Stadt Perge im Bezirk Aksu in Antalya wurde eine auf das 2. Jahrhundert n. Chr. datierte Marmorstatue einer Frau ans Licht gebracht. Das 174 Zentimeter lange Werk weist Merkmale des antiken „Pudicitia“-Typs auf.",
+     "category": "Archäologie",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/perge-de-1800-yillik-kadin-heykeli-pudicitia-tipinin-ozelliklerini-tasiyor-2561232",
+     "time": "2026-12-02T04:00:00+03:00"
+    },
+    {
+     "title": "Tilbe Saran bringt das Leben von İvi Stangali auf die Bühne",
+     "summary": "ENKA Arts bringt das Stück auf die Bühne, das beim 30. Istanbuler Theaterfestival uraufgeführt wurde und das Leben der griechischen Malerin İvi Stangali behandelt, die Istanbul 1964 verlassen musste. Tilbe Saran gehört zu den Darstellern.",
+     "category": "Theater",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-tiyatro-festivali-onur-odulu-ne-deger-gorulen-usta-oyuncu-tilbe-saran-ile-oyunu-uzerine-konustuk-2560893",
+     "time": "2026-12-01T04:00:00+03:00"
+    },
+    {
+     "title": "Internationales Film- und Philosophie-Symposium beginnt in Ankara",
+     "summary": "Die Beziehung zwischen Kino und Philosophie wird beim 9. Internationalen Film- und Philosophie-Symposium diskutiert, das am 4. und 5. Dezember in Ankara stattfindet. Die Veranstaltung bringt Akademiker und Filmschaffende zusammen.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sinema-ve-felsefe-arasindaki-iliski-konusulacak-uluslararasi-sinema-ve-felsefe-sempozyumu-basliyor-2560947",
+     "time": "2026-12-01T10:32:00+03:00"
+    },
+    {
+     "title": "Akbank-Kunst-Kinderworkshops touren durch Provinzen",
+     "summary": "Die Akbank-Kunst-Kinderworkshops werden in der Saison 2026–2027 ab Dezember neben Istanbul auch in Bursa, Eskişehir, Izmir, Çanakkale, Mersin und Balıkesir stattfinden.",
+     "category": "Kunst",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/akbank-sanat-cocuk-atolyesi-illeri-gezecek-2561121",
+     "time": "2026-12-01T16:46:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "078c82032677398c",
+   "overview": "Das Weltgeschehen wird von diplomatischen Entwicklungen, wirtschaftlichen Herausforderungen und Umbrüchen in der Technologiewelt geprägt. Während die USA und Aserbaidschan ein strategisches Abkommen unterzeichnen, bestimmen der Krieg in der Ukraine und die Konflikte im Nahen Osten weiterhin die internationale Diplomatie. In Wirtschaft und Technologie sorgten der Tod der Investorenlegende Warren Buffett und die Befragung von Nvidia-Chef Jensen Huang vor dem Kongress für Aufsehen. Zudem verdeutlicht die Entscheidung von Ford, die Autoproduktion in Deutschland einzustellen, den enormen Transformationsdruck in der Industrie.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "USA und Aserbaidschan unterzeichnen strategische Charta",
+     "summary": "US-Präsident Donald Trump und der aserbaidschanische Präsident İlham Aliyev haben eine strategische Partnerschaftscharta unterzeichnet. Mit diesem Schritt beenden die USA die seit 34 Jahren geltenden Beschränkungen gegenüber Aserbaidschan. Das Abkommen gilt als strategischer Vorstoß Washingtons im Kaukasus und in Zentralasien.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+     "time": "2026-12-01T21:57:03+01:00"
+    },
+    {
+     "title": "US-Gesandter Kushner meldet positive Fortschritte bei Ukraine-Friedensgesprächen",
+     "summary": "Der US-Sondergesandte Jared Kushner hat erklärt, dass die Gespräche mit europäischen und ukrainischen Vertretern sehr positive Fortschritte zur Beendigung des russischen Krieges in der Ukraine erzielt haben. Die Äußerungen folgten auf einen Besuch des US-Militärkommandeurs Alexus Grynkewich in Kiew, bei dem dieser mit dem ukrainischen Präsidenten Wolodymyr Selenskyj Sicherheitsgarantien erörterte.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+     "time": "2026-12-02T02:54:40+00:00"
+    },
+    {
+     "title": "UN-Bericht zu Libanon: Israel und Hisbollah möglicherweise Kriegsverbrechen begangen",
+     "summary": "Das UN-Menschenrechtsbüro hat erklärt, es gebe vernünftige Gründe für die Annahme, dass Israel im Libanon-Konflikt Kriegsverbrechen begangen hat. Israel wies den Bericht als voreingenommen zurück und erklärte, die Botschaft laute, dass Terrorismus sich auszahle.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+     "time": "2026-12-01T17:47:29+00:00"
+    },
+    {
+     "title": "Hisbollah-Anhänger protestieren in Beirut gegen Überweisung von Sprengstoff-Fall an Gericht",
+     "summary": "Das libanesische Kabinett hat die Beschlagnahmung von Hisbollah-Sprengstoff an ein Sondergericht verwiesen, was Proteste von Anhängern der vom Iran unterstützten Gruppe auslöste. Während der Blockaden in Beirut wurde ein Soldat von einem Auto erfasst und getötet, während der Druck auf die Hisbollah zur Entwaffnung wächst.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+     "time": "2026-12-01T23:42:21+00:00"
+    },
+    {
+     "title": "Estland schließt Grenze zu Russland wegen Ukraine-Krieg und Sabotagevorwürfen",
+     "summary": "Estland hat seine Grenzübergänge zu Russland aus nationalen Sicherheitsgründen für mindestens sechs Monate geschlossen. Damit wird eine der letzten verbliebenen Landverbindungen zwischen der EU und Russland gekappt, während Tallinn dem Kreml hybride Kriegsführung vorwirft.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/estonia-shuts-russia-border-ukraine-war-alleged-sabotage",
+     "time": "2026-12-01T21:03:42+00:00"
+    },
+    {
+     "title": "Investorenlegende und Milliardär Warren Buffett mit 96 Jahren gestorben",
+     "summary": "Der als «Orakel von Omaha» bekannte Starinvestor und langjährige Chef von Berkshire Hathaway, Warren Buffett, ist im Alter von 96 Jahren gestorben. Er baute das Unternehmen über sechs Jahrzehnte zu einem Billionen-Konglomerat aus und prägte Generationen von Investoren weltweit durch seine Value-Investing-Philosophie.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+     "time": "2026-12-02T00:06:02+00:00"
+    },
+    {
+     "title": "Ford beendet Autoproduktion in Deutschland nach über 100 Jahren",
+     "summary": "Der US-Autohersteller Ford stellt die Pkw-Produktion in seinem Kölner Werk ein und beendet damit eine jahrhundertelange Tradition in Deutschland. Als Gründe nannte das Unternehmen die starke Konkurrenz aus China und die schwächere Nachfrage nach Elektrofahrzeugen, womit 2.300 Arbeitsplätze wegfallen.",
+     "category": "Automobil",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+     "time": "2026-12-01T12:52:57+00:00"
+    },
+    {
+     "title": "Christine Lagarde vor Ernennung zur WEF-Präsidentin in Davos",
+     "summary": "Die scheidende Präsidentin der Europäischen Zentralbank (EZB), Christine Lagarde, steht Medienberichten zufolge vor der Ernennung zur neuen Vorsitzenden des Weltwirtschaftsforums (WEF). Der Vorstand der Organisation, die das Jahrestreffen in Davos ausrichtet, wird die Personalie voraussichtlich unterstützen.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
+     "time": "2026-12-01T11:01:57+00:00"
+    },
+    {
+     "title": "Fehlerhafter Router war Ursache für US-weiten Flugstopp, teilt FAA mit",
+     "summary": "Der landesweite Kommunikationsausfall, der im vergangenen Monat Tausende US-Flüge lahmgelegt hatte, wurde durch die fehlerhafte Installation eines Routers an einer Glasfaserleitung verursacht. Das gab der Chef der Luftfahrtbehörde FAA vor dem Kongress bekannt.",
+     "category": "Luftfahrt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+     "time": "2026-12-01T18:36:16+00:00"
+    },
+    {
+     "title": "Gläubiger von Thames Water legen Rettungsplan im letzten Moment vor",
+     "summary": "Die Gläubiger des britischen Versorgers Thames Water haben angeboten, 40 Prozent der Schulden in Höhe von 17 Milliarden Pfund zu erlassen und frisches Kapital einzubringen. Zudem sollen 1.5 Milliarden Pfund für künftige Geldstrafen zurückgelegt werden.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+     "time": "2026-12-01T10:46:08+00:00"
+    },
+    {
+     "title": "Nvidia-Chef Jensen Huang weist Vorwürfe vor US-Kongress zurück",
+     "summary": "Nvidia-Geschäftsführer Jensen Huang hat sich in einer fast zwölfstündigen, mehrstündigen Befragung vor zwei Ausschüssen des US-Repräsentantenhauses den Fragen von Abgeordneten gestellt. Ein hochrangiger Republikaner warf ihm „geflissentliches Übersehen“ nationaler Sicherheitsrisiken vor, während Huang bestritt, geheime Informationen weitergegeben zu haben.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+     "time": "2026-12-02T01:35:43+00:00"
+    },
+    {
+     "title": "Kanada warnt nach KI-Cyberangriff vor möglichen Ausfällen von Behördenwebsites",
+     "summary": "Die kanadische Regierung hat in ihren digitalen Netzwerken unbefugte Aktivitäten festgestellt, die offenbar den Einsatz künstlicher Intelligenz beinhalten. Als Vorsichtsmaßnahme wurde gewarnt, dass einige öffentliche Websites und Dienste vorübergehend offline gehen könnten.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+     "time": "2026-12-01T03:19:08+00:00"
+    },
+    {
+     "title": "Deutsches Raumfahrtunternehmen enthüllt Pläne für Europas erste Superschwere Rakete",
+     "summary": "Das deutsche Unternehmen Isar Aerospace hat Pläne für die Entwicklung einer superschweren Trägerrakete vorgestellt. Damit die europäische Industrie aufholen kann, müssen jedoch Risikokapitalgeber ihre finanziellen Fesseln lockern, damit die Rakete die Startrampe erreichen kann.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+     "time": "2026-12-01T21:21:33+00:00"
+    },
+    {
+     "title": "Anthropic findet theoretische Schwächen in Verschlüsselungstechnologie",
+     "summary": "Das KI-Unternehmen Anthropic hat in einem neuen Papier theoretische Schwachstellen in Verschlüsselungsalgorithmen aufgezeigt. Obwohl die Ergebnisse keine unmittelbaren Konsequenzen für heutige Sicherheitssysteme haben, werfen sie Fragen für die Zukunft der Onlinesicherheit auf.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "time": "2026-12-01T19:17:08+00:00"
+    },
+    {
+     "title": "Zementherstellung in Sekunden durch gigantische Mikrowellentechnik",
+     "summary": "Forscher haben einen neuartigen Ansatz vorgestellt, bei dem Zement mithilfe einer extrem großen Mikrowelle innerhalb von Sekunden hergestellt werden kann. Die Methode eignet sich zudem hervorragend zum Recycling von zerkleinertem Betonabfall.",
+     "category": "Wissenschaft",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+     "time": "2026-12-01T21:01:18+00:00"
+    },
+    {
+     "title": "Major League Baseball vor Aussperrung nach gescheiterten Tarifverhandlungen",
+     "summary": "Die Major League Baseball steht vor einer neuen Zwangspause, nachdem Verhandlungen zwischen den Klubbesitzern und der Spielervereinigung gescheitert sind. Commissioner Rob Manfred kündigte an, dass die Besitzer die Spieler aussperren werden, da man eine Gehaltsobergrenze durchsetzen möchte.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
+     "time": "2026-12-02T00:51:18+00:00"
+    },
+    {
+     "title": "Jamaikas Frauen-Nationalteam schlägt die USA sensationell mit 1:0",
+     "summary": "Mit einer herausragenden Leistung hat Jamaika im Halbfinal der Concacaf W Championship einen historischen 1:0-Sieg gegen die USA errungen. Die gut organisierte jamaikanische Auswahl erzielte damit ihren ersten Sieg überhaupt gegen das Team von Trainerin Emma Hayes.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+     "time": "2026-12-02T04:13:06+00:00"
+    },
+    {
+     "title": "Lani Pallister bricht Kurzbahn-Weltrekord über 400 Meter Freistil",
+     "summary": "Die australische Schwimmerin Lani Pallister hat bei den Kurzbahn-Weltmeisterschaften über 400 Meter Freistil in einer Weltrekordzeit von 3:49.35 Minuten die Goldmedaille gewonnen. Damit ist sie die erste Frau unter der Marke von drei Minuten und 50 Sekunden.",
+     "category": "Schwimmen",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/02/lani-pallister-400m-freestyle-world-record-gold-short-course-championships",
+     "time": "2026-12-01T21:27:49+00:00"
+    },
+    {
+     "title": "England schlägt die Ukraine mit 4:0 im Play-off-Hinspiel zur Frauen-WM",
+     "summary": "Mit einem souveränen 4:0-Auswärtssieg gegen die Ukraine hat sich die englische Frauen-Nationalmannschaft im Play-off-Hinspiel eine hervorragende Ausgangslage für die WM-Qualifikation verschafft. Ein Doppelpack von Georgia Stanway ebnete das Team von Trainerin Sarina Wiegman den Weg zum klaren Sieg.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+     "time": "2026-12-01T19:09:55+00:00"
+    },
+    {
+     "title": "Früherer Super-Bowl-Champion Haloti Ngata mit 42 Jahren gestorben",
+     "summary": "Der ehemalige NFL-Defensive-Tackle Haloti Ngata, der mit den Baltimore Ravens den Super Bowl gewann, ist im Alter von 42 Jahren nach einem Herzinfarkt gestorben. Sein ehemaliger Klub würdigte ihn als einen der größten Spieler, die jemals das Trikot der Ravens getragen haben.",
+     "category": "American Football",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/01/haloti-ngata-death-baltimore-ravens-nfl",
+     "time": "2026-12-01T21:14:26+00:00"
+    },
+    {
+     "title": "Britische Filmlegende Sir Michael Caine mit 93 Jahren gestorben",
+     "summary": "Der oscargekrönte britische Schauspieler Sir Michael Caine, bekannt aus Klassikern wie The Italian Job, Get Carter und The Dark Knight, ist im Alter von 93 Jahren gestorben. Nach der Bestätigung seines Todes durch die Familie zollten zahlreiche Weggefährten dem Veteranen des Kinos Tribut.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo",
+     "time": "2026-12-02T01:34:22+00:00"
+    },
+    {
+     "title": "Früherer U2-Manager Paul McGuinness mit 75 Jahren verstorben",
+     "summary": "Paul McGuinness, der die irische Rockband U2 über 35 Jahre lang gemanagt hat, ist im Alter von 75 Jahren in London gestorben. Die Band würdigte ihren langjährigen Weggefährten als einen unersetzlichen Verlust.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o",
+     "time": "2026-12-01T10:31:00+00:00"
+    },
+    {
+     "title": "Frühe Oscar-Anwärter triumphieren bei den Gotham Awards",
+     "summary": "Nathan Fielder's Dokumentarfilm und Olivia Wildes Komödie The Invite haben bei den Gotham Awards wichtige Preise gewonnen und sich damit als frühe Anwärter für die kommenden Oscars positioniert. Unter anderem wurde Penélope Cruz für ihre darstellerische Leistung ausgezeichnet.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+     "time": "2026-12-01T20:00:42+00:00"
+    },
+    {
+     "title": "Regisseur David Fincher verteidigt den Einsatz von KI in neuem Film",
+     "summary": "Regisseur David Fincher hat den Einsatz generativer künstlicher Intelligenz in seinem neuesten Projekt verteidigt. Er betonte, dass der technologische Eingriff zur Anpassung digitaler Details dem Medium Film nicht schade und Filmemacher die neue Technologie annehmen müssten.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+     "time": "2026-12-01T13:00:00+00:00"
+    },
+    {
+     "title": "British Fashion Awards 2026 in der Royal Albert Hall in London verliehen",
+     "summary": "Prominente Gäste wie Paloma Faith und Louis Partridge versammelten sich in der Londoner Royal Albert Hall, um bei den Fashion Awards 2026 die neuesten Kreationen und herausragende Designer zu feiern. Die Veranstaltung zählte zu den Höhepunkten des britischen Modekalenders.",
+     "category": "Mode",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o",
+     "time": "2026-12-01T07:11:28+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "1aaf672305906533",
+   "overview": "Im heutigen Nachrichtengeschehen dominieren außenpolitische und sicherheitspolitische Weichenstellungen, wirtschaftliche Entwicklungen sowie wichtige Sportmeldungen. Die Einrichtung einer Abteilung für Pazifikinseln im Außenministerium und die internationale Anerkennung japanischen Kulturerbes unterstreichen Japans strategische Ausrichtung. Wirtschaftlich sorgen der schwache Yen und globale Markttrends für Aufmerksamkeit, während im Sport die Entwicklungen in der MLB die Schlagzeilen bestimmen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Außenministerium gründet Referat für Pazifikinseln",
+     "summary": "Angesichts des wachsenden Einflusses Chinas in der Region hat das japanische Außenministerium ein neues Referat für die Politik gegenüber den Pazifikinseln eingerichtet. Mit diesem Schritt will Tokyo seine Beziehungen zu den Inselstaaten im indopazifischen Raum strategisch stärken.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/foreign-ministry-pacific-islands-division/",
+     "time": "2026-12-02T12:34:00+09:00"
+    },
+    {
+     "title": "Yen gibt am Devisenmarkt deutlich nach",
+     "summary": "Am Devisenmarkt in Tokyo hat der Yen gegenüber dem US-Dollar weiter an Wert verloren, angetrieben durch verstärkte Zinserhöhungserwartungen in den USA. Der Kurs fiel in den Bereich der späten 160er-Yen-Marke, den Stand seit den koordinierten Interventionen im Juli.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84790",
+     "time": "2026-12-02T10:35:55+09:00"
+    },
+    {
+     "title": "Japanische Firmen sehen vermehrt chinesische Konkurrenz",
+     "summary": "Eine Untersuchung der JETRO unter im Ausland tätigen japanischen Unternehmen zeigt, dass chinesische Firmen zunehmend als wichtigste Wettbewerber genannt werden. Dies spiegelt den wachsenden Einfluss und die verstärkte Präsenz chinesischer Unternehmen auf den globalen Märkten wider.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84733",
+     "time": "2026-12-02T06:23:29+09:00"
+    },
+    {
+     "title": "Amazon veröffentlicht offenes KI-Modell mit 1,1 Billionen Parametern",
+     "summary": "Auf einer Konferenz in Las Vegas hat Amazon das auf Programmierung und KI-Agenten ausgerichtete Open-Weight-Modell 'Ergo' vorgestellt. Das Unternehmen stellt die Gewichte über Hugging Face für die kommerzielle Nutzung zur Verfügung.",
+     "category": "Technologie",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2161064.html",
+     "time": "2026-12-02T10:45:45+09:00"
+    },
+    {
+     "title": "MLB verhängt nach geplatzten Verhandlungen Aussperrung",
+     "summary": "Die Major League Baseball hat nach gescheiterten Tarifverhandlungen eine sogenannte Aussperrung beschlossen, um alle geschäftlichen und sportlichen Aktivitäten zu stoppen. Dieser Schritt gefährdet den reibungslosen Ablauf der kommenden Spielzeiten.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84787",
+     "time": "2026-12-02T11:55:17+09:00"
+    },
+    {
+     "title": "Seiya Suzuki unterschreibt Fünfjahresvertrag bei den Padres",
+     "summary": "Der MLB-Klub San Diego Padres hat die Verpflichtung des japanischen Outfielders Seiya Suzuki bekannt gegeben, der zuvor Free Agent war. Bei seiner Vorstellung betonte Suzuki den klaren Willen, mit dem Team die Meisterschaft gewinnen zu wollen.",
+     "category": "Transfer",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84930",
+     "time": "2026-12-02T13:15:11+09:00"
+    },
+    {
+     "title": "Japanische Kalligrafie 'Shodo' wird immaterielles UNESCO-Kulturerbe",
+     "summary": "Das zwischenstaatliche Komitee der UNESCO hat im chinesischen Xiamen beschlossen, die traditionelle japanische Kalligrafie in die Liste des immateriellen Kulturerbes aufzunehmen. Es ist die 24. derartige Anerkennung für Japan.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://mag.executive.itmedia.co.jp/executive/article/2612/02/2000003625",
+     "time": "2026-12-02T11:38:01+09:00"
+    }
+   ]
+  }
+ ]
+}
