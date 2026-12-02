@@ -1,8 +1,28 @@
 {
  "since": "2026-12-02T05:15+01:00",
- "updatedAt": "2026-12-02T08:23+01:00",
+ "updatedAt": "2026-12-02T09:23+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-02T16:53:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da yen dolar karşısında 160 seviyesini kırarak Temmuz ayındaki en zayıf düzeyine geriledi.",
+     "de": "Der Yen bricht gegenüber dem Dollar auf über 160 ein und schwächt sich auf das Niveau von Juli ab."
+    }
+   },
+   {
+    "time": "2026-12-02T16:23:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da çıkarılan yeni yasa, polisin suç örgütlerinin cihazlarına uzaktan erişmesine izin veriyor.",
+     "de": "Japan erlässt ein neues Gesetz, das der Polizei den Remote-Zugriff auf Geräte krimineller Vereinigungen erlaubt."
+    }
+   },
    {
     "time": "2026-12-02T15:58:46+09:00",
     "source": "NHK News",
@@ -21,26 +41,6 @@
     "text": {
      "tr": "Japonya parlamentosu, ülkenin Hürmüz Boğazı'na olan ham petrol bağımlılığını azaltacak tasarıyı onayladı.",
      "de": "Das japanische Parlament hat ein Gesetz zur Diversifizierung der Rohölbezugsquellen verabschiedet."
-    }
-   },
-   {
-    "time": "2026-12-02T14:24:43+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84957",
-    "importance": 2,
-    "text": {
-     "tr": "Uluslararası toplantıda, Japonya'nın Pasifik'teki büyük ton balığı balıkçılık kotasını önümüzdeki iki yıl için yüzde 25 artırma önerisi kabul edildi.",
-     "de": "Eine internationale Kommission hat Japans Vorschlag zur Erhöhung der Fangquoten für großen Thunfisch im Pazifik um 25 Prozent angenommen."
-    }
-   },
-   {
-    "time": "2026-12-02T14:19:59+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
-    "importance": 2,
-    "text": {
-     "tr": "Kanada hükümeti, askeri gizli bilgileri de içeren ihracat yönetim sisteminin siber saldırıya uğradığını açıkladı.",
-     "de": "Die kanadische Regierung hat bestätigt, dass ein Exportverwaltungssystem mit militärischen Geheiminformationen Opfer eines Cyberangriffs wurde."
     }
    },
    {
@@ -66,6 +66,16 @@
     }
    },
    {
+    "time": "2026-12-02T08:08:34+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/indiens-parlament-bekommt-mehr-abgeordnetensitze-accg-201734240.html",
+    "importance": 1,
+    "text": {
+     "tr": "Hindistan parlamentosu, artan nüfus nedeniyle milletvekili sayısını 850'ye çıkarıyor.",
+     "de": "Indiens Parlament erhöht die Zahl der Abgeordneten wegen der wachsenden Bevölkerung auf bis zu 850 Sitze."
+    }
+   },
+   {
     "time": "2026-12-02T08:07:35+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html",
@@ -76,23 +86,13 @@
     }
    },
    {
-    "time": "2026-12-02T07:37:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/spanien-wahlsieger-alberto-nunez-feijoo-bekennt-sich-zu-ukrainehilfe-a-3777c248-e143-4d59-a5a3-b2796b250eca#ref=rss",
-    "importance": 2,
+    "time": "2026-12-02T07:55:27+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b0fc90039eb86163fa32e18/randale-bei-gen-z-protesten-sachsen-bringt-entzug-der-doppelten-staatsbuergerschaft-fuer-gewaltbereite-migranten-ins-spiel.html",
+    "importance": 1,
     "text": {
-     "tr": "İspanya'nın muhafazakar seçim galibi Alberto Núñez Feijóo, Ukrayna'ya yardım taahhüdünde bulundu.",
-     "de": "Der spanische Wahlsieger Alberto Núñez Feijóo hat sich zu den Hilfen für die Ukraine bekannt."
-    }
-   },
-   {
-    "time": "2026-12-02T06:23:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/innenministerkonferenz-obdachlose-aus-eu-staaten-sollen-einfacher-abgeschoben-werden-koennen-a-abfb4957-fd02-4489-8e17-09216eb80e24#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya'da eyalet içişleri bakanları, iş imkanı olmayan AB vatandaşı evsizlerin menşe ülkelerine daha kolay sınır dışı edilmesini istiyor.",
-     "de": "Die Innenminister der deutschen Bundesländer dringen auf eine einfachere Abschiebung arbeitsloser EU-Bürger in ihre Herkunftsländer."
+     "tr": "Saksonya eyaleti, şiddet yanlısı göçmenlerin çift vatandaşlığının iptal edilmesini gündeme getirdi.",
+     "de": "Sachsen bringt den Entzug der doppelten Staatsbürgerschaft für gewaltbereite Migranten ins Spiel."
     }
    },
    {
@@ -107,6 +107,26 @@
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-02T10:48:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012133/murat-emir-den-s-400-tepkisi-turkiye-ye-en-az-15-milyar-dolar-kaybettirdiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Murat Emir, Türkiye'nin S-400'lerden vazgeçerek F-35 programına dönmesi sürecinde en az 15 milyar dolar kaybettiğini belirtti.",
+     "de": "Murat Emir kritisierte, dass der Verzicht auf S-400 und die Rückkehr zum F-35-Programm die Türkei mindestens 15 Milliarden Dollar gekostet habe."
+    }
+   },
+   {
+    "time": "2026-12-02T10:29:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012128/asgari-ucret-pazarligi-basliyor-tespit-komisyonunun-ilk-toplantisi-9-aralik-ta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027 asgari ücretini belirleyecek komisyonun ilk toplantısını 9 Aralık'ta yapacak.",
+     "de": "Das Ministerium für Arbeit und soziale Sicherheit beruft die Kommission zur Festlegung des Mindlohns für 2027 auf den 9. Dezember ein."
+    }
+   },
    {
     "time": "2026-12-02T10:15:00+03:00",
     "source": "Cumhuriyet Son Dakika",
@@ -135,26 +155,6 @@
     "text": {
      "tr": "Motorine gece yarısından itibaren 3 lira 9 kuruş zam bekleniyor.",
      "de": "Für Diesel wird ab Mitternacht eine Preiserhöhung von 3,09 Lira erwartet."
-    }
-   },
-   {
-    "time": "2026-12-02T09:16:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-yuzde-75-indirim-reklamina-milyonluk-ceza-2561248",
-    "importance": 2,
-    "text": {
-     "tr": "Ticaret Bakanlığı, yüzde 75 indirim kampanyasını kanıtlayamayan kozmetik firmasına 1 milyon 83 bin lira idari para cezası kesti.",
-     "de": "Das türkische Handelsministerium hat ein Kosmetikunternehmen wegen irreführender Rabattwerbung mit einer Geldstrafe von über einer Million Lira belegt."
-    }
-   },
-   {
-    "time": "2026-12-02T09:15:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/dunya/ispanya-yolunda-gocmen-faciasi-senegal-de-yuzlerce-kisinin-icinde-bulundugu-tekne-batti-2561247",
-    "importance": 2,
-    "text": {
-     "tr": "Senegal'den İspanya'ya gitmek üzere yola çıkan göçmenleri taşıyan teknenin Moritanya açıklarında alabora olması sonucu 224 kişi yaşamını yitirdi.",
-     "de": "Bei der Havarie eines Migrantenbootes vor der Küste Mauretaniens auf dem Weg nach Spanien sind 224 Menschen ums Leben gekommen."
     }
    }
   ],
@@ -213,6 +213,26 @@
  },
  "archive": {
   "jp": [
+   {
+    "time": "2026-12-02T16:53:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da yen dolar karşısında 160 seviyesini kırarak Temmuz ayındaki en zayıf düzeyine geriledi.",
+     "de": "Der Yen bricht gegenüber dem Dollar auf über 160 ein und schwächt sich auf das Niveau von Juli ab."
+    }
+   },
+   {
+    "time": "2026-12-02T16:23:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da çıkarılan yeni yasa, polisin suç örgütlerinin cihazlarına uzaktan erişmesine izin veriyor.",
+     "de": "Japan erlässt ein neues Gesetz, das der Polizei den Remote-Zugriff auf Geräte krimineller Vereinigungen erlaubt."
+    }
+   },
    {
     "time": "2026-12-02T15:58:46+09:00",
     "source": "NHK News",
@@ -286,6 +306,16 @@
     }
    },
    {
+    "time": "2026-12-02T08:08:34+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/indiens-parlament-bekommt-mehr-abgeordnetensitze-accg-201734240.html",
+    "importance": 1,
+    "text": {
+     "tr": "Hindistan parlamentosu, artan nüfus nedeniyle milletvekili sayısını 850'ye çıkarıyor.",
+     "de": "Indiens Parlament erhöht die Zahl der Abgeordneten wegen der wachsenden Bevölkerung auf bis zu 850 Sitze."
+    }
+   },
+   {
     "time": "2026-12-02T08:07:35+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html",
@@ -293,6 +323,16 @@
     "text": {
      "tr": "Federal kabine, yüksek benzin fiyatlarını dizginlemek amacıyla bir yakıt fiyatı tavanını görüştü.",
      "de": "Das Bundeskabinett hat über einen Spritpreisdeckel zur Dämpfung der Benzinpreise beraten."
+    }
+   },
+   {
+    "time": "2026-12-02T07:55:27+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b0fc90039eb86163fa32e18/randale-bei-gen-z-protesten-sachsen-bringt-entzug-der-doppelten-staatsbuergerschaft-fuer-gewaltbereite-migranten-ins-spiel.html",
+    "importance": 1,
+    "text": {
+     "tr": "Saksonya eyaleti, şiddet yanlısı göçmenlerin çift vatandaşlığının iptal edilmesini gündeme getirdi.",
+     "de": "Sachsen bringt den Entzug der doppelten Staatsbürgerschaft für gewaltbereite Migranten ins Spiel."
     }
    },
    {
@@ -337,6 +377,26 @@
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-02T10:48:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012133/murat-emir-den-s-400-tepkisi-turkiye-ye-en-az-15-milyar-dolar-kaybettirdiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Murat Emir, Türkiye'nin S-400'lerden vazgeçerek F-35 programına dönmesi sürecinde en az 15 milyar dolar kaybettiğini belirtti.",
+     "de": "Murat Emir kritisierte, dass der Verzicht auf S-400 und die Rückkehr zum F-35-Programm die Türkei mindestens 15 Milliarden Dollar gekostet habe."
+    }
+   },
+   {
+    "time": "2026-12-02T10:29:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012128/asgari-ucret-pazarligi-basliyor-tespit-komisyonunun-ilk-toplantisi-9-aralik-ta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027 asgari ücretini belirleyecek komisyonun ilk toplantısını 9 Aralık'ta yapacak.",
+     "de": "Das Ministerium für Arbeit und soziale Sicherheit beruft die Kommission zur Festlegung des Mindlohns für 2027 auf den 9. Dezember ein."
+    }
+   },
    {
     "time": "2026-12-02T10:15:00+03:00",
     "source": "Cumhuriyet Son Dakika",
@@ -491,6 +551,7 @@
   "https://mainichi.jp/articles/20261202/k00/00m/030/112000c",
   "https://mainichi.jp/articles/20261202/k00/00m/030/124000c",
   "https://mainichi.jp/articles/20261202/k00/00m/040/087000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/050/137000c",
   "https://mainichi.jp/articles/20261202/k00/00m/200/099000c",
   "https://mainichi.jp/articles/20261202/k00/00m/200/100000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/080000c",
@@ -499,6 +560,7 @@
   "https://mainichi.jp/articles/20261202/k00/00m/310/117000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/118000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/122000c",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84745",
   "https://news.web.nhk/newsweb/na/nd-20261202de84787",
   "https://news.web.nhk/newsweb/na/nd-20261202de84812",
   "https://news.web.nhk/newsweb/na/nd-20261202de84912",
@@ -511,7 +573,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261202de84972",
   "https://news.web.nhk/newsweb/na/nd-20261202de85013",
   "https://news.web.nhk/newsweb/na/nd-20261202de85017",
+  "https://news.web.nhk/newsweb/na/nd-20261202de85095",
   "https://tr.euronews.com/2026/12/02/ab-ithalat-yasagi-oncesi-rusyanin-arktik-gazi-icin-102-milyar-euro-harcadi",
+  "https://tr.euronews.com/2026/12/02/abd-temsilciler-meclisi-daha-fazla-epstein-belgesinin-aciklanmasi-icin-tasariyi-onayladi",
   "https://tr.euronews.com/2026/12/02/abd-ve-azerbaycan-arasinda-stratejik-ortaklik-trump-34-yillik-kisitlamalari-kaldirdi",
   "https://tr.euronews.com/2026/12/02/abdli-milyarder-yatirimci-ve-hayirsever-warren-buffett-96-yasinda-oldu",
   "https://tr.euronews.com/2026/12/02/abnin-veri-merkezleri-elektrik-talebi-ispanyanin-tuketimine-esitlenebilir",
@@ -527,24 +591,41 @@
   "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
   "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o",
   "https://www.cumhuriyet.com.tr/dunya/ispanya-yolunda-gocmen-faciasi-senegal-de-yuzlerce-kisinin-icinde-bulundugu-tekne-batti-2561247",
+  "https://www.cumhuriyet.com.tr/dunya/uzayda-yeni-silahlanma-yarisi-pentagon-cin-in-yorungede-uydu-karsiti-silah-test-ettigini-duyurdu-2561281",
   "https://www.cumhuriyet.com.tr/dunya/warren-buffett-kimdir-warren-buffett-in-serveti-ne-kadar-warren-buffett-kac-yasinda-neden-oldu-2561259",
   "https://www.cumhuriyet.com.tr/egitim/meb-ags-15-bin-ogretmen-alimi-ne-zaman-ags-brans-ve-kontenjan-dagilimi-nasil-2561265",
+  "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucret-2027-ne-zaman-aciklanacak-asgari-ucret-toplantisi-ne-zaman-asgari-ucret-kac-toplantida-belli-olacak-2561292",
+  "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
+  "https://www.cumhuriyet.com.tr/gurme/saray-mutfagindan-dunyaya-acilan-efsane-lezzet-hunkar-begendi-tarifi-2561290",
   "https://www.cumhuriyet.com.tr/gurme/yumusacik-dokusuyla-istah-kabartan-lezzet-kremali-pogaca-tarifi-2561267",
+  "https://www.cumhuriyet.com.tr/magazin/90-li-yillarin-unlu-oyuncusu-lucinda-weist-e-18-ay-hapis-cezasi-2561286",
   "https://www.cumhuriyet.com.tr/siyaset/akp-icinde-fatma-betul-sayan-kaya-telasi-tahliye-sonrasi-ankara-ya-telefon-biz-simdi-bunu-halka-nasil-anlatacagiz-2561263",
   "https://www.cumhuriyet.com.tr/siyaset/son-dakika-izleme-komisyonu-nun-ilk-toplanti-tarihi-belli-oldu-2561266",
   "https://www.cumhuriyet.com.tr/siyaset/yeni-safak-imamoglu-na-diploma-veren-vrije-universitesi-nin-taninirligi-kaldirilabilir-2561264",
+  "https://www.cumhuriyet.com.tr/turkiye/ankara-cankiri-yolunda-3-araclik-zincirleme-kaza-uzun-arac-kuyruklari-olustu-2561287",
   "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-yuzde-75-indirim-reklamina-milyonluk-ceza-2561248",
   "https://www.cumhuriyet.com.tr/turkiye/budo-calisiyor-mu-2-aralik-2026-budo-seferleri-iptal-mi-2561269",
+  "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-3-ayri-dolandiricilik-operasyonu-9-kisi-tutuklandi-2561291",
   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-2-aralik-bedas-planli-kesinti-listesi-2561260",
+  "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-kar-yagisi-basladi-ilk-goruntuler-aydos-tan-2561283",
   "https://www.cumhuriyet.com.tr/turkiye/kahramanmaras-taki-okul-saldirisinda-yeni-dava-2-polis-hakkinda-hapis-istemi-2561268",
+  "https://www.cumhuriyet.com.tr/turkiye/konya-da-yilin-ilk-kari-yagdi-okullari-tatil-olan-ilce-sayisi-20-ye-yukseldi-2561284",
   "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-2-aralik-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2561246",
   "https://www.cumhuriyet.com.tr/turkiye/mhp-den-ozgur-ozel-cikisi-dokunulmazligin-kaldirilmasi-gibi-bir-adim-olmayacak-o-konu-kapandi-2561261",
   "https://www.cumhuriyet.com.tr/turkiye/odtu-imamoglu-na-lisans-diplomasi-veren-universiteyle-is-birligini-askiya-aldigini-duyurdu-2561262",
   "https://www.cumhuriyet.com.tr/turkiye/saglik-bakanligi-personel-alimi-basvurulari-ne-zaman-basliyor-saglik-bakanligi-personel-alimi-basvuru-sartlari-neler-2561258",
+  "https://www.cumhuriyet.com.tr/turkiye/sakalli-ejder-tarantula-makak-istanbul-da-egzotik-hayvan-operasyonlarinda-bin-286-hayvan-ele-gecirildi-2561288",
+  "https://www.cumhuriyet.com.tr/tv-rehberi/mukemmel-anneler-dizisi-ne-zaman-baslayacak-mukemmel-anneler-dizisinin-konusu-ne-oyunculari-kim-2561289",
+  "https://www.cumhuriyet.com.tr/tv-rehberi/yeralti-dizisinin-yeni-bolumu-ne-zaman-yeralti-dizisinin-son-bolumunde-ne-oldu-2561285",
+  "https://www.dw.com/de/news-kompakt-regenmassen-überfluten-teile-kaliforniens/a-80113000",
+  "https://www.dw.com/en/nba-s-€10-billion-european-bet-will-it-pay-off/a-80095886",
   "https://www.dw.com/en/would-nidal-hasan-s-execution-have-deterred-more-crime/a-80109138",
   "https://www.dw.com/tr/avrupa-da-cezaevi-krizi-mahkumlara-zorunlu-erken-tahliye/a-80103235",
+  "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
+  "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
   "https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing",
   "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
+  "https://www.euronews.com/video/2026/12/02/surfers-ride-through-flooded-streets-as-powerful-storm-hits-california",
   "https://www.evrensel.net/haber/6012104/pendik-te-istinat-duvari-coktu-2-gecekondu-tahliye-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012105/canakkale-bogazi-trafige-kapatilmisti-kopru-ayagina-temas-edip-karaya-oturan-petrol-tankeri-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012106/petrol-fiyatlarinda-yukselis-suruyor-brent-petrol-95-dolarin-uzerine-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -562,24 +643,44 @@
   "https://www.evrensel.net/haber/6012119/meksika-da-afgan-kadinlara-destek-eylemi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012120/iski-den-dolandiricilik-uyarisi-evinize-almayin-odeme-yapmayin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012121/maras-taki-okul-saldirisi-sorusturmasi-saldirganin-okulda-kendisine-zarar-verdigi-olayda-islem-yapmayan-2-polise-dava?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012126/istanbul-da-yagis-trafigi-olumsuz-etkiledi-d-100-ve-tem-de-yogunluk-olustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012127/fransa-da-kamu-grevi-yapildi-yuz-bini-askin-isci-ve-ogrenci-sokaga-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012128/asgari-ucret-pazarligi-basliyor-tespit-komisyonunun-ilk-toplantisi-9-aralik-ta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012129/izleme-komisyonu-ilk-toplantisini-cuma-gunu-yapacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012130/egitim-sen-den-munzur-universitesine-kisiye-ozel-kadro-tepkisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012131/yeni-safak-tan-imamoglu-na-diploma-veren-universiteye-iliskin-aciklama-taninirligi-kaldirilabilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012132/mhp-kulislerinden-ozgur-ozel-in-dokunulmazligina-iliskin-iddia-o-konu-kapandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012133/murat-emir-den-s-400-tepkisi-turkiye-ye-en-az-15-milyar-dolar-kaybettirdiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012134/flaman-egitim-bakani-ndan-imamoglu-na-diploma-yaniti-buralarda-rastgele-dagitilmaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012135/tugce-yildiz-i-agir-yaralayan-bosanma-asamasinda-oldugu-erkege-17-yil-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012136/eski-binalarin-yikiminda-asbest-uyarisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012138/ticaret-bakanligindan-taksitle-alisveris-uyarisi-e-devlet-sifrenizi-vermeyin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/psychologie/einsamkeit-im-ki-zeitalter-warum-wir-mit-automaten-sprechen-accg-201730603.html",
   "https://www.faz.net/aktuell/feuilleton/buecher-filme-serien-geschenktipps-zu-weihnachten-201710072.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/christa-pike-darf-laut-anwalt-die-krankenstation-verlassen-accg-201736418.html",
+  "https://www.faz.net/aktuell/gesellschaft/menschen/tansania-wie-maedchen-gegen-zwangsheirat-und-gewalt-kaempfen-201731076.html",
   "https://www.faz.net/aktuell/politik/ausland/bauen-russland-und-iran-gemeinsam-eine-traegerrakete-accg-201733083.html",
+  "https://www.faz.net/aktuell/politik/ausland/indiens-parlament-bekommt-mehr-abgeordnetensitze-accg-201734240.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-libanesische-regierung-beschliesst-schritte-gegen-hizbullah-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/usa-unter-trump/epstein-akten-us-repraesentantenhaus-stimmt-fast-einstimmig-fuer-weitere-freigabe-accg-201736056.html",
   "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-debatte-um-rassismus-und-wokeness-flughafen-verliert-bezeichnung-nach-john-wayne-faz-19444916.html",
+  "https://www.faz.net/aktuell/reise/beruehmtes-stadtmuseum-in-tokio-wiedereroeffnet-accg-200958233.html",
   "https://www.faz.net/aktuell/rhein-main/kultur/f-a-z-leser-helfen-sonntagsgeschichten-mit-ulrich-hub-am-6-dezember-in-bad-vilbel-accg-201723896.html",
   "https://www.faz.net/aktuell/rhein-main/mann-in-silvesternacht-getoetet-zwillingsbrueder-in-wiesbaden-vor-gericht-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ministerpraesident-rhein-plaediert-fuer-eu-beitritt-der-ukraine-accg-201735728.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-kein-stadtmuseum-und-kein-tanzhaus-im-frueheren-kaufhaus-accg-201733069.html",
+  "https://www.faz.net/aktuell/rhein-main/wirtschaft/ford-schliesst-werk-aber-auch-bei-opel-geht-die-angst-um-accg-201735630.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/opel-teststrecke-freie-fahrt-fuer-alle-hersteller-accg-201733357.html",
+  "https://www.faz.net/aktuell/sport/fussball/fc-bayern-schlaegt-hertha-bsc-6-1-von-welchem-stuermer-haengt-das-team-am-meisten-ab-accg-201735809.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/mix-aus-fussball-tischtennis-und-akrobatik-das-ist-der-trendsport-teqball-accg-201728274.html",
   "https://www.faz.net/aktuell/technik-motor/motor/dacia-spring-im-test-zweite-generation-mit-mehr-platz-und-250-km-reichweite-accg-201678361.html",
+  "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/garten/regenwasser-sinnvoll-nutzen-so-sparen-sie-trinkwasser-und-kuehlen-staedte-accg-201658585.html",
   "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/bundesregierung-plant-ki-abgabe-was-hinter-dem-vorschlag-steckt-accg-201732825.html",
   "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/europas-ki-strategie-drei-prinzipien-fuer-mehr-wettbewerbsfaehigkeit-accg-201731266.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/bff-verklagt-stability-ai-fotografen-fordern-schadensersatz-fuer-ki-training-accg-201734381.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/nestle-chefs-im-interview-wir-sind-stolz-in-deutschland-zu-produzieren-accg-201732993.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/rsa-die-entschluesselung-ist-nur-eine-frage-der-zeit-201734306.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/schliessung-der-ford-autoproduktion-in-koeln-verunsichert-die-mitarbeiter-accg-201735612.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ist-tot-legendaerer-investor-im-alter-von-96-jahren-gestorben-accg-201735790.html",
   "https://www.faz.net/aktuell/wissen/geist-soziales/ungleiche-freundschaften-was-tun-wenn-der-kumpel-steinreich-ist-accg-201716935.html",
   "https://www.faz.net/podcasts/f-a-z-digitalwirtschaft/f-a-z-kuenstliche-intelligenz-podcast/michael-huether-wie-ki-die-deutsche-wirtschaft-voranbringen-kann-201731304.html",
@@ -590,8 +691,11 @@
   "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
   "https://www.france24.com/en/tv-shows/sports/20261202-football-olise-upamecano-pavard-french-players-shine-around-europe",
   "https://www.japantimes.co.jp/business/2026/12/02/companies/budget-flights-long-haul-routes/",
+  "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
+  "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
   "https://www.japantimes.co.jp/business/2026/12/02/tech/xi-robot-curbs-trump-china/",
   "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/north-korea-china-kim-xi-trump/",
+  "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
   "https://www.japantimes.co.jp/news/2026/12/02/japan/crude-oil-diversification-law/",
   "https://www.japantimes.co.jp/news/2026/12/02/japan/science-health/newborn-surgery-umbilical-cord/",
   "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
@@ -601,6 +705,7 @@
   "https://www.manager-magazin.de/unternehmen/tech/planet-a-sammelt-200-millionen-euro-fuer-gruene-start-ups-ein-a-598d1de2-cf94-482d-966b-ad86628abfbc#ref=rss",
   "https://www.spiegel.de/ausland/donald-trump-wie-chaotisch-wird-seine-aussenpolitik-bis-januar-2027-podcast-a-810ed904-b3e8-429f-b1d3-96f79d6169fa#ref=rss",
   "https://www.spiegel.de/ausland/spanien-wahlsieger-alberto-nunez-feijoo-bekennt-sich-zu-ukrainehilfe-a-3777c248-e143-4d59-a5a3-b2796b250eca#ref=rss",
+  "https://www.spiegel.de/ausland/usa-wahl-2028-jd-vance-fordert-republikaner-auf-nicht-laenger-wunden-zu-lecken-a-8e70b226-8b7c-4059-9507-bb59d18a776f#ref=rss",
   "https://www.spiegel.de/familie/leben-mit-downsyndrom-warum-meine-tochter-sich-nach-einer-besten-freundin-sehnt-a-3344d657-5693-49aa-9bbf-817750c560f3#ref=rss",
   "https://www.spiegel.de/kultur/hologramm-weihnachtsbaum-im-weissen-haus-irrlichternd-in-ewigkeit-a-b80803f4-2751-457f-94f0-a8e2da6f33a2#ref=rss",
   "https://www.spiegel.de/panorama/leute/anke-engelke-geht-am-liebsten-allein-ins-kino-a-62c0d5c4-759b-4736-9abb-22fac144fe71#ref=rss",
@@ -611,6 +716,7 @@
   "https://www.spiegel.de/wirtschaft/rente-oekonomen-kritisieren-plaene-der-koalition-scharf-a-1940cfe6-16c2-4d12-910f-e8269f33d8a8#ref=rss",
   "https://www.spiegel.de/wissenschaft/kloster-alpirsbach-knubbel-auf-400-jahre-alten-leinenhose-erzaehlt-von-modesuende-der-fruehen-neuzeit-a-8c0029dc-ced0-4ec3-b186-e417bd84dc8d#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
+  "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
   "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-100.html",
   "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
   "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
@@ -618,8 +724,10 @@
   "https://www.tagesschau.de/inland/innenpolitik/innenminister-dobrindt-boellerverbot-100.html",
   "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html",
   "https://www.tagesschau.de/wirtschaft/buffett-nachruf-100.html",
+  "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
   "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
+  "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
   "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
   "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
@@ -633,15 +741,20 @@
   "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
   "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
   "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+  "https://www.welt.de/finanzen/plus6b0d6f248ded4969bbad56e8/mietpreisbremse-der-grosse-mietpreis-check-so-viel-zahlen-deutsche-mieter-tatsaechlich-zu-viel.html",
   "https://www.welt.de/geschichte/article6b0e766139eb86163fa2873b/tim-kluessendorfs-111-thesen-immer-wieder-geriet-die-spd-auf-den-sozialistischen-irrweg.html",
   "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/mikrobiom-als-junger-arzt-trank-ich-jeden-morgen-orangensaft-ich-hielt-ihn-fuer-eine-gesunde-wahl.html",
   "https://www.welt.de/kultur/plus6b082f871c4d5a00bfba001c/drei-faktoren-fuer-den-untergang-professor-turchin-verarmung-uebermaessige-eliten-schwacher-staat.html",
   "https://www.welt.de/kultur/plus6b0d4ce8741a4ef94784da85/aus-dem-leben-einer-deutschlehrerin-das-buch-hat-64-seiten-aber-meine-schueler-haben-nicht-bloss-probleme-mit-der-laenge.html",
   "https://www.welt.de/politik/ausland/article6b0fa4fd741a4ef94785b9f6/12-stuendige-anhoerung-nvidia-chef-raeumt-wissen-ueber-chip-umleitung-nach-china-ein-25-mio-spende-fuer-ballsaal.html",
+  "https://www.welt.de/politik/deutschland/article6b0f8e4139eb86163fa32b41/maischberger-wir-wissen-noch-gar-nicht-was-die-afd-fuer-eine-partei-ist.html",
   "https://www.welt.de/politik/deutschland/article6b0fb46339eb86163fa32cac/grundsicherung-bundesregierung-rechnet-ab-juli-2028-mit-erhoehung-um-elf-bis-zwoelf-euro.html",
   "https://www.welt.de/politik/deutschland/article6b0fb833741a4ef94785bb1b/staedte-nicht-ueberfordern-innenminister-wollen-obdachlose-leichter-abschieben.html",
   "https://www.welt.de/politik/deutschland/article6b0fba9d741a4ef94785bb50/sigmar-gabriel-kritisiert-111-thesen-der-spd-fuer-neues-grundsatzprogramm.html",
+  "https://www.welt.de/politik/deutschland/article6b0fc90039eb86163fa32e18/randale-bei-gen-z-protesten-sachsen-bringt-entzug-der-doppelten-staatsbuergerschaft-fuer-gewaltbereite-migranten-ins-spiel.html",
+  "https://www.welt.de/politik/deutschland/plus6b0f563a741a4ef94785b776/vorbereitung-fuer-afd-regierung-ulrich-siegmunds-brisante-personalplaene-fuer-sachsen-anhalt.html",
   "https://www.welt.de/politik/deutschland/video6b0f0550886684c1f15f2a67/grundsatzprogramm-die-spd-hat-keine-botschaft-mehr.html",
+  "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0eb34439eb86163fa2c9e7/fc-bayern-jeder-macht-sich-gedanken-matthaeus-attackiert-die-muenchener-bosse.html",
   "https://www.welt.de/vermischtes/article6b0fc018741a4ef94785bb91/berlin-zwei-tote-in-wohnung-mann-geht-auf-polizisten-los-taser-kann-ihn-nicht-stoppen.html",
   "https://www.welt.de/wirtschaft/article6b0fb1d1741a4ef94785ba7f/rente-es-ist-eine-bankrotterklaerung-wirtschaftsweise-kritisieren-kompromiss-bei-rente-mit-63.html",
   "https://www.welt.de/wirtschaft/plus6b0d5c5939eb86163fa235a7/silber-35-oder-75-dollar-wie-das-photovoltaik-paradoxon-2027-den-preis-bewegt.html",
