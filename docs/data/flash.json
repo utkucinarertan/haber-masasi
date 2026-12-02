@@ -1,8 +1,122 @@
 {
  "since": "2026-12-02T05:15+01:00",
- "updatedAt": "2026-12-02T21:36+01:00",
+ "updatedAt": "2026-12-02T22:36+01:00",
  "countries": {
+  "world": [
+   {
+    "time": "2026-12-02T21:12:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
+    "importance": 2,
+    "text": {
+     "tr": "Amerikalı bir yargıç, Jeffrey Epstein'in mağdurları ile avukatı ve muhasebecisi arasında 35 milyon dolara varan bir tazminat anlaşmasını onayladı.",
+     "de": "Ein US-Richter hat einen Vergleich über bis zu 35 Millionen Dollar zwischen Überlebenden von Jeffrey Epstein und dessen Anwalt sowie Buchhalter gebilligt."
+    }
+   },
+   {
+    "time": "2026-12-02T20:30:45+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/eisenkot-s-minority-coalition-and-challenges-ahead-toward-a-policy-that-goes-beyond-military-force",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail'de Gadi Eisenkot, Benjamin Netanyahu'nun yerine geçebilmek için parlamentoda ihtiyaç duyduğu desteği sağlamaya çalışıyor.",
+     "de": "In Israel bemüht sich Gadi Eisenkot um die nötige parlamentarische Unterstützung, um Benjamin Netanjahu abzulösen."
+    }
+   },
+   {
+    "time": "2026-12-02T20:23:00+00:00",
+    "source": "DW World",
+    "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821",
+    "importance": 2,
+    "text": {
+     "tr": "Eski Suriye Devlet Başkanı Beşar Esad'ın danışmanı ve askeri yetkili Bessam Hasan, savaş suçu suçlamasıyla Fransa'ya iade edildi.",
+     "de": "Der syrische General und Assad-Berater Bassam Hassan wurde wegen des Verdachts auf Kriegsverbrechen nach Frankreich ausgeliefert."
+    }
+   },
+   {
+    "time": "2026-12-02T20:00:04+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+    "importance": 1,
+    "text": {
+     "tr": "İngiltere'nin gençlik hareketlilik programı kapsamında AB vatandaşlarına verilecek vizeler kura yöntemiyle belirlenecek.",
+     "de": "Visa für EU-Bürger im Rahmen des britischen Jugendmobilitätsprogramms sollen künftig über eine Lotterie vergeben werden."
+    }
+   },
+   {
+    "time": "2026-12-02T17:04:26+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions",
+    "importance": 3,
+    "text": {
+     "tr": "Ukrayna'nın Harkov kentindeki otobüs terminaline düzenlenen Rus saldırısında 6 kişi hayatını kaybetti.",
+     "de": "Bei einem russischen Angriff auf einen Busbahnhof in der ukrainischen Stadt Charkiw wurden sechs Menschen getötet."
+    }
+   }
+  ],
+  "de": [
+   {
+    "time": "2026-12-02T22:08:37+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html",
+    "importance": 1,
+    "text": {
+     "tr": "Bavyera'daki AfD Meclis Grubu, 2015 yılında Rusya'daki atış tatbikatlarına katıldığı belirlenen bir çalışanıyla derhal yollarını ayırdı.",
+     "de": "Die AfD-Fraktion im Bayerischen Landtag hat sich mit sofortiger Wirkung von einem Mitarbeiter getrennt, der 2015 an Schießübungen in Russland teilgenommen hatte."
+    }
+   },
+   {
+    "time": "2026-12-02T20:55:51+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/article6b108038c1a609ec4a862c83/ukraine-krieg-merkel-fordert-mehr-europaeische-diplomatie-und-spricht-ueber-kontroverse-gespraeche-mit-putin.html",
+    "importance": 2,
+    "text": {
+     "tr": "Eski Şansölye Angela Merkel, Ukrayna savaşında Avrupa'nın daha fazla diplomatik inisiyatif alması ve müzakerelerin ABD'ye bırakılmaması çağrısında bulundu.",
+     "de": "Altkanzlerin Angela Merkel hat im Ukraine-Krieg mehr diplomatische Eigeninitiative der EU gefordert und betont, Verhandlungen dürften nicht allein den USA überlassen werden."
+    }
+   },
+   {
+    "time": "2026-12-02T20:45:14+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/trotz-krise-osze-will-bereit-sein-fuer-tag-eins-nach-ukrainekrieg-201736783.html",
+    "importance": 1,
+    "text": {
+     "tr": "Lugano'daki AGİT Bakanlar Konseyi'nde, teşkilatın Ukrayna savaşının sona ereceği güne hazırlanması konusu ele alındı.",
+     "de": "Beim OSZE-Ministerrat in Lugano wird über die Rolle der Organisation für die Zeit nach dem Ukrainekrieg beraten."
+    }
+   },
+   {
+    "time": "2026-12-02T17:18:58+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+    "importance": 3,
+    "text": {
+     "tr": "Rusya'nın Kiev'e düzenlediği ağır saldırılarda en az 8 kişi hayatını kaybederken, bir İHA Alman büyükelçiliği yakınına düştü.",
+     "de": "Bei schweren russischen Angriffen auf Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein."
+    }
+   },
+   {
+    "time": "2026-12-02T06:06:57+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Amerikalı yatırımcı ve Berkshire Hathaway'in yöneticisi Warren Buffett 96 yaşında hayatını kaybetti.",
+     "de": "Der US-Investor und langjährige Berkshire-Hathaway-Chef Warren Buffett ist im Alter von 96 Jahren gestorben."
+    }
+   }
+  ],
   "jp": [
+   {
+    "time": "2026-12-03T06:19:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85396",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Dışişleri Bakan Yardımcısı Nakasone, Uluslararası Ceza Mahkemesini desteklediklerini ve hukukun üstünlüğünü savunacaklarını vurguladı.",
+     "de": "Der japanische Vizeaußenminister Nakasone hat auf der Vertragsstaatenkonferenz die Unterstützung für den Icc und die Wahrung der Rechtsstaatlichkeit betont."
+    }
+   },
    {
     "time": "2026-12-03T05:23:28+09:00",
     "source": "NHK News",
@@ -34,16 +148,6 @@
     }
    },
    {
-    "time": "2026-12-02T21:19:54+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261202/k00/00m/010/261000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Başbakanı Takaichi, mevcut meclis oturumu içinde yasa tasarılarının onaylanmasını talep etti.",
-     "de": "Premierministerin Takaichi hat die Verabschiedung von Gesetzesentwürfen noch während der laufenden Parlamentssitzung gefordert."
-    }
-   },
-   {
     "time": "2026-12-02T14:10:14+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
@@ -55,6 +159,16 @@
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-03T00:09:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/siyaset/yargitay-corlu-tren-faciasi-kararini-onadi-misra-oz-anayasa-mahkemesi-ne-basvuracagiz-2561541",
+    "importance": 2,
+    "text": {
+     "tr": "Yargıtay, Çorlu tren kazasında 9 sanığa verilen hapis cezaları ile 4 sanığın beraat kararlarını onarken, aileler Anayasa Mahkemesine başvuracak.",
+     "de": "Der Kassationsgerichtshof hat die Urteile im Prozess um das Çorlu-Zugunglück bestätigt, woraufhin Hinterbliebene den Gang vor das Verfassungsgericht ankündigten."
+    }
+   },
    {
     "time": "2026-12-02T23:14:00+03:00",
     "source": "Cumhuriyet Son Dakika",
@@ -86,16 +200,6 @@
     }
    },
    {
-    "time": "2026-12-02T22:05:00+03:00",
-    "source": "Cumhuriyet Son Dakika",
-    "url": "https://www.cumhuriyet.com.tr/dunya/trump-in-suriye-ye-silah-satisinin-onunu-acan-karari-yururluge-girdi-2561489",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Donald Trump'ın Suriye'ye silah ve savunma ekipmanı satışının önünü açan kararı Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-     "de": "Die Entscheidung von US-Präsident Donald Trump, Waffenverkäufe an Syrien zu ermöglichen, ist nach Veröffentlichung im Amtsblatt in Kraft getreten."
-    }
-   },
-   {
     "time": "2026-12-02T17:30:00+03:00",
     "source": "Cumhuriyet Son Dakika",
     "url": "https://www.cumhuriyet.com.tr/otomotiv/otomotivde-made-in-europe-duvari-byd-manisa-yi-askiya-aldi-yatirimi-fransa-ya-yapiyor-2561415",
@@ -105,114 +209,20 @@
      "de": "Der chinesische Autobauer BYD hat seine Investition im türkischen Manisa wegen der EU-Vorgabe „Made in Europe“ ausgesetzt und verhandelt stattdessen mit Frankreich."
     }
    }
-  ],
-  "de": [
-   {
-    "time": "2026-12-02T20:38:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/krieg-im-all-bundesregierung-plant-laut-medienbericht-milliardenpaket-fuer-weltraumwaffen-a-6c9bb8e5-cca3-47dd-9e5d-4c3fba237556#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Alman federal hükümeti, ofansif uzay silahları için bu yıl 6,7 milyar euro yatırım yapmayı planlıyor.",
-     "de": "Die Bundesregierung plant Medienberichten zufolge noch in diesem Jahr 6,7 Milliarden Euro in offensive Weltraumwaffen zu investieren."
-    }
-   },
-   {
-    "time": "2026-12-02T20:29:12+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/ausland/article6b107a329a2486d27b46e28b/spanien-polizei-erhebt-schwere-vorwuerfe-gegen-pedro-sanchez-und-fordert-ermittlungen.html",
-    "importance": 1,
-    "text": {
-     "tr": "İspanya'da Guardia Civil, seçim yenilgisinin ardından Pedro Sánchez hakkında soruşturma açılmasını talep etti.",
-     "de": "Die spanische Guardia Civil hat nach der Wahlniederlage schwere Vorwürfe gegen Pedro Sánchez erhoben und Ermittlungen gefordert."
-    }
-   },
-   {
-    "time": "2026-12-02T19:35:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/kultur/musik/maceo-parker-der-funk-saxofonist-von-james-brown-ist-tot-a-5b239973-e796-4124-adc4-809e1ff9a9fd#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "James Brown ve Prince gibi isimlerle çalan efsanevi funk saksafoncusu Maceo Parker 83 yaşında hayatını kaybetti.",
-     "de": "Der legendäre Funk-Saxofonist Maceo Parker, der unter anderem mit James Brown und Prince spielte, ist im Alter von 83 Jahren gestorben."
-    }
-   },
-   {
-    "time": "2026-12-02T17:18:58+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-    "importance": 3,
-    "text": {
-     "tr": "Rusya'nın Kiev'e düzenlediği ağır saldırılarda en az 8 kişi hayatını kaybederken, bir İHA Alman büyükelçiliği yakınına düştü.",
-     "de": "Bei schweren russischen Angriffen auf Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein."
-    }
-   },
-   {
-    "time": "2026-12-02T06:06:57+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
-    "importance": 3,
-    "text": {
-     "tr": "Amerikalı yatırımcı ve Berkshire Hathaway'in yöneticisi Warren Buffett 96 yaşında hayatını kaybetti.",
-     "de": "Der US-Investor und langjährige Berkshire-Hathaway-Chef Warren Buffett ist im Alter von 96 Jahren gestorben."
-    }
-   }
-  ],
-  "world": [
-   {
-    "time": "2026-12-02T20:23:00+00:00",
-    "source": "DW World",
-    "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821",
-    "importance": 2,
-    "text": {
-     "tr": "Eski Suriye Devlet Başkanı Beşar Esad'ın danışmanı ve askeri yetkili Bessam Hasan, savaş suçu suçlamasıyla Fransa'ya iade edildi.",
-     "de": "Der syrische General und Assad-Berater Bassam Hassan wurde wegen des Verdachts auf Kriegsverbrechen nach Frankreich ausgeliefert."
-    }
-   },
-   {
-    "time": "2026-12-02T20:00:04+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
-    "importance": 1,
-    "text": {
-     "tr": "İngiltere'nin gençlik hareketlilik programı kapsamında AB vatandaşlarına verilecek vizeler kura yöntemiyle belirlenecek.",
-     "de": "Visa für EU-Bürger im Rahmen des britischen Jugendmobilitätsprogramms sollen künftig über eine Lotterie vergeben werden."
-    }
-   },
-   {
-    "time": "2026-12-02T18:50:27+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Senatosunda konuşan Senatör Bernie Sanders, yapay zekanın hızla gelişmesi nedeniyle durumu 'ulusal acil durum' ilan etti.",
-     "de": "Senator Bernie Sanders hat die rasante Entwicklung der künstlichen Intelligenz in einer Senatsrede als „nationalen Notstand“ bezeichnet."
-    }
-   },
-   {
-    "time": "2026-12-02T18:30:17+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Senatosu, Epstein dosyalarına ait ek kayıtların açıklanmasını zorunlu kılan tasarıyı oy birliğiyle kabul ederek Donald Trump'ın masasına gönderdi.",
-     "de": "Der US-Senat hat den Gesetzentwurf zur Offenlegung weiterer Epstein-Akten einstimmig angenommen; das Gesetz geht nun an Donald Trump."
-    }
-   },
-   {
-    "time": "2026-12-02T17:04:26+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions",
-    "importance": 3,
-    "text": {
-     "tr": "Ukrayna'nın Harkov kentindeki otobüs terminaline düzenlenen Rus saldırısında 6 kişi hayatını kaybetti.",
-     "de": "Bei einem russischen Angriff auf einen Busbahnhof in der ukrainischen Stadt Charkiw wurden sechs Menschen getötet."
-    }
-   }
   ]
  },
  "archive": {
   "jp": [
+   {
+    "time": "2026-12-03T06:19:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85396",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Dışişleri Bakan Yardımcısı Nakasone, Uluslararası Ceza Mahkemesini desteklediklerini ve hukukun üstünlüğünü savunacaklarını vurguladı.",
+     "de": "Der japanische Vizeaußenminister Nakasone hat auf der Vertragsstaatenkonferenz die Unterstützung für den Icc und die Wahrung der Rechtsstaatlichkeit betont."
+    }
+   },
    {
     "time": "2026-12-03T05:23:28+09:00",
     "source": "NHK News",
@@ -395,6 +405,36 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-02T22:08:37+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html",
+    "importance": 1,
+    "text": {
+     "tr": "Bavyera'daki AfD Meclis Grubu, 2015 yılında Rusya'daki atış tatbikatlarına katıldığı belirlenen bir çalışanıyla derhal yollarını ayırdı.",
+     "de": "Die AfD-Fraktion im Bayerischen Landtag hat sich mit sofortiger Wirkung von einem Mitarbeiter getrennt, der 2015 an Schießübungen in Russland teilgenommen hatte."
+    }
+   },
+   {
+    "time": "2026-12-02T20:55:51+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/article6b108038c1a609ec4a862c83/ukraine-krieg-merkel-fordert-mehr-europaeische-diplomatie-und-spricht-ueber-kontroverse-gespraeche-mit-putin.html",
+    "importance": 2,
+    "text": {
+     "tr": "Eski Şansölye Angela Merkel, Ukrayna savaşında Avrupa'nın daha fazla diplomatik inisiyatif alması ve müzakerelerin ABD'ye bırakılmaması çağrısında bulundu.",
+     "de": "Altkanzlerin Angela Merkel hat im Ukraine-Krieg mehr diplomatische Eigeninitiative der EU gefordert und betont, Verhandlungen dürften nicht allein den USA überlassen werden."
+    }
+   },
+   {
+    "time": "2026-12-02T20:45:14+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/trotz-krise-osze-will-bereit-sein-fuer-tag-eins-nach-ukrainekrieg-201736783.html",
+    "importance": 1,
+    "text": {
+     "tr": "Lugano'daki AGİT Bakanlar Konseyi'nde, teşkilatın Ukrayna savaşının sona ereceği güne hazırlanması konusu ele alındı.",
+     "de": "Beim OSZE-Ministerrat in Lugano wird über die Rolle der Organisation für die Zeit nach dem Ukrainekrieg beraten."
+    }
+   },
    {
     "time": "2026-12-02T20:38:00+01:00",
     "source": "Der Spiegel",
@@ -698,6 +738,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-03T00:09:00+03:00",
+    "source": "Cumhuriyet Son Dakika",
+    "url": "https://www.cumhuriyet.com.tr/siyaset/yargitay-corlu-tren-faciasi-kararini-onadi-misra-oz-anayasa-mahkemesi-ne-basvuracagiz-2561541",
+    "importance": 2,
+    "text": {
+     "tr": "Yargıtay, Çorlu tren kazasında 9 sanığa verilen hapis cezaları ile 4 sanığın beraat kararlarını onarken, aileler Anayasa Mahkemesine başvuracak.",
+     "de": "Der Kassationsgerichtshof hat die Urteile im Prozess um das Çorlu-Zugunglück bestätigt, woraufhin Hinterbliebene den Gang vor das Verfassungsgericht ankündigten."
+    }
+   },
+   {
     "time": "2026-12-02T23:14:00+03:00",
     "source": "Cumhuriyet Son Dakika",
     "url": "https://www.cumhuriyet.com.tr/siyaset/turkiye-suriye-ve-urdun-arasinda-ulastirma-alaninda-mutabakat-imzalandi-2561513",
@@ -735,6 +785,16 @@
     "text": {
      "tr": "ABD Başkanı Donald Trump'ın Suriye'ye silah ve savunma ekipmanı satışının önünü açan kararı Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
      "de": "Die Entscheidung von US-Präsident Donald Trump, Waffenverkäufe an Syrien zu ermöglichen, ist nach Veröffentlichung im Amtsblatt in Kraft getreten."
+    }
+   },
+   {
+    "time": "2026-12-02T21:42:25+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/02/trumptan-suriyeye-askeri-yardimin-onunu-acan-karar",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, Suriye'nin ABD'den askeri yardım ve teçhizat alabilmesini sağlayan bir kararname imzaladı.",
+     "de": "US-Präsident Trump hat ein Dekret unterzeichnet, das militärische Hilfen und Ausrüstungslieferungen an Syrien ermöglicht."
     }
    },
    {
@@ -969,6 +1029,26 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-02T21:12:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
+    "importance": 2,
+    "text": {
+     "tr": "Amerikalı bir yargıç, Jeffrey Epstein'in mağdurları ile avukatı ve muhasebecisi arasında 35 milyon dolara varan bir tazminat anlaşmasını onayladı.",
+     "de": "Ein US-Richter hat einen Vergleich über bis zu 35 Millionen Dollar zwischen Überlebenden von Jeffrey Epstein und dessen Anwalt sowie Buchhalter gebilligt."
+    }
+   },
+   {
+    "time": "2026-12-02T20:30:45+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/eisenkot-s-minority-coalition-and-challenges-ahead-toward-a-policy-that-goes-beyond-military-force",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail'de Gadi Eisenkot, Benjamin Netanyahu'nun yerine geçebilmek için parlamentoda ihtiyaç duyduğu desteği sağlamaya çalışıyor.",
+     "de": "In Israel bemüht sich Gadi Eisenkot um die nötige parlamentarische Unterstützung, um Benjamin Netanjahu abzulösen."
+    }
+   },
    {
     "time": "2026-12-02T20:23:00+00:00",
     "source": "DW World",
@@ -1252,11 +1332,14 @@
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261129/k00/00m/040/022000c",
   "https://mainichi.jp/articles/20261130/k00/00m/100/067000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/100000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/229000c",
   "https://mainichi.jp/articles/20261201/k00/00m/050/247000c",
   "https://mainichi.jp/articles/20261201/k00/00m/100/172000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/156000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/310/319000c",
   "https://mainichi.jp/articles/20261202/k00/00m/010/089000c",
   "https://mainichi.jp/articles/20261202/k00/00m/010/197000c",
   "https://mainichi.jp/articles/20261202/k00/00m/010/217000c",
@@ -1294,6 +1377,7 @@
   "https://mainichi.jp/articles/20261202/k00/00m/050/137000c",
   "https://mainichi.jp/articles/20261202/k00/00m/050/218000c",
   "https://mainichi.jp/articles/20261202/k00/00m/050/236000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/050/272000c",
   "https://mainichi.jp/articles/20261202/k00/00m/100/187000c",
   "https://mainichi.jp/articles/20261202/k00/00m/100/208000c",
   "https://mainichi.jp/articles/20261202/k00/00m/200/099000c",
@@ -1356,8 +1440,11 @@
   "https://news.web.nhk/newsweb/na/nd-20261202de85360",
   "https://news.web.nhk/newsweb/na/nd-20261203de85369",
   "https://news.web.nhk/newsweb/na/nd-20261203de85375",
+  "https://news.web.nhk/newsweb/na/nd-20261203de85384",
   "https://news.web.nhk/newsweb/na/nd-20261203de85389",
   "https://news.web.nhk/newsweb/na/nd-20261203de85393",
+  "https://news.web.nhk/newsweb/na/nd-20261203de85396",
+  "https://news.web.nhk/newsweb/na/nd-20261203de85399",
   "https://tr.euronews.com/2026/12/02/ab-ithalat-yasagi-oncesi-rusyanin-arktik-gazi-icin-102-milyar-euro-harcadi",
   "https://tr.euronews.com/2026/12/02/ab-komisyonundan-zorunlu-gaz-depolama-hedefini-kaldirma-onerisi",
   "https://tr.euronews.com/2026/12/02/abd-temsilciler-meclisi-daha-fazla-epstein-belgesinin-aciklanmasi-icin-tasariyi-onayladi",
@@ -1391,6 +1478,7 @@
   "https://tr.euronews.com/2026/12/02/rus-ihasi-kievdeki-alman-buyukelciligi-yakinlarina-dustu-en-az-8-olu",
   "https://tr.euronews.com/2026/12/02/sir-michael-cainein-olumu-sonrasi-kraliyet-ailesi-ve-yildizlardan-anma-mesajlari",
   "https://tr.euronews.com/2026/12/02/spotify-wrapped-2026-dunya-genelinde-en-cok-dinlenen-sanatci-bad-bunny-oldu",
+  "https://tr.euronews.com/2026/12/02/trumptan-suriyeye-askeri-yardimin-onunu-acan-karar",
   "https://tr.euronews.com/2026/12/02/tubitakin-turkce-yapay-zeka-modeli-bilge-icin-geri-sayim-ozellikleri-ve-bilinenler",
   "https://tr.euronews.com/2026/12/02/turk-tekstilinde-yeni-rekabet-hedefi-teknoloji-tasarim-ve-surdurulebilirlik",
   "https://tr.euronews.com/2026/12/02/turkiye-ispanyolcanin-avrupadaki-yayiliminda-one-cikiyor",
@@ -1423,6 +1511,7 @@
   "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
   "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
   "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o",
+  "https://www.bbc.co.uk/news/videos/cqy80jm9497go",
   "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo",
   "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro",
   "https://www.bbc.com/turkce/articles/c5n4ed0j29njo",
@@ -1485,6 +1574,12 @@
   "https://www.cumhuriyet.com.tr/magazin/hollywood-da-9-yillik-evlilik-bitiyor-amanda-seyfried-bosanma-davasi-acti-2561303",
   "https://www.cumhuriyet.com.tr/otomotiv/bir-donemin-turkenauto-efsanesi-sona-eriyor-turk-iscilerin-simge-fabrikasi-kapilarini-kapatiyor-2561432",
   "https://www.cumhuriyet.com.tr/otomotiv/otomotivde-made-in-europe-duvari-byd-manisa-yi-askiya-aldi-yatirimi-fransa-ya-yapiyor-2561415",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/arnavutkoy-belediye-bsk-2561531",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/beylikduzu-belediye-baskanligi-2561533",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-bakirkoy-6-aile-mahkemesi-2561536",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-buyukcekmece-4-sulh-hukuk-mahkemesi-2561532",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-reyhanli-3-asliye-ceza-mahkemesi-2561526",
+  "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-reyhanli-3-asliye-ceza-mahkemesi-2561529",
   "https://www.cumhuriyet.com.tr/saglik/dudak-ucugu-virusunde-alzheimer-bulgusu-hastalik-riskini-yuzde-44-artiriyor-2561304",
   "https://www.cumhuriyet.com.tr/siyaset/adalet-bakani-sayin-akin-gurlek-ten-imamoglu-nun-ikinci-diplomasina-iliskin-aciklama-cezaevine-gelen-bir-kayit-yok-2561312",
   "https://www.cumhuriyet.com.tr/siyaset/agzi-bozuk-gazeteci-emin-pazarci-haberturk-e-transfer-oldugunu-duyurdu-2561419",
@@ -1508,17 +1603,20 @@
   "https://www.cumhuriyet.com.tr/siyaset/sykp-pm-uyesi-ahmet-saymadi-tahliye-edildi-2561483",
   "https://www.cumhuriyet.com.tr/siyaset/turkiye-suriye-ve-urdun-arasinda-ulastirma-alaninda-mutabakat-imzalandi-2561513",
   "https://www.cumhuriyet.com.tr/siyaset/umut-davasi-nda-dinlenen-emekli-korgeneral-karakus-tan-ugur-mumcu-suikastina-iliskin-carpici-iddia-mossad-feto-isbirligi-2561325",
+  "https://www.cumhuriyet.com.tr/siyaset/yargitay-corlu-tren-faciasi-kararini-onadi-misra-oz-anayasa-mahkemesi-ne-basvuracagiz-2561541",
   "https://www.cumhuriyet.com.tr/siyaset/yeni-safak-imamoglu-na-diploma-veren-vrije-universitesi-nin-taninirligi-kaldirilabilir-2561264",
   "https://www.cumhuriyet.com.tr/spor/arda-guler-maca-damga-vurdu-real-madrid-deplasmanda-farkli-kazandi-2561512",
   "https://www.cumhuriyet.com.tr/spor/bursaspor-turkiye-kupasi-ndaki-9-gollu-macta-turu-aldi-2561381",
   "https://www.cumhuriyet.com.tr/spor/eczacibasi-peron-istanbul-cev-sampiyonlar-ligi-nde-set-vermedi-2561523",
   "https://www.cumhuriyet.com.tr/spor/erzurumspor-fk-turkiye-kupasi-nda-turu-uzatmalarda-kapti-2561384",
   "https://www.cumhuriyet.com.tr/spor/eskisehirspor-dan-turkiye-kupasi-nda-buyuk-surpriz-bodrum-fk-yi-turnuva-disina-itti-2561411",
+  "https://www.cumhuriyet.com.tr/spor/fenerbahce-tarfin-euroleague-de-ikinci-tura-cikti-2561538",
   "https://www.cumhuriyet.com.tr/spor/fenerbahce-ye-uefa-dan-ceza-2561362",
   "https://www.cumhuriyet.com.tr/spor/karsiyaka-10-kisi-kaldi-amed-sportif-faaliyetler-turkiye-kupasi-nda-5-tura-cikti-2561521",
   "https://www.cumhuriyet.com.tr/spor/kocaelispor-turkiye-kupasi-nda-5-golle-turladi-2561480",
   "https://www.cumhuriyet.com.tr/spor/luigi-datome-den-turk-basketboluna-ovgu-kesinlikle-zirvede-2561453",
   "https://www.cumhuriyet.com.tr/spor/mason-greenwood-dan-ismail-kartal-aciklamasi-kesinlikle-hakkini-vermemiz-gerekiyor-2561486",
+  "https://www.cumhuriyet.com.tr/spor/sivasspor-da-baskan-ve-yonetim-kurulundan-istifa-karari-2561540",
   "https://www.cumhuriyet.com.tr/spor/super-kupa-yari-finali-ne-zaman-2027-turkcell-super-kupa-mac-takvimi-2561471",
   "https://www.cumhuriyet.com.tr/spor/zerenspor-hukmen-galip-cev-kupasi-nda-8-li-finallere-yukseldi-2561388",
   "https://www.cumhuriyet.com.tr/turkiye/10-ekim-ankara-katliami-davasinda-kritik-durusma-avukatlardan-adalet-cagrisi-2561352",
@@ -1529,6 +1627,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/akp-li-cumhurbaskani-erdogan-partisinin-grup-toplantisinda-konusuyor-imamoglu-nun-diplomasi-icin-ne-diyecek-2561322",
   "https://www.cumhuriyet.com.tr/turkiye/ali-babacan-dan-iktidara-liste-cagrisi-milletin-vicdaninda-bu-sorumluluktan-kurtulamazsiniz-2561343",
   "https://www.cumhuriyet.com.tr/turkiye/ankara-cankiri-yolunda-3-araclik-zincirleme-kaza-uzun-arac-kuyruklari-olustu-2561287",
+  "https://www.cumhuriyet.com.tr/turkiye/arnavutkoy-de-feci-kaza-6-arac-birbirine-girdi-11-kisi-yaralandi-2561542",
   "https://www.cumhuriyet.com.tr/turkiye/ayni-daireyi-defalarca-sattiklari-ortaya-cikti-3-ilde-operasyon-3-tutuklama-2561474",
   "https://www.cumhuriyet.com.tr/turkiye/bakan-uraloglu-acikladi-istanbul-bogazi-nda-olumsuz-hava-kosullari-39-gemi-bekliyor-2561323",
   "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-yuzde-75-indirim-reklamina-milyonluk-ceza-2561248",
@@ -1551,6 +1650,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-2-aralik-bedas-planli-kesinti-listesi-2561260",
   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-kar-yagisi-basladi-ilk-goruntuler-aydos-tan-2561283",
   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yarin-okullar-tatil-mi-3-aralik-persembe-istanbul-da-okul-var-mi-yok-mu-2561437",
+  "https://www.cumhuriyet.com.tr/turkiye/izmir-aciklarinda-tekne-alabora-oldu-bir-kisinin-cansiz-bedenine-ulasildi-2561543",
   "https://www.cumhuriyet.com.tr/turkiye/kacak-gocmenlere-estetik-yapildi-iddiasi-2-kisi-gozaltinda-2561485",
   "https://www.cumhuriyet.com.tr/turkiye/kahramanmaras-taki-okul-saldirisinda-yeni-dava-2-polis-hakkinda-hapis-istemi-2561268",
   "https://www.cumhuriyet.com.tr/turkiye/karaya-oturan-gemini-murettebati-kurtarilmayi-bekliyor-vali-gul-gemideki-10-kisi-yarin-kurtarilacak-2561506",
@@ -1575,6 +1675,7 @@
   "https://www.cumhuriyet.com.tr/turkiye/tekin-in-katakulli-cikisi-uzerine-imamoglu-nun-o-sozleri-yeniden-gundem-oldu-bunlar-kararname-cocuklari-2561436",
   "https://www.cumhuriyet.com.tr/turkiye/tepkilerin-ardindan-ece-uner-sozlesmesini-paylasti-vergi-kacirmadim-haksiz-kazanc-saglamadim-2561357",
   "https://www.cumhuriyet.com.tr/turkiye/tusiad-baskani-ndan-fon-krizi-aciklamasi-guveni-korumanin-yolu-denetim-kapasitesini-guclendirmekten-geciyor-2561353",
+  "https://www.cumhuriyet.com.tr/turkiye/valiliklerden-pes-pese-kar-tatili-kararlari-iste-egitime-ara-verilen-ilceler-2561539",
   "https://www.cumhuriyet.com.tr/turkiye/yarin-ankara-da-okullar-tatil-mi-3-aralik-persembe-ankara-da-okul-var-mi-2561470",
   "https://www.cumhuriyet.com.tr/turkiye/yedigoller-de-arac-ucuruma-yuvarlandi-kadin-oldu-surucu-ates-sayesinde-hayatta-kaldi-2561438",
   "https://www.cumhuriyet.com.tr/turkiye/yeni-parti-ankara-il-orgutu-nden-spotify-li-gonderme-sonraki-yili-sen-sekillendir-2561484",
@@ -1632,6 +1733,7 @@
   "https://www.dw.com/tr/türkiye-s-400-leri-elden-çıkarırsa-f-35-alabilecek-mi/a-80104500",
   "https://www.dw.com/tr/uğur-mumcu-davasında-emekli-generalden-mossad-iddiası/a-80116016",
   "https://www.dw.com/tr/warren-buffett-öldü-158-milyar-dolarlık-servetin-sahibiydi/a-80113145",
+  "https://www.euronews.com/2026/12/02/baptist-crisis-car-battles-freezing-weather-to-save-homeless-asks-public-to-call-for-help",
   "https://www.euronews.com/2026/12/02/can-you-walk-on-it-trump-gifted-carpet-with-his-face-on-it-by-azerbaijans-aliyev",
   "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
   "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
@@ -1642,6 +1744,7 @@
   "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
   "https://www.euronews.com/2026/12/02/vietnam-stops-thousands-of-death-sentences-as-country-restricts-capital-punishment",
   "https://www.euronews.com/2026/12/02/watch-swiss-engineers-move-510-tonne-historic-building-in-six-hour-operation",
+  "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california",
   "https://www.euronews.com/video/2026/12/02/chinas-xi-rolls-out-the-red-carpet-for-kim-jong-un-in-beijing",
   "https://www.euronews.com/video/2026/12/02/croatias-ancient-pula-arena-turns-into-a-christmas-ice-rink",
   "https://www.euronews.com/video/2026/12/02/el-nino-fuelled-storm-floods-streets-in-northern-mexico",
@@ -1741,6 +1844,8 @@
   "https://www.evrensel.net/haber/6012215/izmir-de-tutuklu-avukatlar-icin-aciklama-avukatlik-faaliyetleri-suclama-konusu-yapilamaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012216/bursa-da-mujde-g-yi-olduren-sanik-hakkinda-agirlastirilmis-muebbet-talebi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012217/israil-in-gazze-ye-saldirilarinda-son-48-saatte-hastanelere-13-kisinin-cenazesi-getirildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012218/engelliler-bagimsiz-bir-yasam-ve-hayata-esit-erisim-istiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012219/kalkinma-bankaciligi-maskesi-altinda-siyanurlu-madencilige-acik-cek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012220/yeni-parti-fon-vurgunuyla-ilgili-yeni-bir-calisma-baslatacaklarini-acikladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012221/bakanlik-onundeki-nobet-16-nci-gununde-hasta-mahpuslar-icin-adim-atilsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012222/pentagon-cin-uzayda-silah-sistemi-denedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1761,21 +1866,30 @@
   "https://www.evrensel.net/haber/6012237/izmir-deki-basmane-cukuru-ihalesini-75-milyon-100-bin-dolarlik-teklifle-folkart-kazandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012238/yeni-parti-grup-baskanvekili-murat-emir-imamoglu-nun-tek-bir-diploma-korkusu-butun-devlet-mesaisini-kilitledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012239/yeni-parti-genel-baskan-yardimcisi-gamze-tascier-den-isikhan-a-tepki-cekilin-yarginin-onunden-birakin-mahkeme-karar-versin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012240/2001-anayasa-krizinden-fon-skandalina-sistem-ici-cikis-yollari-tikaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012241/bogazici-universitesi-imamoglu-nun-mezun-oldugu-vub-ile-akademik-is-birliklerini-askiya-aldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012242/odtu-ogrencilerinden-rektor-yozgatligil-e-tepki-ne-iktidar-ne-rektor-odtu-bizimdir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012243/tanrikulu-infaz-hukuku-intikam-hukukuna-donustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012244/baklava-unesco-insanlik-mirasi-listesine-girdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012245/ozel-den-erdogan-a-yanit-biz-soygunculari-okutmayiz-ama-siz-fon-vurguncusu-fatma-betul-sayan-kaya-yi-milletin-parasiyla-okuttunuz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012246/tarik-sayin-tez-koop-is-ten-migros-mucadelesi-yuzunden-ihrac-edildim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012247/libya-ulusal-ordusu-bingazi-deki-rus-gemilerine-yonelik-saldiri-arnavutluk-kiyilarindan-duzenlendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012248/akp-siyasi-ve-hukuki-isler-baskanligina-hayati-yazici-nin-yerine-haydar-ali-yildiz-atandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012249/ziraat-turkiye-kupasi-nda-4-tur-amedspor-karsiyaka-yi-3-0-yendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012250/yeni-parti-milletvekili-hikmet-yalim-halici-isparta-nin-icme-suyu-sorununa-iliskin-akp-li-yoneticilere-tepki-gosterdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012251/sykp-pm-uyesi-ahmet-saymadi-tahliye-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012252/yeni-partili-yavuzyilmaz-dan-dogal-gaz-faturasi-hesaplama-sitesi-zamli-tarifeden-nasil-kacinilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012253/arda-guler-real-madrid-in-real-sociedad-i-4-0-maglup-ettigi-macta-bir-gol-atti-iki-asist-yapti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012254/cukurova-nin-kara-kizi-avukat-elif-tuncer-in-yasami-belgesel-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012255/ozel-den-erdogan-a-ikinci-yanit-namazda-kbe-ye-siyasette-milletin-iradesine-doneriz-ama-sizin-secde-ettiginiz-taraf-okyanus-otesi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012256/italya-icisleri-bakanligi-napoli-ve-fiorentina-taraftarlarina-sezon-sonuna-kadar-deplasman-yasagi-getirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012257/evinde-vurulmus-halde-bulunan-eski-turk-egitim-sen-kocaeli-sube-baskani-suleyman-pekin-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012258/varto-ekoloji-platformu-uyesi-alev-yilmaz-varto-nun-ignis-ten-daha-buyuk-oldugunu-gorduk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/modecafes-von-louis-vuitton-bis-gucci-warum-sie-so-erfolgreich-sind-accg-201704392.html",
   "https://www.faz.net/aktuell/besser-leben/psychologie/einsamkeit-im-ki-zeitalter-warum-wir-mit-automaten-sprechen-accg-201730603.html",
   "https://www.faz.net/aktuell/feuilleton/buecher-filme-serien-geschenktipps-zu-weihnachten-201710072.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/autoren/hilde-spiel-werkausgabe-in-wien-daniel-kehlmann-warnt-201736507.html",
+  "https://www.faz.net/aktuell/feuilleton/buecher/literatur/im-maskenwald-ales-stegers-roman-feuer-201665183.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/buecher-filme-serien-geschenktipps-zu-weihnachten-201710072.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/spd-grundsatzprogramm-hat-chatgpt-ein-drittel-der-111-thesen-geschrieben-201736811.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/uni-muenster-entlastet-alena-buyx-von-plagiatsvorwurf-accg-201736582.html",
@@ -1821,6 +1935,7 @@
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-pflegerat-spricht-sich-gegen-eine-vollversicherung-fuer-die-pflege-aus-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/rentenreform-union-und-spd-reagieren-verhalten-auf-kompromisslinie-201736806.html",
   "https://www.faz.net/aktuell/politik/inland/warum-leipzig-ueber-die-ansiedlung-eines-ruestungsunternehmens-streitet-accg-201730303.html",
+  "https://www.faz.net/aktuell/politik/ukraine/trotz-krise-osze-will-bereit-sein-fuer-tag-eins-nach-ukrainekrieg-201736783.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-rubio-warnt-vor-wachsender-gefahr-einer-ausweitung-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/usa-unter-trump/epstein-akten-us-repraesentantenhaus-stimmt-fast-einstimmig-fuer-weitere-freigabe-accg-201736056.html",
@@ -1897,6 +2012,7 @@
   "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
   "https://www.france24.com/en/asia-pacific/20261202-a-mumbai-slum-exhibit-brings-broad-lessons-to-europe-s-museums",
   "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit",
+  "https://www.france24.com/en/eisenkot-s-minority-coalition-and-challenges-ahead-toward-a-policy-that-goes-beyond-military-force",
   "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
   "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
   "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
@@ -1975,6 +2091,7 @@
   "https://www.spiegel.de/ausland/warren-buffett-ist-tot-ein-macher-mit-herz-und-humor-a-69eb7358-3baf-4c77-abfc-6773d79e7499#ref=rss",
   "https://www.spiegel.de/effilee/vegetarische-kaesefrikadellen-mit-skyr-und-haferflocken-fuer-1-25-euro-pro-kopf-a-c049e4d7-4b70-4959-b88d-26a90aa755e5#ref=rss",
   "https://www.spiegel.de/familie/leben-mit-downsyndrom-warum-meine-tochter-sich-nach-einer-besten-freundin-sehnt-a-3344d657-5693-49aa-9bbf-817750c560f3#ref=rss",
+  "https://www.spiegel.de/geschichte/moshe-zimmermann-der-mann-ohne-furcht-nachruf-a-1a5b4058-32e3-4b41-9dd7-8543dea2c1a6#ref=rss",
   "https://www.spiegel.de/gesundheit/mcombriax-gegen-grippe-und-corona-erstmals-mrna-kombi-impfstoff-verabreicht-a-c9b20aff-1cd1-4a01-8fb3-155fed7e86a4#ref=rss",
   "https://www.spiegel.de/karriere/fruehrente-was-sich-fuer-weiterarbeitende-rentner-ab-januar-aendert-a-f0c8ead6-0506-4e57-8f3a-db0c7e407528#ref=rss",
   "https://www.spiegel.de/kultur/ford-aus-in-koeln-juergen-milski-von-big-brother-ueber-seine-liebe-zur-marke-a-ba9e79ae-e1b2-42c6-8117-9b02b633c5e8#ref=rss",
@@ -2051,6 +2168,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-vorbereitung-auf-afd-regierung-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html",
+  "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html",
   "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html",
   "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html",
   "https://www.tagesschau.de/investigativ/ndr/dynamo-dresden-ultras-razzia-100.html",
@@ -2112,6 +2230,8 @@
   "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
   "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
   "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
+  "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+  "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
   "https://www.theguardian.com/us-news/2026/dec/02/first-thing-ice-accused-of-routinely-detaining-pregnant-women-and-teens",
   "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
   "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
@@ -2119,6 +2239,7 @@
   "https://www.theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
   "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
   "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting",
+  "https://www.theguardian.com/us-news/2026/dec/02/massachusetts-lottery-winner-ice-arrest",
   "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
   "https://www.theguardian.com/us-news/2026/dec/02/missing-michigan-women-found",
   "https://www.theguardian.com/us-news/2026/dec/02/new-york-brooklyn-building-collapse",
@@ -2153,6 +2274,8 @@
   "https://www.welt.de/kultur/plus6b082f871c4d5a00bfba001c/drei-faktoren-fuer-den-untergang-professor-turchin-verarmung-uebermaessige-eliten-schwacher-staat.html",
   "https://www.welt.de/kultur/plus6b0d4ce8741a4ef94784da85/aus-dem-leben-einer-deutschlehrerin-das-buch-hat-64-seiten-aber-meine-schueler-haben-nicht-bloss-probleme-mit-der-laenge.html",
   "https://www.welt.de/plus6b101316901e76113b464ac8/namen-von-flughaefen-heute-trifft-es-john-wayne-morgen-helmut-schmidt-und-willy-brandt.html",
+  "https://www.welt.de/politik/article6b107c35406e8c051a3bdcc6/interne-dokumente-6-700-000-000-euro-regierung-plant-offenbar-milliardenpaket-fuer-offensivwaffen-im-weltraum.html",
+  "https://www.welt.de/politik/article6b108038c1a609ec4a862c83/ukraine-krieg-merkel-fordert-mehr-europaeische-diplomatie-und-spricht-ueber-kontroverse-gespraeche-mit-putin.html",
   "https://www.welt.de/politik/ausland/article6b0fa4fd741a4ef94785b9f6/12-stuendige-anhoerung-nvidia-chef-raeumt-wissen-ueber-chip-umleitung-nach-china-ein-25-mio-spende-fuer-ballsaal.html",
   "https://www.welt.de/politik/ausland/article6b0fe4002b2d12c57f5d4089/ukraine-krieg-wir-sehen-anzeichen-rubio-warnt-vor-ausweitung-des-kriegs-auf-nato-gebiet.html",
   "https://www.welt.de/politik/ausland/article6b102fffafcf6e398431d03f/ukraine-krieg-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-video-zeigt-brennende-autos.html",
