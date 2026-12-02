@@ -1,8 +1,28 @@
 {
  "since": "2026-12-02T05:15+01:00",
- "updatedAt": "2026-12-02T05:23+01:00",
+ "updatedAt": "2026-12-02T06:23+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-02T14:19:59+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
+    "importance": 2,
+    "text": {
+     "tr": "Kanada hükümeti, askeri gizli bilgileri de içeren ihracat yönetim sisteminin siber saldırıya uğradığını açıkladı.",
+     "de": "Die kanadische Regierung hat bestätigt, dass ein Exportverwaltungssystem mit militärischen Geheiminformationen Opfer eines Cyberangriffs wurde."
+    }
+   },
+   {
+    "time": "2026-12-02T14:10:14+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+    "importance": 3,
+    "text": {
+     "tr": "Tokyo savcılığı, Japonya'daki 'Luffy' soygun çetesinin lideri Yūki Watanabe hakkında idam cezası talep etti.",
+     "de": "Die Tokyoter Staatsanwaltschaft hat im Prozess um eine Serie von Raubüberfällen die Todesstrafe für Bandenchef Yūki Watanabe gefordert."
+    }
+   },
    {
     "time": "2026-12-02T13:15:11+09:00",
     "source": "NHK News",
@@ -14,12 +34,85 @@
     }
    }
   ],
-  "tr": [],
-  "de": [],
-  "world": []
+  "de": [
+   {
+    "time": "2026-12-02T06:06:57+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Amerikalı yatırımcı ve Berkshire Hathaway'in yöneticisi Warren Buffett 96 yaşında hayatını kaybetti.",
+     "de": "Der US-Investor und langjährige Berkshire-Hathaway-Chef Warren Buffett ist im Alter von 96 Jahren gestorben."
+    }
+   },
+   {
+    "time": "2026-12-02T05:04:26+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/epstein-akten-us-repraesentantenhaus-stimmt-fast-einstimmig-fuer-weitere-freigabe-accg-201736056.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Temsilciler Meclisi, Jeffrey Epstein'e ait gizli dosyaların yayınlanması için oy çokluğuyla karar aldı.",
+     "de": "Das US-Repräsentantenhaus hat fast einstimmig für die Veröffentlichung weiterer Akten im Fall Jeffrey Epstein gestimmt."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-02T07:46:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012105/canakkale-bogazi-trafige-kapatilmisti-kopru-ayagina-temas-edip-karaya-oturan-petrol-tankeri-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Çanakkale Köprüsü'nün ayağına çarparak karaya oturan Rus bayraklı petrol tankeri römorkörlerle kurtarıldı.",
+     "de": "Ein nach einer Kollision mit einem Brückenpfeiler auf Grund gelaufener russischer Öltanker wurde in der Dardanellen geborgen."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-02T05:00:23+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de yeni yasaya göre hakimler, cinsel suç davalarında jürileri yanıltıcı tecavüz mitlerine karşı uyaracak.",
+     "de": "Richter in Großbritannien sollen in Sexualstraftaten-Prozessen künftig gesetzlich verpflichtet werden, Jurys vor irreführenden Mythen zu warnen."
+    }
+   },
+   {
+    "time": "2026-12-02T04:40:45+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, ABD Kongresi'nde Çinli bir ajana hassas bilgi sızdırmadığını ifade etti.",
+     "de": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress bestritten, sensible Informationen an eine mutmaßliche chinesische Spionin weitergegeben zu haben."
+    }
+   }
+  ]
  },
  "archive": {
   "jp": [
+   {
+    "time": "2026-12-02T14:19:59+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
+    "importance": 2,
+    "text": {
+     "tr": "Kanada hükümeti, askeri gizli bilgileri de içeren ihracat yönetim sisteminin siber saldırıya uğradığını açıkladı.",
+     "de": "Die kanadische Regierung hat bestätigt, dass ein Exportverwaltungssystem mit militärischen Geheiminformationen Opfer eines Cyberangriffs wurde."
+    }
+   },
+   {
+    "time": "2026-12-02T14:10:14+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+    "importance": 3,
+    "text": {
+     "tr": "Tokyo savcılığı, Japonya'daki 'Luffy' soygun çetesinin lideri Yūki Watanabe hakkında idam cezası talep etti.",
+     "de": "Die Tokyoter Staatsanwaltschaft hat im Prozess um eine Serie von Raubüberfällen die Todesstrafe für Bandenchef Yūki Watanabe gefordert."
+    }
+   },
    {
     "time": "2026-12-02T13:15:11+09:00",
     "source": "NHK News",
@@ -30,9 +123,102 @@
      "de": "Der Baseballspieler Seiya Suzuki hat offiziell einen Fünfjahresvertrag bei den San Diego Padres unterzeichnet."
     }
    }
+  ],
+  "de": [
+   {
+    "time": "2026-12-02T06:06:57+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Amerikalı yatırımcı ve Berkshire Hathaway'in yöneticisi Warren Buffett 96 yaşında hayatını kaybetti.",
+     "de": "Der US-Investor und langjährige Berkshire-Hathaway-Chef Warren Buffett ist im Alter von 96 Jahren gestorben."
+    }
+   },
+   {
+    "time": "2026-12-02T05:04:26+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/epstein-akten-us-repraesentantenhaus-stimmt-fast-einstimmig-fuer-weitere-freigabe-accg-201736056.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Temsilciler Meclisi, Jeffrey Epstein'e ait gizli dosyaların yayınlanması için oy çokluğuyla karar aldı.",
+     "de": "Das US-Repräsentantenhaus hat fast einstimmig für die Veröffentlichung weiterer Akten im Fall Jeffrey Epstein gestimmt."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-02T07:46:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012105/canakkale-bogazi-trafige-kapatilmisti-kopru-ayagina-temas-edip-karaya-oturan-petrol-tankeri-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Çanakkale Köprüsü'nün ayağına çarparak karaya oturan Rus bayraklı petrol tankeri römorkörlerle kurtarıldı.",
+     "de": "Ein nach einer Kollision mit einem Brückenpfeiler auf Grund gelaufener russischer Öltanker wurde in der Dardanellen geborgen."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-02T05:00:23+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de yeni yasaya göre hakimler, cinsel suç davalarında jürileri yanıltıcı tecavüz mitlerine karşı uyaracak.",
+     "de": "Richter in Großbritannien sollen in Sexualstraftaten-Prozessen künftig gesetzlich verpflichtet werden, Jurys vor irreführenden Mythen zu warnen."
+    }
+   },
+   {
+    "time": "2026-12-02T04:40:45+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, ABD Kongresi'nde Çinli bir ajana hassas bilgi sızdırmadığını ifade etti.",
+     "de": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress bestritten, sensible Informationen an eine mutmaßliche chinesische Spionin weitergegeben zu haben."
+    }
+   }
   ]
  },
  "seen": [
-  "https://news.web.nhk/newsweb/na/nd-20261202de84930"
+  "https://mainichi.jp/articles/20261201/k00/00m/040/229000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/010/089000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/040/087000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/310/080000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/310/086000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/310/091000c",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84930",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84934",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84939",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84947",
+  "https://news.web.nhk/newsweb/na/nd-20261202de84952",
+  "https://tr.euronews.com/2026/12/02/abnin-veri-merkezleri-elektrik-talebi-ispanyanin-tuketimine-esitlenebilir",
+  "https://tr.euronews.com/2026/12/02/planet-labs-berlinde-uydu-uretim-tesisi-acti-gold-wert-arsivini-yapay-zekayla-degerlendiri",
+  "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+  "https://www.dw.com/tr/avrupa-da-cezaevi-krizi-mahkumlara-zorunlu-erken-tahliye/a-80103235",
+  "https://www.evrensel.net/haber/6012104/pendik-te-istinat-duvari-coktu-2-gecekondu-tahliye-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012105/canakkale-bogazi-trafige-kapatilmisti-kopru-ayagina-temas-edip-karaya-oturan-petrol-tankeri-kurtarildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/besser-leben/psychologie/einsamkeit-im-ki-zeitalter-warum-wir-mit-automaten-sprechen-accg-201730603.html",
+  "https://www.faz.net/aktuell/politik/ausland/bauen-russland-und-iran-gemeinsam-eine-traegerrakete-accg-201733083.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/epstein-akten-us-repraesentantenhaus-stimmt-fast-einstimmig-fuer-weitere-freigabe-accg-201736056.html",
+  "https://www.faz.net/aktuell/rhein-main/kultur/f-a-z-leser-helfen-sonntagsgeschichten-mit-ulrich-hub-am-6-dezember-in-bad-vilbel-accg-201723896.html",
+  "https://www.faz.net/aktuell/rhein-main/wirtschaft/opel-teststrecke-freie-fahrt-fuer-alle-hersteller-accg-201733357.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/warren-buffett-ist-tot-legendaerer-investor-im-alter-von-96-jahren-gestorben-accg-201735790.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/gilt-der-spritpreisdeckel-auch-an-der-autobahn-f-a-z-fruehdenker-201735668.html",
+  "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
+  "https://www.japantimes.co.jp/news/2026/12/02/japan/science-health/newborn-surgery-umbilical-cord/",
+  "https://www.japantimes.co.jp/news/2026/12/02/world/politics/epstein-disclosure-house-doj/",
+  "https://www.spiegel.de/ausland/donald-trump-wie-chaotisch-wird-seine-aussenpolitik-bis-januar-2027-podcast-a-810ed904-b3e8-429f-b1d3-96f79d6169fa#ref=rss",
+  "https://www.spiegel.de/kultur/hologramm-weihnachtsbaum-im-weissen-haus-irrlichternd-in-ewigkeit-a-b80803f4-2751-457f-94f0-a8e2da6f33a2#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-trumps-bauprojekte-stocken-verfassungsgericht-urteilt-ueber-alois-rainers-entscheidung-dengue-fieber-auf-dem-vormarsch-a-555c01f6-e55a-440a-bfff-a844070725f1#ref=rss",
+  "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+  "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
+  "https://www.tagesschau.de/investigativ/mdr/hawala-geldwaesche-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
+  "https://www.theguardian.com/lifeandstyle/audio/2026/dec/02/ed-balls-broadcaster-and-former-politician-podcast",
+  "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+  "https://www.welt.de/wirtschaft/plus6b0ede8c741a4ef94785ad8b/chemiebranche-die-abwanderung-ist-eine-reaktion-auf-die-zusammenbrechenden-maerkte-am-heimatstandort.html"
  ]
 }
