@@ -1,20 +1,44 @@
 {
- "reviewedAt": "2026-11-26T19:33+01:00",
+ "reviewedAt": "2026-12-03T11:29+01:00",
  "countries": [
   {
    "code": "de",
    "added": [],
    "removed": [],
-   "avoid": []
+   "avoid": [
+    {
+     "domain": "rt.com",
+     "reason": "Rus devlet kontrolundeki medya kurulusu oldugundan tarafsiz ve bagimsiz degildir."
+    },
+    {
+     "domain": "de.sputniknews.com",
+     "reason": "Rus devletine bagli propaganda agi icindedir."
+    }
+   ]
   },
   {
    "code": "tr",
    "added": [],
-   "removed": [],
+   "removed": [
+    {
+     "name": "Cumhuriyet Son Dakika",
+     "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+     "use": "flash",
+     "reason": "akış çalışmıyor ya da son bir haftada haber yok"
+    }
+   ],
    "avoid": [
     {
      "domain": "sozcu.com.tr",
-     "reason": "Editoryal bagimsizligini ve sahiplik yapisini kaybetme riskleri bulunmaktadir."
+     "reason": "Hukumet veya trustee denetim/degisim riski tasiyan, sahiplik yapisi degisen mecralar arasinda."
+    },
+    {
+     "domain": "sabah.com.tr",
+     "reason": "Devlet ve hukumet yanlisi yayin politikasi izlemektedir."
+    },
+    {
+     "domain": "yenisafak.com",
+     "reason": "Hukumete yakin ve dogrudan bagli medya grubudur."
     },
     {
      "domain": "trthaber.com",
@@ -22,15 +46,7 @@
     },
     {
      "domain": "aa.com.tr",
-     "reason": "Hukumet çizgisindeki resmi ajanstir."
-    },
-    {
-     "domain": "sabah.com.tr",
-     "reason": "Hukumete yakin medya grubuna aittir."
-    },
-    {
-     "domain": "yenisafak.com",
-     "reason": "Hukumet yanlisi yayin politikasi izlemektedir."
+     "reason": "Devlet kontrolundeki resmi haber ajansidir."
     }
    ]
   },
@@ -41,19 +57,26 @@
    "avoid": [
     {
      "domain": "sputniknews.com",
-     "reason": "Rus devlet kontrolunde dogrudan propaganda yapan mecra."
+     "reason": "Rus devlet kontrolunde ve propaganda amacli yayin yapan medya kurulusu."
     },
     {
      "domain": "rt.com",
-     "reason": "Rus devletine bagli, yaptirimlara ve erisim engellerine ugramis yayin."
+     "reason": "Rus devletine bagli ve bagimsiz olmayan yayin agi."
     },
     {
-     "domain": "trthaber.com",
-     "reason": "Turkiye'nin resmi devlet yayin organi, bagimsiz degil."
-    },
+     "domain": "globaltimes.cn",
+     "reason": "Cin devletinin resmi veya yarı resmi kontrolundeki yayin organi."
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "added": [],
+   "removed": [],
+   "avoid": [
     {
-     "domain": "aa.com.tr",
-     "reason": "Turkiye devletinin resmi haber ajansi."
+     "domain": "sputniknews.jp",
+     "reason": "Rus devlet kontrolündeki medya kuruluşunun Japonca uzantısıdır, bağımsız değildir."
     }
    ]
   }
