@@ -1,8 +1,28 @@
 {
  "since": "2026-12-03T05:15+01:00",
- "updatedAt": "2026-12-04T02:38+01:00",
+ "updatedAt": "2026-12-04T03:38+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-04T03:22:35+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Gazze için kurulan uluslararası istikrar gücü, bir yıldan fazla süren hazırlıkların ardından ilk kez bölgeye konuşlandırılacak.",
+     "de": "Die internationale Stabilisierungstruppe für den Gazastreifen rückt nach über einem Jahr Vorbereitung erstmals in das Einsatzgebiet ein."
+    }
+   },
+   {
+    "time": "2026-12-04T02:14:49+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b121d075dd56e60f2c8c53d/estlands-aussenminister-beginnt-russland-offenen-krieg-gegen-eu-oder-nato-mitglied-machen-wir-die-ostsee-dicht.html",
+    "importance": 2,
+    "text": {
+     "tr": "Estonya Dışişleri Bakanı, Rusya'nın bir AB veya NATO üyesine saldırması durumunda Baltık Denizi'ni deniz trafiğine kapatacaklarını belirtti.",
+     "de": "Estlands Außenminister droht Moskau im Falle eines offenen Angriffs auf ein EU- oder Nato-Mitglied mit der Schließung der Ostsee."
+    }
+   },
    {
     "time": "2026-12-04T01:44:00+01:00",
     "source": "Der Spiegel",
@@ -31,26 +51,6 @@
     "text": {
      "tr": "Yeşiller Partisi'nden Omid Nouripour, yasaların işlevsiz kalması halinde yürürlükten kaldırılması gerektiğini belirtti ve Berlin'deki Sol Parti'ye terör destekçilerine karşı net tavır alma çağrısında bulundu.",
      "de": "Grünen-Politiker Omid Nouripour fordert das Auslaufen nicht funktionierender Gesetze und klare Worte der Berliner Linken gegen Terrorunterstützer."
-    }
-   },
-   {
-    "time": "2026-12-03T21:33:07+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/politik/ausland/kremlchef-putin-verleiht-egon-krenz-den-russischen-freundschaftsorden-201743073.html",
-    "importance": 1,
-    "text": {
-     "tr": "Rusya Devlet Başkanı Vladimir Putin, son Doğu Almanya lideri Egon Krenz'e Rus Dostluk Nişanı'nı takdim etti.",
-     "de": "Wladimir Putin hat den letzten DDR-Staatschef Egon Krenz mit dem russischen Freundschaftsorden ausgezeichnet."
-    }
-   },
-   {
-    "time": "2026-12-03T21:25:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya'da Birlik partileri, SPD ile uzlaşılan enerji ve şebeke yasa paketini yeniden tartışmaya açarak tehlikeye soktu.",
-     "de": "In Deutschland stellt die Union den mit der SPD vereinbarten Kompromiss zum Energie- und Netzausbaupaket wieder infrage."
     }
    }
   ],
@@ -118,23 +118,23 @@
     }
    },
    {
-    "time": "2026-12-04T00:51:40+00:00",
-    "source": "BBC Türkçe",
-    "url": "https://www.bbc.com/turkce/articles/cmn908rprpj9o",
+    "time": "2026-12-04T02:13:39+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
     "importance": 2,
     "text": {
-     "tr": "Birleşmiş Milletler, bu yılki El Nino olayının kayıtların tutulmasından bu yana görülen en güçlü seviyeye ulaştığını açıkladı.",
-     "de": "Die Vereinten Nationen gaben bekannt, dass der diesjährige El Niño der stärkste seit Beginn der Aufzeichnungen ist."
+     "tr": "Paraguay Merkez Bankası, ueno bankasının çöküşünden etkilenen müşteriler için Cuma günü ikinci tur geri ödemelerini başlatıyor.",
+     "de": "Paraguays Zentralbank startet am Freitag eine zweite Runde von Rückzahlungen für Kunden nach dem Zusammenbruch der ueno Bank."
     }
    },
    {
-    "time": "2026-12-04T00:43:10+00:00",
-    "source": "BBC Türkçe",
-    "url": "https://www.bbc.com/turkce/articles/cr782vzz720wo",
+    "time": "2026-12-04T01:51:56+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
     "importance": 2,
     "text": {
-     "tr": "Nvidia CEO'su Jensen Huang, yapay zeka çiplerinin Çin'e kaçak yollarla sokulmuş olabileceğini belirtti.",
-     "de": "Nvidia-Chef Jensen Huang räumte ein, dass KI-Chips höchstwahrscheinlich illegal nach China gelangt sind."
+     "tr": "UBS raporuna göre, dünyadaki milyarderlerin toplam serveti yaklaşık 20 trilyon dolara ulaşarak rekor kırdı.",
+     "de": "Das Gesamtvermögen der weltweiten Milliardäre beläuft sich laut einem UBS-Bericht auf fast 20 Billionen US-Dollar."
     }
    },
    {
@@ -768,6 +768,26 @@
   ],
   "de": [
    {
+    "time": "2026-12-04T03:22:35+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Gazze için kurulan uluslararası istikrar gücü, bir yıldan fazla süren hazırlıkların ardından ilk kez bölgeye konuşlandırılacak.",
+     "de": "Die internationale Stabilisierungstruppe für den Gazastreifen rückt nach über einem Jahr Vorbereitung erstmals in das Einsatzgebiet ein."
+    }
+   },
+   {
+    "time": "2026-12-04T02:14:49+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b121d075dd56e60f2c8c53d/estlands-aussenminister-beginnt-russland-offenen-krieg-gegen-eu-oder-nato-mitglied-machen-wir-die-ostsee-dicht.html",
+    "importance": 2,
+    "text": {
+     "tr": "Estonya Dışişleri Bakanı, Rusya'nın bir AB veya NATO üyesine saldırması durumunda Baltık Denizi'ni deniz trafiğine kapatacaklarını belirtti.",
+     "de": "Estlands Außenminister droht Moskau im Falle eines offenen Angriffs auf ein EU- oder Nato-Mitglied mit der Schließung der Ostsee."
+    }
+   },
+   {
     "time": "2026-12-04T01:44:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
@@ -1146,16 +1166,6 @@
      "tr": "Federal Kriminal Polis Dairesi (BKA), Almanya'da Türkiye kökenli suç çetelerinin giderek güçlendiği konusunda gizli bir raporla uyarıda bulundu.",
      "de": "Das Bundeskriminalamt (BKA) schlägt in einer vertraulichen Analyse Alarm, dass türkischstämmige Verbrecherbanden in Deutschland immer mächtiger werden."
     }
-   },
-   {
-    "time": "2026-12-03T05:59:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-bundespolizei-chef-flog-fuer-geheim-gespraeche-nach-moskau-a-1b96a937-3f7b-4843-baf8-1410c7bfab4a#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Federal Polis Şefi, Almanya'nın Baltık Denizi'ndeki Rus petrol tankerlerine karşı daha sert adımlar atma planları çerçevesinde Moskova'ya gizli bir ziyaret gerçekleştirdi.",
-     "de": "Der Chef der Bundespolizei flog für Geheimgepräche nach Moskau, während die Bundesregierung schärfer gegen russische Öltanker in der Ostsee vorgehen will."
-    }
    }
   ],
   "world": [
@@ -1167,6 +1177,26 @@
     "text": {
      "tr": "ABD Ulusal Güvenlik Ajansı'nın mevcut şifreleme sistemlerindeki güvenlik açıklarına dikkat çekmesiyle Bitcoin sert düştü.",
      "de": "Wegen Bedenken der US-Geheimdienste bezüglich der Kryptosicherheit verzeichnete Bitcoin einen starken Kurseinbruch."
+    }
+   },
+   {
+    "time": "2026-12-04T02:13:39+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
+    "importance": 2,
+    "text": {
+     "tr": "Paraguay Merkez Bankası, ueno bankasının çöküşünden etkilenen müşteriler için Cuma günü ikinci tur geri ödemelerini başlatıyor.",
+     "de": "Paraguays Zentralbank startet am Freitag eine zweite Runde von Rückzahlungen für Kunden nach dem Zusammenbruch der ueno Bank."
+    }
+   },
+   {
+    "time": "2026-12-04T01:51:56+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+    "importance": 2,
+    "text": {
+     "tr": "UBS raporuna göre, dünyadaki milyarderlerin toplam serveti yaklaşık 20 trilyon dolara ulaşarak rekor kırdı.",
+     "de": "Das Gesamtvermögen der weltweiten Milliardäre beläuft sich laut einem UBS-Bericht auf fast 20 Billionen US-Dollar."
     }
    },
    {
@@ -1538,26 +1568,6 @@
      "tr": "NSA'in kuantum ve yapay zekanın şifreleme sistemlerine tehdidine ilişkin uyarısının ardından Bitcoin sert düşüş yaşadı.",
      "de": "Nach einer NSA-Warnung vor Bedrohungen für die Kryptografie durch KI und Quantencomputer fiel der Bitcoin auf ein Zweijahrestief."
     }
-   },
-   {
-    "time": "2026-12-03T12:30:50+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Kongresi'nden geçen kapsamlı çevre izin yasası, onlarca yıldır ülkedeki en büyük çevre hukuku değişikliği oldu.",
-     "de": "Ein vom US-Kongress verabschiedetes Gesetz zur Reform von Umweltgenehmigungen stellt die größte Änderung der US-Umweltgesetze seit Jahrzehnten dar."
-    }
-   },
-   {
-    "time": "2026-12-03T11:12:44+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-syrian-ex-general-accused-over-chemical-weapons-use-held-in-france",
-    "importance": 2,
-    "text": {
-     "tr": "Lübnan'dan iade edilen Suriyeli eski general Bassam el-Hassan, kimyasal saldırı suçlamalarıyla Fransa'da gözaltına alındı.",
-     "de": "Der aus dem Libanon ausgelieferte syrische Ex-General Bassam al-Hassan wurde wegen mutmaßlicher Chemiewaffenangriffe in Frankreich inhaftiert."
-    }
    }
   ]
  },
@@ -1566,6 +1576,7 @@
   "https://mainichi.jp/articles/20261201/k00/00m/020/066000c",
   "https://mainichi.jp/articles/20261201/k00/00m/020/068000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/044000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/104000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/129000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/144000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/200000c",
@@ -1582,6 +1593,7 @@
   "https://mainichi.jp/articles/20261203/k00/00m/020/158000c",
   "https://mainichi.jp/articles/20261203/k00/00m/020/175000c",
   "https://mainichi.jp/articles/20261203/k00/00m/020/236000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/020/296000c",
   "https://mainichi.jp/articles/20261203/k00/00m/020/303000c",
   "https://mainichi.jp/articles/20261203/k00/00m/020/316000c",
   "https://mainichi.jp/articles/20261203/k00/00m/020/331000c",
@@ -1628,6 +1640,7 @@
   "https://mainichi.jp/articles/20261203/k00/00m/310/106000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/115000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/119000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/310/138000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/140000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/153000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/159000c",
@@ -1635,6 +1648,7 @@
   "https://mainichi.jp/articles/20261203/k00/00m/310/171000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/189000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/194000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/310/208000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/216000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/240000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/251000c",
@@ -1650,6 +1664,9 @@
   "https://mainichi.jp/articles/20261204/k00/00m/030/006000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/019000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/025000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/030/036000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/035000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/044000c",
   "https://news.web.nhk/newsweb/na/nd-20261202de84786",
   "https://news.web.nhk/newsweb/na/nd-20261203de85399",
   "https://news.web.nhk/newsweb/na/nd-20261203de85432",
@@ -1679,6 +1696,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261203de86007",
   "https://news.web.nhk/newsweb/na/nd-20261204de86010",
   "https://news.web.nhk/newsweb/na/nd-20261204de86020",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86026",
   "https://news.web.nhk/newsweb/na/nd-20261204de86027",
   "https://news.web.nhk/newsweb/na/nd-20261204de86031",
   "https://news.web.nhk/newsweb/na/nd-20261204de86032",
@@ -1686,6 +1704,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261204de86058",
   "https://news.web.nhk/newsweb/na/nd-20261204de86062",
   "https://news.web.nhk/newsweb/na/nd-20261204de86065",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86078",
   "https://tr.euronews.com/2026/12/03/abd-kongresi-epstein-dosyalari-tasarisini-trumpin-onayina-gonderdi",
   "https://tr.euronews.com/2026/12/03/abdnin-ultra-islenmis-gida-tanimi-abde-duzenleyici-tanim-tartismasi",
   "https://tr.euronews.com/2026/12/03/abnin-siginmaci-dayanisma-plani-daraltildi-on-cephe-ulkelerine-daha-az-destek",
@@ -1764,6 +1783,7 @@
   "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
   "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
   "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+  "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
   "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
   "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
@@ -2084,11 +2104,13 @@
   "https://www.faz.net/aktuell/finanzen/finanzmarkt/die-neue-ezb-spitze-tritt-an-die-oeffentlichkeit-201742285.html",
   "https://www.faz.net/aktuell/finanzen/rente-optimieren-erziehungszeiten-studium-und-mehr-richtig-nutzen-accg-201710498.html",
   "https://www.faz.net/aktuell/finanzen/verschluesselung-unsicher-bitcoin-kurs-faellt-auf-tief-accg-201741178.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/rad-von-mondfahrzeug-gestohlen-und-bei-facebook-angeboten-accg-201743247.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/russell-brand-legt-berufung-gegen-urteil-und-haftstrafe-ein-accg-201743213.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/ehering-vom-31-12-1966-gefunden-traunstein-sucht-besitzerin-accg-201740044.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/prinz-harry-bekommt-keinen-erhoehten-personenschutz-in-grossbritannien-accg-201740210.html",
   "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spotify-wrapped-die-suche-nach-dem-audio-twin-accg-201740450.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/der-kapitaen-der-costa-concordia-kehrt-ins-leben-zurueck-accg-201737591.html",
+  "https://www.faz.net/aktuell/gesellschaft/ungluecke/drei-teenager-sterben-bei-verkehrsunfall-in-hamm-accg-201743228.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/nepal-erklaert-fast-4000-vermisste-nach-sturzflut-fuer-tot-accg-201741253.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/titanic-forschung-zahl-der-toten-des-schiffsungluecks-muss-korrigiert-werden-201741293.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/tod-in-albstaedter-wasserrutsche-14-jaehriger-ertrunken-accg-201741611.html",
@@ -2177,6 +2199,7 @@
   "https://www.faz.net/video/us-senat-billigt-einstimmig-gesetz-zur-veroeffentlichung-weiterer-epstein-akten-201740233.html",
   "https://www.france24.com/en/americas/20261203-chile-frees-french-athletes-held-over-trespassing-on-ancient-site-for-ad-shoot",
   "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+  "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
   "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes",
   "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
   "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
@@ -2202,6 +2225,7 @@
   "https://www.france24.com/en/tv-shows/perspective/20261203-music-is-a-pure-act-of-love-portuguese-fado-star-mariza",
   "https://www.france24.com/en/tv-shows/sports/20261203-achraf-hakimi-wins-african-player-of-the-year-award-for-second-consecutive-year",
   "https://www.france24.com/en/tv-shows/the-debate/20261203-macron-s-long-shadow-what-legacy-will-french-president-leave-behind",
+  "https://www.france24.com/en/tv-shows/the-debate/20261204-twenty-years-of-france-24-different-times-different-journalism",
   "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
   "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
   "https://www.france24.com/en/video/20261203-all-the-thrill-none-of-the-spending-south-koreans-embrace-imaginary-dopamine-shopping",
@@ -2226,13 +2250,16 @@
   "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
   "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
   "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/",
+  "https://www.japantimes.co.jp/business/2026/12/04/companies/bombardier-fastest-business-jet/",
   "https://www.japantimes.co.jp/business/2026/12/04/companies/hulic-cram-schools-acquisitions/",
+  "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
   "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
   "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
   "https://www.japantimes.co.jp/commentary/2026/12/03/japan/boj-100-trillion-windfall/",
   "https://www.japantimes.co.jp/commentary/2026/12/03/world/france-radical-right-radical-left/",
   "https://www.japantimes.co.jp/culture/2026/12/03/film/chain-of-roses/",
   "https://www.japantimes.co.jp/culture/2026/12/03/film/my-crazy-feminist-girlfriend/",
+  "https://www.japantimes.co.jp/environment/2026/12/04/climate-change/carney-canada-emissions-target/",
   "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/south-korea-court-first-lady-gifts/",
   "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/china-north-korea-nuclear-weapons-state/",
   "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/xi-kim-jong-un-red-carpet-trump/",
@@ -2242,12 +2269,15 @@
   "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
   "https://www.japantimes.co.jp/news/2026/12/03/world/science-health/tech-companies-advanced-encryption-warning/",
   "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/",
+  "https://www.japantimes.co.jp/news/2026/12/04/japan/crown-prince-visit-thailand/",
   "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/japan-south-korea-summit-fukui/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/nato-air-defense-lacking/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/politics/jensen-congress-hearing/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/politics/trump-nobel-peace-chair/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/prince-harry-no-state-security/",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/russia-starlink-rival/",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/society/vatican-abuse-commission-report/",
   "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/max-verstappen-daytona-endurance-race/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/autohaus-koenig-wahl-group-insolvenz-wir-machen-uns-um-jeden-fuenften-autohaendler-sorgen-a-b12abb6d-0b20-4db1-a7b6-98cd7c9e7d3f#ref=rss",
   "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
@@ -2285,6 +2315,7 @@
   "https://www.spiegel.de/panorama/leute/frank-elstner-findet-brief-mit-dem-sich-der-noch-unbekannte-hape-kerkeling-1983-bei-wetten-dass-bewarb-a-16651b19-2bdb-4922-ad90-b576f5754748#ref=rss",
   "https://www.spiegel.de/panorama/leute/harry-und-meghan-bekommen-keinen-erweiterten-polizeischutz-auf-staatskosten-a-ec37daa6-b97d-4b5a-b471-d3e1f3399d05#ref=rss",
   "https://www.spiegel.de/panorama/leute/zendaya-tom-hollands-alkoholkonsum-war-ein-problem-a-36550d42-f2fc-4da2-a333-599b4f1af315#ref=rss",
+  "https://www.spiegel.de/panorama/nasa-mann-bietet-rad-von-mond-rover-bei-facebook-zum-spottpreis-an-a-81091624-b9bb-493e-8737-00d1ce33410c#ref=rss",
   "https://www.spiegel.de/panorama/staedte-und-gemeindebund-befuerchtet-mehr-absagen-von-weihnachtsmaerkten-a-189a1fa2-685f-4b0f-8835-f570f7392a3e#ref=rss",
   "https://www.spiegel.de/panorama/wetten-dass-mit-bill-und-tom-kaulitz-neue-baggerwette-und-frischer-couchbezug-a-eb518a94-15b0-48b5-bbaa-4e463434e727#ref=rss",
   "https://www.spiegel.de/politik/deutschland/bundesregierung-so-unterschiedlich-gehen-die-ministerien-mit-gender-sonderzeichen-um-a-21ab2b92-5f07-4169-9535-cae7bee6a0d0#ref=rss",
@@ -2327,6 +2358,7 @@
   "https://www.tagesschau.de/ausland/afrika/aegypten-verkehrssicherheit-100.html",
   "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
   "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+  "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
   "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
   "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
   "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
@@ -2479,6 +2511,7 @@
   "https://www.welt.de/politik/ausland/article6b119e8fd08af517bfabc5f3/martin-herem-menschen-ueber-grenzschliessung-zu-russland-nicht-sehr-gluecklich-gibt-estlands-minister-zu.html",
   "https://www.welt.de/politik/ausland/article6b11ae9cd08af517bfabc704/veroeffentlichung-von-studien-wie-die-trump-regierung-den-wissenschaftsbetrieb-umkrempeln-will.html",
   "https://www.welt.de/politik/ausland/article6b11d6635dd56e60f2c8c3c8/ukraine-krieg-rubio-soll-an-putins-absichten-zweifeln-berlin-prangert-moskaus-ruchloses-verhalten-an.html",
+  "https://www.welt.de/politik/ausland/article6b121d075dd56e60f2c8c53d/estlands-aussenminister-beginnt-russland-offenen-krieg-gegen-eu-oder-nato-mitglied-machen-wir-die-ostsee-dicht.html",
   "https://www.welt.de/politik/ausland/plus6b0561505842ff528b9e6d9d/ukraine-wie-china-mit-aufblasbaren-panzern-putins-kriegsmaschinerie-unterstuetzt.html",
   "https://www.welt.de/politik/ausland/plus6b1160ed5dd56e60f2c8b8a9/ukraine-krieg-potenzial-fuer-eskalation-putins-drohnenschlag-setzt-berlin-unter-zugzwang.html",
   "https://www.welt.de/politik/ausland/video6b1144d45dd56e60f2c8b3c6/nahe-deutscher-botschaft-in-kiew-ich-war-gerade-am-ausladen-von-hilfsguetern-in-dem-moment-ist-die-drohne-eingeschlagen.html",
@@ -2520,6 +2553,7 @@
   "https://www.welt.de/vermischtes/article6b11ea3b5dd56e60f2c8c464/tv-show-comeback-baggerwette-bei-wetten-dass-kaulitz-brueder-verraten-erste-details.html",
   "https://www.welt.de/vermischtes/article6b1209ead08af517bfabca46/maybrit-illner-dass-wir-technisch-komplett-abgehaengt-sind-macht-mir-allergroesste-sorgen-warnt-lauterbach.html",
   "https://www.welt.de/vermischtes/article6b120da2d08af517bfabca62/ruhrgebiet-drei-teenager-sterben-bei-verkehrsunfall-fahrerin-war-erst-19-jahre-alt.html",
+  "https://www.welt.de/vermischtes/article6b121638d08af517bfabca9c/vor-wetten-dass-machtmissbrauch-leipzigs-ob-fordert-entschuldigung-von-bill-kaulitz.html",
   "https://www.welt.de/vermischtes/plus6b069b0c366061b7ba3e4a83/luxusbutler-meine-kunden-passen-ihr-verhalten-dem-kontostand-an.html",
   "https://www.welt.de/vermischtes/video6b111db9901e76113b465c96/kosten-von-7-millionen-euro-diesel-faehre-loest-e-faehre-ab-projekt-auf-der-schlei-endgueltig-gescheitert.html",
   "https://www.welt.de/wirtschaft/article6b113661da8687562b84f462/witwenrente-mehr-als-fuenf-millionen-bezieher-mehr-maenner-bekommen-witwerrente.html",
