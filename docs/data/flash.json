@@ -1,8 +1,92 @@
 {
  "since": "2026-12-04T05:15+01:00",
- "updatedAt": "2026-12-04T05:24+01:00",
+ "updatedAt": "2026-12-04T06:24+01:00",
  "countries": {
+  "jp": [
+   {
+    "time": "2026-12-04T14:16:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86130",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da 2024 yılında Shizuoka'da üç akrabasını öldüren 29 torun müebbet hapis cezasına çarptırıldı.",
+     "de": "Wegen der Tötung von drei Verwandten in Shizuoka im Jahr 2024 wurde der 29-jährige Enkel zu einer lebenslangen Haftstrafe verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-04T14:11:17+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86243",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya İçişleri Bakanı Fujii, Ağustos ayındaki Chiba şiddetli yağışlarında araç çekme masraflarının yüzde 80'ini devletin karşılayacağını açıkladı.",
+     "de": "Japanische Behörden übernehmen laut Innenminister Fujii 80 Prozent der Kosten für die Bergung von Fahrzeugen nach den schweren Regenfällen in Chiba."
+    }
+   },
+   {
+    "time": "2026-12-04T13:58:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'daki kur düşüşünün ardından ABD Hazine Bakanı adayı Bessent ve Japon yetkili Katayama döviz piyasalarını görüştü.",
+     "de": "Nach dem Verfall des Yen haben US-Finanzkreise und Japans Behörden in einem Telefongespräch über die Devisenmärkte beraten."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-04T05:10:30+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da mahkeme, süpermarket zinciri Woolworths'ün sahte indirimlerle müşterileri yanılttığına hükmetti.",
+     "de": "Ein australisches Gericht hat entschieden, dass der Supermarktriese Woolworths Kunden mit gefälschten Rabatten getäuscht hat."
+    }
+   },
+   {
+    "time": "2026-12-04T05:00:37+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+    "importance": 2,
+    "text": {
+     "tr": "İtalya Başbakanı Meloni, aşırı sağcı liderler Marine Le Pen ve Santiago Abascal'ı Roma'daki siyasi festivalde ağırlıyor.",
+     "de": "Die italienische Ministerpräsidentin Meloni empfängt rechtsextreme Führungspersönlichkeiten wie Marine Le Pen zu einem politischen Treffen in Rom."
+    }
+   },
+   {
+    "time": "2026-12-04T04:22:31+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+    "importance": 2,
+    "text": {
+     "tr": "Venezuela'daki tartışmalı seçimlerin ardından sürgündeki muhalefet lideri Edmundo González ülkesine döndü.",
+     "de": "Der im Exil lebende Oppositionsführer Edmundo González ist nach den umstrittenen Wahlen nach Venezuela zurückgekehrt."
+    }
+   }
+  ],
   "de": [
+   {
+    "time": "2026-12-04T05:58:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Yapay zeka teknolojisindeki gelişmeler, internet üzerindeki mevcut şifrelemeler ve kripto para birimleri için yeni güvenlik riskleri doğuruyor.",
+     "de": "Künstliche Intelligenz entwickelt sich zu einer neuen Bedrohung für verschlüsselte Netzwerke und treibt Sorgen in der Bitcoin-Branche voran."
+    }
+   },
+   {
+    "time": "2026-12-04T05:41:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Ekonomi Bakanı Reiche, EEG yasası uzlaşısına koalisyon içinde karşı çıktı; Bitcoin ise değer kaybetti.",
+     "de": "Wirtschaftsministerin Reiche torpediert den Koalitionskompromiss beim EEG-Gesetz, während der Bitcoin-Kurs stark abstürzt."
+    }
+   },
    {
     "time": "2026-12-04T05:15:18+01:00",
     "source": "tagesschau",
@@ -14,12 +98,41 @@
     }
    }
   ],
-  "jp": [],
-  "world": [],
-  "tr": []
+  "tr": [
+   {
+    "time": "2026-12-04T07:38:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012428/kirklareli-universitesinde-sinav-usulsuzlugu-iddiasi-itiraz-eden-akademisyen-isinden-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Kırklareli Üniversitesindeki araştırma görevlisi sınavında usulsüzlük yapıldığını iddia eden akademisyenin sözleşmesi yenilenmedi.",
+     "de": "An der Universität Kırklareli wurde der Vertrag eines akademischen Mitarbeiters nicht verlängert, nachdem er Unregelmäßigkeiten bei einer Prüfungsvergabe rügte."
+    }
+   }
+  ]
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-04T05:58:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Yapay zeka teknolojisindeki gelişmeler, internet üzerindeki mevcut şifrelemeler ve kripto para birimleri için yeni güvenlik riskleri doğuruyor.",
+     "de": "Künstliche Intelligenz entwickelt sich zu einer neuen Bedrohung für verschlüsselte Netzwerke und treibt Sorgen in der Bitcoin-Branche voran."
+    }
+   },
+   {
+    "time": "2026-12-04T05:41:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Ekonomi Bakanı Reiche, EEG yasası uzlaşısına koalisyon içinde karşı çıktı; Bitcoin ise değer kaybetti.",
+     "de": "Wirtschaftsministerin Reiche torpediert den Koalitionskompromiss beim EEG-Gesetz, während der Bitcoin-Kurs stark abstürzt."
+    }
+   },
    {
     "time": "2026-12-04T05:15:18+01:00",
     "source": "tagesschau",
@@ -30,11 +143,118 @@
      "de": "In Sachsen-Anhalt hat die AfD den Vorsitz im Parlamentarischen Kontrollgremium übernommen, das den dort als gesichert rechtsextrem eingestuften Landesverband überwacht."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-04T07:38:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012428/kirklareli-universitesinde-sinav-usulsuzlugu-iddiasi-itiraz-eden-akademisyen-isinden-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Kırklareli Üniversitesindeki araştırma görevlisi sınavında usulsüzlük yapıldığını iddia eden akademisyenin sözleşmesi yenilenmedi.",
+     "de": "An der Universität Kırklareli wurde der Vertrag eines akademischen Mitarbeiters nicht verlängert, nachdem er Unregelmäßigkeiten bei einer Prüfungsvergabe rügte."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-04T05:10:30+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da mahkeme, süpermarket zinciri Woolworths'ün sahte indirimlerle müşterileri yanılttığına hükmetti.",
+     "de": "Ein australisches Gericht hat entschieden, dass der Supermarktriese Woolworths Kunden mit gefälschten Rabatten getäuscht hat."
+    }
+   },
+   {
+    "time": "2026-12-04T05:00:37+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+    "importance": 2,
+    "text": {
+     "tr": "İtalya Başbakanı Meloni, aşırı sağcı liderler Marine Le Pen ve Santiago Abascal'ı Roma'daki siyasi festivalde ağırlıyor.",
+     "de": "Die italienische Ministerpräsidentin Meloni empfängt rechtsextreme Führungspersönlichkeiten wie Marine Le Pen zu einem politischen Treffen in Rom."
+    }
+   },
+   {
+    "time": "2026-12-04T04:22:31+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+    "importance": 2,
+    "text": {
+     "tr": "Venezuela'daki tartışmalı seçimlerin ardından sürgündeki muhalefet lideri Edmundo González ülkesine döndü.",
+     "de": "Der im Exil lebende Oppositionsführer Edmundo González ist nach den umstrittenen Wahlen nach Venezuela zurückgekehrt."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-04T14:16:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86130",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da 2024 yılında Shizuoka'da üç akrabasını öldüren 29 torun müebbet hapis cezasına çarptırıldı.",
+     "de": "Wegen der Tötung von drei Verwandten in Shizuoka im Jahr 2024 wurde der 29-jährige Enkel zu einer lebenslangen Haftstrafe verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-04T14:11:17+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86243",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya İçişleri Bakanı Fujii, Ağustos ayındaki Chiba şiddetli yağışlarında araç çekme masraflarının yüzde 80'ini devletin karşılayacağını açıkladı.",
+     "de": "Japanische Behörden übernehmen laut Innenminister Fujii 80 Prozent der Kosten für die Bergung von Fahrzeugen nach den schweren Regenfällen in Chiba."
+    }
+   },
+   {
+    "time": "2026-12-04T13:58:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'daki kur düşüşünün ardından ABD Hazine Bakanı adayı Bessent ve Japon yetkili Katayama döviz piyasalarını görüştü.",
+     "de": "Nach dem Verfall des Yen haben US-Finanzkreise und Japans Behörden in einem Telefongespräch über die Devisenmärkte beraten."
+    }
+   }
   ]
  },
  "seen": [
   "https://mainichi.jp/articles/20261202/k00/00m/310/149000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/044000c",
-  "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+  "https://mainichi.jp/articles/20261204/k00/00m/030/108000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/030/110000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/103000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/115000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/310/045000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/310/097000c",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86073",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86130",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86195",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86243",
+  "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+  "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+  "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+  "https://www.evrensel.net/haber/6012428/kirklareli-universitesinde-sinav-usulsuzlugu-iddiasi-itiraz-eden-akademisyen-isinden-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/debatten/stasi-akten-in-ungarn-ins-internet-gestellt-ein-schritt-voller-ambivalenzen-accg-201695846.html",
+  "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/groenemeyer-veroeffentlicht-neue-single-familie-accg-201743383.html",
+  "https://www.faz.net/aktuell/gesellschaft/menschen/gemeinde-will-eigene-kirche-abreissen-stars-protestieren-accg-201743486.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ruesselsheim-investor-stoppt-wohnbauprojekt-auf-parkplatz-nach-protesten-accg-201737413.html",
+  "https://www.faz.net/aktuell/sport/em-handballerinnen-fahren-200-meter-mit-dem-bus-accg-201743407.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+  "https://www.japantimes.co.jp/sports/2026/12/04/basketball/nba/thompson-allen-3-pointers/",
+  "https://www.spiegel.de/kultur/literatur/weihnachten-dieses-tool-hilft-ihnen-bei-der-wahl-des-richtigen-buch-geschenks-a-fca50585-845b-4344-a04f-a97ecc05b223#ref=rss",
+  "https://www.spiegel.de/kultur/musik/helene-fischer-wir-musik-fuer-eltern-zwischen-alltag-und-leidenschaft-a-cd1dd25e-dcc7-4319-84a7-809d138ed7df#ref=rss",
+  "https://www.spiegel.de/kultur/stolz-und-vorurteil-bei-netflix-koennen-sich-die-bennet-schwestern-ueber-etwas-anderes-als-maenner-unterhalten-a-815c7924-b815-4399-a6ca-be073dba58ff#ref=rss",
+  "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f#ref=rss",
+  "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+  "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
+  "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+  "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz"
  ]
 }
