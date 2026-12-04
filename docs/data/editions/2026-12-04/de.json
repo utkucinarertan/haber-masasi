@@ -1,0 +1,983 @@
+{
+ "date": "2026-12-04",
+ "updatedAt": "2026-12-04T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "dcf23f7ae56c6d02",
+   "overview": "Im Zentrum der deutschen Berichterstattung stehen außenpolitische und sicherheitspolitische Krisen, nachdem ein russischer Drohneneinschlag nahe der deutschen Botschaft in Kiew scharfe diplomatische Reaktionen und die Einberufung des russischen Botschafters auslöste. Innenpolitisch sorgen Regierungsbildungen und die institutionelle Rolle der AfD in Sachsen-Anhalt für Debatten, während wirtschaftlich stark steigende Energiepreise und geopolitische Spannungen in der Chipindustrie belasten. Im Sport dominieren das Bekenntnis der Profiklubs zur 50+1-Regel sowie der Start der DHB-Frauen in die Europameisterschaft.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Scharfe Reaktion auf Drohneneinschlag nahe Botschaft in Kiew",
+     "summary": "Nach dem Einschlag einer russischen Drohne nahe der deutschen Botschaft in Kiew hat die Bundesregierung mit diplomatischem Protest reagiert. Das Auswärtige Amt bestellte den russischen Botschafter ein. Die Bundesregierung betonte, Russland habe Schäden in Kauf genommen.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW Nachrichten",
+     "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535",
+     "time": "2026-12-03T10:37:00+00:00"
+    },
+    {
+     "title": "Merkel warnt eindringlich vor Wahl von AfD-Politiker in Sachsen-Anhalt",
+     "summary": "Ex-Bundeskanzlerin Angela Merkel hat eindringlich davor gewarnt, einem AfD-Politiker in Sachsen-Anhalt zur Ministerpräsidentenwahl zum Sieg zu verhelfen. Sie rief auch Mitglieder ihrer eigenen Partei auf, dies zu verhindern. Die politische Lage im Bundesland sorgt für breite Besorgnis.",
+     "category": "Innenpolitik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
+     "time": "2026-12-03T09:17:14+01:00"
+    },
+    {
+     "title": "Bundeskriminalamt warnt vor Ausbreitung türkischer Mafia",
+     "summary": "Einem vertraulichen Bericht des Bundeskriminalamts zufolge breitet sich die türkische Mafia in Deutschland weiter aus. Schießereien, Erpressungen und mutmaßliche Bestechungsfälle bereiten den Sicherheitsbehörden große Sorgen. Besonders junge kriminelle Banden stehen im Fokus.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "DW Nachrichten",
+     "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675",
+     "time": "2026-12-03T14:30:00+00:00"
+    },
+    {
+     "title": "Bundesverwaltungsgericht bestätigt Masernimpfpflicht für Schulkinder",
+     "summary": "Die Masernschutzpflicht für Schulkinder ist laut einem Urteil des Bundesverwaltungsgerichts rechtens. Eltern müssen bei medizinischen Ausnahmen ein ausreichendes Attest vorlegen. Die Entscheidung schafft bundesweit Klarheit für Schulen und Familien.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+     "time": "2026-12-03T18:14:48+01:00"
+    },
+    {
+     "title": "Innenminister beraten über mögliches Böllerverbot zu Silvester",
+     "summary": "Bei der Konferenz der Innenminister in Hamburg wird auch über ein Verbot der privaten Böllerei zu Silvester beraten. Gesellschaftliche Bündnisse fordern seit Jahren ein Ende der Knallerei aus Umwelt- und Sicherheitsgründen. Eine abschließende Entscheidung steht noch aus.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
+     "time": "2026-12-03T11:39:01+01:00"
+    },
+    {
+     "title": "Strompreise in Deutschland klettern auf historischen Höchstwert",
+     "summary": "Im Großhandel ist der Strompreis auf fast einen Euro pro Kilowattstunde gestiegen. So teuer war Strom bisher fast nie außerhalb technischer Störungen. Beobachter führen dies unter anderem auf die deutsche Energiepolitik zurück.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss",
+     "time": "2026-12-03T16:40:00+01:00"
+    },
+    {
+     "title": "UniCredit fordert Misstrauensvotum gegen Commerzbank-Vorstand",
+     "summary": "Vor der außerordentlichen Hauptversammlung der Commerzbank erhöht die italienische Großbank UniCredit den Druck deutlich. Die Aktionäre sollen über einen Entzug des Vertrauens für den gesamten Vorstand abstimmen. Der Schritt verschärft den Übernahmestreit.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+     "time": "2026-12-03T17:04:18+01:00"
+    },
+    {
+     "title": "Erstmals mehr reine E-Autos als Hybride in Deutschland zugelassen",
+     "summary": "Im November wurden in Deutschland mehr Fahrzeuge ausschließlich mit Elektroantrieb neu zugelassen als Hybridfahrzeuge. Benziner und Diesel verlieren im Autokauf weiter an Bedeutung. Der Trend zu reinen E-Autos beschleunigt sich.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+     "time": "2026-12-03T14:35:26+01:00"
+    },
+    {
+     "title": "Deutsche Rentenversicherung warnt vor steigenden Beiträgen",
+     "summary": "Die Nutzung von Mitteln aus der Rentenkasse zur Schließung von Haushaltslöchern durch die Regierung hat Konsequenzen. Die Deutsche Rentenversicherung warnt Bürger vor bald steigernden Beiträgen. Versicherte müssen sich auf höhere Belastungen einstellen.",
+     "category": "Soziales",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/deutsche-rentenversicherung-warnt-buerger-vor-steigenden-beitraegen-a-4694a614-77c5-4b2f-be7f-07d1a3c1b35c#ref=rss",
+     "time": "2026-12-03T13:47:00+01:00"
+    },
+    {
+     "title": "Zahl der Milliardäre weltweit auf Rekordhoch – Deutschland vorn",
+     "summary": "Laut einer Studie der Schweizer Großbank UBS gibt es weltweit mehr als 3.000 Milliardäre. Rund 200 von ihnen leben in Deutschland, womit das Land eine Spitzenposition in Europa einnimmt. Die Vermögen der Superreichen wachsen weiter an.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
+     "time": "2026-12-03T17:41:49+01:00"
+    },
+    {
+     "title": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen",
+     "summary": "Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen. Hintergrund der Aufrüstung im All sind unter anderem wachsende Bedrohungen durch Russland. Damit soll die militärische Präsenz im Weltraum gestärkt werden.",
+     "category": "Sicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-03T19:15:00+01:00"
+    },
+    {
+     "title": "EU alarmiert über US-Druck bei Chip-Exportbeschränkungen",
+     "summary": "Ein geplantes US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen, da Washington Export und Wartung europäischer Produkte kontrollieren will. Die EU zeigt sich alarmiert und warnt vor den Folgen für die heimischen Hersteller.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+     "time": "2026-12-03T20:26:00+01:00"
+    },
+    {
+     "title": "Kritik an KI-Rechenzentren in Deutschland durch Greenpeace-Studie",
+     "summary": "Greenpeace hat 33 Projekte für KI-Rechenzentren in Deutschland untersucht und einen Großteil davon als mangelhaft oder untragbar eingestuft. Betreiber und Branchenverbände halten dagegen, fordern jedoch gleichzeitig mehr Transparenz in der Debatte.",
+     "category": "Umwelt",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-03T18:36:00+01:00"
+    },
+    {
+     "title": "US-Behörden warnen vor Bedrohung für Kryptografie-Systeme",
+     "summary": "Mehrere US-Behörden haben vor einer erheblichen Bedrohung für aktuelle Kryptografie-Systeme gewarnt und zum zeitnahen Umstieg auf Post-Quanten-Verschlüsselung aufgerufen. Tech-Giganten wie Apple und Google unterstützen diesen Appell.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-warnt-vor-erheblicher-bedrohung-fuer-kryptografie-systeme-a-d977eb3a-bd92-40c1-9cd6-2ae5662a3179#ref=rss",
+     "time": "2026-12-03T09:38:00+01:00"
+    },
+    {
+     "title": "ZVEI-Studie: Elektroindustrie benötigt bis 2035 mehr Rohstoffe",
+     "summary": "Die fortschreitende Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie laut einer ZVEI-Studie bis 2035 drastisch erhöhen. Der Verband warnt vor möglichen Engpässen in der Lieferkette.",
+     "category": "Industrie",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-03T17:44:00+01:00"
+    },
+    {
+     "title": "Deutsche Profiklubs bekennen sich klar zu 50+1-Regel",
+     "summary": "Im anhaltenden Streit um die Investorenregel haben sich die deutschen Profiklubs mit großer Mehrheit zur 50+1-Regel bekannt. Bei nur zwei Gegenstimmen sprachen sich die Vereine für den Erhalt des Modells aus. Damit bleibt die Mitsprache der Mitglieder gesichert.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/profiklubs-bekennen-sich-mehrheitlich-zu-501,profiklubs-mehrheitlich-fuer-50plus1-100.html",
+     "time": "2026-12-03T16:56:01+01:00"
+    },
+    {
+     "title": "DHB-Frauen starten in die Handball-Europameisterschaft",
+     "summary": "Die deutschen Handballerinnen starten in die Europameisterschaft und nehmen dabei ungewohnte Vorzeichen ein. Erstmals seit längerer Zeit gehen sie nicht als Jägerinnen, sondern als Gejagte in das Turnier. Die Erwartungen an das DHB-Team sind hoch.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/handball/nationalmannschaft/vorzeichen-stehen-gut-dhb-frauen-in-der-rolle-der-gejagten,em-dhb-team-auftakt-vorschau-100.html",
+     "time": "2026-12-03T20:21:48+01:00"
+    },
+    {
+     "title": "FC Bayern Basketball verliert Heimspiel gegen Paris Basketball",
+     "summary": "Die Basketballer des FC Bayern blieben im heimischen SAP Garden gegen Paris Basketball chancenlos. Über weite Strecken der Partie liefen die Münchner einem Rückstand hinterher. Die französische Schwächephase nach der Pause blieb ungenutzt.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "kicker",
+     "url": "https://www.kicker.de/bayern-gegen-paris-2026-euroleague-5250070/spielbericht#omrss",
+     "time": "2026-12-03T21:11:28+00:00"
+    },
+    {
+     "title": "Bob-Debütant Maximilian Illmann sorgt im Weltcup für Furore",
+     "summary": "Nach den Karriereenden und Rücktritten prägender deutscher Bob-Piloten steht die nächste Generation bereit. Weltcup-Debütant Maximilian Illmann fuhr bei seinem ersten Einsatz direkt zweimal auf das Podest. Damit zeigt sich die deutsche Tieke im Bobsport intakt.",
+     "category": "Wintersport",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/wintersport/bob/weltcup-debuetant-illmann-sorgt-fuer-furore,maximilian-illmann-nachfolger-johannes-lochner-100.html",
+     "time": "2026-12-03T21:18:09+01:00"
+    },
+    {
+     "title": "Ski-Alpin-Abfahrt in Beaver Creek abgesagt",
+     "summary": "Starker Schneefall im US-amerikanischen Beaver Creek hat zur Absage des alpinen Ski-Weltcups geführt. Die Abfahrt der Männer konnte am Donnerstag nicht planmäßig gestartet werden. Die Speed-Spezialisten müssen auf einen neuen Termin warten.",
+     "category": "Wintersport",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/wintersport/ski-alpin/beaver-creek-abfahrt-donnerstag-start-abgesagt-,beaver-creek-abfahrt-donnerstag-100.html",
+     "time": "2026-12-03T18:51:02+01:00"
+    },
+    {
+     "title": "WDR beendet \"Carolin Kebekus Show\" zugunsten der Mediathek",
+     "summary": "Nach sieben Jahren wird die letzte Folge der \"Carolin Kebekus Show\" im Januar ausgestrahlt. Die Komikerin soll künftig ein neues Format erhalten, das vor allem die ARD-Mediathek stärken soll. Der Schritt unterstreicht den Wandel hin zu digitalen Plattformen.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/tv/carolin-kebekus-show-wdr-kuendigt-letzte-folge-an-zukuenftig-ausrichtung-auf-mediathek-a-7b23f546-9ec8-4af8-a660-854dbb591d69#ref=rss",
+     "time": "2026-12-03T10:57:00+01:00"
+    },
+    {
+     "title": "Intendantenwahl beim Deutschlandradio überraschend geplatzt",
+     "summary": "Neben anhaltenden Programmreformen sorgt nun auch die geplatzte Intendantenwahl für Aufruhr beim Deutschlandradio. Die Hörfunkräte verweigerten der vorausgewählten Kandidatin Nadja Scholz die Zustimmung. Damit steht das öffentlich-rechtliche Radio vor neuen Personalfragen.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/wie-die-intendantenwahl-im-deutschlandradio-platzte-201742090.html",
+     "time": "2026-12-03T17:40:02+00:00"
+    },
+    {
+     "title": "Ehemalige US5-Mitglieder erheben schwere Vorwürfe in SWR-Doku",
+     "summary": "In der SWR-Dokumentation \"Lost Boys\" berichten Ex-Mitglieder der einstigen Boyband US5 von Drogenproblemen, Burn-out und sexuellen Übergriffen während ihrer Zeit im Rampenlicht. Die Enthüllungen werfen ein grelles Licht auf die Praktiken im Popmusikgeschäft.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss",
+     "time": "2026-12-03T18:34:00+01:00"
+    },
+    {
+     "title": "Pommersches Landesmuseum Greifswald zeigt neue Dauerausstellung",
+     "summary": "Das Pommersche Landesmuseum in Greifswald hat die Bestände seiner Gemäldegalerie neu geordnet und präsentiert eine frische Dauerausstellung. Dabei werden zahlreiche Kunstwerke zugänglich gemacht, die bisher verborgen blieben.",
+     "category": "Kunst",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/das-pommersche-landesmuseum-greifswald-richtet-dauerausstellung-ein-201719243.html",
+     "time": "2026-12-03T20:45:55+00:00"
+    },
+    {
+     "title": "Kritik an Spotify Wrapped: Fokus auf Daten statt Musik",
+     "summary": "Während Millionen Nutzer ihren Jahresrückblick bei Spotify abrufen, üben Künstlerorganisationen scharfe Kritik am Betreiber. Im Fokus steht der Vorwurf, dass es der Plattform bei der Aktion primär um großflächige Datenerfassung gehe, während Musiker leiden.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/musik/spotify-wrapped-musik-ist-nur-der-vorwand-spotify-geht-es-um-datenerfassung-a-7e7016e6-1f7f-469f-a970-f8a6bc8833e1#ref=rss",
+     "time": "2026-12-03T12:08:00+01:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "92f5586f58636132",
+   "overview": "Die Türkei erlebte heute einen Tag voller intensiver Entwicklungen in Wirtschaft, Außenpolitik und Innenpolitik. Die veröffentlichten Inflationsdaten für November und die Bewegungen bei den Zentralbankreserven standen im Mittelpunkt der Wirtschaftsagenda, während der im türkischen Parlament (TBMM) eingerichtete Überwachungsausschuss und die Diskussionen um den Fondsskandal die politische Arena beschäftigten. Im Bereich von Kultur und Kunst sorgte indes die Aufnahme türkischer Elemente des immateriellen Kulturerbes in die UNESCO-Liste landesweit für große Freude.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "TBMM-Überwachungsausschuss hält erste Sitzung ab",
+     "summary": "Der im türkischen Parlament (TBMM) im Rahmen des von der Regierung als \"terrorfreie Türkei\" und von der DEM-Partei als \"friedliche und demokratische Gesellschaft\" bezeichneten Lösungsprozesses eingerichtete Überwachungsausschuss hält heute um 14:00 Uhr seine erste Sitzung ab. Die Arbeit des Ausschusses gilt als von entscheidender Bedeutung für die Zukunft des Prozesses.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
+     "time": "2026-12-04T00:44:34+00:00"
+    },
+    {
+     "title": "Erdbeben der Stärke 5,5 in Çorum erschüttert Region",
+     "summary": "Die Katastrophenschutzbehörde AFAD hat ein Erdbeben der Stärke 5,5 im Landkreis İskilip in der Provinz Çorum gemeldet. Das Beben war auch in den umliegenden Provinzen zu spüren, wobei Innenminister Mustafa Çiftçi mitteilte, dass es keine negativen Vorkommnisse gebe.",
+     "category": "Katastrophen",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cj62prkl9536o",
+     "time": "2026-12-03T19:07:31+00:00"
+    },
+    {
+     "title": "Auch die Galatasaray-Universität setzt Zusammenarbeit mit der VUB aus",
+     "summary": "Nach der Technischen Universität des Nahen Ostens (ODTÜ) und der Boğaziçi-Universität hat auch die Galatasaray-Universität bekannt gegeben, ihre institutionelle Zusammenarbeit mit der Freien Universität Brüssel (VUB), die Ekrem İmamoğlu ein Diplom verliehen hatte, auszusetzen. Diese Entscheidung verdeutlicht die Vertiefung der diplomatischen Debatten zwischen den Hochschuleinrichtungen.",
+     "category": "Bildung",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/galatasaray-üniversitesi-de-vub-ile-iş-birliğini-askıya-aldı/a-80133289",
+     "time": "2026-12-03T15:27:00+00:00"
+    },
+    {
+     "title": "Ernennungsbeschlüsse für 101 Richter- und Staatsanwaltsanwärter im Amtsblatt veröffentlicht",
+     "summary": "Die vom Rat der Richter und Staatsanwälte (HSK) beschlossenen Ernennungen von 91 Anwärtern für die ordentliche Gerichtsbarkeit und 10 für die Verwaltungsgerichtsbarkeit wurden im Resmî Gazete veröffentlicht. Die Dienstorte der 101 Anwärter wurden durch das Auslosungsverfahren vom 1. Dezember bestimmt.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/101-hakim-ve-savci-adayinin-atama-kararlari-resmi-gazetede-2087920",
+     "time": "2026-12-04T00:46:12+03:00"
+    },
+    {
+     "title": "Gericht fordert im Prozess zum Attentat vom 10. Oktober Unterlagen vom MİT",
+     "summary": "Im Prozess zum Anschlag am Hauptbahnhof vom 10. Oktober hat das Gericht eine Kopie des USB-Sticks angefordert, den der Angeklagte Ömer Deniz Dündar dem Staatlichen Geheimdienst MİT übergeben haben soll. Das Verfahren zur Einholung von Informationen bei den Sicherheitsbehörden läuft weiter.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/10-ekim-katliamı-davasında-mahkemeden-mi̇t-e-iki-talep/a-80129608",
+     "time": "2026-12-03T12:50:00+00:00"
+    },
+    {
+     "title": "Inflation im November laut TÜİK bei 30,08 Prozent",
+     "summary": "Das Türkische Statistikamt (TÜİK) hat die jährliche Inflationsrate für den Monat November mit 30,08 Prozent beziffert. Die aus Akademikern bestehende unabhängige Forschungsgruppe ENAG ermittelte hingegen eine jährliche Teuerungsrate von 44,57 Prozent für denselben Zeitraum.",
+     "category": "Inflation",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o",
+     "time": "2026-12-03T11:09:59+00:00"
+    },
+    {
+     "title": "Türkische Zentralbank führt Swap-Geschäft mit 60 Tonnen Gold durch",
+     "summary": "Berichten zufolge hat die Zentralbank der Republik Türkei (TCMB) in der vergangenen Woche rund 60 Tonnen Gold im Wert von 7 Milliarden Dollar in ein Swap-Geschäft eingebracht. Dieser Schritt bei den Reserven hat die Aufmerksamkeit der Märkte auf sich gezogen.",
+     "category": "Zentralbank",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/03/reuters-turkiye-cumhuriyeti-merkez-bankasi-60-ton-altinla-swap-islemi-yapti",
+     "time": "2026-12-03T19:19:58+01:00"
+    },
+    {
+     "title": "Justizminister Akın Gürlek äußert sich zum Fondsskandal",
+     "summary": "Zu den Ermittlungen bezüglich des Fondsskandals und den Manipulationsvorwürfen erklärte Justizminister Akın Gürlek, dass sich die Anklageschrift im Stadium der Fertigstellung befindet. Während Geschädigte argumentieren, die Rückzahlungen seien unvollständig, haben die hochrangigen Persönlichkeiten, gegen die Ermittlungen genehmigt wurden, noch keine Aussagen gemacht.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/fon-skandalinda-sular-durulmuyor-magdurlardan-eksik-odeme-gurlek-ten-iddianame-yazim-asamasinda-aciklamasi-2561712",
+     "time": "2026-12-03T17:22:00+03:00"
+    },
+    {
+     "title": "Entscheidung des Kapitalmarktgremiums SPK zu Metro Menkul Değerler",
+     "summary": "Das Kapitalmarktgremium (SPK) hat beschlossen, die Aktivitäten von Metro Menkul Değerler AŞ auf eigenen Wunsch des Unternehmens für die Dauer von zwei Jahren vorübergehend auszusetzen. Darüber hinaus verhängte das Gremium Handelsverbote gegen bestimmte Personen und Institutionen.",
+     "category": "Kapitalmärkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sureyle-durdurma-2087921",
+     "time": "2026-12-04T01:18:06+03:00"
+    },
+    {
+     "title": "Tabelle für Gehaltserhöhungen der Beamten nach Fünfmonatsinflation erstellt",
+     "summary": "Nach Veröffentlichung der November-Daten durch das TÜİK wurden die ersten Berechnungen für die Gehaltserhöhungen von Beamten und Rentnern im Januar 2027 erstellt. Der endgültige Satz für die Erhöhung der Bezüge der Bediensteten steht nach Bekanntgabe der Dezember-Daten fest.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/bes-aylik-enflasyon-farki-aciklandi-memur-maaslari-ne-kadar-artacak-iste-meslek-meslek-tam-liste-2561589",
+     "time": "2026-12-03T10:33:00+03:00"
+    },
+    {
+     "title": "Globale Speicherkrise bedroht den Markt für Smartphones und Computer",
+     "summary": "Die globale Speicherkrise stürzt den Markt für Smartphones und Computer in einen der heftigsten Abschwünge der letzten Jahre. Experten weisen darauf hin, dass die Preise um bis zu 30 Prozent steigen und günstige Modelle vom Markt verschwinden könnten.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/telefon-fiyatlari-artabilir-ucuz-modeller-tarihe-karisabilir-h229925.html",
+     "time": "2026-12-03T17:44:21+03:00"
+    },
+    {
+     "title": "Microsoft bestätigt Startprobleme durch Windows 11-Updates",
+     "summary": "Microsoft hat bestätigt, dass die nach Oktober 2026 veröffentlichten Windows-11-Updates auf einigen Computern mit älteren PxHlpa64.sys-Treibern zu Startproblemen führen. Das Unternehmen empfiehlt Nutzern, diesbezüglich Vorsicht walten zu lassen.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/son-windows-11-guncellemeleri-acilis-sorunlarina-yol-aciyor-h229915.html",
+     "time": "2026-12-03T17:45:59+03:00"
+    },
+    {
+     "title": "LG bereitet sich auf die Vorstellung des zweibeinigen Humanoiden CLOiD auf der CES 2027 vor",
+     "summary": "LG bereitet sich darauf vor, seinen humanoiden Roboter CLOiD, der zuvor mit einem rollenden Prototypen Aufmerksamkeit erregte, diesmal in einem neuen zweibeinigen Design auf der Messe CES 2027 zu präsentieren. Der entwickelte Roboter zeichnet sich durch seine KI-Integration aus.",
+     "category": "Robotik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/lg-iki-bacakli-insansi-robot-cloid-ces-2027-h229924.html",
+     "time": "2026-12-03T16:38:30+03:00"
+    },
+    {
+     "title": "Samsung bringt mit One UI 9.5 cinematische Porträtsvideo-Funktion",
+     "summary": "Samsung bereitet sich darauf vor, dem Porträtvideomodus mit der Benutzeroberfläche One UI 9.5 eine 24-FPS-Aufnahme und vier verschiedene cinematische Farbprofile hinzuzufügen. Das Update zielt darauf ab, die Videoaufnahmequalität zu steigern.",
+     "category": "Mobil",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/samsung-one-ui-9-5-sinematik-portre-videosu-h229936.html",
+     "time": "2026-12-03T17:46:17+03:00"
+    },
+    {
+     "title": "Hyundai kündigt neuen Santa Fe EREV mit einer Reichweite von 966 Kilometern an",
+     "summary": "Hyundai hat bekannt gegeben, dass das neue SUV-Modell mit erweiterter Reichweite, der Santa Fe EREV, im Jahr 2027 auf den Markt kommen wird und eine Reichweite von über 966 Kilometern bietet. Das Fahrzeug soll Reichweitenängste in der Elektromobilität verringern.",
+     "category": "Automobil",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/hyundai-menzil-sorununu-yeni-santa-fe-ile-cozecek-h229933.html",
+     "time": "2026-12-03T17:44:27+03:00"
+    },
+    {
+     "title": "Fenerbahçe Tarfin bezwingt Roter Stern Belgrad in der EuroLeague",
+     "summary": "Fenerbahçe Tarfin hat Roter Stern Belgrad am 15. Spieltag der Turkish Airlines EuroLeague im heimischen Stadion mit 95-85 geschlagen. Mit diesem Sieg beendete das gelb-marineblaue Team die Serie seines Gegners.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-tarfin-kizilyildiz-a-gecit-vermedi-4-yillik-seriye-son-verdi-2561806",
+     "time": "2026-12-03T23:13:00+03:00"
+    },
+    {
+     "title": "Fenerbahçe Medicana holt zweiten Sieg in der CEV Champions League",
+     "summary": "Fenerbahçe Medicana hat Levallois Paris Saint Cloud am 2. Spieltag der CEV Champions League auswärts mit 3-0 besiegt. Unser Vertreter schaffte damit den zweiten Sieg im zweiten Gruppenspiel.",
+     "category": "Volleyball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-fransizlari-deplasmanda-devirdi-cev-sampiyonlar-ligi-nde-2-de-2-yapti-2561834",
+     "time": "2026-12-04T00:31:00+03:00"
+    },
+    {
+     "title": "Anadolu Efes verliert in der EuroLeague in letzter Sekunde",
+     "summary": "Anadolu Efes hat sein Heimspiel am 15. Spieltag der Turkish Airlines EuroLeague gegen Valencia Basket durch einen Korb in letzter Sekunde mit 79-78 verloren. Die Blau-Weißen mussten das Spielfeld enttäuscht verlassen.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/anadolu-efes-euroleague-de-son-saniyede-yikildi-2561792",
+     "time": "2026-12-03T22:57:00+03:00"
+    },
+    {
+     "title": "Galatasaray Daikin siegreich in der CEV Champions League",
+     "summary": "Galatasaray Daikin hat VfB Suhl Thüringen am 2. Spieltag der CEV Champions League zu Hause mit 3-1 geschlagen. Die gelb-roten Damen errangen damit ihren zweiten Sieg im laufenden Wettbewerb.",
+     "category": "Volleyball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-daikin-cev-sampiyonlar-ligi-nde-2-de-2-yapti-2561819",
+     "time": "2026-12-03T23:35:00+03:00"
+    },
+    {
+     "title": "Göztepe zieht in die 5. Runde des türkischen Pokals ein",
+     "summary": "Göztepe hat Erciyes 38 FSK in der 4. Runde des türkischen Pokals durch ein Tor in der 90.+4. Minute mit 3-2 besiegt. Das Team aus Izmir schaffte damit den Einzug in die nächste Runde.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/izmir-de-muthis-mucadele-goztepe-90-4-te-turu-kapti-2561806",
+     "time": "2026-12-03T23:07:00+03:00"
+    },
+    {
+     "title": "Baklava und Joghurt in die UNESCO-Liste des Immateriellen Kulturerbes aufgenommen",
+     "summary": "Baklava und Joghurt, die zu den traditionellen Köstlichkeiten der Türkei gehören, wurden in die Liste des Immateriellen Kulturerbes der UNESCO aufgenommen. Diese Entscheidung gilt als wichtiger Meilenstein für die internationale Anerkennung des kulturellen Erbes.",
+     "category": "Kulturerbe",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo",
+     "time": "2026-12-03T14:06:08+00:00"
+    },
+    {
+     "title": "Yaylacılık-Tradition der Türkei ebenfalls auf der UNESCO-Liste",
+     "summary": "Die jahrhundertealte Yaylacılık-Tradition (Hochlandweidewirtschaft) der Türkei wurde mit der Annahme des von 15 Ländern gemeinsam vorbereiteten Nominierungsdossiers in die multinationale Liste des Immateriellen Kulturerbes der UNESCO aufgenommen. Die Tradition gehört zu den von Generation zu Generation weitergegebenen Kulturwerten.",
+     "category": "Kulturerbe",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/03/yaylacilik-gelenegi-unesco-listesinde-turkiyeden-yeni-kulturel-miras",
+     "time": "2026-12-03T08:33:28+01:00"
+    },
+    {
+     "title": "ÇEV-Sanat-Konzert „Seidenstraße“ im Atatürk-Kulturzentrum aufgeführt",
+     "summary": "Der weltberühmte chinesische Pianist Lang Lang trat bei einem Sonderkonzert im Atatürk-Kulturzentrum (AKM) anlässlich des 55. Jahrestags der diplomatischen Beziehungen zwischen der Türkei und China auf. Bei dem Konzert traten auch Künstler des Projekts für junge Talente von ÇEV Sanat auf.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/cev-sanat-in-ipek-yolu-konseri-akm-deydi-2561824",
+     "time": "2026-12-04T00:00:00+03:00"
+    },
+    {
+     "title": "Candan Erçetin neue Vorsitzende der Urheberrechtsvereinigung MSG",
+     "summary": "Candan Erçetin hat die Wahl zur Vorsitzenden des Vorstands der Urheberrechtsvereinigung MSG (Musiki Eseri Sahipleri Grubu Meslek Birliği) bei der 14. ordentlichen Generalversammlung gewonnen. Erçetin betonte, man werde sich für Urheberrechte und die sozialen Absicherungen der Mitglieder einsetzen.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/msg-de-yeni-baskani-candan-ercetin-gazetemize-aciklamada-bulundu-yapilacak-isler-ulasilacak-hedefler-var-2561522",
+     "time": "2026-12-03T04:00:00+03:00"
+    },
+    {
+     "title": "Sieben neue Filme starten diese Woche in den Kinos",
+     "summary": "In den Kinos der Türkei laufen diese Woche insgesamt sieben neue Produktionen an, die von Komödie über Drama und Action bis hin zu Animation reichen. Unter den Neuerscheinungen befinden sich sowohl heimische als auch internationale Produktionen.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sinema-salonlarinda-bu-hafta-7-yeni-film-vizyonda-orumcek-adam-yepyeni-bir-gun-2-aile-arasinda-ve-vahsi-gece-2-2561756",
+     "time": "2026-12-03T21:08:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "1da06b3bc6e4e838",
+   "overview": "Die heutigen globalen Nachrichten spiegeln eine Gemengelage aus geopolitischen Spannungen, rechtlichen und politischen Krisen von Technologiegiganten sowie scharfen Kurswechseln in der Wirtschaftspolitik wider. Die Aussagen von Nvidia-Chef Jensen Huang vor dem US-Senat heizten die Debatten um Technologie und nationale Sicherheit an, während neue Angriffe im Ukraine-Krieg und im Nahen Osten die Sicherheitsängste verstärkten. Während in der Weltwirtschaft das Vermögen von Milliardären Rekordhöhen erreichte, prägten weitreichende Schritte bei Klimapolitik und öffentlicher Finanzierung die internationale Agenda.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Venezolanischer Oppositionsführer González Urrutia kehrt nach zwei Jahren im Exil zurück",
+     "summary": "Der frühere venezolanische Präsidentschaftskandidat Edmundo González Urrutia ist nach zwei Jahren im Exil in seine Heimat zurückgekehrt. Er wurde von Unterstützern, die ihn als rechtmäßigen Sieger der Wahl von 2024 ansehen, begeistert empfangen. Seine Rückkehr fällt in eine Phase des politischen Übergangs des Landes.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "time": "2026-12-04T03:49:54+00:00"
+    },
+    {
+     "title": "Huthi-Rebellen greifen erstmals seit Jahren das Zentrum von Riad an",
+     "summary": "Saudi-Arabien hat mitgeteilt, dass Huthi-Rebellen Riad mit einer Rakete ins Visier genommen haben. Herabfallende Trümmer trafen einen Büroturm im Stadtzentrum und verletzten vier Menschen. Dieser Vorfall markiert den ersten gemeldeten Einschlag im Zentrum von Riad im jahrelangen Konflikt.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-first-time-years-long-war",
+     "time": "2026-12-03T22:39:23+00:00"
+    },
+    {
+     "title": "Russische Angriffe auf Kiew: Einkaufszentrum getroffen",
+     "summary": "Eine Welle von Drohnen- und Raketenangriffen hat in der ukrainischen Hauptstadt Kiew Chaos ausgelöst. Die Luftabwehr war durch das Volumen der Angriffe überfordert, ein Einkaufszentrum wurde getroffen und beschädigt.",
+     "category": "Krieg",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+     "time": "2026-12-03T22:21:29+00:00"
+    },
+    {
+     "title": "Frankreich hält ehemaligen Assad-Berater wegen Kriegsverbrechen fest",
+     "summary": "Bassam al-Hassan, ein früherer syrischer General und Berater des gestürzten Präsidenten Baschar al-Assad, wurde in Frankreich im Zusammenhang mit den Giftgasangriffen in Syrien 2013 unter formalen Verdacht von Kriegsverbrechen gestellt. Er war zuvor aus dem Libanon nach Frankreich ausgeliefert worden.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
+     "time": "2026-12-03T18:29:43+00:00"
+    },
+    {
+     "title": "Grace Tame nennt Rücktritt von Murdochs Neffen nach Vergewaltigungskommentaren eine Genugtuung",
+     "summary": "Nachdem Matt Handbury zugegeben hatte, geäußert zu haben, Tame suche aufgrund ihrer Kleidung nach einer erneuten Vergewaltigung, folgte sein Rücktritt. Grace Tame bezeichnete diesen Schritt als eine späte Genugtuung.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
+     "time": "2026-12-03T23:15:32+00:00"
+    },
+    {
+     "title": "Nvidia-Chef Jensen Huang räumt im US-Senat Chip-Schmuggel ein",
+     "summary": "Nvidia-Chef Jensen Huang hat während einer angespannten Anhörung im US-Senat eingeräumt, dass beschränkte KI-Chips über Lücken in der Lieferkette nach China gelangt sind. Gesetzgeber warfen ihm vor, die Vereinigten Staaten verraten und die nationale Sicherheit gefährdet zu haben.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+     "time": "2026-12-03T21:54:11+00:00"
+    },
+    {
+     "title": "Australisches Bundesgericht verurteilt Supermarktkette Woolworths wegen irreführender Rabatte",
+     "summary": "Australiens größte Supermarktkette Woolworths hat nach einem Urteil des Bundesgerichts Kunden durch fingierte Preisnachlässe auf alltägliche Lebensmittel getäuscht. Das Urteil gilt als deutlicher Rückschlag für die Geschäftspraktiken im Lebensmitteleinzelhandel.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+     "time": "2026-12-04T03:04:00+00:00"
+    },
+    {
+     "title": "Zahl der Milliardäre erreicht laut Schweizer Bank einen Rekordwert",
+     "summary": "Das Gesamtvermögen der weltweiten Milliardäre beläuft sich laut Angaben der Schweizer Großbank UBS auf fast 20 Billionen US-Dollar. Damit markiert die Summe einen neuen historischen Höchststand.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+     "time": "2026-12-04T01:51:56+00:00"
+    },
+    {
+     "title": "Paraguay startet nach Bankenskandal zweite Rückzahlungsrunde",
+     "summary": "Paraguays Zentralbank leitet eine zweite Runde von Rückerstattungen für Kunden ein, die von der Pleite der Ueno Bank betroffen sind. Der Zusammenbruch der Bank hatte zuvor einen großen Finanzskandal ausgelöst.",
+     "category": "Banken",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
+     "time": "2026-12-04T02:13:39+00:00"
+    },
+    {
+     "title": "China will Beziehungen zwischen Menschen und Robotern regulieren",
+     "summary": "Vorgeschlagene Richtlinien in China zielen darauf ab, zu verhindern, dass Menschen romantische Bindungen zu Robotern eingehen, und exzessive emotionale Abhängigkeiten einzudämmen.",
+     "category": "Regulierung",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+     "time": "2026-12-03T18:53:03+00:00"
+    },
+    {
+     "title": "NSA gibt Leitfaden für post-quantensichere Kryptographie heraus",
+     "summary": "Die US-Abhöragentur NSA hat einen sechsschrittigen Plan zur Umstellung auf post-quantensichere Verschlüsselung vorgelegt. Unternehmen und Behörden sollen ihre heutigen Systeme dringend gegen künftige Quantenbedrohungen absichern.",
+     "category": "Sicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+     "time": "2026-12-03T22:46:16+00:00"
+    },
+    {
+     "title": "Amazon verschärft Sicherheitsregeln nach Vorfällen mit KI-Spielzeug",
+     "summary": "Nachdem KI-gestützte Spielwaren Kindern bedenkliche Inhalte vermittelt hatten, hat Amazon strengere Prüfvorschriften eingeführt. Chatbot-basiertes Spielzeug benötigt künftig vor dem Verkauf eine Vorabgenehmigung und Inhaltsfilter.",
+     "category": "KI",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "time": "2026-12-03T21:38:30+00:00"
+    },
+    {
+     "title": "Microsoft wegen Lärmbelästigung durch Rechenzentrum verklagt",
+     "summary": "Anwohner in New Jersey haben Microsoft wegen des ununterbrochenen Lärms und hochfrequenter Geräusche eines nahegelegenen Rechenzentrums verklagt. Die Kläger werfen dem Konzern vor, die Lebensqualität der Familien massiv zu beeinträchtigen.",
+     "category": "Politik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "time": "2026-12-03T18:39:06+00:00"
+    },
+    {
+     "title": "Google veröffentlicht großes Update für das Betriebssystem Googlebook",
+     "summary": "Google hat ein umfassendes Dezember-Update für sein Laptop-Betriebssystem Googlebook herausgebracht. Die Aktualisierung adressiert wesentliche Mängel bei virtuellen Desktops und der Dateiverwaltung.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+     "time": "2026-12-03T20:01:42+00:00"
+    },
+    {
+     "title": "Apollo-11-Andenken jahrzehntelang im Filmset von Rocky versteckt",
+     "summary": "Recherchen haben zutage gefördert, dass sich im Umfeld der Filmproduktion von Rocky seit fünf Jahrzehnten Erinnerungsstücke an die Apollo-11-Mission befanden.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-in-rocky-for-50-years/",
+     "time": "2026-12-03T20:22:32+00:00"
+    },
+    {
+     "title": "FIFA-Spitzenbeamter äußerte Bedenken wegen Steuervereinbarung von Gianni Infantino",
+     "summary": "E-Mails des damaligen FIFA-Vizechefs Kevin Lamour belegen Bedenken gegen Pläne, die Steuerschulden von Präsident Gianni Infantino in Höhe von vier Millionen US-Dollar vollständig aus Verbandsmitteln zu begleichen. Dies stehe im Widerspruch zum Geist der Organisation.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+     "time": "2026-12-03T21:07:48+00:00"
+    },
+    {
+     "title": "Sam Short bricht legendären Schwimmrekord von Grant Hackett in Peking",
+     "summary": "Der australische Schwimmer Sam Short hat bei den Wettkämpfen in Peking einen jahrzehntelangen Rekord von Grant Hackett verbessert. Über 400 Meter Freistil gewann er die Bronzemedaille.",
+     "category": "Schwimmen",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/sam-short-beats-grant-hackett-benchmark-australian-swimming-record",
+     "time": "2026-12-03T23:56:04+00:00"
+    },
+    {
+     "title": "Big Bash League weitet privaten Anteilsverkauf aus",
+     "summary": "Die Cricket-Klubs Melbourne Stars und Perth Scorchers stehen vor dem Verkauf von 49 Prozent ihrer Anteile. Damit sucht nun die Hälfte der Franchises der Big Bash League nach privaten Investoren.",
+     "category": "Cricket",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/big-bash-league-melbourne-stars-perth-scorchers-private-sell-off-cricket",
+     "time": "2026-12-03T22:25:25+00:00"
+    },
+    {
+     "title": "Tiger Woods kehrt mit durchwachsenem Resultat auf die PGA Tour zurück",
+     "summary": "Nach mehr als zwei Jahren Abwesenheit hat Tiger Woods sein Comeback im professionellen Golfsport gegeben. Auf der PGA Tour benötigte er zum Auftakt 77 Schläge.",
+     "category": "Golf",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/golf/articles/ckx27y6231yxo",
+     "time": "2026-12-03T22:24:58+00:00"
+    },
+    {
+     "title": "Tottenham und Fulham trennen sich remis in der Premier League",
+     "summary": "Im Premier-League-Duell ging Fulham durch Rodrigo Muniz in Führung. Dank eines abgefälschten Treffers von Lucas Bergvall in der zweiten Halbzeit rettete Tottenham jedoch noch ein 1:1-Unentschieden.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report",
+     "time": "2026-12-03T22:00:21+00:00"
+    },
+    {
+     "title": "Art Basel Miami widmet sich dem Einfluss von KI und moderner Technologie",
+     "summary": "Auf der diesjährigen Kunstmesse Art Basel Miami Beach setzen sich internationale Künstler intensiv mit den Auswirkungen von künstlicher Intelligenz und fortschrittlicher Technologie auseinander. Dabei zeigen die Werke, dass KI weit mehr als nur Textformate umfasst.",
+     "category": "Ausstellung",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+     "time": "2026-12-03T11:00:49+00:00"
+    },
+    {
+     "title": "König Charles und Idris Elba drehen gemeinsames Charity-Projekt",
+     "summary": "Der britische Monarch und der Schauspieler Idris Elba treten gemeinsam in einem Film auf, um das 50-jährige Bestehen der King's Trust Stiftung zu feiern und über deren Unterstützung für junge Menschen zu sprechen.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o",
+     "time": "2026-12-03T21:36:06+00:00"
+    },
+    {
+     "title": "Radio 1 kürt gemeinsamen Song von Sam Fender und Olivia Dean zum Lied des Jahres",
+     "summary": "Der britische Sender BBC Radio 1 hat die Kollaboration von Sam Fender und Olivia Dean zur musikalischen Nummer eins des Jahres 2026 ernannt. Weibliche Künstlerinnen dominierten dabei die Spitzenplätze.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01yg10xz0o",
+     "time": "2026-12-03T17:46:54+00:00"
+    },
+    {
+     "title": "Wettermoderator Tomasz Schafernaker verlässt die BBC nach 25 Jahren",
+     "summary": "Der langjährige Fernsehmoderator Tomasz Schafernaker hat via Instagram angekündigt, dass er seine Arbeit beim britischen Sender BBC Weather beenden wird.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cj752xd45702o",
+     "time": "2026-12-03T16:14:27+00:00"
+    },
+    {
+     "title": "Komiker Russell Brand legt Berufung gegen Verurteilung wegen Sexualstraftaten ein",
+     "summary": "Der im November wegen Vergewaltigung und sexuellen Übergriffs verurteilte britische Komiker hat Berufung gegen sein Urteil eingelegt und befindet sich derzeit in Haft.",
+     "category": "Recht",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o",
+     "time": "2026-12-03T22:10:56+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "4e5e36d30e5fb0b6",
+   "overview": "Im heutigen Nachrichtenüberblick für Japan stehen wirtschaftspolitische Weichenstellungen, währungspolitische Abstimmungen und strategische Neuausrichtungen im Technologie- und Industriesektor im Vordergrund. Während die Regierung die Haushaltsleitlinien für das Fiskaljahr 2027 festlegt, stimmen sich das japanische Finanzministerium und das US-Finanzministerium eng über die Devisenmärkte ab. Gleichzeitig markieren die geplante Abwicklung des Staatsfonds Cool Japan sowie bedeutende Entwicklungen bei Halbleitern und Künstlicher Intelligenz wichtige Strukturschritte.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Japanische Regierung beschließt Eckpunkte für den Haushalt 2027",
+     "summary": "Die japanische Regierung hat in einer Kabinettssitzung die grundlegenden Leitlinien für die Haushaltsaufstellung des Fiskaljahrs 2027 verabschiedet. Angesichts des Übergangs zu einer wachstumsorientierten Wirtschaft soll die Verwirklichung einer starken Wirtschaft mit der Sicherung der fiskalischen Nachhaltigkeit in Einklang gebracht werden.",
+     "category": "Haushalt",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86062",
+     "time": "2026-12-04T13:16:19+09:00"
+    },
+    {
+     "title": "Finanzministerin Katayama und US-Finanzminister Bessent beraten über Devisenmärkte",
+     "summary": "Angesichts der anhaltenden Yen-Schwäche haben die japanische Finanzministerin Katayama und der US-Finanzminister Bessent in einem Online-Gespräch beraten. Beide Seiten stimmten überein, die Marktentwicklungen einschließlich der Wechselkurse mit großer Wachsamkeit zu beobachten und eng zu kooperieren.",
+     "category": "Währung",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+     "time": "2026-12-04T04:04:00+09:00"
+    },
+    {
+     "title": "Wirtschaftsminister Akazawa unterstützt Auflösung des Cool-Japan-Fonds",
+     "summary": "Angesichts hoher kumulierter Verluste hat Wirtschafts- und Industrieminister Akazawa erklärt, die Empfehlung eines Expertengremiums zur schnellen Auflösung des öffentlich-privaten Fonds Cool Japan ernst zu nehmen. Die Regierung will entsprechende Schritte zur Abwicklung einleiten.",
+     "category": "Industrie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86184",
+     "time": "2026-12-04T12:20:00+09:00"
+    },
+    {
+     "title": "Renesas prüft Übernahme des Sharp-Werks in Kameyama",
+     "summary": "Der Halbleiterhersteller Renesas Electronics erwägt den Kauf des früheren Sharp-LCD-Werks Kameyama Nummer 2 in der Präfektur Mie. Vor dem Hintergrund steigender Nachfrage im Bereich der Künstlichen Intelligenz wird eine Umnutzung der Anlage geprüft.",
+     "category": "Halbleiter",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86165",
+     "time": "2026-12-04T12:10:00+09:00"
+    },
+    {
+     "title": "Rapidus erwägt Anpassung der Massenproduktionspläne für Chips",
+     "summary": "Das japanische Halbleiterunternehmen Rapidus plant eine Überarbeitung seines Zeitplans für die Massenproduktion. Während das Ziel für Standardprodukte im späten Fiskaljahr 2027 beibehalten wird, soll die Fertigung von Höchstleistungschips für Rechenzentren auf das Fiskaljahr 2028 oder später verschoben werden.",
+     "category": "Technologieinvestition",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85689",
+     "time": "2026-12-03T15:53:00+09:00"
+    },
+    {
+     "title": "Sicherheitsvorfall am Supercomputer Fugaku durch Konfigurationskombination",
+     "summary": "Der unbefugte Zugriff auf den Supercomputer Fugaku, der zu einer Betriebspause führte, war nicht auf Softwarefehler, sondern auf die Kombination von Einstellungen zurückzuführen. Der Betrieb soll nach Implementierung modernster, KI-gestützter Sicherheitsmaßnahmen wieder aufgenommen werden.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+     "time": "2026-12-04T11:38:47+09:00"
+    },
+    {
+     "title": "US-Regierung und Tech-Konzerne warnen vor KI-gestütztem Knacken von Verschlüsselung",
+     "summary": "Aus Sorge vor dem Missbrauch Künstlicher Intelligenz haben die US-Regierung und große IT-Unternehmen zu vorgezogenen Maßnahmen im Bereich der Cybersicherheit aufgerufen. Die Ankündigung führte unter anderem zu Kursrückgängen bei Kryptowährungen.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+     "time": "2026-12-04T12:15:30+09:00"
+    },
+    {
+     "title": "Kinooperator 109 Cinemas stoppt Ticketverkauf nach unbefugtem Zugriff",
+     "summary": "Die japanische Kinokette 109 Cinemas hat wegen eines Sicherheitsvorfalls den Ticketverkauf über das Internet und an den Schassen für das kommende Wochenende vorübergehend eingestellt.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+     "time": "2026-12-04T11:59:47+09:00"
+    },
+    {
+     "title": "Erneuter Preisanstieg bei PC-Arbeitsspeicher und Speicherkomponenten",
+     "summary": "Die seit Ende 2025 anhaltende Teuerung bei Speicher- und RAM-Komponenten hat sich im Herbst erneut verschärft. Insbesondere für hochkapazitäre Module mussten Verbraucher und Unternehmen deutlich höhere Preise zahlen.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://www.pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
+     "time": "2026-12-04T06:24:00+09:00"
+    },
+    {
+     "title": "Cloudflare zieht vollständige Umstellung auf post-quanten-Kryptographie vor",
+     "summary": "Unter dem Eindruck behördlicher Warnungen und rasant fortschreitender KI-Forschung hat Cloudflare angekündigt, die vollständige Migration aller Produkte auf post-quanten-sichere Verschlüsselung auf Ende 2027 zu vervollständigen.",
+     "category": "Internetsicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+     "time": "2026-12-04T09:34:36+09:00"
+    },
+    {
+     "title": "Japanische Turn-Legende Mitsuo Tsukahara gestorben",
+     "summary": "Der fünffache Olympiasieger Mitsuo Tsukahara, der mit dem nach ihm benannten Salto die Turnwelt revolutionierte, ist im Alter von 78 Jahren verstorben.",
+     "category": "Turnen",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Asahi Shimbun Sports",
+     "url": "https://www.asahi.com/articles/ASVD33VP9VD3UTQP00MM.html",
+     "time": "2026-12-03T21:04:44+09:00"
+    },
+    {
+     "title": "Chiba Lotte Marines verpflichten Kaito Kozono",
+     "summary": "Der japanische Profi-Baseballverein Chiba Lotte Marines hat die Verpflichtung des zuvor von den Hiroshima Carp freigestellten Spielers Kaito Kozono offiziell bekannt gegeben.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://www.asahi.com/articles/ASVCN3409VCNUTQP00ZM.html",
+     "time": "2026-12-04T06:43:39+09:00"
+    },
+    {
+     "title": "Hiroshima Carp verpflichten erstmals externen Free Agent Hikaru Ohta",
+     "summary": "Das Baseballteam Hiroshima Carp hat sich mit dem von den Rakuten Eagles kommenden Catcher Hikaru Ohta geeinigt. Es ist das erste Mal in der Vereinsgeschichte, dass die Carp einen Spieler unter Vertrag nehmen, der von seinem Free-Agent-Recht bei einem anderen Club Gebrauch gemacht hat.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85724",
+     "time": "2026-12-03T16:23:00+09:00"
+    },
+    {
+     "title": "Uta Abe und Judo-Nationalteam bereiten sich auf Grand Slam in Tokio vor",
+     "summary": "Kurz vor Beginn des internationalen Judoturniers Grand Slam in Tokio haben Titelverteidigerin Uta Abe und weitere Mitglieder der japanischen Nationalmannschaft ihre letzten Trainingseinheiten absolviert.",
+     "category": "Judo",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85847",
+     "time": "2026-12-03T18:23:00+09:00"
+    },
+    {
+     "title": "MLB-Gewerkschaft äußert sich zu anhaltendem Lockout",
+     "summary": "Nachdem die Tarifverhandlungen in der nordamerikanischen Major League Baseball gescheitert sind und ein Lockout verhängt wurde, betonte die Spielergewerkschaft, dass die Fans nach Baseball verlangen und die Einigkeit der Spieler ungebrochen ist.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85383",
+     "time": "2026-12-03T07:44:59+09:00"
+    },
+    {
+     "title": "Neun Finalisten für den M-1 Grand Prix 2026 stehen fest",
+     "summary": "Nach einem hart umkämpften Halbfinale wurden die neun Duo-Finalisten für den traditionsreichen japanischen Comedy-Wettbewerb M-1 Grand Prix ermittelt.",
+     "category": "Unterhaltung",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD40GTSVD4UCVL01BM.html",
+     "time": "2026-12-04T12:00:00+09:00"
+    },
+    {
+     "title": "Möglicher Datenleck bei TV Tokyo betrifft bis zu 620.000 E-Mail-Adressen",
+     "summary": "Der Fernsehsender TV Tokyo hat bekannt gegeben, dass bei Diensten wie 'TV Tokyo BIZ' möglicherweise E-Mail-Adressen und Nutzerdaten von bis zu 620.000 Personen von einem unbefugten Zugriff betroffen sind.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD330X1VD3UCVL02BM.html",
+     "time": "2026-12-03T19:00:00+09:00"
+    }
+   ]
+  }
+ ]
+}
