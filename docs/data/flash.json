@@ -1,8 +1,18 @@
 {
  "since": "2026-12-03T05:15+01:00",
- "updatedAt": "2026-12-04T01:38+01:00",
+ "updatedAt": "2026-12-04T02:38+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-04T01:44:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Danimarka, nükleer caydırıcılık konusunda Fransa ile iş birliği yapma kararı aldı.",
+     "de": "Dänemark kooperiert künftig mit Frankreich bei der nuklearen Abschreckung."
+    }
+   },
    {
     "time": "2026-12-04T00:40:00+01:00",
     "source": "Der Spiegel",
@@ -42,19 +52,29 @@
      "tr": "Almanya'da Birlik partileri, SPD ile uzlaşılan enerji ve şebeke yasa paketini yeniden tartışmaya açarak tehlikeye soktu.",
      "de": "In Deutschland stellt die Union den mit der SPD vereinbarten Kompromiss zum Energie- und Netzausbaupaket wieder infrage."
     }
-   },
-   {
-    "time": "2026-12-03T21:10:25+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Nvidia CEO'su Jensen Huang, ABD Senatosu'ndaki oturumda çiplerin Çin'e yasa dışı yollarla ulaştığını doğruladı.",
-     "de": "Nvidia-Chef Jensen Huang hat vor dem US-Senat eingeräumt, dass Chips illegal nach China gelangt sind."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-04T10:26:22+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261204/k00/00m/020/024000c",
+    "importance": 2,
+    "text": {
+     "tr": "Ekonomi Bakanı Akazawa, kamu destekli Cool Japan Fonu'nun 2028 yılına kadar feshedileceğini açıkladı.",
+     "de": "Wirtschaftsminister Akazawa gab bekannt, dass der staatlich unterstützte Cool-Japan-Fonds bis 2028 aufgelöst werden soll."
+    }
+   },
+   {
+    "time": "2026-12-04T10:22:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/japan-south-korea-summit-fukui/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya ve Güney Kore liderlerinin Fukui eyaletindeki Awara Onsen tatil beldesinde zirve yapması bekleniyor.",
+     "de": "Japan und Südkorea erwägen die Präfektur Fukui als nächsten Austragungsort für ein Gipfeltreffen der beiden Staaten."
+    }
+   },
    {
     "time": "2026-12-04T09:17:40+09:00",
     "source": "NHK News",
@@ -84,47 +104,37 @@
      "tr": "Japonya Adil Ticaret Komisyonu, Uber Eats Japan'ın bazı restoranların diğer teslimat şirketleriyle çalışmasını kısıtlayıp kısıtlamadığını araştırıyor.",
      "de": "Die japanische Wettbewerbsbehörde untersucht Uber Eats Japan wegen möglicher Einschränkungen für Restaurants bei der Zusammenarbeit mit Konkurrenten."
     }
-   },
-   {
-    "time": "2026-12-04T00:22:10+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86010",
-    "importance": 2,
-    "text": {
-     "tr": "Başbakan Sanae Takaichi, iktidar milletvekillerine 'Bakanlığı devirmeme yardım edin' çağrısında bulundu.",
-     "de": "Premierministerin Sanae Takaichi bat laut Parlamentsangaben Abgeordnete um Unterstützung dabei, das Finanzministerium herauszufordern."
-    }
-   },
-   {
-    "time": "2026-12-03T23:43:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Maliye Bakanı Katayama ve ABD Hazine Bakanı Bessent çevrim içi bir görüşme gerçekleştirdi.",
-     "de": "Die japanische Finanzministerin Katayama und US-Finanzminister Bessent führten ein Online-Gespräch."
-    }
    }
   ],
   "world": [
    {
-    "time": "2026-12-03T23:46:37+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+    "time": "2026-12-04T10:21:19+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065",
     "importance": 2,
     "text": {
-     "tr": "Avustralya Federal Mahkemesi, Woolworths süpermarket zincirinin yaygın gıda ürünlerinde yanıltıcı 'İndirimli Fiyatlar' kampanyalarıyla tüketicileri yanılttığına hükmetti.",
-     "de": "Das Bundesgericht in Australien hat entschieden, dass Woolworths Käufer durch irreführende Preisnachlässe auf alltägliche Lebensmittel getäuscht hat."
+     "tr": "ABD Ulusal Güvenlik Ajansı'nın mevcut şifreleme sistemlerindeki güvenlik açıklarına dikkat çekmesiyle Bitcoin sert düştü.",
+     "de": "Wegen Bedenken der US-Geheimdienste bezüglich der Kryptosicherheit verzeichnete Bitcoin einen starken Kurseinbruch."
     }
    },
    {
-    "time": "2026-12-03T23:43:50+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+    "time": "2026-12-04T00:51:40+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cmn908rprpj9o",
     "importance": 2,
     "text": {
-     "tr": "Seattle'daki bir mahkeme, Washington eyaletinde okullardaki kız sporlarında transgender kızların yarışmasını yasaklayan İnisiyatif 638'in uygulanmasını geçici olarak durdurdu.",
-     "de": "Ein Gericht in Seattle hat die Durchsetzung der umstrittenen Initiative 638 zum Verbot transgendermädchen im Schulsport vorläufig gestoppt."
+     "tr": "Birleşmiş Milletler, bu yılki El Nino olayının kayıtların tutulmasından bu yana görülen en güçlü seviyeye ulaştığını açıkladı.",
+     "de": "Die Vereinten Nationen gaben bekannt, dass der diesjährige El Niño der stärkste seit Beginn der Aufzeichnungen ist."
+    }
+   },
+   {
+    "time": "2026-12-04T00:43:10+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cr782vzz720wo",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, yapay zeka çiplerinin Çin'e kaçak yollarla sokulmuş olabileceğini belirtti.",
+     "de": "Nvidia-Chef Jensen Huang räumte ein, dass KI-Chips höchstwahrscheinlich illegal nach China gelangt sind."
     }
    },
    {
@@ -146,19 +156,19 @@
      "tr": "Endonezya'nın Papua bölgesinde bağımsızlık yıl dönümü protestolarında çıkan şiddet olaylarında en az 38 kişi hayatını kaybetti.",
      "de": "Bei gewaltsamen Ausschreitungen im Zusammenhang mit Protesten zum Unabhängigkeitstag in der indonesischen Region Papua wurden mindestens 38 Menschen getötet."
     }
-   },
-   {
-    "time": "2026-12-03T09:49:12+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-    "importance": 3,
-    "text": {
-     "tr": "BM hava ve iklim ajansı, bu yılki El Nino olayının 1950'den bu yana kaydedilen en güçlü dönem olduğunu ve küresel sıcaklıkları artırdığını açıkladı.",
-     "de": "Das Wetter- und Klimabüro der UNO teilte mit, dass das diesjährige El-Niño-Phänomen das stärkste seit Aufzeichnungsbeginn 1950 ist und globale Temperaturen treibt."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-04T00:44:34+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye Büyük Millet Meclisi'nde kurulan İzleme Komisyonu bugün saat 14.00'te ilk toplantısını gerçekleştirecek.",
+     "de": "Der im türkischen Parlament eingerichtete Überwachungsausschuss hält heute um 14.00 Uhr seine erste Sitzung ab."
+    }
+   },
    {
     "time": "2026-12-04T00:27:00+03:00",
     "source": "Evrensel",
@@ -190,16 +200,6 @@
     }
    },
    {
-    "time": "2026-12-03T23:00:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012411/suc-orgutu-lideri-mehmet-ali-bahceci-lazkiye-de-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Suç örgütü lideri Mehmet Ali Bahçeci, Suriye'nin Lazkiye kentinde yakalanarak Türkiye'ye getirildi.",
-     "de": "Der Anführer einer kriminellen Vereinigung, Mehmet Ali Bahçeci, wurde in der syrischen Stadt Latakia gefasst und in die Türkei gebracht."
-    }
-   },
-   {
     "time": "2026-12-03T13:21:00+00:00",
     "source": "DW Türkçe",
     "url": "https://www.dw.com/tr/erivan-ve-moskova-anlaştı-türkiye-sınırındaki-rus-askerleri-çekilecek/a-80130580",
@@ -213,6 +213,16 @@
  },
  "archive": {
   "tr": [
+   {
+    "time": "2026-12-04T00:44:34+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye Büyük Millet Meclisi'nde kurulan İzleme Komisyonu bugün saat 14.00'te ilk toplantısını gerçekleştirecek.",
+     "de": "Der im türkischen Parlament eingerichtete Überwachungsausschuss hält heute um 14.00 Uhr seine erste Sitzung ab."
+    }
+   },
    {
     "time": "2026-12-04T00:27:00+03:00",
     "source": "Evrensel",
@@ -576,6 +586,26 @@
   ],
   "jp": [
    {
+    "time": "2026-12-04T10:26:22+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261204/k00/00m/020/024000c",
+    "importance": 2,
+    "text": {
+     "tr": "Ekonomi Bakanı Akazawa, kamu destekli Cool Japan Fonu'nun 2028 yılına kadar feshedileceğini açıkladı.",
+     "de": "Wirtschaftsminister Akazawa gab bekannt, dass der staatlich unterstützte Cool-Japan-Fonds bis 2028 aufgelöst werden soll."
+    }
+   },
+   {
+    "time": "2026-12-04T10:22:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/japan-south-korea-summit-fukui/",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya ve Güney Kore liderlerinin Fukui eyaletindeki Awara Onsen tatil beldesinde zirve yapması bekleniyor.",
+     "de": "Japan und Südkorea erwägen die Präfektur Fukui als nächsten Austragungsort für ein Gipfeltreffen der beiden Staaten."
+    }
+   },
+   {
     "time": "2026-12-04T09:17:40+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86062",
@@ -737,6 +767,16 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-04T01:44:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Danimarka, nükleer caydırıcılık konusunda Fransa ile iş birliği yapma kararı aldı.",
+     "de": "Dänemark kooperiert künftig mit Frankreich bei der nuklearen Abschreckung."
+    }
+   },
    {
     "time": "2026-12-04T00:40:00+01:00",
     "source": "Der Spiegel",
@@ -1120,6 +1160,66 @@
   ],
   "world": [
    {
+    "time": "2026-12-04T10:21:19+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86065",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Ulusal Güvenlik Ajansı'nın mevcut şifreleme sistemlerindeki güvenlik açıklarına dikkat çekmesiyle Bitcoin sert düştü.",
+     "de": "Wegen Bedenken der US-Geheimdienste bezüglich der Kryptosicherheit verzeichnete Bitcoin einen starken Kurseinbruch."
+    }
+   },
+   {
+    "time": "2026-12-04T00:51:40+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cmn908rprpj9o",
+    "importance": 2,
+    "text": {
+     "tr": "Birleşmiş Milletler, bu yılki El Nino olayının kayıtların tutulmasından bu yana görülen en güçlü seviyeye ulaştığını açıkladı.",
+     "de": "Die Vereinten Nationen gaben bekannt, dass der diesjährige El Niño der stärkste seit Beginn der Aufzeichnungen ist."
+    }
+   },
+   {
+    "time": "2026-12-04T00:43:10+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cr782vzz720wo",
+    "importance": 2,
+    "text": {
+     "tr": "Nvidia CEO'su Jensen Huang, yapay zeka çiplerinin Çin'e kaçak yollarla sokulmuş olabileceğini belirtti.",
+     "de": "Nvidia-Chef Jensen Huang räumte ein, dass KI-Chips höchstwahrscheinlich illegal nach China gelangt sind."
+    }
+   },
+   {
+    "time": "2026-12-04T00:42:19+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o",
+    "importance": 1,
+    "text": {
+     "tr": "Çin, kullanıcıların insansı robotlara duygusal bağımlılığını önlemek için yeni düzenlemeler hazırlıyor.",
+     "de": "China plant neue Vorschriften, um zu verhindern, dass Nutzer emotionale Abhängigkeiten zu humanoiden Robotern entwickeln."
+    }
+   },
+   {
+    "time": "2026-12-04T00:22:08+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya Federal Mahkemesi, Woolworths süpermarket zincirinin sahte indirimlerle müşterileri yanılttığına hükmetti.",
+     "de": "Ein australisches Gericht urteilte, dass die Supermarktkette Woolworths Kunden mit falschen Rabatten getäuscht hat."
+    }
+   },
+   {
+    "time": "2026-12-04T00:19:25+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
+    "importance": 2,
+    "text": {
+     "tr": "New York City, elektrikli bisiklet kazalarındaki ölümlerin artmasının ardından en hızlı e-bisikletleri yasaklama kararı aldı.",
+     "de": "New York City hat nach tödlichen Unfällen ein Verbot der schnellsten E-Bikes auf den Markt gebracht."
+    }
+   },
+   {
     "time": "2026-12-03T23:46:37+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
@@ -1458,66 +1558,6 @@
      "tr": "Lübnan'dan iade edilen Suriyeli eski general Bassam el-Hassan, kimyasal saldırı suçlamalarıyla Fransa'da gözaltına alındı.",
      "de": "Der aus dem Libanon ausgelieferte syrische Ex-General Bassam al-Hassan wurde wegen mutmaßlicher Chemiewaffenangriffe in Frankreich inhaftiert."
     }
-   },
-   {
-    "time": "2026-12-03T11:10:49+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-more-than-100-feared-dead-on-migrant-boat-off-mauritania",
-    "importance": 2,
-    "text": {
-     "tr": "Moritanya açıklarında yiyecek ve suyu tükenen bir göçmen teknesinde 100'den fazla kişinin hayatını kaybettiği bildirildi.",
-     "de": "Vor der Küste Mauretaniens werden nach Nahrungsmangel auf einem Migrantenboot mehr als 100 Todesopfer befürchtet."
-    }
-   },
-   {
-    "time": "2026-12-03T10:54:27+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/03/japanese-robot-solves-rubiks-cube-in-0081-seconds-setting-new-world-record",
-    "importance": 2,
-    "text": {
-     "tr": "Japon şirketi Mitsubishi Electric tarafından geliştirilen bir robot, Rubik Küpü'nü 0,081 saniyede çözerek yeni bir dünya rekoru kırdı.",
-     "de": "Ein von Mitsubishi Electric entwickelter Roboter hat den Zauberwürfel in nur 0,081 Sekunden gelöst und damit einen neuen Weltrekord aufgestellt."
-    }
-   },
-   {
-    "time": "2026-12-03T10:11:48+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Kongresi, Epstein dosyalarının kamuoyuna açıklanmasını hızlandıracak yeni bir tasarıyı kabul ederek onay için Başkan Trump'a gönderdi.",
-     "de": "Der US-Kongress hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten gebilligt, das nun zur Unterzeichnung bei Präsident Trump liegt."
-    }
-   },
-   {
-    "time": "2026-12-03T10:05:38+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/03/echr-rules-russia-responsible-for-disappearance-of-10-ukrainian-children-from-crimea",
-    "importance": 2,
-    "text": {
-     "tr": "AİHM, Kırım'dan 10 Ukraynalı çocuğun kaybedilmesinden Rusya'yı sorumlu tuttu.",
-     "de": "Der EGMR hat Russland für das Verschwinden von zehn ukrainischen Kindern aus der Krim verantwortlich gemacht."
-    }
-   },
-   {
-    "time": "2026-12-03T09:49:12+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-    "importance": 3,
-    "text": {
-     "tr": "BM hava ve iklim ajansı, bu yılki El Nino olayının 1950'den bu yana kaydedilen en güçlü dönem olduğunu ve küresel sıcaklıkları artırdığını açıkladı.",
-     "de": "Das Wetter- und Klimabüro der UNO teilte mit, dass das diesjährige El-Niño-Phänomen das stärkste seit Aufzeichnungsbeginn 1950 ist und globale Temperaturen treibt."
-    }
-   },
-   {
-    "time": "2026-12-03T07:48:00+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
-    "importance": 3,
-    "text": {
-     "tr": "Ukrayna'nın başkenti Kiev'e düzenlenen yoğun gündüz insansız hava aracı saldırısında en az 10 kişi yaşamını yitirdi.",
-     "de": "Bei einem groß angelegten russischen Drohnenangriff auf die ukrainische Hauptstadt Kiew wurden mindestens zehn Menschen getötet."
-    }
    }
   ]
  },
@@ -1530,6 +1570,7 @@
   "https://mainichi.jp/articles/20261201/k00/00m/040/144000c",
   "https://mainichi.jp/articles/20261201/k00/00m/040/200000c",
   "https://mainichi.jp/articles/20261202/k00/00m/200/056000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/200/155000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/033000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/085000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/249000c",
@@ -1593,6 +1634,7 @@
   "https://mainichi.jp/articles/20261203/k00/00m/310/165000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/171000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/189000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/310/194000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/216000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/240000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/251000c",
@@ -1601,10 +1643,13 @@
   "https://mainichi.jp/articles/20261203/k00/00m/310/308000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/313000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/342000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/020/024000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/001000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/004000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/005000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/006000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/030/019000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/030/025000c",
   "https://news.web.nhk/newsweb/na/nd-20261202de84786",
   "https://news.web.nhk/newsweb/na/nd-20261203de85399",
   "https://news.web.nhk/newsweb/na/nd-20261203de85432",
@@ -1638,7 +1683,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261204de86031",
   "https://news.web.nhk/newsweb/na/nd-20261204de86032",
   "https://news.web.nhk/newsweb/na/nd-20261204de86046",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86058",
   "https://news.web.nhk/newsweb/na/nd-20261204de86062",
+  "https://news.web.nhk/newsweb/na/nd-20261204de86065",
   "https://tr.euronews.com/2026/12/03/abd-kongresi-epstein-dosyalari-tasarisini-trumpin-onayina-gonderdi",
   "https://tr.euronews.com/2026/12/03/abdnin-ultra-islenmis-gida-tanimi-abde-duzenleyici-tanim-tartismasi",
   "https://tr.euronews.com/2026/12/03/abnin-siginmaci-dayanisma-plani-daraltildi-on-cephe-ulkelerine-daha-az-destek",
@@ -1705,12 +1752,14 @@
   "https://tr.euronews.com/video/2026/12/03/uclde-dokuz-metrelik-helios-gunes-heykeli-dunyanin-en-buyuk-bilimsel-gunes-heykeli",
   "https://tr.euronews.com/video/2026/12/04/gazzede-siddetli-yagis-binlerce-aile-sel-sulariyla-bogusuyor",
   "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+  "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
   "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
   "https://www.bbc.co.uk/news/articles/c67021z2ndrjo",
   "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
   "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
   "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
   "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o",
+  "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
   "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
   "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
   "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
@@ -1731,16 +1780,22 @@
   "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
   "https://www.bbc.co.uk/news/videos/c8752xd211k3o",
   "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
+  "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o",
   "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo",
+  "https://www.bbc.com/turkce/articles/c51k9lz12r8eo",
   "https://www.bbc.com/turkce/articles/c6174ze2e2q4o",
   "https://www.bbc.com/turkce/articles/c6kgvyn75d1no",
+  "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o",
   "https://www.bbc.com/turkce/articles/cj62prkl9536o",
   "https://www.bbc.com/turkce/articles/cj752xz214epo",
+  "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
   "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo",
   "https://www.bbc.com/turkce/articles/cm868v3qpw5yo",
   "https://www.bbc.com/turkce/articles/cmd91el2vl73o",
   "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+  "https://www.bbc.com/turkce/articles/cmn908rprpj9o",
   "https://www.bbc.com/turkce/articles/cmqlq45p4l1do",
+  "https://www.bbc.com/turkce/articles/cr782vzz720wo",
   "https://www.bbc.com/turkce/articles/cw99e75gy8l0o",
   "https://www.cumhuriyet.com.tr/cumhuriyet-in-egesi/mugla-buyuksehir-den-cevre-zaferi-kalker-ocagina-yargi-freni-2561596",
   "https://www.cumhuriyet.com.tr/dunya/3-bin-915-kayip-resmen-olu-sayildi-nepal-de-aci-bilanco-2561635",
@@ -2029,6 +2084,7 @@
   "https://www.faz.net/aktuell/finanzen/finanzmarkt/die-neue-ezb-spitze-tritt-an-die-oeffentlichkeit-201742285.html",
   "https://www.faz.net/aktuell/finanzen/rente-optimieren-erziehungszeiten-studium-und-mehr-richtig-nutzen-accg-201710498.html",
   "https://www.faz.net/aktuell/finanzen/verschluesselung-unsicher-bitcoin-kurs-faellt-auf-tief-accg-201741178.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/russell-brand-legt-berufung-gegen-urteil-und-haftstrafe-ein-accg-201743213.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/ehering-vom-31-12-1966-gefunden-traunstein-sucht-besitzerin-accg-201740044.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/prinz-harry-bekommt-keinen-erhoehten-personenschutz-in-grossbritannien-accg-201740210.html",
   "https://www.faz.net/aktuell/gesellschaft/trends-nischen/spotify-wrapped-die-suche-nach-dem-audio-twin-accg-201740450.html",
@@ -2040,6 +2096,7 @@
   "https://www.faz.net/aktuell/karriere-hochschule/nathan-cofnas-auftritt-in-oxford-accg-201699089.html",
   "https://www.faz.net/aktuell/politik/ausland/eu-innenminister-einig-deutschland-zahlt-in-den-solidaritaetspool-201741801.html",
   "https://www.faz.net/aktuell/politik/ausland/kremlchef-putin-verleiht-egon-krenz-den-russischen-freundschaftsorden-201743073.html",
+  "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/polen-wie-die-pis-oppositionelle-ausspionionieren-liess-201741289.html",
   "https://www.faz.net/aktuell/politik/ausland/polizei-empfiehlt-ermittlungen-gegen-pedro-sanchez-accg-201740238.html",
   "https://www.faz.net/aktuell/politik/ausland/us-demokraten-planen-sanktionen-gegen-siedlergewalt-im-westjordanland-accg-201721609.html",
@@ -2169,6 +2226,9 @@
   "https://www.japantimes.co.jp/business/2026/12/03/companies/sakana-bloomberg-invest-ai/",
   "https://www.japantimes.co.jp/business/2026/12/03/tech/ai-jobs-workers-wef/",
   "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/",
+  "https://www.japantimes.co.jp/business/2026/12/04/companies/hulic-cram-schools-acquisitions/",
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
+  "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
   "https://www.japantimes.co.jp/commentary/2026/12/03/japan/boj-100-trillion-windfall/",
   "https://www.japantimes.co.jp/commentary/2026/12/03/world/france-radical-right-radical-left/",
   "https://www.japantimes.co.jp/culture/2026/12/03/film/chain-of-roses/",
@@ -2182,10 +2242,15 @@
   "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
   "https://www.japantimes.co.jp/news/2026/12/03/world/science-health/tech-companies-advanced-encryption-warning/",
   "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/",
+  "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/japan-south-korea-summit-fukui/",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/nato-air-defense-lacking/",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/politics/eisenkot-new-israel-government/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/politics/jensen-congress-hearing/",
   "https://www.japantimes.co.jp/news/2026/12/04/world/politics/trump-nobel-peace-chair/",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/prince-harry-no-state-security/",
   "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/max-verstappen-daytona-endurance-race/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/autohaus-koenig-wahl-group-insolvenz-wir-machen-uns-um-jeden-fuenften-autohaendler-sorgen-a-b12abb6d-0b20-4db1-a7b6-98cd7c9e7d3f#ref=rss",
+  "https://www.spiegel.de/ausland/daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-a-09a978df-0a96-4f96-9339-149179482819#ref=rss",
   "https://www.spiegel.de/ausland/fort-hood-attentaeter-nidal-hasan-experte-ueber-erschiessungskommando-einsatz-auf-befehl-von-pete-hegseth-a-ffadee46-9fb0-4404-9348-2f868d97159d#ref=rss",
   "https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss",
   "https://www.spiegel.de/ausland/himalaja-sturzflut-nepal-erklaert-drei-monate-nach-katastrophe-fast-4000-vermisste-fuer-tot-a-b36ca9a9-ba13-4183-b208-1d2c7dee35fc#ref=rss",
@@ -2240,6 +2305,7 @@
   "https://www.spiegel.de/sport/flandern-rundfahrt-radprofis-rasen-bei-rot-ueber-bahnuebergang-1400-euro-strafe-a-9608366c-383c-486a-99ff-ce2b5fc80c7d#ref=rss",
   "https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-startet-beim-24-stunden-klassiker-in-daytona-a-365340f7-824f-4806-8306-9c9b222c3d7c#ref=rss",
   "https://www.spiegel.de/sport/fussball/afrika-fussballer-des-jahres-achraf-hakimi-triumphiert-erneut-temwa-chawinga-bei-den-frauen-ausgezeichnet-a-4cf4f340-53c4-4494-b1d9-2c4485ff4462#ref=rss",
+  "https://www.spiegel.de/sport/golf/tiger-woods-golf-star-kehrt-nach-867-tagen-mit-schwachem-auftakt-zurueck-a-befb2a9f-7e1a-45a0-9dea-3d75de2df32e#ref=rss",
   "https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss",
   "https://www.spiegel.de/sport/reitsport-der-tod-von-caroline-albertsen-erschuettert-den-profisport-a-d701b000-b8c4-4eeb-b681-11959e65fb20#ref=rss",
   "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff-a-116b1faa-3242-4478-afec-79f36adf4538#ref=rss",
@@ -2350,6 +2416,7 @@
   "https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks",
   "https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall",
   "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
+  "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
   "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
   "https://www.theguardian.com/us-news/2026/dec/03/dallas-texas-plane-crash-home",
   "https://www.theguardian.com/us-news/2026/dec/03/delta-flight-delays",
@@ -2451,6 +2518,8 @@
   "https://www.welt.de/vermischtes/article6b10ead3901e76113b46594d/einwanderungspolitik-richterin-wird-fuer-foto-mit-joan-baez-entlassen-jetzt-verklagt-sie-die-trump-regierung.html",
   "https://www.welt.de/vermischtes/article6b112d0b406e8c051a3be47e/umfrage-playboy-kuert-hape-kerkeling-zu-mann-des-jahres-merz-nervigster-mann.html",
   "https://www.welt.de/vermischtes/article6b11ea3b5dd56e60f2c8c464/tv-show-comeback-baggerwette-bei-wetten-dass-kaulitz-brueder-verraten-erste-details.html",
+  "https://www.welt.de/vermischtes/article6b1209ead08af517bfabca46/maybrit-illner-dass-wir-technisch-komplett-abgehaengt-sind-macht-mir-allergroesste-sorgen-warnt-lauterbach.html",
+  "https://www.welt.de/vermischtes/article6b120da2d08af517bfabca62/ruhrgebiet-drei-teenager-sterben-bei-verkehrsunfall-fahrerin-war-erst-19-jahre-alt.html",
   "https://www.welt.de/vermischtes/plus6b069b0c366061b7ba3e4a83/luxusbutler-meine-kunden-passen-ihr-verhalten-dem-kontostand-an.html",
   "https://www.welt.de/vermischtes/video6b111db9901e76113b465c96/kosten-von-7-millionen-euro-diesel-faehre-loest-e-faehre-ab-projekt-auf-der-schlei-endgueltig-gescheitert.html",
   "https://www.welt.de/wirtschaft/article6b113661da8687562b84f462/witwenrente-mehr-als-fuenf-millionen-bezieher-mehr-maenner-bekommen-witwerrente.html",
