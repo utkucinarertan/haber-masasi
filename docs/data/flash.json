@@ -1,8 +1,18 @@
 {
  "since": "2026-12-04T05:15+01:00",
- "updatedAt": "2026-12-04T17:24+01:00",
+ "updatedAt": "2026-12-04T18:24+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-04T17:20:06+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-stattet-justiz-als-erstes-bundesland-mit-ki-tool-beck-noxtua-aus-201743700.html",
+    "importance": 1,
+    "text": {
+     "tr": "Hessen, yargı organlarındaki iş yükünü hafifletmek amacıyla mahkemelerini yapay zeka aracıyla donatan ilk Alman eyaleti oldu.",
+     "de": "Hessen stattet als erstes Bundesland Gerichte und Staatsanwaltschaften mit einem KI-System zur Entlastung der Justiz aus."
+    }
+   },
    {
     "time": "2026-12-04T17:07:03+01:00",
     "source": "tagesschau",
@@ -11,6 +21,16 @@
     "text": {
      "tr": "Müstakbel üst düzey NATO komutanı General Breuer, Rusya'nın Ukrayna'ya yönelik saldırılarını 42 yıllık askerlik kariyerindeki en tehlikeli aşama olarak nitelendirdi.",
      "de": "Der künftige oberste NATO-Militär General Breuer hat die massiven russischen Angriffe auf die Ukraine als die gefährlichste Phase seiner 42-jährigen Militärlaufbahn bezeichnet."
+    }
+   },
+   {
+    "time": "2026-12-04T16:04:40+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b12d971ddca4313c12536d8/bayern-afd-entzieht-kommunalpolitiker-kofner-alle-mitgliedsrechte-und-leitet-parteiausschluss-ein.html",
+    "importance": 1,
+    "text": {
+     "tr": "AfD Bavyera yönetimi, Rusya bağlantıları iddiaları nedeniyle yerel siyasetçi Jurij Kofner'in üyelik haklarını askıya alıp partiden ihraç sürecini başlattı.",
+     "de": "Die bayerische AfD hat dem Kommunalpolitiker Jurij Kofner wegen mutmaßlicher Russland-Kontakte die Mitgliedsrechte entzogen und den Parteiausschluss eingeleitet."
     }
    },
    {
@@ -32,29 +52,19 @@
      "tr": "Almanya İçişleri Bakanları Konferansı'nda, eyaletler ve federal hükümetin insansız hava araçlarına karşı ortak savunma yapması kararlaştırıldı.",
      "de": "Die Innenministerkonferenz hat eine verstärkte Zusammenarbeit von Bund und Ländern bei der Drohnenabwehr beschlossen."
     }
-   },
-   {
-    "time": "2026-12-04T14:46:29+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "OECD, yapay zekanın ekonomiye büyüme getirebileceğini ancak küresel ekonomi için gerçek zarar ve riskler barındırdığını uyardı.",
-     "de": "Die OECD warnt, dass Künstliche Intelligenz zwar das Wirtschaftswachstum ankurbeln kann, aber erhebliche Risiken und realen Schaden für die Weltwirtschaft birgt."
-    }
-   },
-   {
-    "time": "2026-12-04T14:36:00+00:00",
-    "source": "DW Nachrichten",
-    "url": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya'da kuzey ve güney hatları arasında yenilenebilir elektrik iletecek Ultranet yüksek gerilim hattı devreye alındı.",
-     "de": "In Deutschland ist die neue Gleichstromtrasse Ultranet für den Transport erneuerbarer Energie in Betrieb genommen worden."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-05T01:26:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+    "importance": 2,
+    "text": {
+     "tr": "LINE Yahoo'nun, kullanıcıların e-posta konu ve adreslerini beş yılı aşkın süre izinsiz olarak üçüncü şirketlere aktardığı ortaya çıktı.",
+     "de": "LINE Yahoo hat E-Mail-Inhalte und Adressen von Nutzern über fünf Jahre lang unbefugt an externe Unternehmen übermittelt."
+    }
+   },
    {
     "time": "2026-12-05T00:41:12+09:00",
     "source": "NHK News",
@@ -94,19 +104,19 @@
      "tr": "Nagoya Bölge Mahkemesi, Aleph tarikatını izlerken yetkisini kötüye kullandığı öne sürülen kamu güvenliği müfettişine ceza davası açtı.",
      "de": "Das Bezirksgericht Nagoya hat ein Strafverfahren gegen einen Geheimdienstermittler wegen Amtsmissbrauchs bei der Überwachung der Aleph-Sekte zugelassen."
     }
-   },
-   {
-    "time": "2026-12-04T21:15:46+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261204/k00/00m/040/349000c",
-    "importance": 1,
-    "text": {
-     "tr": "Fukuoka İl Genel Meclisi Sekreterliğinin denizaşırı inceleme gezileri için en az beş yıldır resmi belgelerde sahtecilik yaptığı ortaya çıktı.",
-     "de": "Die Verwaltung des Präfekturparlaments Fukuoka hat bei Auslandsreisen von Abgeordneten mindestens fünf Jahre lang offizielle Dokumente gefälscht."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-04T19:25:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012549/erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile yaptığı telefon görüşmesinde ikili ilişkileri ve Güney Kafkasya'daki barış sürecini değerlendirdi.",
+     "de": "Präsident Erdoğan hat mit Aserbaidschans Präsident Alijew über bilaterale Kooperationen und den Friedensprozess im Südkaukasus telefoniert."
+    }
+   },
    {
     "time": "2026-12-04T18:24:00+03:00",
     "source": "Evrensel",
@@ -115,6 +125,16 @@
     "text": {
      "tr": "Halk TV'ye kayyım atanmasının ardından yürütülen soruşturmada gözaltına alınan gazeteci Kürşad Oğuz, ev hapsi ve yurt dışına çıkış yasağı talebiyle hâkimliğe sevk edildi.",
      "de": "Der im Zuge von Ermittlungen gegen den Sender Halk TV festgenommene Journalist Kürşad Oğuz wurde mit dem Antrag auf Hausarrest und Ausreiseverbot dem Haftrichter vorgeführt."
+    }
+   },
+   {
+    "time": "2026-12-04T17:39:23+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/04/turkiye-ve-ab-arasinda-vize-serbestisi-icin-6-kriterden-1inin-ele-alindigi-aciklandi",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye ile AB arasındaki vize serbestisi temaslarında, kalan altı kriterden biri olan kişisel verilerin korunması mevzuatı ele alındı.",
+     "de": "Bei den Verhandlungen über eine Visafreiheit für die Türkei berieten Brüssel und Ankara über Kriterien zum Schutz persönlicher Daten."
     }
    },
    {
@@ -135,26 +155,6 @@
     "text": {
      "tr": "İstanbul'da sebze ve meyve piyasasında fiyat manipülasyonu yaptıkları gerekçesiyle 41 hal tedarikçisi hakkında iddianame hazırlandı.",
      "de": "In Istanbul wurde Anklage gegen 41 Großhändler wegen mutmaßlicher Preisabsprachen auf dem Obst- und Gemüsemarkt erhoben."
-    }
-   },
-   {
-    "time": "2026-12-04T15:33:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012518/sosyal-konutlarda-tahsis-uc-yil-surecek-bosanmada-hak-sona-erecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "TOKİ'nin yeni yönetmeliğine göre sosyal konut tahsisi üç yıl sürecek, boşanma durumunda konut 30 günde boşaltılacak.",
-     "de": "Nach einer neuen TOKİ-Verordnung gilt die Zuweisung von Sozialwohnungen für drei Jahre und erlischt bei einer Scheidung."
-    }
-   },
-   {
-    "time": "2026-12-04T15:31:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012517/vize-basvurularinda-tekel-sorusturmasi-vfs-hakkinda-tedbir-karari-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Rekabet Kurumu, vize aracı şirketi VFS hakkında hakim durumu kötüye kullanma soruşturması açtı ve geçici tedbir kararı aldı.",
-     "de": "Die türkische Wettbewerbsbehörde hat ein Missbrauchsverfahren samt einstweiliger Verfügung gegen den Visadienstleister VFS eingeleitet."
     }
    }
   ],
@@ -180,6 +180,26 @@
     }
    },
    {
+    "time": "2026-12-04T16:47:46+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
+    "importance": 2,
+    "text": {
+     "tr": "İran Devrim Muhafızları bünyesinde Starlink uydu internet terminallerinin kullanıldığı fotoğraflarla doğrulandı.",
+     "de": "Aufnahmen belegen die Nutzung von Starlink-Satelliteninternet im militärischen Bereich der iranischen Revolutionsgarden."
+    }
+   },
+   {
+    "time": "2026-12-04T16:30:03+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, liderlerin Ukrayna savaşını uzatmayı tartıştığı öne sürülen ve Batı'nın sahte olduğunu belirttiği ses kaydı gerekçesiyle İngiltere ve Fransa büyükelçilerini bakanlığa çağırdı.",
+     "de": "Russland hat die Botschafter Frankreichs und Großbritanniens wegen eines von London und Paris als gefälscht bezeichneten Gesprächsprotokolls einbestellt."
+    }
+   },
+   {
     "time": "2026-12-04T16:21:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/wissenschaft/medizin/cannabis-rauchen-ist-wahrscheinlich-krebserregend-a-f6e312af-4a81-4e69-9d5d-f7fdd8acc4c7#ref=rss",
@@ -188,31 +208,21 @@
      "tr": "Uluslararası Kanser Araştırmaları Ajansı, katkısız kenevir içmenin muhtemelen kanserojen olduğunu duyurdu.",
      "de": "Die Internationale Agentur für Krebsforschung stuft das Rauchen von Cannabis als wahrscheinlich krebserregend ein."
     }
-   },
-   {
-    "time": "2026-12-04T16:13:15+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
-    "importance": 2,
-    "text": {
-     "tr": "Hizbullah üst düzey yetkilisi Vafik Safa, hükümetin silahları sökme hamlelerine karşı düzenlenen protestolar sırasında grubun silahlarını hedef alanların ellerini keseceklerini söyledi.",
-     "de": "Ein hochrangiger Hisbollah-Vertreter hat geschworen, jedem, der die Waffen der Gruppe ins Visier nimmt, die Hand abzuschneiden, während in Beirut Proteste gegen die Entwaffnung stattfanden."
-    }
-   },
-   {
-    "time": "2026-12-04T15:44:22+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/04/peter-magyar-viktor-orban-hungary-intelligence-agency",
-    "importance": 2,
-    "text": {
-     "tr": "Macaristan Başbakanı Péter Magyar, Viktor Orbán döneminde istihbarat teşkilatının siyasi muhalifleri ve eleştirmenleri yasa dışı dinlediğini ve teşkilatın yeniden kurulacağını açıkladı.",
-     "de": "Ungarns Ministerpräsident Péter Magyar erklärte, der Geheimdienst müsse neu aufgebaut werden, nachdem eine interne Überprüfung illegale Bespitzelungen von Kritikern unter Viktor Orbán aufgedeckt hatte."
-    }
    }
   ]
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-04T17:20:06+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-stattet-justiz-als-erstes-bundesland-mit-ki-tool-beck-noxtua-aus-201743700.html",
+    "importance": 1,
+    "text": {
+     "tr": "Hessen, yargı organlarındaki iş yükünü hafifletmek amacıyla mahkemelerini yapay zeka aracıyla donatan ilk Alman eyaleti oldu.",
+     "de": "Hessen stattet als erstes Bundesland Gerichte und Staatsanwaltschaften mit einem KI-System zur Entlastung der Justiz aus."
+    }
+   },
    {
     "time": "2026-12-04T17:07:03+01:00",
     "source": "tagesschau",
@@ -221,6 +231,16 @@
     "text": {
      "tr": "Müstakbel üst düzey NATO komutanı General Breuer, Rusya'nın Ukrayna'ya yönelik saldırılarını 42 yıllık askerlik kariyerindeki en tehlikeli aşama olarak nitelendirdi.",
      "de": "Der künftige oberste NATO-Militär General Breuer hat die massiven russischen Angriffe auf die Ukraine als die gefährlichste Phase seiner 42-jährigen Militärlaufbahn bezeichnet."
+    }
+   },
+   {
+    "time": "2026-12-04T16:04:40+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b12d971ddca4313c12536d8/bayern-afd-entzieht-kommunalpolitiker-kofner-alle-mitgliedsrechte-und-leitet-parteiausschluss-ein.html",
+    "importance": 1,
+    "text": {
+     "tr": "AfD Bavyera yönetimi, Rusya bağlantıları iddiaları nedeniyle yerel siyasetçi Jurij Kofner'in üyelik haklarını askıya alıp partiden ihraç sürecini başlattı.",
+     "de": "Die bayerische AfD hat dem Kommunalpolitiker Jurij Kofner wegen mutmaßlicher Russland-Kontakte die Mitgliedsrechte entzogen und den Parteiausschluss eingeleitet."
     }
    },
    {
@@ -446,6 +466,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-04T19:25:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012549/erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile yaptığı telefon görüşmesinde ikili ilişkileri ve Güney Kafkasya'daki barış sürecini değerlendirdi.",
+     "de": "Präsident Erdoğan hat mit Aserbaidschans Präsident Alijew über bilaterale Kooperationen und den Friedensprozess im Südkaukasus telefoniert."
+    }
+   },
+   {
     "time": "2026-12-04T18:24:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6012545/gazeteci-kursad-oguz-ev-hapsi-ve-yurt-disina-cikis-yasagi-talebiyle-hkimlige-sevk-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -453,6 +483,16 @@
     "text": {
      "tr": "Halk TV'ye kayyım atanmasının ardından yürütülen soruşturmada gözaltına alınan gazeteci Kürşad Oğuz, ev hapsi ve yurt dışına çıkış yasağı talebiyle hâkimliğe sevk edildi.",
      "de": "Der im Zuge von Ermittlungen gegen den Sender Halk TV festgenommene Journalist Kürşad Oğuz wurde mit dem Antrag auf Hausarrest und Ausreiseverbot dem Haftrichter vorgeführt."
+    }
+   },
+   {
+    "time": "2026-12-04T17:39:23+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/04/turkiye-ve-ab-arasinda-vize-serbestisi-icin-6-kriterden-1inin-ele-alindigi-aciklandi",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye ile AB arasındaki vize serbestisi temaslarında, kalan altı kriterden biri olan kişisel verilerin korunması mevzuatı ele alındı.",
+     "de": "Bei den Verhandlungen über eine Visafreiheit für die Türkei berieten Brüssel und Ankara über Kriterien zum Schutz persönlicher Daten."
     }
    },
    {
@@ -638,6 +678,26 @@
     }
    },
    {
+    "time": "2026-12-04T16:47:46+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
+    "importance": 2,
+    "text": {
+     "tr": "İran Devrim Muhafızları bünyesinde Starlink uydu internet terminallerinin kullanıldığı fotoğraflarla doğrulandı.",
+     "de": "Aufnahmen belegen die Nutzung von Starlink-Satelliteninternet im militärischen Bereich der iranischen Revolutionsgarden."
+    }
+   },
+   {
+    "time": "2026-12-04T16:30:03+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, liderlerin Ukrayna savaşını uzatmayı tartıştığı öne sürülen ve Batı'nın sahte olduğunu belirttiği ses kaydı gerekçesiyle İngiltere ve Fransa büyükelçilerini bakanlığa çağırdı.",
+     "de": "Russland hat die Botschafter Frankreichs und Großbritanniens wegen eines von London und Paris als gefälscht bezeichneten Gesprächsprotokolls einbestellt."
+    }
+   },
+   {
     "time": "2026-12-04T16:21:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/wissenschaft/medizin/cannabis-rauchen-ist-wahrscheinlich-krebserregend-a-f6e312af-4a81-4e69-9d5d-f7fdd8acc4c7#ref=rss",
@@ -645,6 +705,16 @@
     "text": {
      "tr": "Uluslararası Kanser Araştırmaları Ajansı, katkısız kenevir içmenin muhtemelen kanserojen olduğunu duyurdu.",
      "de": "Die Internationale Agentur für Krebsforschung stuft das Rauchen von Cannabis als wahrscheinlich krebserregend ein."
+    }
+   },
+   {
+    "time": "2026-12-04T16:17:45+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/04/joshua-kerry-pleads-not-guilty-to-murder-of-former-minister-ann-widdecombe",
+    "importance": 2,
+    "text": {
+     "tr": "Eski İngiliz bakan Ann Widdecombe'u öldürmek ve terör eylemi planlamakla suçlanan zanlı Joshua Kerry mahkemede suçlamaları reddetti.",
+     "de": "Im Mordfall der ehemaligen britischen Ministerin Ann Widdecombe hat der des Terrorismus und Mordes angeklagte Joshua Kerry auf nicht schuldig plädiert."
     }
    },
    {
@@ -990,6 +1060,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-05T01:26:03+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+    "importance": 2,
+    "text": {
+     "tr": "LINE Yahoo'nun, kullanıcıların e-posta konu ve adreslerini beş yılı aşkın süre izinsiz olarak üçüncü şirketlere aktardığı ortaya çıktı.",
+     "de": "LINE Yahoo hat E-Mail-Inhalte und Adressen von Nutzern über fünf Jahre lang unbefugt an externe Unternehmen übermittelt."
+    }
+   },
+   {
     "time": "2026-12-05T00:41:12+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
@@ -1334,6 +1414,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261204de86635",
   "https://news.web.nhk/newsweb/na/nd-20261204de86636",
   "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+  "https://news.web.nhk/newsweb/na/nd-20261205de86662",
   "https://tr.euronews.com/2026/12/04/2026nin-en-iyi-10-dizisi-bu-yil-hangi-yapimlar-one-cikti",
   "https://tr.euronews.com/2026/12/04/ab-gurcu-hukumet-yetkililerine-yonelik-vize-kisitlamalarini-2029a-kadar-uzatacak",
   "https://tr.euronews.com/2026/12/04/abd-hukumeti-openai-ve-anthropicten-sifreleme-arastirmalarini-durdurmasini-istedi",
@@ -1374,6 +1455,7 @@
   "https://tr.euronews.com/2026/12/04/sirbistanda-vucicin-partisi-baskanlik-secimini-boykot-edecek-ogrenci-listesi-adayinin-onu-",
   "https://tr.euronews.com/2026/12/04/telegraphin-2026-icin-dunyanin-en-iyi-75-oteli-listesi-28i-avrupada",
   "https://tr.euronews.com/2026/12/04/tiktok-ve-instagram-wellness-fenomenleri-arastirmaya-gore-beslenme-dezenformasyonu-yayiyor",
+  "https://tr.euronews.com/2026/12/04/turkiye-ve-ab-arasinda-vize-serbestisi-icin-6-kriterden-1inin-ele-alindigi-aciklandi",
   "https://tr.euronews.com/2026/12/04/yenilenebilir-enerji-kuresel-olcekte-hizla-buyuyor-fosil-yakit-ulkelerinin-direncine-ragme",
   "https://tr.euronews.com/video/2026/12/04/bati-seriadaki-taybehde-noel-agaci-isiklandirildi-kilise-kundaklamasindan-gunler-sonra",
   "https://tr.euronews.com/video/2026/12/04/edmundo-gonzalez-venezuelaya-dondu-iki-yil-surgunun-ardindan-halk-karsiladi",
@@ -1403,6 +1485,7 @@
   "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
   "https://www.bbc.com/turkce/articles/ckx28y1xj9lxo",
   "https://www.bbc.com/turkce/articles/cm782vy6yd0no",
+  "https://www.bbc.com/turkce/articles/cmd91el2vl73o",
   "https://www.bbc.com/turkce/articles/cmge3r8983wno",
   "https://www.bbc.com/turkce/articles/cqm2j4567y6go",
   "https://www.bbc.com/turkce/articles/cqy80yr29952o",
@@ -1434,6 +1517,7 @@
   "https://www.dw.com/tr/yapay-zeka-türkiye-de-hangi-meslekleri-ortadan-kaldırabilir/a-80134868",
   "https://www.dw.com/tr/özbekistan-da-iktidar-partisinin-başına-cumhurbaşkanı-nın-kızı-geçti/a-80143814",
   "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
+  "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
   "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
   "https://www.euronews.com/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train",
   "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
@@ -1441,6 +1525,7 @@
   "https://www.euronews.com/2026/12/04/you-sold-out-your-country-senator-confronts-nvidias-jensen-huang",
   "https://www.euronews.com/video/2026/12/04/argentina-massive-fire-and-explosions-devastate-chemical-plant-in-patagonia",
   "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims",
+  "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-evening",
   "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-midday",
   "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning",
   "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
@@ -1559,12 +1644,17 @@
   "https://www.evrensel.net/haber/6012544/nihat-zeybekci-fonlara-yatirdiklari-260-milyon-liranin-4-milyonunu-geri-alabildiklerini-acikladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012545/gazeteci-kursad-oguz-ev-hapsi-ve-yurt-disina-cikis-yasagi-talebiyle-hkimlige-sevk-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012546/unye-cevre-platformu-topragimiza-suyumuza-yasam-alanlarimiza-sahip-cikiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012547/maaslari-ve-tazminatlari-odenmeden-isten-cikarilan-farmakim-lojistik-iscileri-14-gundur-direniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012548/istanbul-da-cuma-gunu-is-cikisinda-trafik-yogunlugu-yuzde-89-a-ulasti-akom-kar-yagisi-uyarisi-yapti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012549/erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/buecher/literatur/dieser-roman-konnte-weder-in-der-brd-noch-in-der-ddr-erscheinen-201643825.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/violaine-roussel-zeigt-wie-hollywood-neuerdings-filmideen-aussortiert-201709138.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/preussenstiftung-in-not-warum-unser-kulturerbe-bedroht-ist-accg-201740498.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/stasi-akten-in-ungarn-ins-internet-gestellt-ein-schritt-voller-ambivalenzen-accg-201695846.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/in-bruessel-eroeffnet-das-kulturzentrum-kanal-201738375.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/museum-in-smithfield-londons-geschichte-kehrt-in-alte-markthallen-zurueck-201738849.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bei-wetten-dass-sind-bill-und-tom-kaulitz-falsch-201745352.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/rupert-murdoch-verklagt-donald-trump-auf-mehr-als-eine-million-dollar-201744821.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/groenemeyer-veroeffentlicht-neue-single-familie-accg-201743383.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/karin-bergmanns-programm-der-salzburger-festspiele-2027-accg-201741881.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/schubert-gets-the-blues-michael-wollnys-winterreise-201743140.html",
@@ -1589,6 +1679,7 @@
   "https://www.faz.net/aktuell/politik/inland/gegen-ulrich-siegmund-wer-ist-petra-grimm-benne-201743962.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-grimm-benne-fuehle-mich-verpflichtet-einen-afd-ministerpraesidenten-zu-verhindern-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-verfassungsschutz-gremium-waehlt-afd-politiker-einstimmig-zum-vorsitzenden-faz-110093143.html",
+  "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-zwei-cdu-abgeordnete-in-sachsen-anhalt-wollen-auch-afd-antraegen-zustimmen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/satzungsstreit-bei-den-gruenen-ein-dauerthema-seit-den-achtzigerjahren-201741397.html",
   "https://www.faz.net/aktuell/politik/inland/streit-ueber-wachstum-wie-gruen-wollen-die-gruenen-noch-sein-201731161.html",
   "https://www.faz.net/aktuell/politik/inland/weinkrise-in-deutschland-manche-winzer-denken-an-suizid-accg-201707589.html",
@@ -1598,12 +1689,15 @@
   "https://www.faz.net/aktuell/rhein-main/frankfurt/bahnhofsviertel-frankfurt-anklage-gegen-mann-der-polizisten-angegriffen-hat-accg-201744439.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/drogentrendstudie-jugendliche-kiffen-rauchen-und-saufen-so-selten-wie-nie-accg-201741191.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/griechisch-und-latein-wie-die-goethe-uni-frankfurt-mit-der-klassischen-philologie-umgeht-201745143.html",
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/maedchenbuero-milena-in-frankfurt-wo-maedchen-einfach-kind-sein-duerfen-201643826.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/urteil-in-spanien-nach-mord-an-v-mann-der-frankfurter-polizei-accg-201744361.html",
   "https://www.faz.net/aktuell/rhein-main/friedberg-mitarbeiter-sollen-weniger-sitze-im-ovag-aufsichtsrat-haben-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/friedberg-bundeswehr-will-2027-in-bay-barracks-einziehen-201744218.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-stattet-justiz-als-erstes-bundesland-mit-ki-tool-beck-noxtua-aus-201743700.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ruesselsheim-investor-stoppt-wohnbauprojekt-auf-parkplatz-nach-protesten-accg-201737413.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ruestungsmesse-landeuro-in-wiesbaden-fuehrt-digitale-kriegsfuehrung-vor-accg-201741144.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/sollen-so-gut-wie-menschen-werden-roboter-lernen-skateboard-tricks-accg-201716076.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/spd-in-hessen-das-ergebnis-des-machtkampfes-ist-offen-201741826.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wandertipps/der-wandertipp-fuehrt-in-den-taunus-zum-limes-zwischen-sandplacken-und-herzberg-accg-201741777.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/messe-frankfurt-detlef-braun-uebernimmt-chefposten-201720927.html",
   "https://www.faz.net/aktuell/sport/em-handballerinnen-fahren-200-meter-mit-dem-bus-accg-201743407.html",
@@ -1631,6 +1725,7 @@
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ultranet-in-betrieb-erste-stromautobahn-transportiert-windstrom-in-den-suedwesten-accg-201743615.html",
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/vibe-coding-wer-baut-muss-auch-haften-accg-201728524.html",
   "https://www.faz.net/aktuell/wirtschaft/rente-wie-die-cdu-den-deutschen-sozialstaat-erfand-accg-201739283.html",
+  "https://www.faz.net/aktuell/wirtschaft/schneller-schlau/die-lange-streichliste-bei-kurzen-inlandsfluegen-201745689.html",
   "https://www.faz.net/aktuell/wirtschaft/studentenwohnheime-in-italien-eu-millionen-fuer-orte-ohne-universitaet-accg-201737556.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-open-ai-schwaechelt-und-heizt-tech-sorgen-an-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
@@ -1640,6 +1735,7 @@
   "https://www.faz.net/aktuell/wissen/computer-mathematik/das-mathe-talent-der-ki-gefaehrdet-die-kryptographie-201731666.html",
   "https://www.faz.net/aktuell/wissen/computer-mathematik/superintelligenz-warum-der-begriff-mehr-ablenkung-als-versprechen-ist-201722909.html",
   "https://www.faz.net/aktuell/wissen/erde-klima/hitzesommer-kostet-eu-laendern-112-milliarden-euro-an-wirtschaftsleistung-accg-201743040.html",
+  "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/krebsstatistik-welche-tumoren-haeufiger-werden-201744686.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/kontrolliert-die-deutsche-marine-bald-schattenflotten-tanker-vor-ruegen-faz-fruehdenker-201743116.html",
   "https://www.faz.net/podcasts/nico-lange/nvidia-im-us-kongress-was-die-chip-machtprobe-fuer-deutschland-bedeutet-201745565.html",
   "https://www.faz.net/podcasts/wirtschaftspodcast/wieso-ford-die-autoproduktion-in-koeln-einstellt-201742981.html",
@@ -1651,7 +1747,10 @@
   "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
   "https://www.france24.com/en/hiv-aids-treatment-has-greatly-improved-but-the-burden-is-still-on-the-person-because-of-stigma",
   "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
+  "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use",
   "https://www.france24.com/en/tv-shows/access-asia/20261204-netflix-s-first-ever-pakistani-tv-series-becomes-political-flashpoint",
+  "https://www.france24.com/en/tv-shows/arts24/20261204-bowie-madonna-jagger-photographer-rankin-shares-the-stories-behind-his-star-portraits",
+  "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
   "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-2",
   "https://www.france24.com/en/tv-shows/focus/20261204-in-the-gambia-ban-on-fgm-becomes-key-presidential-campaign-issue",
   "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
@@ -1661,15 +1760,20 @@
   "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
   "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list",
   "https://www.france24.com/en/video/20261204-as-france-remembers-trappes-victims-far-right-attacks-on-the-rise-across-europe",
+  "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
   "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+  "https://www.france24.com/en/video/20261204-estonia-s-border-closure-with-russia-leaves-families-divided-as-others-dig-in",
   "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
   "https://www.france24.com/en/video/20261204-france-24-at-20-reporter-james-andre-shares-his-most-memorable-moment",
   "https://www.france24.com/en/video/20261204-france-24-turns-20-two-decades-of-internatial-news",
   "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo",
+  "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
   "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
   "https://www.france24.com/en/video/20261204-gambia-votes-as-barrow-seeks-to-extend-decade-in-power",
   "https://www.france24.com/en/video/20261204-replay-france-honours-victims-of-trappes-attack",
   "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
+  "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
+  "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
   "https://www.france24.com/en/video/20261204-tributes-paid-to-victims-six-weeks-after-racist-attack-that-rocked-france",
   "https://www.france24.com/en/video/20261204-us-general-says-500-troops-could-deploy-to-gaza-within-60-days",
   "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
@@ -1710,6 +1814,7 @@
   "https://www.spiegel.de/kultur/literatur/weihnachten-dieses-tool-hilft-ihnen-bei-der-wahl-des-richtigen-buch-geschenks-a-fca50585-845b-4344-a04f-a97ecc05b223#ref=rss",
   "https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss",
   "https://www.spiegel.de/kultur/musik/helene-fischer-wir-musik-fuer-eltern-zwischen-alltag-und-leidenschaft-a-cd1dd25e-dcc7-4319-84a7-809d138ed7df#ref=rss",
+  "https://www.spiegel.de/kultur/musik/popstar-adela-undercover-agentin-in-den-charts-a-1a229d23-cf2b-41c2-b38e-ebc26a6c1c0f#ref=rss",
   "https://www.spiegel.de/kultur/netflix-indien-blockiert-erste-netflix-serie-aus-pakistan-a-5d8b5e6b-06a4-480d-9e63-49bf329efc9e#ref=rss",
   "https://www.spiegel.de/kultur/stolz-und-vorurteil-bei-netflix-koennen-sich-die-bennet-schwestern-ueber-etwas-anderes-als-maenner-unterhalten-a-815c7924-b815-4399-a6ca-be073dba58ff#ref=rss",
   "https://www.spiegel.de/kultur/tv/bagger-wette-wetten-dass-zeigt-was-ein-bagger-alles-kann-a-dc471d0b-8c60-4877-a26e-a189320cd6c7#ref=rss",
@@ -1720,9 +1825,11 @@
   "https://www.spiegel.de/panorama/justiz/fall-collien-fernandes-staatsanwaltschaft-weitet-ermittlungen-gegen-christian-ulmen-aus-a-c215e8b0-3bc8-41bf-82c7-4267f03bf09c#ref=rss",
   "https://www.spiegel.de/panorama/leute/herbert-reul-nrw-innenminister-arbeitet-nach-hueft-op-im-homeoffice-interview-a-fd641818-7f08-40e3-a86f-d3d3bbf9ad71#ref=rss",
   "https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss",
+  "https://www.spiegel.de/panorama/leute/sachsen-ilse-neumann-mit-112-jahen-gestorben-a-c74ba1e1-5cce-4b53-8d1e-c2b2d024b241#ref=rss",
   "https://www.spiegel.de/panorama/leute/spotify-wrapped-bei-zohran-mamdani-lief-gut-genug-dieses-jahr-in-dauerschleife-a-fb26972c-a4da-4a8e-bb8f-4f5b0f75757f#ref=rss",
   "https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss",
   "https://www.spiegel.de/panorama/usa-kater-blueberry-reist-hunderte-kilometer-unentdeckt-im-paket-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-des-tages-unfall-in-atomfabrik-ministerpraesidentenwahl-in-sachsen-anhalt-gruenen-parteitag-a-78321936-3d87-4264-9bf5-c48e35aed977#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-katherina-reiche-gegen-eeg-kompromiss-bitcoin-stuerzt-ab-jensen-huang-raeumt-chip-abfluss-ein-a-249b212f-61c9-4e00-a6b8-81174db0474f#ref=rss",
   "https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss",
   "https://www.spiegel.de/politik/innere-sicherheit-innenminister-ringen-um-umgang-mit-moeglicher-afd-regierung-in-sachsen-anhalt-a-162794c4-a73a-4f58-aaf7-26650942e6a1#ref=rss",
@@ -1787,6 +1894,8 @@
   "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
   "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
   "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
+  "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
+  "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
   "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
   "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
   "https://www.theguardian.com/society/2026/dec/04/gps-in-rich-parts-of-england-get-15-times-more-money-to-boost-child-vaccination-than-poorest-areas-study-finds",
@@ -1796,7 +1905,9 @@
   "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
   "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
   "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
+  "https://www.theguardian.com/uk-news/2026/dec/04/joshua-kerry-pleads-not-guilty-to-murder-of-former-minister-ann-widdecombe",
   "https://www.theguardian.com/uk-news/2026/dec/04/man-west-yorkshire-charged-offences-online-child-sexual-abuse",
+  "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
   "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
   "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
   "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
@@ -1807,6 +1918,7 @@
   "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
   "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
   "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
+  "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
   "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
   "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england",
@@ -1826,6 +1938,7 @@
   "https://www.welt.de/debatte/plus6b126b2c66480c799eaa4215/facharzt-termine-linnemanns-sieben-tage-garantie-zu-schoen-um-wahr-zu-sein.html",
   "https://www.welt.de/debatte/plus6b12a8205dd56e60f2c8cf95/marla-svenja-liebich-geht-ein-mensch-mit-penis-ins-frauengefaengnis.html",
   "https://www.welt.de/finanzen/plus6b11674fda8687562b84fc11/deutschlands-baureformer-wollen-einfacher-bauen-doch-ihr-gegner-ist-uebermaechtig.html",
+  "https://www.welt.de/finanzen/plus6b12bbc1d08af517bfabdae1/der-q-day-rueckt-naeher-sollten-sie-jetzt-alle-ihre-bitcoins-verkaufen.html",
   "https://www.welt.de/gesundheit/article6b126a7fd08af517bfabce55/der-blutdruck-liegt-unter-den-grenzwerten-trotzdem-nehmen-die-arterien-bereits-schaden.html",
   "https://www.welt.de/iconist/trends/article6b1161ec5761721afdd6dfea/wetten-dass-dieser-plan-droht-alle-generationen-zu-verprellen.html",
   "https://www.welt.de/iconist/trends/plus6b1129ed13f5a0b3ce012077/freundschaft-wie-lange-sollte-man-um-eine-alte-freundschaft-kaempfen.html",
@@ -1834,6 +1947,7 @@
   "https://www.welt.de/kultur/plus6b0e9e5d39eb86163fa2c502/radikal-aus-bildungsfrust-wie-universitaeten-die-gesellschaft-vergiften.html",
   "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b12a4e0ddca4313c1253123/vor-mp-wahl-in-sachsen-anhalt-siegmund-hysterie-in-berlin-kanzleramt-im-krisenmodus-spd-auch-schon-so-letzte-patrone-der-demokratie.html",
   "https://www.welt.de/politik/article6b12d48a66480c799eaa4fc3/polen-faengt-flugzeug-ab-russland-stellt-erneut-die-flugabwehrsysteme-der-nato-auf-die-probe.html",
+  "https://www.welt.de/politik/article6b12e0975dd56e60f2c8d6b2/russische-aggression-brisantes-angriffsverhalten-breuer-bezeichnet-aktuelle-kriegsphase-als-gefaehrlichste-zeit.html",
   "https://www.welt.de/politik/ausland/article6b12748d5dd56e60f2c8c8a7/russland-atomanlage-meldet-schweren-zwischenfall-fuenf-menschen-sterben.html",
   "https://www.welt.de/politik/ausland/article6b12748d5dd56e60f2c8c8a7/russland-fuenf-tote-bei-unfall-mit-sprengstoff-in-atomforschungsinstitut-bundesregierung-fordert-aufklaerung.html",
   "https://www.welt.de/politik/ausland/article6b1292bd5dd56e60f2c8cce7/donald-trump-attackiert-komitee-fuer-friedensnobelpreis-forscher-gibt-ihm-recht.html",
@@ -1850,14 +1964,18 @@
   "https://www.welt.de/politik/deutschland/article6b12ae3d66480c799eaa4ae3/sachsen-anhalt-deutschsein-niemals-wichtiger-als-menschsein-spd-ministerin-will-afd-regierungschef-verhindern.html",
   "https://www.welt.de/politik/deutschland/article6b12c1f7ddca4313c1253476/berlin-bundestag-fuehrt-ueberraschende-kontrollen-fuer-mitarbeiter-ein-verschaerfte-sicherheitslage.html",
   "https://www.welt.de/politik/deutschland/article6b12cef966480c799eaa4ed0/brandmauer-debatte-zwei-cdu-abgeordnete-in-sachsen-anhalt-wollen-auch-afd-antraegen-zustimmen.html",
+  "https://www.welt.de/politik/deutschland/article6b12d971ddca4313c12536d8/bayern-afd-entzieht-kommunalpolitiker-kofner-alle-mitgliedsrechte-und-leitet-parteiausschluss-ein.html",
   "https://www.welt.de/politik/deutschland/plus6af96d4f3b42268b54efc92d/auswandern-wegen-judenhass-wahlerfolg-der-berliner-linken-ein-einziger-albtraum.html",
   "https://www.welt.de/politik/deutschland/plus6b097c016a4ea151d91c26a2/omid-nouripour-der-verdruss-fuehrt-dazu-dass-die-leute-den-groebsten-unfug-glauben-wollen.html",
   "https://www.welt.de/politik/deutschland/plus6b0d57537855beb71c53487d/felix-banaszak-der-gruene-der-die-herzen-von-afd-waehlern-erreichen-will.html",
+  "https://www.welt.de/politik/deutschland/plus6b0eeafc39eb86163fa31f60/bund-laender-treffen-afd-verbot-schattenfront-deutschland-abschiebungen-was-die-innenminister-umtreibt.html",
   "https://www.welt.de/politik/deutschland/plus6b1198b25dd56e60f2c8c091/sachsen-anhalt-jetzt-grassiert-neuwahl-angst-in-der-cdu-dann-droht-uns-der-fall-ins-bodenlose.html",
   "https://www.welt.de/politik/deutschland/plus6b12752866480c799eaa42dd/gegen-den-plan-der-fuehrung-wie-ricarda-lang-ihre-partei-auf-den-gruen-rot-roten-pfad-bringen-will.html",
   "https://www.welt.de/politik/deutschland/video6b126240d8294bc916f6b522/gruenen-politiker-audretsch-wir-schuetzen-die-menschen-die-in-sachsen-anhalt-leben-die-jetzt-angst-haben.html",
   "https://www.welt.de/politik/deutschland/video6b12d48a5dd56e60f2c8d54c/sachsen-anhalt-wir-taumeln-jetzt-wegen-einer-solchen-wahl-nicht-dem-ende-der-demokratie-entgegen-wie-1933.html",
+  "https://www.welt.de/politik/plus6b128a23ddca4313c1252c53/diaeten-und-zulagen-bis-zu-24-000-euro-im-monat-das-verdienen-deutschlands-fraktionsvorsitzende.html",
   "https://www.welt.de/sport/article6b1272c466480c799eaa42a6/turnen-trauer-um-salto-erfinder-mitsuo-tsukahara.html",
+  "https://www.welt.de/sport/article6b12dedaddca4313c125377d/radsport-schwierige-phase-giro-etappensieger-mit-30-jahren-an-krebs-erkrankt.html",
   "https://www.welt.de/sport/fussball/article6b11414bd08af517bfabb4e7/jadon-sancho-so-verwoehnt-dass-er-keinen-verein-findet.html",
   "https://www.welt.de/sport/fussball/bundesliga/bayer-leverkusen/article6b12a0c9ddca4313c1253043/bayer-leverkusen-dfb-verhaengt-harte-strafe-gegen-prueglenden-argentinier-medina.html",
   "https://www.welt.de/sport/fussball/bundesliga/bayer-leverkusen/article6b12d6dbd08af517bfabdf7f/bayer-leverkusen-er-liebt-jeden-klub-geht-gegen-pruegel-sperre-von-facundo-medina-vor.html",
