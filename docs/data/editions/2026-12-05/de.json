@@ -1,0 +1,1063 @@
+{
+ "date": "2026-12-05",
+ "updatedAt": "2026-12-05T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "2136a3f462fb043d",
+   "overview": "Im Zentrum des deutschen Geschehens stehen innenpolitische Debatten, wirtschafts- und energiepolitische Weichenstellungen sowie traurige Nachrichten aus der Kultur. Während Streitigkeiten um die Einkommensteuerreform und die Regierungsbildung in Sachsen-Anhalt die Innenpolitik prägen, markiert die Inbetriebnahme der Stromautobahn „Ultranet“ einen Meilenstein für die Energiewende. Zugleich trauert das Land um den verstorbenen Komponisten und Musikproduzenten Ralph Siegel.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
+     "summary": "Bundesfinanzminister Lars Klingbeil hat den Koalitionspartner CDU/CSU eindringlich vor einer Blockade der geplanten Einkommensteuerreform gewarnt. Er betonte, dass die Zeit zur Umsetzung knapp werde und die geplante Erhöhung des Kindergelds nicht verzögert werden dürfe. Die Union knüpft ihre Zustimmung indes an weitere Reformvorhaben.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/politik/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097#ref=rss",
+     "time": "2026-12-05T01:35:00+01:00"
+    },
+    {
+     "title": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
+     "summary": "Bei ihrer Herbsttagung haben die Innenminister von Bund und Ländern künftig eine engere Zusammenarbeit bei der Drohnenabwehr beschlossen. Zudem berieten sie über den Zustand von Schutzräumen. Beim Thema eines generellen Böllergewerks blieben die Minister hingegen uneinig.",
+     "category": "Innenpolitik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+     "time": "2026-12-04T15:41:17+01:00"
+    },
+    {
+     "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
+     "summary": "Vor der Regierungsbildung in Sachsen-Anhalt verständigten sich SPD und Grüne darauf, Sozialministerin Petra Grimm-Benne als Ministerpräsidentin ins Rennen zu schicken. Der Vorschlag stößt jedoch bei Teilen der CDU und dem BSW auf Ablehnung. Ziel der Koalitionspartner ist es, eine Regierungsübernahme durch die AfD zu verhindern.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+     "time": "2026-12-04T11:44:07+01:00"
+    },
+    {
+     "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
+     "summary": "Ein Vierteljahrhundert nach dem historischen PiSA-Schock blickt das deutsche Bildungssystem auf eine wechselhafte Entwicklung zurück. Zwar gab es nach den ersten Erhebungen zunächst Verbesserungen, seit einigen Jahren sinken die Leistungen jedoch wieder. Experten diskutieren Wege für eine nachhaltige Trendumkehr im Schulwesen.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
+     "time": "2026-12-04T18:27:28+01:00"
+    },
+    {
+     "title": "Facharzttermin in sieben Tagen - was ist geplant?",
+     "summary": "Bundesgesundheitsminister Linnemann plant eine gesetzliche Regelung, die Patienten bei dringendem Bedarf einen Facharzttermin binnen sieben Tagen garantieren soll. Hausärzten soll dabei eine wichtige Steuerungsfunktion zukommen. Noch ist offen, wann die Reform exakt greifen wird.",
+     "category": "Gesundheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
+     "time": "2026-12-04T11:53:33+01:00"
+    },
+    {
+     "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+     "summary": "Ein Meilenstein für die Energiewende: Die 340 Kilometer lange Stromleitung Ultranet ist symbolisch in Betrieb genommen worden. Sie soll Strom zwischen Nordrhein-Westfalen und Baden-Württemberg transportieren und künftig Windenergie von der Küste in den Süden leiten. Damit wird der Ausbau der kritischen Netzinfrastruktur vorangetrieben.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+     "time": "2026-12-04T12:34:42+01:00"
+    },
+    {
+     "title": "Einigung mit Trump – Bayer geht davon aus, künftig keine US-Zölle zu zahlen",
+     "summary": "Angesichts von US-Zolldrohungen gegen die Pharmabranche hat sich der Leverkusener Konzern Bayer mit der Regierung in Washington geeinigt. Das Unternehmen geht davon aus, durch günstige Rahmenbedingungen künftig keine Zölle auf dem US-Markt zahlen zu müssen.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/wirtschaft/article6b1299bc66480c799eaa47e9/einigung-mit-trump-bayer-geht-davon-aus-kuenftig-keine-us-zoelle-zu-zahlen.html",
+     "time": "2026-12-05T00:00:12+00:00"
+    },
+    {
+     "title": "Porsche: Vertriebsvorstand Matthias Becker muss Sportwagenhersteller verlassen",
+     "summary": "Der Sportwagenbauer Porsche baut seine Führungsetage weiter um und trennt sich von Vertriebsvorstand Matthias Becker. Das Unternehmen leidet derzeit spürbar unter einem massiven Einbruch im wichtigen China-Geschäft.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f#ref=rss",
+     "time": "2026-12-04T14:23:00+01:00"
+    },
+    {
+     "title": "Wohnungsbau bekommt bundesweit Vorrang – auch vor Naturschutz",
+     "summary": "Die Fraktionen von Union und SPD haben sich auf einen Entwurf für eine Baurechtsreform geeinigt. Künftig soll der Wohnungsbau beschleunigt und teils über den Naturschutz gestellt werden; zudem sollen Kommunen erweiterte Befugnisse erhalten.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/wohnungsbau-bekommt-bundesweit-vorrang-auch-vor-naturschutz-a-ededdea0-5a9d-46d8-ae41-92a27cd955f5#ref=rss",
+     "time": "2026-12-04T13:19:00+01:00"
+    },
+    {
+     "title": "Marktbericht: Anleger wagen sich wieder vor",
+     "summary": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der deutsche Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+     "time": "2026-12-04T18:18:11+01:00"
+    },
+    {
+     "title": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
+     "summary": "Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren und drohenden Sicherheitsrisiken forcieren zahlreiche Projekte ihren Umstieg auf quantensichere Alternativen. Der Schritt soll kritische Systeme vor künftigen Entschlüsselungsmethoden schützen.",
+     "category": "IT-Sicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T18:12:00+01:00"
+    },
+    {
+     "title": "EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche",
+     "summary": "Die irische Ratspräsidentschaft hat einen Kompromiss zum EU Kids Act vorgelegt, der eine nächtliche Sperrstunde für Jugendliche auf Social-Media-Plattformen vorsieht. Zudem enthält der Entwurf strengere Vorgaben für den Umgang mit KI-Technologien.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T16:31:00+01:00"
+    },
+    {
+     "title": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
+     "summary": "Der anhaltende technische Ausfall des Dienstleisters Init Cloud Solutions beeinträchtigt weiterhin den Ticketkauf per Smartphone. Als Workaround sollen betroffenen Kunden nun PDFs zugeschickt werden, während offene Kündigungsfragen ungelöst bleiben.",
+     "category": "Dienstleistungen",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T17:44:00+01:00"
+    },
+    {
+     "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+     "summary": "Angesichts der stetig wachsenden Zahl lokaler Open-Source-KI-Modelle wird die Übersicht schwieriger. Das neue Analyse-Werkzeug GiraffeBench 1.0 soll Anwendern dabei helfen, die Qualität verschiedener Sprachmodelle rasch einzuschätzen.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T17:00:00+01:00"
+    },
+    {
+     "title": "EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden",
+     "summary": "Im Handel zwischen der EU und Großbritannien drohen ab Januar zehn Prozent Zoll auf Elektroautos. Die EU-Kommission plant deshalb, Herstellern den Herkunftsnachweis für Batterien vorübergehend zu erleichtern, um die Zölle abzuwenden.",
+     "category": "Handel",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grosbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T16:43:00+01:00"
+    },
+    {
+     "title": "Jahresabschluss wie im Rausch: DFB-Frauen überrollen überfordertes Peru",
+     "summary": "Die DFB-Frauen haben sich mit einer echten Gala aus Brasilien und in die Winterpause vor dem WM-Jahr verabschiedet. Die Elf von Bundestrainer Christian Wück zeigte in Rio de Janeiro Spielfreude pur und überrollte Peru mit einem 10:0-Kantersieg.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "kicker",
+     "url": "https://www.kicker.de/deutschland-gegen-peru-2026-frauen-nationalteams-freundschaftsspiele-5275593/spielbericht#omrss",
+     "time": "2026-12-04T23:18:50+00:00"
+    },
+    {
+     "title": "FC Bayern: Münchner nach Erfolg gegen Paderborn an Tabellenspitze",
+     "summary": "In einer umkämpften Partie reichte dem FC Bayern ein Treffer von Michael Olise zu einem knappen Sieg gegen den SC Paderborn. Damit springen die Münchner vorerst wieder an die Tabellenspitze der Fußball-Bundesliga.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/sport/fc-bayern-muenchner-nach-erfolg-gegen-paderborn-an-tabellenspitze-a-b7785c74-1764-42d8-aa0a-4a89af463390#ref=rss",
+     "time": "2026-12-04T22:45:00+01:00"
+    },
+    {
+     "title": "Später Schock um Ronning: Ice Tigers schlagen Berlin im Topspiel",
+     "summary": "Nach zuvor 14 Niederlagen in Serie haben die Nürnberg Ice Tigers in einem intensiven Topspiel auf Playoff-Niveau wieder gegen die Eisbären Berlin gewonnen. In den Schlusssekunden sorgte allerdings eine Verletzung von Topspieler Ty Ronning für Sorgen.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 2,
+     "source": "kicker",
+     "url": "https://www.kicker.de/spaeter-schock-um-ronning-ice-tigers-schlagen-berlin-im-topspiel-1277948/video#omrss",
+     "time": "2026-12-04T22:55:31+00:00"
+    },
+    {
+     "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
+     "summary": "Hätte man die xGoals zugrunde gelegt, hätte der SC Paderborn beim FC Bayern mindestens zwei Treffer erzielen müssen. Am Ende stand für den Aufsteiger jedoch eine knappe Nullnummer zu Buche. Trainer Ralf Kettemann überwog dennoch der Stolz auf die gezeigte Leistung.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel#omrss",
+     "time": "2026-12-04T23:15:22+00:00"
+    },
+    {
+     "title": "Emotionaler Ulreich: \"Ich hatte heute einen zweiten Mann im Tor\"",
+     "summary": "Mit starken Paraden hat Torhüter Sven Ulreich dem FC Bayern den Sieg gegen Paderborn festgehalten und wurde zum Spieler des Spiels gekürt. Von allen Seiten gab es nach dem Abpfiff großes Lob für seine souveräne Leistung.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/emotionaler-ulreich-ich-hatte-heute-einen-zweiten-mann-im-tor-1277948/video#omrss",
+     "time": "2026-12-04T23:08:58+00:00"
+    },
+    {
+     "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
+     "summary": "Er prägte den deutschen Schlager wie kaum ein anderer: Komponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Zu seinen weltbekannten Werken zählen Hits wie „Ein bisschen Frieden“, „Griechischer Wein“ und „Dschingis Kahn“.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
+     "time": "2026-12-04T21:31:11+01:00"
+    },
+    {
+     "title": "1Live Krone: Drei Gewinner fehlen bei der Gala, Sender reagiert auf Kritik",
+     "summary": "Bei der Verleihung des Radiopreises 1Live Krone blieben prominente Gewinner wie Sido, Ikkimel und Tokio Hotel der Gala fern. Der Sender sah sich zuvor bereits mit Kritik an seinem Umgang mit der heimischen Musikszene konfrontiert.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss",
+     "time": "2026-12-04T11:25:00+01:00"
+    },
+    {
+     "title": "Streit mit Ulmen: Landgericht Berlin glaubt Collien Fernandes nicht",
+     "summary": "Das Landgericht Berlin hat einen Antrag im Zusammenhang mit der Berichterstattung des „Spiegels“ über einen Streit zwischen Collien Fernandes und Christian Ulmen auf Mallorca entschieden. Die Richter sahen die Darstellung des Blattes als gedeckt an, während Fernandes widerspricht.",
+     "category": "Medienpolitik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/streit-mit-christian-ulmen-auf-mallorca-landgericht-berlin-glaubt-collien-fernandes-nicht-201744748.html",
+     "time": "2026-12-04T17:56:29+00:00"
+    },
+    {
+     "title": "»Das Hörrohr« Berliner Gorki Theater: Lovebombing im Altenheim der Theaterköniginnen",
+     "summary": "Im Maxim Gorki Theater proben die renommierten Schauspielerinnen Ilse Ritter, Angela Winkler und Monika Lennartz in dem Stück „Das Hörrohr“ den Widerstand gegen Altersverachtung und gesellschaftliche Normen. Ihre schöpferische Präsenz wurde als Glanzleistung gefeiert.",
+     "category": "Theater",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/ilse-ritter-im-berliner-gorki-theater-betagte-theaterkoeniginnen-feiern-sich-in-hoerrohr-a-c463d585-16cf-4744-b1ce-bce4e7eb347d#ref=rss",
+     "time": "2026-12-04T16:27:00+01:00"
+    },
+    {
+     "title": "Vor Wahl in Magdeburg: MDR dementiert AfD-Vorwurf, zu Demo aufzurufen",
+     "summary": "Die AfD-Fraktion in Sachsen hatte dem MDR vorgeworfen, Mitarbeiter zu einer Demonstration gegen den Politiker Ulrich Siegmund aufzurufen. Der Sender hat diesen Vorwurf entschieden zurückgewiesen und von einer gezielten Unterstellung gesprochen.",
+     "category": "Medienpolitik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mdr-dementiert-zu-anti-afd-demo-in-magdeburg-aufzurufen-201744843.html",
+     "time": "2026-12-04T15:37:44+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "db4d1f3dd695fda5",
+   "overview": "Im Mittelpunkt der türkischen Tagespolitik stehen bedeutende Justizentscheidungen wie die Haftentlassung des ehemaligen Oberbürgermeisters von Izmir, Tunç Soyer, sowie das erste Zusammentreffen der parlamentarischen Monitoring-Kommission. Zugleich schüren aktuelle Warnungen der Ratingagentur Fitch zur Bankenverschuldung und der OECD-Inflationsbericht anhaltende wirtschaftliche Sorgen. Kulturelle Impulse setzt die landesweite Ausweitung des Guide Michelin auf ganz Türkiye, während im Sport Galatasaray seine Tabellenführung festigte.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Ehemaliger Oberbürgermeister von Izmir aus der Haft entlassen",
+     "summary": "Im Verfahren um eine Wohnungsbaugenossenschaft im Bezirk Gaziemir ist der frühere Oberbürgermeister von Izmir, Tunç Soyer, nach 17 Monaten Haft freigelassen worden. Das zuständige Gericht ordnete zugleich die Entlassung von 13 weiteren Mitangeklagten aus der Untersuchungshaft an. Soyer kündigte nach dem Verlassen der Haftanstalt an, sich weiter gegen gesellschaftliche Polarisierung engagieren zu wollen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/tunc-soyer-tahliye-oldu-kaldigim-yerden-devam-edecegim-2088140",
+     "time": "2026-12-05T02:07:00+03:00"
+    },
+    {
+     "title": "Monitoring-Kommission der Großen Nationalversammlung tritt erstmals zusammen",
+     "summary": "Die im Rahmen des Gesetzes zur nationalen Solidarität und gesellschaftlichen Integration geschaffene parlamentarische Monitoring-Kommission hat unter Leitung von Parlamentspräsident Numan Kurtulmuş ihre Arbeit aufgenommen. Fünf Parteien entsandten Vertreter zu der konstituierenden Sitzung im türkischen Parlament. Bislang ferngebliebene Fraktionen wurden erneut zur personellen Mitarbeit aufgerufen.",
+     "category": "Parlament",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
+     "time": "2026-12-04T15:35:55+00:00"
+    },
+    {
+     "title": "Türkiye und EU beraten über Kriterien für die Visafreiheit",
+     "summary": "Die EU-Delegation hat bekanntgegeben, dass auf Fachebene Gespräche über eines der verbleibenden sechs Kriterien zur Visaliberalisierung für die Türkei stattgefunden haben. Im Mittelpunkt der Beratungen stand die Anpassung der türkischen Datenschutzgesetzgebung an europäische Standards. Der Dialog zur Erfüllung der übrigen Benchmarks soll in den kommenden Wochen fortgeführt werden.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/04/turkiye-ve-ab-arasinda-vize-serbestisi-icin-6-kriterden-1inin-ele-alindigi-aciklandi",
+     "time": "2026-12-04T17:39:23+01:00"
+    },
+    {
+     "title": "Hausarrest für TV-Journalisten Kürşad Oğuz verhängt",
+     "summary": "Im Zuge von Ermittlungen gegen das Medienhaus Halk TV ist gegen den Journalisten und Nachrichtenkoordinator Kürşad Oğuz Hausarrest angeordnet worden. Ein Ermittlungsrichter verhängte zudem ein Ausreiseverbot gegen den Medienschaffenden. Berufsverbände und Medienvertreter äußerten deutliche Kritik an den verhängten Meldeauflagen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+     "time": "2026-12-04T21:23:51+00:00"
+    },
+    {
+     "title": "Generaldirektion für Stiftungen leitet Prüfung der Diyanet-Stiftung ein",
+     "summary": "Die türkische Generaldirektion für Stiftungen hat eine formelle Untersuchung gegen die staatsnahe Diyanet-Stiftung eingeleitet. Anlass sind Berichte, wonach für den Gazastreifen gesammelte Spendengelder in Investmentfonds angelegt und Verluste erlitten worden sein sollen. Die Prüfer sollen nun die Buchhaltung und alle Portfoliotransaktionen der Organisation durchleuchten.",
+     "category": "Innenpolitik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/c539g4e8wzdko",
+     "time": "2026-12-04T14:38:01+00:00"
+    },
+    {
+     "title": "OECD mahnt zu anhaltend restriktiver Geldpolitik in der Türkei",
+     "summary": "Die OECD warnt in ihrem aktuellen Ausblick vor den Risiken einer verfrühten Zinssenkung durch die türkische Zentralbank. Ein zu rasches Nachlassen der geldpolitischen Straffung könne den Disinflationsprozess empfindlich gefährden, so die Organisation. Unter den 36 Mitgliedstaaten verzeichnet die Türkei weiterhin die höchsten Raten bei Gesamt-, Lebensmittel- und Kerninflation.",
+     "category": "Wirtschaftspolitik",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/oecd-turkiye-tahminini-guncelledi-enflasyon-yeniden-tetiklenebilir-2561949",
+     "time": "2026-12-04T14:43:00+03:00"
+    },
+    {
+     "title": "Fitch warnt vor Refinanzierungsrisiken türkischer Banken",
+     "summary": "Die Ratingagentur Fitch Ratings hat auf die hohe kurzfristige Auslandsschuld türkischer Kreditinstitute hingewiesen, die inzwischen 111,6 Milliarden US-Dollar erreicht hat. Zwar federe eine Devisenliquidität von rund 70 Milliarden Dollar das unmittelbare Risiko ab, dennoch bleibe der Sektor anfällig für externe Schocks. Bei einer längeren Verschlechterung der globalen Finanzierungsbedingungen drohe erhöhter Refinanzierungsdruck.",
+     "category": "Finanzmärkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/fitchten-turk-bankalarina-dis-borc-uyarisi-kisa-vadeli-borc-1116-2088141",
+     "time": "2026-12-05T02:36:05+03:00"
+    },
+    {
+     "title": "Millionenverlust in Geldmarktfonds löst Debatte im Finanzsektor aus",
+     "summary": "Der frühere türkische Wirtschaftsminister Nihat Zeybekci hat schwere Vorwürfe gegen eine Vermögensverwaltungsgesellschaft erhoben, nachdem er von 260 Millionen Lira Anlagekapital nur 4 Millionen zurückerhielt. Der Politiker kündigte an, rechtliche Schritte gegen die Verantwortlichen des Fonds einzuleiten. Der Vorfall heizt die Diskussion um die Regulierung und Kontrolle privater Investmentfonds in Türkiye an.",
+     "category": "Finanzsektor",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/fonda-256-milyon-lira-kaybetmis-akpli-zeybekci-bu-isin-pesini-birakmayacak/",
+     "time": "2026-12-04T20:47:45+00:00"
+    },
+    {
+     "title": "Regeln für kommunale Mietwohnungen der TOKİ in Kraft getreten",
+     "summary": "Die staatliche türkische Wohnungsbaubehörde TOKİ hat die Richtlinien für ihr neues soziales Mietwohnungsprogramm im Amtsblatt veröffentlicht. Das Regelwerk definiert konkrete Einkommensobergrenzen für Bewerber, Vorgaben für Mietanpassungen sowie Kündigungsmodalitäten. Mit dem Projekt soll der angespannte Wohnungsmarkt für einkommensschwache Haushalte entlastet werden.",
+     "category": "Wohnungsbau",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/toki-kiralik-sosyal-konutlarinda-sartlar-belli-oldu-iste-tum-kurallar-2561867",
+     "time": "2026-12-04T10:04:00+03:00"
+    },
+    {
+     "title": "Schwankungen bei den Goldreserven der türkischen Zentralbank",
+     "summary": "Aus den jüngsten Bilanzdaten der Zentralbank der Republik Türkiye geht ein Rückgang der Goldreserven um rund 60 Tonnen hervor. Marktbeobachter vermuten hinter der Bestandsveränderung gezielte Tauschgeschäfte oder Transaktionen zur Devisenbeschaffung. Analysten verfolgen die Umschichtungen in den offiziellen Währungsreserven mit erhöhter Aufmerksamkeit.",
+     "category": "Währungsreserven",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-nda-60-tonluk-altin-hareketi-rezervlerde-dikkat-ceken-tablo-2561887",
+     "time": "2026-12-04T11:09:00+03:00"
+    },
+    {
+     "title": "Kaspersky-Studie offenbart Lücken bei Datensicherung in der Türkei",
+     "summary": "Das Cybersicherheitsunternehmen Kaspersky hat eine Untersuchung zum Datensicherungsverhalten privater Internetnutzer in Türkiye vorgestellt. Obwohl ein beträchtlicher Anteil der Befragten bereits schwere Datenverluste erlitten hat, werden regelmäßige Backups nur unzureichend durchgeführt. Experten mahnen angesichts steigender Ransomware-Risiken zu automatisierten Sicherungskonzepten.",
+     "category": "IT-Sicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/kullanicilarin-veri-kaybi-ve-yedekleme-aliskanliklarina-yonelik-arastirma-sonuclari-yayinlandi-2562051",
+     "time": "2026-12-04T19:48:00+03:00"
+    },
+    {
+     "title": "Apple gibt Gewinner der App Store Awards 2026 bekannt",
+     "summary": "Der Technologiekonzern Apple hat aus 45 Finalisten insgesamt 17 Anwendungen und Spiele mit den diesjährigen App Store Awards ausgezeichnet. Zur besten iPhone-App des Jahres wurde eine Kamera-Software gekürt, die auf natürliche Bildverarbeitung statt generativer KI setzt. Weitere Auszeichnungen gingen an AR-Titel für Vision Pro sowie barrierefreie Alltagstools.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/2026-app-store-odulleri-aciklandi-iste-apple-in-bu-yilki-en-iyi-uygulama-ve-oyunlari-2561996",
+     "time": "2026-12-04T16:49:00+03:00"
+    },
+    {
+     "title": "Nokia-Bericht belegt Zunahme KI-gestützter Cyberangriffe",
+     "summary": "Der finnische Telekommunikationsausrüster Nokia warnt in seinem jüngsten Sicherheitsbericht vor einer neuen Qualität digitaler Angriffe auf globale Netzwerkinfrastrukturen. Kriminelle Akteure setzten vermehrt auf generative KI, um Schutzmechanismen automatisiert zu unterwandern und Angriffe zu skalieren. Netzbetreiber müssten ihre Sicherheitsarchitektur dringend auf KI-basierte Abwehrtechnologien umstellen.",
+     "category": "Netzwerke",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/nokia-yapay-zeka-raporu-siber-saldiri-h229988.html",
+     "time": "2026-12-04T18:06:38+03:00"
+    },
+    {
+     "title": "Russland erweitert Satelliten-Internetnetz Rasswet",
+     "summary": "Als Konkurrenz zum westlichen Starlink-Netzwerk hat Russland weitere Kommunikationssatelliten für sein weltraumgestütztes Internetsystem Rasswet in den erdnahen Orbit befördert. Die Raumfahrtbehörden meldeten den erfolgreichen Start und die Aufnahme erster Datenübertragungstests. Das System soll vor allem abgelegenen Regionen breitbandigen Internetzugang sichern.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/rusya-starlink-e-rakip-uydu-internet-agini-genisletiyor-2562048",
+     "time": "2026-12-04T19:04:00+03:00"
+    },
+    {
+     "title": "China plant Schutzregeln gegen emotionale Bindung an Roboter",
+     "summary": "Chinesische Aufsichtsbehörden haben einen Gesetzesentwurf vorgelegt, der einer übermäßigen emotionalen Bindung oder psychologischen Abhängigkeit von humanoiden KI-Robotern vorbeugen soll. Die Vorschriften verbieten Herstellern gezielte sentimentale Manipulationen durch generative Sprachmodelle. Systeme sollen künftig gesetzlich verpflichtet werden, Nutzer in regelmäßigen Abständen an ihren Maschinenstatus zu erinnern.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/cin-den-insanlarin-robotlara-asik-olmasinin-onune-gecmek-icin-yeni-tasari-2562043",
+     "time": "2026-12-04T18:45:00+03:00"
+    },
+    {
+     "title": "Galatasaray verteidigt Tabellenführung mit Heimsieg gegen Rizespor",
+     "summary": "Zum Auftakt des 14. Spieltags der Süper Lig hat Tabellenführer Galatasaray einen 3:2-Erfolg gegen Çaykur Rizespor verbucht. Durch eine Gelbe Karte kurz vor Spielende handelte sich Innenverteidiger Davinson Sanchez eine Sperre für die nächste Partie ein. Trainer Okan Buruk lobte den Kampfgeist, forderte mit Blick auf die kommenden Aufgaben jedoch mehr defensive Konzentration.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/rizespor-karsisinda-hata-yapmadi-galatasaray-3-puani-uc-golle-aldi-2562010",
+     "time": "2026-12-04T19:05:00+03:00"
+    },
+    {
+     "title": "Beşiktaş unterliegt Panathinaikos in der EuroLeague",
+     "summary": "Am 15. Spieltag der Basketball-EuroLeague musste sich Beşiktaş Fuzul vor heimischer Kulisse dem griechischen Spitzenklub Panathinaikos mit 72:84 geschlagen geben. Überschattet wurde die Begegnung von einer schweren Verletzung des Beşiktaş-Spielers Metecan Birsen. Cheftrainer Dusan Alimpijevic bemängelte im Anschluss den Einbruch seiner Mannschaft im Schlussviertel.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/besiktas-fuzul-panathinaikos-a-maglup-oldu-2562083",
+     "time": "2026-12-04T22:31:00+03:00"
+    },
+    {
+     "title": "Lucas Torreira zieht bei Galatasaray an Vereinslegende Hagi vorbei",
+     "summary": "Mit seinem 193. Pflichtspieleinsatz gegen Çaykur Rizespor hat Lucas Torreira einen Meilenstein in der Vereinsgeschichte von Galatasaray erreicht. Der uruguayische Mittelfeldakteur überholte die rumänische Klubikone Gheorghe Hagi und belegt nun Rang fünf der ausländischen Rekordspieler der Gelb-Roten. Die Fans feierten die Vereinstreue des Mittelfeldstrategen nach Spielende ausgiebig.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/lucas-torreira-hagi-yi-geride-birakti-2562068",
+     "time": "2026-12-04T20:59:00+03:00"
+    },
+    {
+     "title": "Galatasaray bangt vor AEK-Partie um Torjäger Osimhen",
+     "summary": "Vor dem europäischen Duell gegen AEK Athen hat Galatasaray-Cheftrainer Okan Buruk über den Genesungsfortschritt von Stürmerstar Victor Osimhen informiert. Die medizinische Abteilung überwache den Zustand des nigerianischen Nationalspielers täglich, um kein unnötiges Risiko einzugehen. Ein Einsatz im kommenden Spiel soll erst nach den abschließenden Trainingseinheiten entschieden werden.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/aek-maci-oncesi-okan-buruk-osimhen-in-son-durumunu-acikladi-2562103",
+     "time": "2026-12-04T23:16:00+03:00"
+    },
+    {
+     "title": "Arda Turan sieht Rote Karte bei Schachtar Donezk",
+     "summary": "Der türkische Cheftrainer Arda Turan ist im ukrainischen Ligaspiel seines Klubs Schachtar Donezk gegen Krywbas des Feldes verwiesen worden. Nach vehementen Protesten gegen Schiedsrichterentscheidungen schickte der Unparteiische Turan im zweiten Durchgang mit glatt Rot auf die Tribüne. Das Spiel endete unentschieden, womit Schachtar den vierten Punktverlust in Serie hinnehmen musste.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/arda-turan-i-cildirtan-karar-itiraz-sonrasi-kirmizi-kart-gordu-2562071",
+     "time": "2026-12-04T21:34:00+03:00"
+    },
+    {
+     "title": "Guide Michelin deckt erstmals die gesamte Gastronomie der Türkei ab",
+     "summary": "Die renommierte Gastronomie-Bibel Guide Michelin hat in ihrer nationalen Selektion für 2027 insgesamt 286 Restaurants in Türkiye ausgezeichnet. Landesweit erhielten 19 Lokale einen Michelin-Stern, während das Restaurant Teruar Urla in Izmir auf zwei Sterne aufgewertet wurde. Mit regionalen Neuzugängen aus ganz Anatolien unterstreicht der Führer die wachsende kulinarische Vielfalt des Landes.",
+     "category": "Gastronomie",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/04/michelin-rehberi-ilk-kez-tum-turkiyeyi-kapsadi-286-restoran-seckide",
+     "time": "2026-12-04T09:25:43+01:00"
+    },
+    {
+     "title": "Das Bildnis des Dorian Gray schließt Theaterfestival Istanbul ab",
+     "summary": "Zur feierlichen Abschlussvorstellung des 30. Theaterfestivals Istanbul hat die Neuinszenierung von Oscar Wildes 'Das Bildnis des Dorian Gray' Premiere gefeiert. Unter der Regie von Mehmet Birkiye überzeugte das Ensemble mit den Hauptdarstellern Salih Bademci und Engin Hepileri auf der Bühne des Zorlu PSM. Die Adaption setzte auf eine moderne Ästhetik und ein prägnant inszeniertes Chorelement.",
+     "category": "Theater",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/oscar-wilde-in-olumsuz-eseri-yeniden-sahnede-mehmet-birkiye-yonetimindeki-dorian-gray-in-portresi-izleyiciyle-bulustu-2562078",
+     "time": "2026-12-04T23:05:00+03:00"
+    },
+    {
+     "title": "Istanbuler Staatsoper kündigt feierliche Puccini-Gala im AKM an",
+     "summary": "In Kooperation mit dem italienischen Kulturinstitut veranstaltet die Staatsoper Istanbul am 9. Dezember ein Gala-Konzert zu Ehren von Giacomo Puccini im Atatürk-Kulturzentrum. Unter der Leitung des Dirigenten Elio Orciuolo treten die Sopranistin Valeria Sepe und der Tenor Deniz Leone auf. Das Programm umfasst Höhepunkte aus Meisterwerken wie Tosca, La Boheme und Madama Butterfly.",
+     "category": "Oper",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/puccini-nin-opera-eserleri-akm-de-gala-konserinde-seslendirilecek-2562077",
+     "time": "2026-12-04T22:16:00+03:00"
+    },
+    {
+     "title": "Preisgekrönter Autorenfilm feiert Kinostart in der Türkei",
+     "summary": "Der Spielfilm 'Karanlıkta Islık Çalanlar' der Regisseurin Pınar Yorgancıoğlu ist landesweit in den türkischen Kinos angelaufen. Das Werk hatte zuvor auf nationalen und internationalen Festivals zahlreiche Preise errungen und positive Kritiken erhalten. Der von Bir Film vertriebene Arthouse-Streifen thematisiert soziale Spannungsfelder mit einer eigenwilligen Erzählweise.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/karanlikta-islik-calanlar-vizyona-girdi-2562017",
+     "time": "2026-12-04T17:35:00+03:00"
+    },
+    {
+     "title": "Ausstellung in historischer Villa würdigt Größen der türkischen Literatur",
+     "summary": "Im Kulturzentrum Taş Konak in Istanbul ist die Ausstellung 'Die ihren Weg durch Taş Konak nahmen' eröffnet worden. Die Schau widmet sich dem Erbe bedeutender türkischer Literaten wie Yahya Kemal Beyatlı, Halit Ziya Uşaklıgil und der Dichterin Nigar Hanım. Historische Handschriften, persönliche Briefe und zeitgenössische Dokumente veranschaulichen die Literaturszene des frühen 20. Jahrhunderts.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/04/edebiyatin-iz-birakan-isimleri-100-yillik-tas-konakta-bulusuyor",
+     "time": "2026-12-04T10:45:17+01:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "088cab111c3ba651",
+   "overview": "Das Weltgeschehen wird maßweise von den intensiven Anhörungen von Nvidia-Chef Jensen Huang im US-Kongress und den Erschütterungen an den KI-Märkten geprägt, während die wirtschaftlichen und geopolitischen Folgen des Nahen-Osten-Krieges sich verschärfen. Die US-Außenpolitik und innenpolitische Kontroversen stehen im Fokus der internationalen Öffentlichkeit, während in Europa und Asien Sicherheits-, Migrations- und Energiefragen dominieren. In der Kulturwelt sorgen unterdessen der Abschied von Branchenlegenden und neue wegweisende Veröffentlichungen für Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Geiselnahme an kanadischem Bergwerk in Pakistan",
+     "summary": "Bei einer Geiselnahme durch Separatisten an einem von Kanada betriebenen Minenprojekt in Pakistan befinden sich mindestens zwei Australier und zwei Südafrikaner unter den Verschleppten. Der Vorfall hat in der Region einen Großeinsatz ausgelöst, während Rettungsbemühungen anlaufen.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501",
+     "time": "2026-12-05T04:04:00+00:00"
+    },
+    {
+     "title": "Äthiopien führt nach Verfassungsänderung Präsidialsystem ein",
+     "summary": "Das äthiopische Parlament hat eine umfassende Verfassungsänderung gebilligt, die das Land von einem parlamentarischen in ein präsidentielles System umwandelt. Damit ist der Weg frei für den amtierenden Premierminister Abiy Ahmed, als erster Präsident an der Macht zu bleiben.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
+     "time": "2026-12-04T22:03:42+00:00"
+    },
+    {
+     "title": "Russland zitiert britische und französische Botschafter ein",
+     "summary": "Das russische Außenministerium hat die Botschafter des Vereinigten Königreichs und Frankreichs wegen eines angeblichen, von westlichen Regierungen als Fälschung zurückgewiesenen Gesprächsprotokolls einbestellt. In dem angeblichen Dokument ging es um eine Verlängerung des Krieges in der Ukraine.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+     "time": "2026-12-04T16:30:03+00:00"
+    },
+    {
+     "title": "Flugzeug wirft Flugblätter und Kartoffelpüree über Havanna ab",
+     "summary": "Ein Kleinflugzeug ist über der kubanischen Hauptstadt Havanna geflogen und hat dabei Flugblätter mit der Forderung nach Unabhängigkeit sowie Päckchen mit Instant-Kartoffelpüree abgeworfen. Kubas Präsident Miguel Diaz-Canel verurteilte den Vorfall als offene Verletzung des Luftraums.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+     "time": "2026-12-04T21:16:54+00:00"
+    },
+    {
+     "title": "Ehemaliger US-Sicherheitsberater Bolton zu Haftstrafe verurteilt",
+     "summary": "Trumps früherer nationaler Sicherheitsberater John Bolton ist wegen des unbefugten Besitzes und Umgangs mit als geheim eingestuften Tagebucheinträgen zu sechs Monaten Haft verurteilt worden. Das Gericht betonte, er hätte es besser wissen müssen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+     "time": "2026-12-05T03:48:08+00:00"
+    },
+    {
+     "title": "US-Arbeitsmarkt verzeichnet überraschenden Stellenabbau im November",
+     "summary": "Die US-Wirtschaft hat im November überraschend 6.000 Arbeitsplätze abgebaut, während Ökonomen zuvor mit einem Stellenzuwachs von 90.000 gerechnet hatten. Die Arbeitslosenquote sank indes leicht auf 4,0 Prozent.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+     "time": "2026-12-04T14:59:42+00:00"
+    },
+    {
+     "title": "OECD warnt vor KI-Marktchrash und Nahost-Kriegsfolgen",
+     "summary": "Die Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) hat gewarnt, dass der globalen Wirtschaft ein durch künstliche Intelligenz ausgelöster Börsencrash und die Folgen des Konflikts im Nahen Osten drohen. Energiepreisschocks könnten das weltweite Wachstum dämpfen.",
+     "category": "Weltwirtschaft",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+     "time": "2026-12-04T10:00:42+00:00"
+    },
+    {
+     "title": "Großbritannien schaltet 1,2 Milliarden Pfund für Bergarbeiter-Pensionen frei",
+     "summary": "Tausende ehemalige Bergarbeiter in Großbritannien erhalten höhere Pensionen, nachdem die Regierung zugestimmt hat, einen Fonds im Wert von 1,2 Milliarden Pfund freizugeben. Damit endet nach jahrzehntelangem Einsatz ein historisches Unrecht.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+     "time": "2026-12-04T23:38:44+00:00"
+    },
+    {
+     "title": "Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen CEO Huang",
+     "summary": "Der Chipgigant Nvidia hat angekündigt, die Einreichung seines Quartalsberichts bei der US-Börsenaufsicht zu verschieben. Grund dafür ist eine laufende interne Untersuchung des Vorstands gegen CEO Jensen Huang im Zusammenhang mit möglichen Exportkontrollverstößen.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+     "time": "2026-12-04T22:58:14+00:00"
+    },
+    {
+     "title": "Christine Lagarde soll Weltwirtschaftsforum in Davos leiten",
+     "summary": "Nach dem Auslaufen ihrer Amtszeit bei der EZB ist Christine Lagarde zur neuen Leiterin des Weltwirtschaftsforums (WEF) in Davos gewählt worden, sofern ihre bisherige Institution zustimmt. Die Spitzenpolitikerin gilt seit langem als eine der einflussreichsten Frauen der Welt.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521",
+     "time": "2026-12-04T20:03:00+00:00"
+    },
+    {
+     "title": "Nvidia-Chef räumt in hitziger Senatsanhörung Chip-Schmuggel ein",
+     "summary": "Nvidia-Chef Jensen Huang sah sich in einer strengen Anhörung im US-Senat harten Fragen zu Chip-Schmuggel nach China und nationalen Sicherheitsbedenken gegenüber. Die Abgeordneten kritisierten die Kontrollmechanismen des Unternehmens scharf.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+     "time": "2026-12-04T12:41:08+00:00"
+    },
+    {
+     "title": "Kalifornien gibt verärgerten Chatbot-Kunden Recht auf menschlichen Agenten",
+     "summary": "Große Unternehmen in Kalifornien müssen ab 2027 innerhalb von 15 Minuten einen echten Kundendienstmitarbeiter vermitteln oder einen Rückruf anbieten können. Damit soll dem Frust über automatisierte Chatbots entgegengewirkt werden.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "time": "2026-12-04T22:52:03+00:00"
+    },
+    {
+     "title": "Tech-Giganten einigen sich nach Treffen mit dem König auf KI-Prinzipien",
+     "summary": "Führende Technologieunternehmen haben sich auf zehn Grundsätze für eine verantwortungsvolle und menschenzentrierte KI-Entwicklung geeinigt. Die sogenannten Dumfries House Principles wurden nach Gesprächen mit dem britischen König verabschiedet.",
+     "category": "Technologie",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+     "time": "2026-12-04T18:26:00+00:00"
+    },
+    {
+     "title": "Google Chrome stellt Vertrauen in gängige HTTPS-Zertifikate im März ein",
+     "summary": "Google beschleunigt den Übergang zu post-quantumsicheren HTTPS-Standards und wird ab März bestimmte gängige Zertifikate nicht mehr unterstützen. Webseitenbetreiber müssen ihre Verschlüsselungssysteme entsprechend anpassen.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "time": "2026-12-04T20:09:20+00:00"
+    },
+    {
+     "title": "Startup für Militärroboter steckt nach Entlassungen in der Krise",
+     "summary": "Ein auf Roboter-Soldaten spezialisiertes Start-up steht vor dem Zusammenbruch, nachdem ein Mitgründer entlassen wurde und Gehälter ausblieben. Eine Klage wirft der Führungsebene schwere Verfehlungen vor.",
+     "category": "Verteidigung",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "time": "2026-12-04T20:37:49+00:00"
+    },
+    {
+     "title": "Judd Trump schlägt Ronnie O'Sullivan bei UK Championship",
+     "summary": "Judd Trump hat den favorisierten Ronnie O'Sullivan im Viertelfinale der UK Championship in York mit 6:4 geschlagen und ist in die nächste Runde eingezogen. Das Turnier ist derweil stark von chinesischen Spielern geprägt.",
+     "category": "Snooker",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/judd-trump-ronnie-osullivan-chang-bingyu-uk-championship-snooker",
+     "time": "2026-12-05T00:46:18+00:00"
+    },
+    {
+     "title": "15-jährige Australierin bricht 58 Jahre alten U20-Rekord",
+     "summary": "Die erst 15-jährige Charlotte Ehioghae hat bei den australischen Schulmeisterschaften den 58 Jahre alten U20-Rekord über 200 Meter von Raelene Boyle gebrochen. Damit lief sie in die ewigen Bestenlisten der unter 18-jährigen Sprinterinnen.",
+     "category": "Leichtathletik",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record",
+     "time": "2026-12-05T03:17:33+00:00"
+    },
+    {
+     "title": "Lani Pallister holt Freistil-Gold bei Kurzbahn-WM in Peking",
+     "summary": "Die australische Schwimmerin Lani Pallister hat bei den Kurzbahn-Weltmeisterschaften in Peking nach den Titeln über 400 und 800 Meter auch über 1500 Meter Gold gewonnen. Den Weltrekord verpasste die 24-Jährige dabei nur knapp.",
+     "category": "Schwimmen",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/05/lani-pallister-short-course-championships-swimming-1500m-freestyle-gold",
+     "time": "2026-12-04T22:32:52+00:00"
+    },
+    {
+     "title": "Bayern München erobert Tabellenführung in der Bundesliga zurück",
+     "summary": "Bayern München hat sich durch einen knappen 1:0-Auswärtssieg beim Aufsteiger Paderborn die Tabellenführung in der Fußball-Bundesliga zurückgeholt. Ersatztorhüter Sven Ulreich zeigte dabei eine herausragende Leistung.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+     "time": "2026-12-04T23:05:26+00:00"
+    },
+    {
+     "title": "Spannendes Remis bei der Schach-Weltmeisterschaft",
+     "summary": "Javokhir Sindarov hat in einer dramatischen neunten Partie gegen Gukesh Dommaraju ein Remis erkämpft und seinen Zwei-Punkte-Vorsprung bei der Schach-Weltmeisterschaft verteidigt. Das Turnier wird unterdessen von rechtlichen Problemen des FIDE-Präsidenten überschattet.",
+     "category": "Schach",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
+     "time": "2026-12-04T19:35:56+00:00"
+    },
+    {
+     "title": "Donald Trump begnadigt Jazz-Legende Billie Holiday posthum",
+     "summary": "US-Präsident Donald Trump hat der legendären Jazzsängerin Billie Holiday fast 80 Jahre nach ihrer Verurteilung wegen Drogenbesitzes eine posthum wirksame Begnadigung ausgesprochen. Holiday hatte mit ihrem Protestsong 'Strange Fruit' gegen Rassismus weltweite Bekanntheit erlangt.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+     "time": "2026-12-05T02:04:44+00:00"
+    },
+    {
+     "title": "Die Filmwelt erinnert an den unverwechselbaren Stil von Michael Caine",
+     "summary": "Nach dem Tod der britischen Filmikone Michael Caine im Alter von 93 Jahren würdigen Weggefährten und Kritiker seinen herausragenden Einfluss auf Kino und Mode. Caine prägte Generationen von Schauspielern durch sein charismatisches Auftreten.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
+     "time": "2026-12-04T15:34:59+00:00"
+    },
+    {
+     "title": "Dior veranstaltet erste Modenschau in Irland",
+     "summary": "Das Modehaus Dior hat in der historischen Bibliothek des Trinity College in Dublin seine erste Modenschau überhaupt in Irland abgehalten. Kreativdirektor Jonathan Anderson präsentierte dabei traditionelle irische Leinen- und Tweed-Stoffe.",
+     "category": "Mode",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+     "time": "2026-12-04T19:14:04+00:00"
+    },
+    {
+     "title": "Celine Dion kündigt erste UK-Konzerte nach acht Jahren an",
+     "summary": "Nach überstandenen gesundheitlichen Problemen und einer gefeierten Rückkehr hat die kanadische Sängerin Celine Dion angekündigt, wieder in Großbritannien aufzutreten. Es sind ihre ersten Konzerte im Land seit acht Jahren.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o",
+     "time": "2026-12-04T12:01:14+00:00"
+    },
+    {
+     "title": "Designer Sir Paul Smith stiftet Nachlass an Stiftung",
+     "summary": "Der britische Stardesigner Sir Paul Smith, der seine Karriere in einem kleinen Laden in Nottingham begann, hat angekündigt, seinen gesamten Nachlass einer Stiftung zur Förderung junger Talente zu vermachen.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
+     "time": "2026-12-04T12:37:44+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "e482564178a7c9bd",
+   "overview": "In Japan prägen Entwicklungen in den Bereichen Wirtschaft, Technologie und Sicherheit das aktuelle Nachrichtengeschehen. Der geplante Führungswechsel bei Honda und staatliche KI-Investitionen beschleunigen den industriellen und technologischen Wandel, während Datenschutzvorfälle und Währungsschwankungen Risiken für die wirtschaftliche Stabilität bergen. Im Sport stehen unterdessen Saisonvorbereitungen und Spielerwechsel im Vordergrund.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Japan verringert Personal der Bodenselbstverteidigungskräfte um 10.000",
+     "summary": "Die japanische Regierung hat beschlossen, das Personal der Bodenselbstverteidigungskräfte im Laufe des nächsten Jahrzehnts um 10.000 Personen zu reduzieren. Diese geplante Verkleinerung und Umstrukturierung wird in drei wichtige nationale Sicherheitsdokumente aufgenommen, die in diesem Monat überarbeitet werden.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
+     "time": "2026-12-05T09:29:00+09:00"
+    },
+    {
+     "title": "Russischer Hubschrauber nahe Senkaku-Inseln: Japan lässt Kampfjets aufsteigen",
+     "summary": "Nachdem ein von einem russischen Kriegsschiff gestarteter Militärhubschrauber in der Nähe der Senkaku-Inseln geflogen war, hat Japan Kampfjets zur Abwehr entsandt. Es handelt sich hierbei um den ersten derartigen Flug in der Region seit mehr als zehn Jahren.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+     "time": "2026-12-05T11:07:00+09:00"
+    },
+    {
+     "title": "Von Großbritannien sanktionierter russischer Spion ist nach Japan zurückgekehrt",
+     "summary": "Die Rückkehr des von Großbritannien sanktionierten russischen Spions Maxim Filchenkov nach Japan hat für Aufsehen gesorgt. Dies verdeutlicht die Herausforderungen für Premierministerin Sanae Takaichi, die den Ruf Japans als Zufluchtsort für Spione beseitigen will.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/russia-spy-japan-return/",
+     "time": "2026-12-05T10:00:00+09:00"
+    },
+    {
+     "title": "Premierministerin Takaichi führt erneut Spendenrangliste an",
+     "summary": "Die Parteivorsitzende der Liberaldemokratischen Partei und Premierministerin Sanae Takaichi hat im Jahr 2025 die höchsten politischen Spenden unter den Parteichefs erzielt. Damit belegt die LDP-Chefin diesen Platz bereits im zwölften Jahr in Folge.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+     "time": "2026-12-05T09:24:00+09:00"
+    },
+    {
+     "title": "Japanese American National Museum in Los Angeles zeigt neue Dauerausstellung",
+     "summary": "Vor der Wiedereröffnung des Museums in Los Angeles, das Dokumente über japanische Einwanderer sammelt, wurde eine neue Dauerausstellung der Presse vorgestellt. Diese konzentriert sich vor allem auf Rassismus und Demokratie in der Geschichte der Nikkei.",
+     "category": "Kultur",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86732",
+     "time": "2026-12-05T12:46:58+09:00"
+    },
+    {
+     "title": "Führungswechsel bei Honda: Direktor Shikama soll an die Spitze rücken",
+     "summary": "Bei Honda steht ein Generationenwechsel bevor: Der 49-jährige Direktor Tomokazu Shikama, der bisher die Entwicklung von Spitzentechnologien leitete, soll zum neuen Präsidenten aufsteigen. Dieser Schritt unterstreicht den Fokus des Automobilkonzerns auf zukünftige Innovationen.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Asahi Shimbun Business",
+     "url": "https://www.asahi.com/articles/ASVD511X4VD5ULFA004M.html?ref=rss",
+     "time": "2026-12-05T13:00:00+09:00"
+    },
+    {
+     "title": "Yen bleibt nach US-Japan-Gesprächen unter Abwärtsdruck",
+     "summary": "Der japanische Yen gab nach Gesprächen zwischen den Finanzministern beider Länder weiter nach und handelte bei rund 161 Yen pro Dollar. Angesichts anstehender US-Arbeitsmarktdaten droht der japanischen Währung das Risiko weiterer Verluste.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/",
+     "time": "2026-12-05T09:25:00+09:00"
+    },
+    {
+     "title": "Rakuten Securities erwägt Entschädigung nach Datenleck",
+     "summary": "Nach einem schwerwiegenden Datenleck prüft Rakuten Securities Entschädigungszahlungen für die betroffenen Kunden. Ein aus Experten des Mutterkonzerns und der Mizuho Financial Group zusammengesetztes Untersuchungsteam soll das volle Ausmaß des Vorfalls ermitteln.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/crime-legal/rakuten-securities-compensation-data-breach/",
+     "time": "2026-12-05T09:24:00+09:00"
+    },
+    {
+     "title": "Japan verkürzt Lagerzeit für staatliche Reisreserven auf drei Jahre",
+     "summary": "Die japanische Regierung plant, die Lagerzeit für staatlich bevorrateten Reis von fünf auf drei Jahre zu verkürzen. Diese Maßnahme soll dazu beitragen, Qualitätsprüfungen zu beschleunigen und flexibler auf eventuelle Versorgungsengpässe zu reagieren.",
+     "category": "Landwirtschaft",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-stockpiled-rice-storage-period/",
+     "time": "2026-12-05T10:17:00+09:00"
+    },
+    {
+     "title": "LINE Yahoo hat unbefugt Daten an externe Unternehmen weitergegeben",
+     "summary": "LINE Yahoo hat eingeräumt, über einen Zeitraum von fast sechs Jahren E-Mail-Adressen und Betreffzeilen von Nutzern ohne deren Zustimmung an externe Firmen übermittelt zu haben. Dieser Vorfall wirft erneut Fragen zum Datenschutz bei großen Plattformen auf.",
+     "category": "Technologie",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+     "time": "2026-12-05T01:26:00+09:00"
+    },
+    {
+     "title": "Japanische Regierung will KI-Einsatz in essenziellen Diensten beschleunigen",
+     "summary": "Die japanische Regierung wird in Kürze einen Aktionsplan zur weiteren Förderung künstlicher Intelligenz in der Gesellschaft vorlegen. Der Plan sieht vor, den Einsatz von KI insbesondere in systemrelevanten Bereichen wie dem Gesundheitswesen und dem Katastrophenschutz zu beschleunigen.",
+     "category": "Politik",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+     "time": "2026-12-05T11:52:00+09:00"
+    },
+    {
+     "title": "Wettbewerb beim kostenlosen Auslandsroaming unter Japans Mobilfunkanbietern verschärft sich",
+     "summary": "Rakuten Mobile hat das kostenlose Datenvolumen für das Auslandsroaming auf 10 Gigabyte verfünffacht. Ermöglicht wurde diese Ausweitung durch direkte Verhandlungen mit ausländischen Netzbetreibern zur Kostensenkung, was den Konkurrenzdruck im Telekommunikationsmarkt erhöht.",
+     "category": "Telekommunikation",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
+     "time": "2026-12-05T11:28:00+09:00"
+    },
+    {
+     "title": "YouTube schließt rein KI-generierte Musik von Einnahmen aus",
+     "summary": "YouTube kündigte an, vollständig durch künstliche Intelligenz erstellte Musikstücke schrittweise von der Ausschüttung von Abonnementeinnahmen auszuschließen. Zudem führt die Google-Tochter branchenerste Tools zur Erkennung von KI-Stimmimitationen ein, um menschliche Künstler zu schützen.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+     "time": "2026-12-05T09:29:59+09:00"
+    },
+    {
+     "title": "PFU kündigt auf 300 Stück limitierte Alugräser-HHKB-Tastatur an",
+     "summary": "Anlässlich des 30-jährigen Jubiläums der HHKB-Reihe bringt PFU das Sondermodell 'HHKB Professional Elite' auf den Markt. Die auf 300 Exemplare limitierte Tastatur aus CNC-gefrästem Aluminium wird ab dem 7. Dezember über den hauseigenen Onlineshop vertrieben.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2162103.html",
+     "time": "2026-12-04T17:02:54+09:00"
+    },
+    {
+     "title": "Google stellt Echtzeit-Sprachmodell 'Gemini 4 Live' vor",
+     "summary": "Google hat mit 'Gemini 4 Live' und 'Gemini 4 Live Translate' neue Echtzeit-Sprach- und Übersetzungsmodelle mit stark reduzierter Latenz vorgestellt. Die Technologien werden schrittweise in Google-Anwendungen, die Websuche sowie Google Meet integriert.",
+     "category": "KI",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+     "time": "2026-12-04T15:54:06+09:00"
+    },
+    {
+     "title": "J1 League: Tabellenführer FC Tokyo schlägt Kawasaki Frontale",
+     "summary": "Am 18. Spieltag der japanischen J1 League hat Tabellenführer FC Tokyo auswärts gegen Kawasaki Frontale mit 1:0 gewonnen. Damit baute das Team seine Serie ohne Niederlage auf 17 Spiele aus und schraubte sein Punktekonto auf 41 Zähler nach oben.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86654",
+     "time": "2026-12-05T00:43:44+09:00"
+    },
+    {
+     "title": "Baseballspieler-Gewerkschaft droht bei Cyber-Mobbing mit rechtlichen Schritten",
+     "summary": "Die Gewerkschaft der japanischen Profi-Baseballspieler hat angekündigt, gegen Online-Diffamierungen und Hasskommentare künftig konsequent juristisch vorzugehen. Damit reagieren die Sportler auf die zunehmenden Belästigungen im Internet.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Asahi Shimbun Sports",
+     "url": "https://www.asahi.com/articles/ASVCS0PNSVCSUTQP011M.html?ref=rss",
+     "time": "2026-12-05T11:32:48+09:00"
+    },
+    {
+     "title": "Masami Ihara wird neuer Nationalteamdirektor des japanischen Fußballverbands",
+     "summary": "Der japanische Fußballverband JFA hat die Ernennung des ehemaligen Nationalspielers Masami Ihara zum neuen Direktor für die Nationalmannschaften bekannt gegeben. In dieser Funktion übernimmt er die organisatorische Gesamtverantwortung für die Auswahlteams.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86591",
+     "time": "2026-12-04T21:04:04+09:00"
+    },
+    {
+     "title": "Zu den Chicago Cubs gewechselter Teruaki Sato zurück in Japan",
+     "summary": "Der von den Hanshin Tigers in die MLB zu den Chicago Cubs gewechselte Baseballspieler Teruaki Sato gab nach seiner Rückkehr nach Japan eine Pressekonferenz. Dabei betonte er, dass er die einzigartige Atmosphäre und die Unterstützung im Koshien-Stadion nie vergessen werde.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86253",
+     "time": "2026-12-04T14:05:04+09:00"
+    },
+    {
+     "title": "Schulbaseballverband diskutiert Einführung von 7-Inning-Spielen weiter",
+     "summary": "Der Präsident des japanischen Schulbaseballverbands, Satoshi Kitamura, erklärte auf einer Pressekonferenz, dass die Debatte über die Einführung eines 7-Inning-Formats fortgesetzt wird. Der Verband begründete dies damit, dass der Sinn der Regel noch nicht ausreichend in der Öffentlichkeit verankert sei.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86616",
+     "time": "2026-12-04T21:30:07+09:00"
+    },
+    {
+     "title": "Spezialprojekt für 'Chiikawa' bei traditionsreicher Silvestershow Kouhaku",
+     "summary": "In der traditionsreichen Silvester-Musikshow Kouhaku Uta Gassen ist ein Sondersegment für die beliebten Figuren Chiikawa, Hachiware und Usagi geplant. Die Charaktere werden im Rahmen der NHK-Sendung auftreten und für Unterhaltung sorgen.",
+     "category": "Fernsehen",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD422JDVD4UCVL00KM.html?ref=rss",
+     "time": "2026-12-04T16:00:00+09:00"
+    },
+    {
+     "title": "Go-Spieler Kotaro Fukuoka gewinnt Oza-Titel und wird Doppelter Titelträger",
+     "summary": "Im traditionsreichen Go-Turnier hat Kotaro Fukuoka seinen Kontrahenten Ryo Ichiriki besiegt und sich den Oza-Titel gesichert. Damit hält Fukuoka nun zwei bedeutende Titel gleichzeitig, während für Ichiriki lediglich der Tengen-Titel verbleibt.",
+     "category": "Spiele",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD43CQ5VD4UCVL03LM.html?ref=rss",
+     "time": "2026-12-04T19:21:40+09:00"
+    },
+    {
+     "title": "Kinofilm 'VIVANT' knackt am ersten Tag Millionenmarke bei Zuschauern",
+     "summary": "Der mit Spannung erwartete Kinofilm 'VIVANT' hat bereits an seinem ersten Tag mehr als eine Million Zuschauer in die Kinos gelockt. Hauptdarsteller Masato Sakai und das Filmteam feierten diesen erfolgreichen Start bei einer Sonderveranstaltung.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html?ref=rss",
+     "time": "2026-12-04T18:42:23+09:00"
+    },
+    {
+     "title": "Vor 70 Jahren in Nara ausgegrabenes Gefäß könnte aus der Fujiwara-Zeit stammen",
+     "summary": "Ein archäologischer Fund aus Nara, der vor rund 70 Jahren entdeckt wurde, erweist sich möglicherweise als eines der ältesten Bestattungsgefäße aus der Fujiwara-Palastzeit in Japan. Der Fund hat eine hohe historische Bedeutung für die Forschung.",
+     "category": "Archäologie",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD425RVVD4POMB009M.html?ref=rss",
+     "time": "2026-12-04T08:00:00+09:00"
+    },
+    {
+     "title": "M-1 Grand Prix 2026: Neun Finalisten für den Comedy-Wettbewerb stehen fest",
+     "summary": "Nach einem hart umkämpften Halbfinale wurden die neun Finalisten des renommierten japanischen Comedy-Wettbewerbs M-1 Grand Prix 2026 bekannt gegeben. Die Veranstaltung gilt als wichtigstes Sprungbrett für japanische Stand-up-Duos.",
+     "category": "Unterhaltung",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD40GTSVD4UCVL01BM.html?ref=rss",
+     "time": "2026-12-04T12:00:00+09:00"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1063 @@
+{
+ "date": "2026-12-05",
+ "updatedAt": "2026-12-05T05:15+01:00",
+ "lang": "tr",
+ "countries": [
+  {
+   "code": "de",
+   "key": "2136a3f462fb043d",
+   "overview": "Almanya gündeminde iç siyasi tartışmalar, ekonomi ve enerji altyapısındaki gelişmeler öne çıkıyor. Federal Hükümet içerisindeki vergi reformu tartışmaları ve Sachsen-Anhalt eyaletindeki hükümet arayışları iç siyasetin odak noktasını oluştururken, 'Ultranet' hattının devreye girmesi enerji geçişi açısından kritik bir adım oldu. Öte yandan, Alman müzik dünyasının efsanevi ismi Ralph Siegel'in vefatı kültür camiasını derinden sarstı.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Klingbeil'den Birlik partilerine vergi reformu uyarısı",
+     "summary": "Federal Maliye Bakanı Lars Klingbeil, koalisyon ortağı CDU/CSU'yu planlanan gelir vergisi reformunu bloke etmemeleri konusunda uyardı. Reformun zamanında hayata geçirilmesi gerektiğini belirten Klingbeil, özellikle çocuk parasındaki artışın geciktirilmemesini istedi. Birlik partileri ise onay için başka reform adımlarının da atılmasını talep ediyor.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/politik/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097#ref=rss",
+     "time": "2026-12-05T01:35:00+01:00"
+    },
+    {
+     "title": "İçişleri bakanlarından insansız hava araçlarıyla mücadele kararı",
+     "summary": "İçişleri bakanları sonbahar konferansında federal yönetim ile eyaletlerin gelecekte insansız hava araçlarıyla mücadelede daha yakın iş birliği yapması kararını aldı. Konferansta ayrıca sığınaklar konusu ele alındı. Öte yandan bakanlar, yılbaşı havai fişek yasakları konusunda uzlaşma sağlayamadı.",
+     "category": "İç Siyaset",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+     "time": "2026-12-04T15:41:17+01:00"
+    },
+    {
+     "title": "Sachsen-Anhalt'ta başbakanlık için Grimm-Benne adı",
+     "summary": "Sachsen-Anhalt eyaletinde önümüzdeki hafta yapılacak hükümet kuruluşu öncesinde SPD ve Yeşiller, Sosyal İşler Bakanı Petra Grimm-Benne'yi başbakan adayı olarak belirledi. Demokratik merkez oylarına talip olan bu öneriye BSW ve CDU'nun bazı kanatları mesafeli yaklaşıyor. Amaç ise olası bir aşırı sağcı hükümetin önünü kesmek.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+     "time": "2026-12-04T11:44:07+01:00"
+    },
+    {
+     "title": "Almanya'da PISA çalışmasının 25. yılı",
+     "summary": "İlk 'PISA şokunun' üzerinden 25 yıl geçerken, Alman eğitim sistemindeki iniş çıkışlar yeniden masaya yatırıldı. İlk şokun ardından sağlanan iyileşmelere rağmen son yıllarda performansların yeniden düştüğü belirtiliyor. Uzmanlar kalıcı bir trend değişiminin nasıl sağlanabileceğini tartışıyor.",
+     "category": "Eğitim",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
+     "time": "2026-12-04T18:27:28+01:00"
+    },
+    {
+     "title": "Sağlık Bakanı Linnemann'dan uzman doktor randevusu planı",
+     "summary": "Sağlık Bakanı Linnemann, acil durumlarda yedi gün içinde uzman doktor randevusu alınabilmesini sağlayacak yasal bir garanti planlıyor. Yeni düzenlemede aile hekimlerinin kilit bir rol üstlenmesi öngörülüyor. Sistemin işleyişine ve ne zaman yürürlüğe gireceğine dair çalışmalar sürüyor.",
+     "category": "Sağlık",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
+     "time": "2026-12-04T11:53:33+01:00"
+    },
+    {
+     "title": "Kuzey-Güney 'elektrik otobanı' Ultranet devreye girdi",
+     "summary": "Almanya'nın enerji dönüşümünde önemli bir adım atılarak 340 kilometre uzunluğundaki Ultranet elektrik hattı törenle hizmete açıldı. Hat, Kuzey Ren-Vestfalya ile Baden-Württemberg arasında enerji naklini sağlayacak ve ilerleyen süreçte kuzeydeki rüzgar enerjisini güneye taşıyacak. Bu gelişme ülkenin yenilenebilir enerji hedeflerini destekliyor.",
+     "category": "Enerji",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+     "time": "2026-12-04T12:34:42+01:00"
+    },
+    {
+     "title": "Bayer, ABD yönetimiyle anlaştı: Gümrük vergisi ödememeyi bekliyor",
+     "summary": "ABD Başkanı Trump'ın özellikle ilaç sektörünü hedef alan gümrük vergisi tehditlerinin ardından, merkezi Leverkusen'de bulunan Bayer şirketi ABD yönetimiyle uzlaşmaya vardı. Şirket, gelecekte ABD'ye yönelik ihracatta herhangi bir gümrük vergisi ödemek zorunda kalmayacağını öngörüyor.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/wirtschaft/article6b1299bc66480c799eaa47e9/einigung-mit-trump-bayer-geht-davon-aus-kuenftig-keine-us-zoelle-zu-zahlen.html",
+     "time": "2026-12-05T00:00:12+00:00"
+    },
+    {
+     "title": "Porsche'de yönetim değişikliği: Satış Müdürü Matthias Becker görevden ayrılıyor",
+     "summary": "Spor otomobil üreticisi Porsche yönetim kadrosunda değişikliğe gidiyor. Satış Sorumlusu Matthias Becker şirketten ayrılmak durumunda kalıyor. Lüks otomobil üreticisi halihazırda Çin pazarındaki ciddi satış düşüşlerinden olumsuz etkileniyor.",
+     "category": "Otomotiv",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f#ref=rss",
+     "time": "2026-12-04T14:23:00+01:00"
+    },
+    {
+     "title": "Konut inşasına ulusal çapta öncelik veriliyor",
+     "summary": "Birlik partileri ve SPD'nin meclis grupları, yeni konutların daha hızlı inşa edilmesini ve harabe binaların kamulaştırılabilmesini öngören bir inşaat hukuku reformu taslağı üzerinde uzlaştı. Yapılan düzenlemelerle konut yapımına doğa koruma kuralları karşısında bile öncelik tanınması öngörülüyor.",
+     "category": "Gayrimenkul",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/wohnungsbau-bekommt-bundesweit-vorrang-auch-vor-naturschutz-a-ededdea0-5a9d-46d8-ae41-92a27cd955f5#ref=rss",
+     "time": "2026-12-04T13:19:00+01:00"
+    },
+    {
+     "title": "DAX haftayı yükselişle kapattı",
+     "summary": "Almanya borsa endeksi DAX, Wall Street'teki yapay zeka belirsizliklerine rağmen haftanın son seansında direnç gösterdi. Başarılı bir işlem haftasını geride bırakan Alman lider endeksi, yeniden 26.000 puan sınırına yaklaştı.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+     "time": "2026-12-04T18:18:11+01:00"
+    },
+    {
+     "title": "Kuşkular artıyor: Projeler kuantum güvenli kriptografiye geçişi hızlandırıyor",
+     "summary": "Mevcut şifreleme yöntemlerine duyulan güvensizlik nedeniyle pek çok teknoloji projesi, kuantum güvenli alternatiflere geçiş süreçlerini öne çekiyor. Uzmanlar artan tehditler karşısında kriptografik altyapının hızla yenilenmesi gerektiğine dikkat çekiyor.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T18:12:00+01:00"
+    },
+    {
+     "title": "AB Çocuk Yasası kapsamında gece erişim yasağı önerisi",
+     "summary": "İrlanda'nın dönem başkanlığında hazırlanan AB Çocuk Yasası uzlaşma metninde, gençler için sosyal medyalara gece saatlerinde erişim yasağı getirilmesi planlanıyor. Tasarı ayrıca yapay zeka uygulamaları için daha katı kurallar öngörüyor.",
+     "category": "Dijital Politika",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T16:31:00+01:00"
+    },
+    {
+     "title": "Handyticket.de hizmetindeki kesinti sürüyor",
+     "summary": "Init Cloud Solutions firmasına ait bilet satış platformunda geçen hafta başlayan arıza devam ediyor. Mağduriyetin giderilmesi için geçici çözüm olarak kullanıcılara PDF formatında bilet gönderilmesi planlanıyor. İptal ve fesih süreçleri ise belirsizliğini koruyor.",
+     "category": "Yazılım",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T17:44:00+01:00"
+    },
+    {
+     "title": "Yerel yapay zeka modelleri için yeni kıyaslama aracı",
+     "summary": "Artan sayıdaki yerel yapay zeka modelleri arasında doğru tercihi yapabilmek adına yeni bir değerlendirme aracı geliştirildi. c’t 3003 ekibinin hazırladığı GiraffeBench 1.0, kullanıcıların modellerin kalitesini hızlı bir şekilde test etmesini sağlıyor.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T17:00:00+01:00"
+    },
+    {
+     "title": "AB Komisyonu, İngiltere ile elektrikli araç ticaretinde gümrük vergilerini önlemek istiyor",
+     "summary": "Ocak ayından itibaren AB ile İngiltere arasında elektrikli araçlarda yüzde 10 gümrük vergisi uygulanma tehlikesi bulunuyor. Avrupa Komisyonu, üreticilerin batarya menşeini kanıtlamasını geçici olarak kolaylaştırarak bu vergileri engellemeyi amaçlıyor.",
+     "category": "Otomotiv Teknolojisi",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grosbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-04T16:43:00+01:00"
+    },
+    {
+     "title": "Alman Kadın Milli Futbol Takımı'ndan Peru'ya karşı gol şov",
+     "summary": "Alman Kadın Milli Futbol Takımı, Brezilya'daki hazırlık maçında Peru'yu 10-0 mağlup etti. Dünya Kupası yılı öncesindeki kış molasına galibiyetle giren Christian Wück'ün öğrencileri, sahadaki ezici üstünlükleriyle dikkat çekti.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 3,
+     "source": "kicker",
+     "url": "https://www.kicker.de/deutschland-gegen-peru-2026-frauen-nationalteams-freundschaftsspiele-5275593/spielbericht#omrss",
+     "time": "2026-12-04T23:18:50+00:00"
+    },
+    {
+     "title": "Bayern Münih, Paderborn galibiyetiyle zirveye yerleşti",
+     "summary": "Zorlu geçen karşılaşmada FC Bayern, Paderborn'u tek golle mağlup etmeyi başardı. Michael Olise'nin kaydettiği gol, Münih ekibini Bundesliga'da yeniden liderlik koltuğuna taşıdı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/sport/fc-bayern-muenchner-nach-erfolg-gegen-paderborn-an-tabellenspitze-a-b7785c74-1764-42d8-aa0a-4a89af463390#ref=rss",
+     "time": "2026-12-04T22:45:00+01:00"
+    },
+    {
+     "title": "Nürnberg Ice Tigers, Berlin'i mağlup etti",
+     "summary": "DEL'de Nürnberg Ice Tigers, üst üste aldığı 14 yenilginin ardından Eisbären Berlin'i mağlup etmeyi başardı. Play-off seviyesindeki zorlu mücadelenin son saniyelerinde Berlinli oyuncu Ty Ronning'in sakatlığı ise endişe yarattı.",
+     "category": "Buz Hokeyi",
+     "topic": "spor",
+     "importance": 2,
+     "source": "kicker",
+     "url": "https://www.kicker.de/spaeter-schock-um-ronning-ice-tigers-schlagen-berlin-im-topspiel-1277948/video#omrss",
+     "time": "2026-12-04T22:55:31+00:00"
+    },
+    {
+     "title": "Paderborn teknik direktörü Kettemann'dan Bayern maçı değerlendirmesi",
+     "summary": "SC Paderborn, FC Bayern deplâsmanından puansız dönse de teknik direktör Ralf Kettemann takımının performansından gurur duyduğunu belirtti. Beklenen gol (xGoals) istatistiklerine göre en az iki gol hak ettiklerini belirten Kettemann, yenilgiye rağmen ortaya koydukları oyundan memnun kaldı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel#omrss",
+     "time": "2026-12-04T23:15:22+00:00"
+    },
+    {
+     "title": "Sven Ulreich'ten kritik kurtarışlar",
+     "summary": "Bayern Münih kalecisi Sven Ulreich, Paderborn karşısında aldığı galibiyette kilit rol oynayarak maçın adamı seçildi. Takımının galibiyetini koruyan deneyimli kaleci, maç sonu performansından ötürü övgü topladı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/emotionaler-ulreich-ich-hatte-heute-einen-zweiten-mann-im-tor-1277948/video#omrss",
+     "time": "2026-12-04T23:08:58+00:00"
+    },
+    {
+     "title": "Alman müzik yapımcısı Ralph Siegel 81 yaşında hayatını kaybetti",
+     "summary": "\"Ein bisschen Frieden\", \"Griechischer Wein\" ve \"Dschingis Kahn\" gibi unutulmaz şarkıların bestecisi Ralph Siegel 81 yaşında vefat etti. Alman şantör müziğine damgasını vuran ünlü prodüktörün ölümü müzik dünyasında derin üzüntü yarattı.",
+     "category": "Müzik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
+     "time": "2026-12-04T21:31:11+01:00"
+    },
+    {
+     "title": "1Live Krone ödül töreninde kazananlar galaya katılmadı",
+     "summary": "Radyo dinleyicilerinin oylarıyla belirlenen 1Live Krone ödüllerinde Sido, Ikkimel ve Tokio Hotel gibi önemli isimler galada yer almadı. Yaşanan bu durum, radyo kanalının yerli müzik piyasasıyla ilişkisi konusunda yöneltilen eleştirileri yeniden alevlendirdi.",
+     "category": "Medya",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss",
+     "time": "2026-12-04T11:25:00+01:00"
+    },
+    {
+     "title": "Berlin Eyalet Mahkemesi'nden Collien Fernandes kararı",
+     "summary": "Berlin Eyalet Mahkemesi, Der Spiegel dergisinin Collien Fernandes ile Christian Ulmen'in Mallorca'daki anlaşmazlığına ilişkin haberlerine yönelik erişim engeli talebini reddetti. Mahkeme haberin yayınlanmasını haklı bulurken, Fernandes karara karşı çıktı.",
+     "category": "Medya",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/streit-mit-christian-ulmen-auf-mallorca-landgericht-berlin-glaubt-collien-fernandes-nicht-201744748.html",
+     "time": "2026-12-04T17:56:29+00:00"
+    },
+    {
+     "title": "Berlin Maxim Gorki Tiyatrosu'nda yaşlılık ve isyan oyunu",
+     "summary": "Maxim Gorki Tiyatrosu'nda sahnelenen \"Das Hörrohr\" oyununda Ilse Ritter, Angela Winkler ve Monika Lennartz gibi usta oyuncular toplumsal önyargılara ve kapitalist açgözlülüğe karşı başkaldırıyı canlandırıyor. Yaşlı sanatçıların performansı izleyiciden tam not aldı.",
+     "category": "Tiyatro",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/ilse-ritter-im-berliner-gorki-theater-betagte-theaterkoeniginnen-feiern-sich-in-hoerrohr-a-c463d585-16cf-4744-b1ce-bce4e7eb347d#ref=rss",
+     "time": "2026-12-04T16:27:00+01:00"
+    },
+    {
+     "title": "MDR'den AfD iddialarına yalanlama",
+     "summary": "Sachsen eyaletindeki AfD meclis grubu, MDR yayın kuruluşunun çalışanlarını AfD'li politikacı Ulrich Siegmund'a karşı düzenlenecek gösteriye çağırdığını iddia etmişti. MDR ise yaptığı açıklamada bu iddiaları yalanlayarak gerçeği yansıtmadığını belirtti.",
+     "category": "Medya",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mdr-dementiert-zu-anti-afd-demo-in-magdeburg-aufzurufen-201744843.html",
+     "time": "2026-12-04T15:37:44+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "db4d1f3dd695fda5",
+   "overview": "Türkiye gündeminde yargı süreçleri ve ekonomik göstergeler öne çıkarken, eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer'in tahliyesi iç siyasette geniş yankı buldu. Ekonomi cephesinde OECD raporu ve Fitch'in Türk bankalarına yönelik dış borç uyarısı yüksek enflasyon ve finansman risklerini yeniden tartışmaya açtı. Kültür ve spor alanında ise Michelin Rehberi'nin Türkiye geneline yayılması ile Süper Lig ve Avrupa arenasındaki karşılaşmalar haftanın dikkat çeken başlıklarını oluşturdu.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye edildi",
+     "summary": "Gaziemir Konut Yapı Kooperatifi davasında tutuklu yargılanan eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer, 17 ay sonra cezaevinden tahliye edildi. Mahkeme kararıyla Soyer'in yanı sıra aralarında eski İZBETON Genel Müdürü Heval Savaş Kaya'nın da bulunduğu 14 sanığın tutuksuz yargılanmasına hükmedildi. Cezaevi çıkışında açıklama yapan Soyer, toplumsal kutuplaşmanın aşılması gerektiğine dikkat çekti.",
+     "category": "Yargı",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/tunc-soyer-tahliye-oldu-kaldigim-yerden-devam-edecegim-2088140",
+     "time": "2026-12-05T02:07:00+03:00"
+    },
+    {
+     "title": "TBMM İzleme Komisyonu ilk toplantısını gerçekleştirdi",
+     "summary": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında kurulan İzleme Komisyonu, TBMM Başkanı Numan Kurtulmuş başkanlığında ilk kez toplandı. Beş siyasi partinin katılım sağladığı toplantıda süreç takvimine ilişkin çalışma esasları değerlendirildi. Komisyonda henüz temsilci bulundurmayan partilere de katılım çağrısı yinelendi.",
+     "category": "Parlamento",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo",
+     "time": "2026-12-04T15:35:55+00:00"
+    },
+    {
+     "title": "Türkiye ile AB arasında vize serbestisi için teknik görüşme yapıldı",
+     "summary": "Avrupa Birliği delegasyonu, Türkiye ile vize muafiyeti sürecinde kalan altı kriterden biri olan kişisel verilerin korunması mevzuatının teknik düzeyde görüşüldüğünü duyurdu. Toplantıda Türk mevzuatının AB standartlarıyla uyumlaştırılması başlıkları ele alındı. Yetkililer, kalan diğer kriterlerin tamamlanması için temasların süreceğini belirtti.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/04/turkiye-ve-ab-arasinda-vize-serbestisi-icin-6-kriterden-1inin-ele-alindigi-aciklandi",
+     "time": "2026-12-04T17:39:23+01:00"
+    },
+    {
+     "title": "Gazeteci Kürşad Oğuz hakkında ev hapsi kararı verildi",
+     "summary": "Halk TV'ye yönelik yürütülen soruşturma kapsamında gözaltına alınan haber koordinatörü Kürşad Oğuz, adli kontrol talebiyle mahkemeye sevk edildi. Sulh Ceza Hakimliği, Oğuz hakkında ev hapsi ve yurt dışına çıkış yasağı uygulanmasına hükmetti. Karar, basın meslek örgütleri ve kamuoyunda tartışmalara yol açtı.",
+     "category": "Yargı",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno",
+     "time": "2026-12-04T21:23:51+00:00"
+    },
+    {
+     "title": "Vakıflar Genel Müdürlüğü'nden Diyanet Vakfı'na inceleme",
+     "summary": "Vakıflar Genel Müdürlüğü, Türkiye Diyanet Vakfı'nın Gazze ve Filistin için topladığı bağışların yatırım fonlarında değerlendirilerek zarara uğratıldığı iddiaları üzerine inceleme başlattı. Müfettişlerin vakfın mali kayıtlarını ve fon alım-satım işlemlerini denetleyeceği bildirildi. İnceleme sürecinin ardından kapsamlı bir rapor hazırlanması bekleniyor.",
+     "category": "Denetim",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/c539g4e8wzdko",
+     "time": "2026-12-04T14:38:01+00:00"
+    },
+    {
+     "title": "OECD Türkiye için enflasyon uyarısını yineledi",
+     "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD), Türkiye ekonomisine ilişkin yayımladığı son raporda sıkı para politikasının tavizsiz korunması gerektiğini belirtti. Raporda dezenflasyon sürecinin yavaşlayabileceği ve gevşeme adımlarının erken atılması durumunda enflasyonun yeniden tırmanabileceği kaydedildi. Türkiye genel, gıda ve çekirdek enflasyon oranlarında üye ülkeler arasındaki zirve konumunu korudu.",
+     "category": "Makroekonomi",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/oecd-turkiye-tahminini-guncelledi-enflasyon-yeniden-tetiklenebilir-2561949",
+     "time": "2026-12-04T14:43:00+03:00"
+    },
+    {
+     "title": "Fitch'ten Türk bankalarının kısa vadeli dış borcuna uyarı",
+     "summary": "Kredi derecelendirme kuruluşu Fitch Ratings, Türk bankalarının kısa vadeli dış borcunun 111,6 milyar dolara ulaşarak çevrilme riski barındırdığını açıkladı. Bankaların elinde bulundurduğu yaklaşık 70 milyar dolarlık döviz likiditesinin riski tamponladığı belirtildi. Fitch, küresel finansal koşullarda yaşanabilecek olası bozulmaların sektörü zorlayabileceğine dikkat çekti.",
+     "category": "Bankacılık",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/ekonomi-haberleri/fitchten-turk-bankalarina-dis-borc-uyarisi-kisa-vadeli-borc-1116-2088141",
+     "time": "2026-12-05T02:36:05+03:00"
+    },
+    {
+     "title": "Portföy fonu zararı sonrası eski Bakan Zeybekci hukuki süreç başlattı",
+     "summary": "Eski Ekonomi Bakanı ve AK Parti Genel Başkan Yardımcısı Nihat Zeybekci, özel bir para piyasası fonuna yatırdığı 260 milyon liranın büyük kısmını kaybettiğini duyurdu. Yatırılan paradan yalnızca 4 milyon lirasını geri alabildiğini söyleyen Zeybekci, sorumlular hakkında hukuki adımlar atacağını açıkladı. Gelişme, piyasalardaki portföy yönetimi ve denetim mekanizmalarını yeniden gündeme taşıdı.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/fonda-256-milyon-lira-kaybetmis-akpli-zeybekci-bu-isin-pesini-birakmayacak/",
+     "time": "2026-12-04T20:47:45+00:00"
+    },
+    {
+     "title": "TOKİ kiralık sosyal konut yönetmeliği Resmi Gazete'de yayımlandı",
+     "summary": "Toplu Konut İdaresi Başkanlığı'nın (TOKİ) dar gelirli vatandaşlara yönelik hayata geçireceği kiralık sosyal konut projesinin ayrıntıları belli oldu. Resmi Gazete'de yürürlüğe giren yönetmelikle başvuru şartları, gelir sınırları ve kira artış tavanları belirlendi. Tahliye koşullarının da düzenlendiği model ile dar gelirlilerin barınma ihtiyacının hafifletilmesi hedefleniyor.",
+     "category": "Konut",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/toki-kiralik-sosyal-konutlarinda-sartlar-belli-oldu-iste-tum-kurallar-2561867",
+     "time": "2026-12-04T10:04:00+03:00"
+    },
+    {
+     "title": "Merkez Bankası rezervlerinde altın hareketliliği dikkat çekti",
+     "summary": "Türkiye Cumhuriyet Merkez Bankası'nın bilanço verilerine göre rezervlerde yaklaşık 60 tonluk altın azalışı tespit edildi. Bankacılık sektörü analistleri, hareketin döviz ihtiyacını karşılamaya dönük takas ve satış işlemlerinden kaynaklanabileceğini değerlendiriyor. Rezerv kompozisyonundaki bu değişim finans çevrelerince yakından izleniyor.",
+     "category": "Merkez Bankası",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-nda-60-tonluk-altin-hareketi-rezervlerde-dikkat-ceken-tablo-2561887",
+     "time": "2026-12-04T11:09:00+03:00"
+    },
+    {
+     "title": "Kaspersky Türkiye'deki kullanıcıların veri yedekleme alışkanlıklarını açıkladı",
+     "summary": "Siber güvenlik kuruluşu Kaspersky, Türkiye genelindeki kullanıcıların kişisel veri kaybı deneyimleri ve yedekleme tercihlerini inceleyen raporunu yayımladı. Araştırma, kullanıcıların önemli bir bölümünün veri kaybı yaşamasına karşın düzenli yedekleme yapmadığını ortaya koydu. Uzmanlar, fidye yazılımları ve cihaz arızalarına karşı otomatik bulut yedeklemenin önemini vurguladı.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/kullanicilarin-veri-kaybi-ve-yedekleme-aliskanliklarina-yonelik-arastirma-sonuclari-yayinlandi-2562051",
+     "time": "2026-12-04T19:48:00+03:00"
+    },
+    {
+     "title": "Apple 2026 App Store Ödülleri sahiplerini buldu",
+     "summary": "Apple, 45 finalist arasından seçtiği 17 uygulama ve oyuna 2026 App Store Ödülü verdi. Yılın en iyi iPhone uygulaması unvanını üretken yapay zeka yerine doğal görüntü işlemeye odaklanan kamera yazılımı elde etti. Ödül alan yapımlar arasında artırılmış gerçeklik ve günlük yaşamı kolaylaştıran kültürel projeler öne çıktı.",
+     "category": "Yazılım",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/2026-app-store-odulleri-aciklandi-iste-apple-in-bu-yilki-en-iyi-uygulama-ve-oyunlari-2561996",
+     "time": "2026-12-04T16:49:00+03:00"
+    },
+    {
+     "title": "Nokia siber saldırılarda yapay zekanın artan etkisini raporladı",
+     "summary": "Nokia tarafından yayımlanan Tehdit İstihbaratı Raporu, küresel telekomünikasyon ağlarına yönelik siber saldırılarda yapay zekanın hızla belirleyici hale geldiğini somut verilerle ortaya koydu. Raporda, otomatik oltalama yöntemleri ve gelişmiş zararlı yazılımların ağ altyapılarını tehdit ettiği belirtildi. Telekom şirketlerinin yapay zeka destekli savunma sistemlerini devreye sokması önerildi.",
+     "category": "Telekomünikasyon",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/nokia-yapay-zeka-raporu-siber-saldiri-h229988.html",
+     "time": "2026-12-04T18:06:38+03:00"
+    },
+    {
+     "title": "Rusya alternatif uydu internet ağı Rassvet'i genişletiyor",
+     "summary": "Rusya, SpaceX'in Starlink projesine karşı geliştirdiği yerli alçak yörünge uydu internet ağı Rassvet kapsamında yeni bir uydu grubunu fırlattı. Yetkililer, uyduların başarıyla yörüngeye yerleştiğini ve geniş bant veri iletim testlerine başladığını açıkladı. Sistemin uzak bölgelerde kesintisiz bağlantı sunması planlanıyor.",
+     "category": "Uzay",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/rusya-starlink-e-rakip-uydu-internet-agini-genisletiyor-2562048",
+     "time": "2026-12-04T19:04:00+03:00"
+    },
+    {
+     "title": "Çin insansı robotlara duygusal bağlanmayı sınırlayacak tasarı hazırladı",
+     "summary": "Çinli düzenleyici kurumlar, insanların yapay zekalı insansı robotlara aşık olmasını ve bağımlılık geliştirmesini engellemek amacıyla yeni yasal kurallar önerdi. Tasarıda yapay zeka sistemlerinin insan duygularını manipüle etmesini yasaklayan maddeler yer aldı. Şirketlere robotların kullanıcıya yapay bir varlık olduğunu hatırlatma zorunluluğu getirilmesi öngörülüyor.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/cin-den-insanlarin-robotlara-asik-olmasinin-onune-gecmek-icin-yeni-tasari-2562043",
+     "time": "2026-12-04T18:45:00+03:00"
+    },
+    {
+     "title": "Galatasaray Çaykur Rizespor'u mağlup ederek liderliğini sürdürdü",
+     "summary": "Süper Lig'in 14. hafta açılış karşılaşmasında Galatasaray, evinde Çaykur Rizespor'u 3-2 mağlup ederek puanını artırdı. Karşılaşmada sarı kart gören stoper Davinson Sanchez cezalı duruma düştü. Teknik direktör Okan Buruk maç sonu açıklamasında liderlikten memnun olduğunu ancak takımın savunmada daha dikkatli olması gerektiğini vurguladı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/rizespor-karsisinda-hata-yapmadi-galatasaray-3-puani-uc-golle-aldi-2562010",
+     "time": "2026-12-04T19:05:00+03:00"
+    },
+    {
+     "title": "EuroLeague'de Beşiktaş Fuzul evinde Panathinaikos'a yenildi",
+     "summary": "EuroLeague'in 15. haftasında Beşiktaş Fuzul, sahasında Yunanistan temsilcisi Panathinaikos'a 84-72 mağlup oldu. Karşılaşmanın ikinci yarısında sakatlanan Metecan Birsen parkeyi terk etmek zorunda kaldı. Başantrenör Dusan Alimpijevic, maçın ilk 25 dakikasında iyi mücadele ettiklerini ancak son çeyrekte oyundan düştüklerini söyledi.",
+     "category": "Basketbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/besiktas-fuzul-panathinaikos-a-maglup-oldu-2562083",
+     "time": "2026-12-04T22:31:00+03:00"
+    },
+    {
+     "title": "Lucas Torreira Galatasaray formasıyla Hagi'yi geride bıraktı",
+     "summary": "Çaykur Rizespor karşısında sarı-kırmızılı formayla 193. resmi maçına çıkan Lucas Torreira, kulüp tarihine geçti. Uruguaylı orta saha oyuncusu, kulüp efsanesi Gheorghe Hagi'yi geride bırakarak Galatasaray tarihinin en çok forma giyen beşinci yabancı futbolcusu oldu. Taraftarlar deneyimli oyuncuya sosyal medyada tebrik mesajları yağdırdı.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/lucas-torreira-hagi-yi-geride-birakti-2562068",
+     "time": "2026-12-04T20:59:00+03:00"
+    },
+    {
+     "title": "Okan Buruk'tan Victor Osimhen'in sağlık durumuna ilişkin açıklama",
+     "summary": "Galatasaray Teknik Direktörü Okan Buruk, Avrupa kupalarındaki AEK maçı öncesinde Nijeryalı golcü Victor Osimhen'in durumuna açıklık getirdi. Yıldız futbolcunun tedavi sürecinin titizlikle sürdüğünü belirten Buruk, oyuncunun durumunu sağlık heyetiyle birlikte gün gün takip ettiklerini ifade etti. Osimhen'in kadrodaki yerini alıp almayacağı son antrenmanın ardından netleşecek.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/aek-maci-oncesi-okan-buruk-osimhen-in-son-durumunu-acikladi-2562103",
+     "time": "2026-12-04T23:16:00+03:00"
+    },
+    {
+     "title": "Ukrayna'da Arda Turan itirazları sebebiyle kırmızı kart gördü",
+     "summary": "Shakhtar Donetsk teknik direktörlüğünü yürüten Arda Turan, takımının Kryvbas ile berabere kaldığı maçta ihraç edildi. Hakem kararlarına sert tepki gösteren Türk teknik adam, ikinci yarıda kırmızı kart görerek tribüne gönderildi. Üst üste puan kayıpları yaşayan Shakhtar'da Turan'ın cezası Ukrayna Futbol Federasyonu tarafından görüşülecek.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/arda-turan-i-cildirtan-karar-itiraz-sonrasi-kirmizi-kart-gordu-2562071",
+     "time": "2026-12-04T21:34:00+03:00"
+    },
+    {
+     "title": "Michelin Rehberi Türkiye 2027 seçkisini ülke geneline yaydı",
+     "summary": "Dünyanın saygın gastronomi derecelendirmesi Michelin Rehberi, Türkiye genelini kapsayan yeni seçkisinde 286 restorana yer verdi. Ülke çapında 19 işletme Michelin yıldızına layık görülürken, İzmir Urla'daki Teruar Urla iki yıldıza yükseldi. Adıyaman'dan Muzaffer Şef'in de listeye girmesiyle Anadolu mutfağının temsil gücü arttı.",
+     "category": "Gastronomi",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/04/michelin-rehberi-ilk-kez-tum-turkiyeyi-kapsadi-286-restoran-seckide",
+     "time": "2026-12-04T09:25:43+01:00"
+    },
+    {
+     "title": "Dorian Gray'in Portresi İstanbul Tiyatro Festivali'nde sahnelendi",
+     "summary": "Oscar Wilde'ın başyapıtı 'Dorian Gray'in Portresi', 30. İstanbul Tiyatro Festivali'nin kapanış oyunu olarak Zorlu PSM'de prömiyer yaptı. Mehmet Birkiye'nin yönettiği ve Kerem Kurdoğlu'nun uyarladığı oyunda başrolleri Salih Bademci, Engin Hepileri ve Yiğit Sertdemir paylaştı. Yapım, estetik sahne dili ve koro kullanımıyla sanatseverlerin beğenisini topladı.",
+     "category": "Tiyatro",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/oscar-wilde-in-olumsuz-eseri-yeniden-sahnede-mehmet-birkiye-yonetimindeki-dorian-gray-in-portresi-izleyiciyle-bulustu-2562078",
+     "time": "2026-12-04T23:05:00+03:00"
+    },
+    {
+     "title": "İDOB'dan Atatürk Kültür Merkezi'nde Puccini gala konseri",
+     "summary": "İstanbul Devlet Opera ve Balesi ile İtalyan Kültür Merkezi işbirliğiyle hazırlanan Giacomo Puccini Gala Konseri, 9 Aralık'ta AKM Opera Salonu'nda düzenlenecek. İtalyan şef Elio Orciuolo yönetimindeki konserde soprano Valeria Sepe ve tenor Deniz Leone sahne alacak. Programda Tosca, La Boheme ve Madama Butterfly gibi ölümsüz operalardan aryalar seslendirilecek.",
+     "category": "Opera",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/puccini-nin-opera-eserleri-akm-de-gala-konserinde-seslendirilecek-2562077",
+     "time": "2026-12-04T22:16:00+03:00"
+    },
+    {
+     "title": "Ödüllü film 'Karanlıkta Islık Çalanlar' sinemalarda vizyona girdi",
+     "summary": "Yönetmen Pınar Yorgancıoğlu’nun ulusal ve uluslararası festivallerden ödüllerle dönen uzun metrajlı filmi 'Karanlıkta Islık Çalanlar' Türkiye genelinde sinemaseverlerle buluştu. Özel gösterimlerde eleştirmenlerin takdirini kazanan yapım, çarpıcı senaryosu ve oyunculuk performanslarıyla dikkat çekiyor. Dağıtımcılığını Bir Film'in üstlendiği yapım bağımsız sinema salonlarında izlenebilecek.",
+     "category": "Sinema",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/karanlikta-islik-calanlar-vizyona-girdi-2562017",
+     "time": "2026-12-04T17:35:00+03:00"
+    },
+    {
+     "title": "Taş Konak Türk edebiyatının ustalarını ağırlayan sergiye ev sahipliği yapıyor",
+     "summary": "Kalyon Kültür'ün tarihi Taş Konak mekanında açılan 'Yolu Taş Konak’tan Geçenler' sergisi ziyaretçilerini ağırlamaya başladı. Sergide Yahya Kemal Beyatlı, Halit Ziya Uşaklıgil ve Şair Nigar Hanım gibi edebiyat tarihimizin önde gelen isimlerinin hatıraları bir araya getirildi. Edebi belgeler, mektuplar ve döneme ait nesneler ocak sonuna kadar görülebilecek.",
+     "category": "Edebiyat",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/04/edebiyatin-iz-birakan-isimleri-100-yillik-tas-konakta-bulusuyor",
+     "time": "2026-12-04T10:45:17+01:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "088cab111c3ba651",
+   "overview": "Küresel gündem, ABD'de Nvidia CEO'su Jensen Huang'ın Kongre'deki yoğun sorgulamaları ve yapay zeka piyasalarındaki çalkantılarla sarsılırken; Orta Doğu'daki savaşın ekonomik ve jeopolitik etkileri derinleşiyor. Washington yönetiminin dış politikası ve iç gelişmeler uluslararası kamuoyunun odağında yer alırken, Avrupa ve Asya'da güvenlik, göç ve enerji krizleri ön plana çıkıyor. Öte yandan kültür dünyasında efsanevi isimlerin kaybı ve yeni yapımlar büyük yankı uyandırıyor.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Pakistan'da Kanadalı Madende Rehin Krizi",
+     "summary": "Pakistan'daki Kanadalı bir madencilik projesinde ayrılıkçı militanlar tarafından rehin alınanlar arasında en az iki Avustralyalı ve iki Güney Afrikalı da bulunuyor. Olay bölgede güvenlik alarmına neden olurken, kurtarma operasyonları için temaslar sürdürülüyor.",
+     "category": "Güvenlik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501",
+     "time": "2026-12-05T04:04:00+00:00"
+    },
+    {
+     "title": "Etiyopya'da Anayasa Değişikliği ve Başkanlık Sistemi",
+     "summary": "Etiyopya parlamentosu, ülkeyi parlamenter sistemden başkanlık sistemine taşıyan anayasa değişikliğini onayladı. Bu hamleyle Başbakan Abiy Ahmed'in ülkenin ilk başkanı olarak iktidarda kalmasının önü açıldı.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change",
+     "time": "2026-12-04T22:03:42+00:00"
+    },
+    {
+     "title": "Rusya, İngiliz ve Fransız Büyükelçilerini Çağırdı",
+     "summary": "Rusya Dışişleri Bakanlığı, Batılı liderlerin Ukrayna'daki savaşı uzatmakla ilgili komplo kurduklarını öne süren ve sahte olduğu anlaşılan bir transkript iddiası nedeniyle İngiltere ve Fransa büyükelçilerini bakanlığa çağırdı. Londra ve Paris iddiaları saçmalık olarak nitelendirdi.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+     "time": "2026-12-04T16:30:03+00:00"
+    },
+    {
+     "title": "Havana Üzerinde Bildiri ve Patates Püresi Atıldı",
+     "summary": "Küba'nın başkenti Havana üzerinde uçan küçük bir uçak, Kübalılar için bağımsızlık çağrısı yapan bildiriler ve anında patates püresi paketleri bıraktı. Küba Devlet Başkanı Miguel Diaz-Canel bu olayı hava sahasının açık bir ihlali olarak kınadı.",
+     "category": "Politika",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+     "time": "2026-12-04T21:16:54+00:00"
+    },
+    {
+     "title": "Eski ABD Ulusal Güvenlik Danışmanı Bolton'a Hapis Cezası",
+     "summary": "Eski ABD Ulusal Güvenlik Danışmanı John Bolton, üst düzey brifingleri içeren gizli günlük notlarını izinsiz paylaştığı gerekçesiyle altı ay hapis cezasına çarptırıldı. Mahkeme, Bolton'un gizlilik kurallarına uyması gerektiğini vurguladı.",
+     "category": "Adalet",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+     "time": "2026-12-05T03:48:08+00:00"
+    },
+    {
+     "title": "ABD'de İstihdam Beklentilerin Aksine Düştü",
+     "summary": "ABD ekonomisi Kasım ayında beklenmedik bir şekilde 6 bin istihdam kaybetti. Ekonomistler ay boyunca 90 bin yeni iş yaratılmasını öngörürken, işsizlik oranı hafif bir düşüşle yüzde 4,0 seviyesine geriledi.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+     "time": "2026-12-04T14:59:42+00:00"
+    },
+    {
+     "title": "OECD'den Küresel Ekonomi ve Yapay Zeka Uyarısı",
+     "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD), küresel ekonominin yapay zeka kaynaklı bir borsa çöküşü ve Orta Doğu'daki savaşın tetikleyeceği enerji krizleriyle karşı karşıya olduğu konusunda uyardı. Risklerin küresel büyüme üzerinde baskı yarattığı belirtildi.",
+     "category": "Küresel Ekonomi",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+     "time": "2026-12-04T10:00:42+00:00"
+    },
+    {
+     "title": "İngiltere'de Madencilerin Emeklilik Fonu Serbest Bırakıldı",
+     "summary": "İngiltere hükümeti, onlarca süren kampanyaların ardından 100 binden fazla eski madencinin emekli maaşlarını artıracak 1.2 milyar sterlinlik fonu serbest bırakma kararı aldı. Maliye Bakanı John Healey bu adımla tarihi bir adaletsizliğin sona erdiğini duyurdu.",
+     "category": "Emeklilik",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+     "time": "2026-12-04T23:38:44+00:00"
+    },
+    {
+     "title": "Nvidia, CEO Huang Soruşturması Nedeniyle Bilançoyu Erteledi",
+     "summary": "Yapay zeka çip üreticisi Nvidia, CEO Jensen Huang hakkındaki yönetim kurulu soruşturması ve ihracat kontrolü ihlalleri iddiaları nedeniyle üç aylık mali raporunun sunumunu ertelediğini açıkladı. Gelişmenin ardından şirket hisseleri değer kaybetti.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+     "time": "2026-12-04T22:58:14+00:00"
+    },
+    {
+     "title": "Christine Lagarde, Davos'taki WEF'in Başına Seçildi",
+     "summary": "Avrupa Merkez Bankası (ECB) başkanlığı sona eren Christine Lagarde, Davos'taki Dünya Ekonomik Forumu'nun (WEF) yeni lideri olarak seçildi. Kararın ECB'nin onayının ardından resmiyet kazanması bekleniyor.",
+     "category": "Finans",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521",
+     "time": "2026-12-04T20:03:00+00:00"
+    },
+    {
+     "title": "Jensen Huang'dan Senato'da Çip Kaçakçılığı İtirafı",
+     "summary": "Nvidia CEO'su Jensen Huang, ABD Senatosu'nda gerçekleştirilen sert oturumda yapay zeka çiplerinin Çin'e kaçırıldığını doğruladı. Oturumda ayrıca ulusal güvenlik endişeleri ve şirket yönetimine ilişkin sorular ele alındı.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+     "time": "2026-12-04T12:41:08+00:00"
+    },
+    {
+     "title": "Kaliforniya'da Müşterilere Bot Yerine İnsan Hakki",
+     "summary": "Kaliforniya'da kabul edilen yeni düzenlemeye göre, büyük şirketler 2027'den itibaren müşterilerine 15 dakika içinde gerçek bir insan temsilci sunmak veya telefon görüşmesi ayarlamak zorunda kalacak.",
+     "category": "Dijital Politika",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "time": "2026-12-04T22:52:03+00:00"
+    },
+    {
+     "title": "Teknoloji Devlerinden Yapay Zeka İçin 10 İlke",
+     "summary": "Dünyanın önde gelen teknoloji şirketleri, Kral ile gerçekleştirdikleri toplantının ardından insan merkezli ve sorumlu yapay zeka geliştirme odaklı 10 temel ilkeyi kabul etti. Dumfries House İlkeleri adı verilen kurallar, sektörde etik standartları artırmayı amaçlıyor.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+     "time": "2026-12-04T18:26:00+00:00"
+    },
+    {
+     "title": "Google Chrome, Popüler HTTPS Sertifikalarına Güvenmeyi Bırakacak",
+     "summary": "Google, kuantum sonrası şifreleme standartlarına geçişi hızlandırmak amacıyla mart ayından itibaren popüler HTTPS sertifikalarına olan desteğini sonlandıracağını duyurdu. Bu hamle web sitelerinin güvenlik altyapılarını güncellemelerini zorunlu kılacak.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "time": "2026-12-04T20:09:20+00:00"
+    },
+    {
+     "title": "Askeri Robot Girişiminde Kriz ve Maaş Ödememe İddiası",
+     "summary": "Robot askerler geliştiren bir girişim şirketi, kurucu ortakların işten çıkarılması ve ödenmeyen maaşlar nedeniyle kriz yaşıyor. Açılan davada şirket yöneticileri dolandırıcılıkla suçlanıyor.",
+     "category": "Savunma",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "time": "2026-12-04T20:37:49+00:00"
+    },
+    {
+     "title": "Judd Trump, Ronnie O'Sullivan'ı Saf Dışı Bıraktı",
+     "summary": "York'taki UK Championship çeyrek finalinde Judd Trump, rakibi Ronnie O'Sullivan'ı 6-4 yenerek yarı finale yükseldi. Turnuvada ayrıca Çinli sporcuların ağırlığı dikkat çekti.",
+     "category": "Snooker",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/judd-trump-ronnie-osullivan-chang-bingyu-uk-championship-snooker",
+     "time": "2026-12-05T00:46:18+00:00"
+    },
+    {
+     "title": "15 Yaşındaki Avustralyalı Sprinterdan 58 Yıllık Rekor",
+     "summary": "Avustralya Okullararası Atletizm Şampiyonası'nda yarışan 15 yaşındaki Charlotte Ehioghae, Raelene Boyle'un 58 yıldır kırılamayan 200 metre 20 yaş altı rekorunu kırdı. Genç sporcu tüm zamanların en hızlı U18 derecelerinden birine imza attı.",
+     "category": "Atletizm",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record",
+     "time": "2026-12-05T03:17:33+00:00"
+    },
+    {
+     "title": "Lani Pallister'dan Pekin'de Altın Madalya Serisi",
+     "summary": "Pekin'deki Kısa Kulvar Dünya Yüzme Şampiyonası'nda 1500 metre serbest stilde altın madalya kazanan Lani Pallister, 400 ve 800 metreden sonra hat-trick yaptı. Avustralyalı yüzücü dünya rekorunu kıl payı kaçırdı.",
+     "category": "Yüzme",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/05/lani-pallister-short-course-championships-swimming-1500m-freestyle-gold",
+     "time": "2026-12-04T22:32:52+00:00"
+    },
+    {
+     "title": "Bayern Münih Bundesliga'da Zirveye Yerleşti",
+     "summary": "Bayern Münih, deplasmanda Paderborn'u 1-0 mağlup ederek Bundesliga'da yeniden liderlik koltuğuna oturdu. Üçüncü kaleci Sven Ulreich yaptığı kurtarışlarla maçın adamı oldu.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+     "time": "2026-12-04T23:05:26+00:00"
+    },
+    {
+     "title": "Dünya Satranç Şampiyonası'nda Kritik Beraberlik",
+     "summary": "Cazibeli geçen 9. maçta Javokhir Sindarov, Gukesh Dommaraju ile berabere kalarak Dünya Satranç Şampiyonası'ndaki iki puanlık liderliğini korudu. Maçın ardından FIDE başkanı hakkında açılan dolandırıcılık davası da gündeme damga vurdu.",
+     "category": "Satranç",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
+     "time": "2026-12-04T19:35:56+00:00"
+    },
+    {
+     "title": "Donald Trump'tan Caz Efsanesi Billie Holiday'e Ölümünden Sonra Af",
+     "summary": "ABD Başkanı Donald Trump, 1947 yılında uyuşturucu suçlamalarıyla mahkum edilen ve sivil haklar hareketinin sembol isimlerinden olan caz efsanesi Billie Holiday'i ölümünden neredeyse 80 yıl sonra affetti. Holiday'in 'Strange Fruit' adlı protest şarkısı dönemin emniyet güçlerini rahatsız etmişti.",
+     "category": "Müzik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+     "time": "2026-12-05T02:04:44+00:00"
+    },
+    {
+     "title": "Sinema Dünyası Michael Caine'in Tarzını Anıyor",
+     "summary": "Geçtiğimiz günlerde 93 yaşında hayata gözlerini yuman İngiliz sinema ikonu Michael Caine'in benzersiz tarzı ve sinema tarihindeki yeri sinemaseverler ve eleştirmenler tarafından anılıyor. Oyuncu, hem ekran üzerindeki rolleri hem de kendine has duruşuyla hafızalarda yer edindi.",
+     "category": "Sinema",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/04/michael-caine-swaggering-style-clothing-fashion",
+     "time": "2026-12-04T15:34:59+00:00"
+    },
+    {
+     "title": "Dior'dan İrlanda'da Tarihi Defile",
+     "summary": "Moda markası Dior, İrlanda'daki ilk defilesini Dublin'deki Trinity College'ın tarihi kütüphanesinde gerçekleştirdi. Tasarımcı Jonathan Anderson, İrlanda'ya özgü keten ve tweed kumaşları kullanarak büyük beğeni topladı.",
+     "category": "Moda",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+     "time": "2026-12-04T19:14:04+00:00"
+    },
+    {
+     "title": "Celine Dion'dan Sekiz Yıl Sonra İlk İngiltere Konseri Müjdesi",
+     "summary": "Sağlık sorunlarının ardından sahnelere dönen Kanadalı süperstar Celine Dion, sekiz yıl aradan sonra ilk kez İngiltere'de konser vereceğini duyurdu. Sanatçının hayranları bu duyuruyu büyük bir coşkuyla karşıladı.",
+     "category": "Müzik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o",
+     "time": "2026-12-04T12:01:14+00:00"
+    },
+    {
+     "title": "Tasarımcı Sir Paul Smith Malikanesini Vakfa Bağışladı",
+     "summary": "Kariyerine Nottingham'daki küçük bir dükkanda başlayan ünlü İngiliz moda tasarımcısı Sir Paul Smith, tüm malikanesini ve varlıklarını genç yetenekleri destekleyecek bir vakfa devredeceğini açıkladı.",
+     "category": "Sanat",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
+     "time": "2026-12-04T12:37:44+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "e482564178a7c9bd",
+   "overview": "Japonya'da ekonomi, teknoloji ve güvenlik başlıklarındaki gelişmeler yoğun bir gündem oluşturuyor. Honda'daki üst düzey değişim ve devletin yapay zeka yatırımları sanayi ve teknoloji alanındaki dönüşümü hızlandırırken, veri güvenliği ihlalleri ve döviz kuru dalgalanmaları ekonomik istikrara yönelik riskleri artırıyor. Spor dünyasında ise yeni sezon hazırlıkları ve transfer gelişmeleri ön plana çıkıyor.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Japonya Kara Öz Savunma Kuvvetleri personel sayısını 10 bin azaltacak",
+     "summary": "Japonya hükümeti, önümüzdeki 10 yıl içinde Kara Öz Savunma Kuvvetleri personel sayısını 10 bin kişi azaltma kararı aldı. Bu planlı küçülme ve yeniden yapılandırma süreci, bu ay revize edilecek üç temel ulusal güvenlik belgesine dahil edilecek.",
+     "category": "Güvenlik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
+     "time": "2026-12-05T09:29:00+09:00"
+    },
+    {
+     "title": "Senkaku Adaları yakınında Rus helikopteri: Japonya savaş uçaklarını havalandırdı",
+     "summary": "Bir Rus savaş gemisinden havalanan askeri helikopterin Senkaku Adaları yakınlarında uçması üzerine Japonya savaş uçaklarını acil havalandırdı. Bu olay, 10 yılı aşkın bir süredir bölgede gerçekleşen ilk bu tür uçuş olarak kayda geçti.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+     "time": "2026-12-05T11:07:00+09:00"
+    },
+    {
+     "title": "İngiltere'nin yaptırım uyguladığı Rus casus Japonya'ya döndü",
+     "summary": "İngiltere tarafından yaptırım uygulanan Rus casus Maksim Filchenkov'un yeniden Japonya'da yaşayıp çalışmaya başlaması dikkat çekti. Bu durum, Başbakan Sanae Takaichi'nin Japonya'nın casus sığınağı olarak anılan ünvanını değiştirme çabalarındaki zorlukları gözler önüne seriyor.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/russia-spy-japan-return/",
+     "time": "2026-12-05T10:00:00+09:00"
+    },
+    {
+     "title": "Başbakan Takaichi siyasi fon gelirlerinde yine zirvede",
+     "summary": "İktidardaki Liberal Demokrat Parti'nin lideri ve Başbakan Sanae Takaichi, 2025 yılında siyasi fonlar açısından parti başkanları arasında en yüksek geliri elde eden isim oldu. Bu sonuçla Takaichi, üst üste 12 yıldır bu alanda ilk sırada yer almayı sürdürdü.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+     "time": "2026-12-05T09:24:00+09:00"
+    },
+    {
+     "title": "Los Angeles'taki Tüm Amerikan Nikkei Müzesi yeni sergisiyle açılıyor",
+     "summary": "Amerikalı Japonların tarihini ve kültürünü barındıran Los Angeles'taki müze, kapsamlı bir yenileme sürecinin ardından basına tanıtıldı. Yeni daimi sergide özellikle ırkçılık ve demokrasi temaları ön plana çıkarılıyor.",
+     "category": "Kültür",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86732",
+     "time": "2026-12-05T12:46:58+09:00"
+    },
+    {
+     "title": "Honda'da bayrak değişimi: 49 yaşındaki yönetici başkanlığa yükseliyor",
+     "summary": "Honda Motor şirketinde İleri Teknoloji Geliştirme birimini yöneten 49 yaşındaki Yönetici Direktör Tomokazu Shikama'nın yeni başkanlık görevine getirilmesi bekleniyor. Bu hamle, şirketin gelecekteki teknolojik dönüşümüne liderlik etme stratejisinin bir parçası olarak değerlendiriliyor.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Asahi Shimbun Business",
+     "url": "https://www.asahi.com/articles/ASVD511X4VD5ULFA004M.html?ref=rss",
+     "time": "2026-12-05T13:00:00+09:00"
+    },
+    {
+     "title": "Japon yeninde zayıflama riski sürerken piyasalar istihdam verilerine odaklandı",
+     "summary": "Japon yeni, ABD ve Japonya finans yetkililerinin görüşmesinin ardından dolar karşısında 161 seviyelerine gerileyerek değer kaybını sürdürdü. Piyasalar, açıklanacak kritik ABD istihdam verileri öncesinde daha fazla düşüş riskine karşı temkinli hareket ediyor.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/",
+     "time": "2026-12-05T09:25:00+09:00"
+    },
+    {
+     "title": "Rakuten Securities veri sızıntısı kurbanları için tazminat değerlendiriyor",
+     "summary": "Rakuten Securities, yaşanan büyük veri sızıntısının ardından mağdurlara yönelik tazminat seçeneklerini değerlendirdiğini açıkladı. Ana şirket, Mizuho Financial Group ve diğer kurumlardan uzmanların katılımıyla olayın kapsamını araştırmak üzere bir ekip kuruldu.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/crime-legal/rakuten-securities-compensation-data-breach/",
+     "time": "2026-12-05T09:24:00+09:00"
+    },
+    {
+     "title": "Japonya devlet stokundaki pirincin saklama süresini üçe indirecek",
+     "summary": "Japonya hükümeti, devlet güvencesindeki pirinç stoklarının depolama süresini beş yıldan üç yıla düşürme kararı aldı. Bu düzenleme, 2024'ten beri yaşanan arz sıkıntılarının ardından kalite denetim sürelerini hızlandırmayı amaçlıyor.",
+     "category": "Tarım",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-stockpiled-rice-storage-period/",
+     "time": "2026-12-05T10:17:00+09:00"
+    },
+    {
+     "title": "LINE Yahoo izinsiz veri paylaşımı nedeniyle inceleme altında",
+     "summary": "LINE Yahoo, işlettiği e-posta hizmetinde kullanıcıların onayını almadan e-posta başlıkları ve adresleri gibi kişisel bilgileri 5 yıl 9 ay boyunca dış şirketlere aktardığını duyurdu. Yaşanan bu güvenlik ve gizlilik ihlali kamuoyunda endişe yarattı.",
+     "category": "Teknoloji",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
+     "time": "2026-12-05T01:26:00+09:00"
+    },
+    {
+     "title": "Japonya hükümeti temel hizmetlerde yapay zeka kullanımını hızlandıracak",
+     "summary": "Japonya hükümeti, toplumda yapay zeka kullanımını artırmak amacıyla hazırladığı yeni eylem planını yakında kamuoyuna açıklayacak. Plan, özellikle sağlık ve afet yönetimi gibi toplumsal sürekliliği sağlayan hayati hizmetlerde yapay zekanın entegrasyonunu hızlandırmayı hedefliyor.",
+     "category": "Politika",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86700",
+     "time": "2026-12-05T11:52:00+09:00"
+    },
+    {
+     "title": "Japon mobil operatörleri arasında ücretsiz uluslararası dolaşım rekabeti kızışıyor",
+     "summary": "Rakuten Mobile, ücretsiz uluslararası veri dolaşımı kapasitesini beş kat artırarak 10GB'a çıkardı. Şirketler arası doğrudan müzakerelerle maliyetleri düşüren operatörler, kullanıcılar için cazibeyi artırmaya yönelik hamlelerini hızlandırıyor.",
+     "category": "Telekom",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
+     "time": "2026-12-05T11:28:00+09:00"
+    },
+    {
+     "title": "YouTube tamamen yapay zeka ürünü müzikleri gelir paylaşımından çıkarıyor",
+     "summary": "Google bünyesindeki YouTube, insan sanatçıları korumak amacıyla tamamen yapay zeka tarafından üretilen müzik parça ve şarkılarını abonelik gelirlerinin dağıtım kapsamından çıkaracağını duyurdu. Platform ayrıca yapay zeka ile taklit edilen sesleri tespit etmek için yeni bir araç sunuyor.",
+     "category": "İnternet",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+     "time": "2026-12-05T09:29:59+09:00"
+    },
+    {
+     "title": "PFU'dan 300 adet sınırlı üretim alu-freze HHKB klavye",
+     "summary": "PFU, efsanevi Happy Hacking Keyboard serisinin 30. yıl dönümünü kutlamak amacıyla özel olarak tasarlanan 'HHKB Professional Elite' modelini duyurdu. Yalnızca 300 adet üretilen alüminyum kasalı bu özel model, 7 Aralık'tan itibaren doğrudan satış sitesinde alıcı bulacak.",
+     "category": "Donanım",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2162103.html",
+     "time": "2026-12-04T17:02:54+09:00"
+    },
+    {
+     "title": "Google gerçek zamanlı ses ve çeviri modeli 'Gemini 4 Live'ı tanıttı",
+     "summary": "Google, gecikme sürelerini minimuma indiren yeni nesil gerçek zamanlı ses modeli 'Gemini 4 Live' ile eş zamanlı sesli çeviri modeli 'Gemini 4 Live Translate'i duyurdu. Yeni modeller Google uygulamalarında ve arama motorunda kademeli olarak kullanıma sunuluyor.",
+     "category": "Yapay Zeka",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+     "time": "2026-12-04T15:54:06+09:00"
+    },
+    {
+     "title": "J1 Ligi'nde lider FC Tokyo Kawasaki'yi mağlup etti",
+     "summary": "Japonya Futbol Ligi J1'in 18. hafta karşılaşmasında lider FC Tokyo, deplasmanda Kawasaki Frontale'yi 1-0 yenmeyi başardı. Bu galibiyetle yenilmezlik serisini 17 maça çıkaran FC Tokyo, puanını 41'e yükseltti.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 3,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86654",
+     "time": "2026-12-05T00:43:44+09:00"
+    },
+    {
+     "title": "Profesyonel Beyzbol Oyuncuları Birliği'nden hakaret uyarısı",
+     "summary": "Japonya Profesyonel Beyzbol Oyuncuları Birliği, oyunculara yönelik internet üzerinden yapılan hakaret ve tehditlerin kabul edilemez olduğunu belirterek sınırın aşılması durumunda yasal yollara başvuracaklarını açıkladı. Açıklama, sporcuların maruz kaldığı dijital tacizlere karşı atılan kararlı bir adım oldu.",
+     "category": "Beyzbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Asahi Shimbun Sports",
+     "url": "https://www.asahi.com/articles/ASVCS0PNSVCSUTQP011M.html?ref=rss",
+     "time": "2026-12-05T11:32:48+09:00"
+    },
+    {
+     "title": "Masami Ihara, JFA Ulusal Takım Direktörlüğü görevine getirildi",
+     "summary": "Japonya Futbol Federasyonu (JFA), milli takımların faaliyetlerini koordine etmek üzere eski milli futbolcu Masami Ihara'nın Ulusal Takım Direktörlüğü görevine atandığını duyurdu. Ihara, gelecek dönemde milli takımların yapılanmasından sorumlu olacak.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86591",
+     "time": "2026-12-04T21:04:04+09:00"
+    },
+    {
+     "title": "Chicago Cubs'a transfer olan Teruaki Sato Japonya'ya döndü",
+     "summary": "Hanshin Tigers'tan ayrılarak Amerikan Major League Baseball (MLB) takımlarından Chicago Cubs'a transfer olan Teruaki Sato, Japonya'ya dönerek basın toplantısı düzenledi. Sato, Koshien Stadyumu'ndaki atmosferi ve taraftarların tezahüratlarını asla unutamayacağını ifade etti.",
+     "category": "Beyzbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86253",
+     "time": "2026-12-04T14:05:04+09:00"
+    },
+    {
+     "title": "Lise Beyzbol Federasyonu 7 inning kuralı tartışmalarını sürdürüyor",
+     "summary": "Japonya Lise Beyzbol Federasyonu Başkanı Satoshi Kitamura, lise beyzbolunda tartışılan '7 inning' kuralı hakkında basın toplantısı düzenledi. Başkan, kuralın amacının henüz toplumda ve okullar arasında yeterince anlaşılmadığını belirterek tartışmaların devam edeceğini açıkladı.",
+     "category": "Beyzbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261204de86616",
+     "time": "2026-12-04T21:30:07+09:00"
+    },
+    {
+     "title": "Kouhaku Uta Gassen'de 'Chiikawa' için özel bir proje düzenlenecek",
+     "summary": "Yılbaşı gecesinin geleneksel müzik programı Kouhaku Uta Gassen'de popüler karakter Chiikawa ve arkadaşları Hachiware ile Usagi için özel bir etkinlik yapılacağı duyuruldu. Sevilen karakterler, NHK'nın yılbaşı yayınına katılarak izleyicilerle buluşacak.",
+     "category": "Televizyon",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD422JDVD4UCVL00KM.html?ref=rss",
+     "time": "2026-12-04T16:00:00+09:00"
+    },
+    {
+     "title": "Go oyuncusu Kotaro Fukuoka Oza unvanını ele geçirerek iki tacın sahibi oldu",
+     "summary": "Go oyununda düzenlenen karşılaşmada Kotaro Fukuoka, rakibi Ryo Ichiriki'yi yenerek Oza unvanını kazandı ve kariyerinde ikinci büyük unvanın sahibi oldu. Bu sonuçla Ryo Ichiriki'nin elinde yalnızca Tengen unvanı kaldı.",
+     "category": "Oyunlar",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD43CQ5VD4UCVL03LM.html?ref=rss",
+     "time": "2026-12-04T19:21:40+09:00"
+    },
+    {
+     "title": "'VIVANT' filmi vizyona girdiği ilk günde 1 milyondan fazla seyirciye ulaştı",
+     "summary": "Büyük ilgi gören 'VIVANT' sinema filmi, vizyona girdiği ilk gün 1 milyondan fazla izleyici sayısını geride bırakarak büyük bir gişe başarısına imza attı. Başrol oyuncusu Masato Sakai ve ekibin katıldığı özel etkinlikte bu başarı kutlandı.",
+     "category": "Sinema",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html?ref=rss",
+     "time": "2026-12-04T18:42:23+09:00"
+    },
+    {
+     "title": "Nara'da 70 yıl önce kazılan kül kabı dönemin en eski örneklerinden olabilir",
+     "summary": "Nara'da yaklaşık 70 yıl önce keşfedilen ve o dönemden beri incelenen bir kemik ve kül saklama kabının (kotsuki), Japonya'daki Fujiwara saray dönemine ait en eski örneklerden biri olabileceği bildirildi. Eser, arkeolojik açıdan büyük önem taşıyor.",
+     "category": "Arkeoloji",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD425RVVD4POMB009M.html?ref=rss",
+     "time": "2026-12-04T08:00:00+09:00"
+    },
+    {
+     "title": "M-1 Grand Prix 2026'da finale kalan 9 komedi ikilisi belli oldu",
+     "summary": "Japonya'nın en prestijli stand-up ve ikili komedi yarışması M-1 Grand Prix 2026'nın yarı finali büyük bir çekişmeye sahne oldu. Heyecan dolu elemelerin ardından final turunda yarışacak 9 komedi grubu netlik kazandı.",
+     "category": "Eğlence",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD40GTSVD4UCVL01BM.html?ref=rss",
+     "time": "2026-12-04T12:00:00+09:00"
+    }
+   ]
+  }
+ ]
+}
