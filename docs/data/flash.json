@@ -1,6 +1,6 @@
 {
  "since": "2026-12-04T05:15+01:00",
- "updatedAt": "2026-12-05T02:24+01:00",
+ "updatedAt": "2026-12-05T03:24+01:00",
  "countries": {
   "jp": [
    {
@@ -24,6 +24,16 @@
     }
    },
    {
+    "time": "2026-12-05T09:24:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+    "importance": 1,
+    "text": {
+     "tr": "LDP lideri Sanae Takaichi, 2025 yılında Japonya'daki parti başkanları arasında en fazla siyasi bağış toplayan isim oldu.",
+     "de": "LDP-Chefin Sanae Takaichi erzielte 2025 unter den japanischen Parteivorsitzenden die höchsten Einnahmen an politischen Geldern."
+    }
+   },
+   {
     "time": "2026-12-05T05:26:00+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261205de86658",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Ukrayna'nın başkenti Kiev'de Rus saldırılarının ardından kış öncesi elektrik altyapısını onarım çalışmaları sürüyor.",
      "de": "In der ukrainischen Hauptstadt Kiew laufen angesichts des Winters intensive Arbeiten zur Wiederherstellung der Stromversorgung nach russischen Angriffen."
-    }
-   },
-   {
-    "time": "2026-12-05T01:26:03+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86662",
-    "importance": 2,
-    "text": {
-     "tr": "LINE Yahoo'nun, kullanıcıların e-posta konu ve adreslerini beş yılı aşkın süre izinsiz olarak üçüncü şirketlere aktardığı ortaya çıktı.",
-     "de": "LINE Yahoo hat E-Mail-Inhalte und Adressen von Nutzern über fünf Jahre lang unbefugt an externe Unternehmen übermittelt."
     }
    }
   ],
@@ -86,23 +86,23 @@
     }
    },
    {
-    "time": "2026-12-05T00:14:26+00:00",
-    "source": "BBC Türkçe",
-    "url": "https://www.bbc.com/turkce/articles/cm3wglqe6506o",
-    "importance": 2,
+    "time": "2026-12-05T02:04:44+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+    "importance": 1,
     "text": {
-     "tr": "Hürmüz Boğazı'nda düşen ABD F-16 uçağının pilotu, insansız bir ABD deniz aracı operasyonuyla kurtarıldı.",
-     "de": "Der Pilot eines in der Straße von Hormus abgestürzten US-amerikanischen F-16-Kampfjets ist durch ein unbemanntes Wasserfahrzeug gerettet worden."
+     "tr": "ABD Başkanı Donald Trump, 1959 yılında hayatını kaybeden ünlü caz sanatçısı Billie Holiday için ölümünden sonra af çıkardı.",
+     "de": "US-Präsident Donald Trump hat die 1959 verstorbene Jazz-Legende Billie Holiday posthum begnadigt."
     }
    },
    {
-    "time": "2026-12-04T23:38:44+00:00",
+    "time": "2026-12-05T01:35:10+00:00",
     "source": "The Guardian World",
-    "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-    "importance": 2,
+    "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+    "importance": 1,
     "text": {
-     "tr": "İngiltere Maliye Bakanlığı, 100 bini aşkın emekli madencinin maaşını artırmak için 1,2 milyar sterlinlik fonu serbest bıraktı.",
-     "de": "Großbritanniens Finanzminister hat einen 1,2-Milliarden-Pfund-Fonds freigegeben, um die Renten von über 100.000 ehemaligen Bergleuten zu erhöhen."
+     "tr": "ABD Temsilciler Meclisi, Nvidia CEO'su Jensen Huang'ın ulusal güvenlik risklerine ilişkin kapalı oturumdaki ifadesinin tutanaklarını yayımladı.",
+     "de": "Das US-Repräsentantenhaus hat die Protokolle der vertraulichen Befragung von Nvidia-Chef Jensen Huang zu nationalen Sicherheitsrisiken veröffentlicht."
     }
    }
   ],
@@ -918,6 +918,26 @@
     }
    },
    {
+    "time": "2026-12-05T02:04:44+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+    "importance": 1,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, 1959 yılında hayatını kaybeden ünlü caz sanatçısı Billie Holiday için ölümünden sonra af çıkardı.",
+     "de": "US-Präsident Donald Trump hat die 1959 verstorbene Jazz-Legende Billie Holiday posthum begnadigt."
+    }
+   },
+   {
+    "time": "2026-12-05T01:35:10+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+    "importance": 1,
+    "text": {
+     "tr": "ABD Temsilciler Meclisi, Nvidia CEO'su Jensen Huang'ın ulusal güvenlik risklerine ilişkin kapalı oturumdaki ifadesinin tutanaklarını yayımladı.",
+     "de": "Das US-Repräsentantenhaus hat die Protokolle der vertraulichen Befragung von Nvidia-Chef Jensen Huang zu nationalen Sicherheitsrisiken veröffentlicht."
+    }
+   },
+   {
     "time": "2026-12-05T00:14:26+00:00",
     "source": "BBC Türkçe",
     "url": "https://www.bbc.com/turkce/articles/cm3wglqe6506o",
@@ -1266,26 +1286,6 @@
      "tr": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz EİT Zirvesi için Tahran'a giderken Azerbaycan Başbakanı ile de görüşecek.",
      "de": "Vizepräsident Cevdet Yılmaz ist zum ECO-Gipfel nach Teheran gereist und wird auch den aserbaidschanischen Premier treffen."
     }
-   },
-   {
-    "time": "2026-12-04T10:55:02+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region",
-    "importance": 2,
-    "text": {
-     "tr": "Endonezya'nın Papua bölgesinde protestolar sırasında patlak veren şiddet olaylarında en az 62 kişi hayatını kaybetti, binlerce kişi yerinden edildi.",
-     "de": "Bei gewaltsamen Protesten in der indonesischen Region Papua sind mindestens 62 Menschen ums Leben gekommen und Tausende vertrieben worden."
-    }
-   },
-   {
-    "time": "2026-12-04T10:32:27+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/04/fransa-macron-burnham-gorusmesinin-sahte-kaydi-nedeniyle-rus-diplomati-disislerine-cagirac",
-    "importance": 2,
-    "text": {
-     "tr": "Fransa, Cumhurbaşkanı Macron ile Andy Burnham görüşmesine ait sahte ses kaydı nedeniyle Rus diplomatı Dışişleri'ne çağırdı.",
-     "de": "Frankreich bestellt einen russischen Diplomaten wegen gefälschter Gesprächsaufnahmen zwischen Präsident Macron und Andy Burnham ein."
-    }
    }
   ],
   "jp": [
@@ -1307,6 +1307,16 @@
     "text": {
      "tr": "Japon hükümeti, Kara Öz Savunma Kuvvetleri personel sayısını 10 yıl içinde 10 bin kişi azaltmayı planlıyor.",
      "de": "Japan plant, die Zahl der Soldaten der Bodenselbstverteidigungskräfte innerhalb von zehn Jahren um 10.000 zu reduzieren."
+    }
+   },
+   {
+    "time": "2026-12-05T09:24:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+    "importance": 1,
+    "text": {
+     "tr": "LDP lideri Sanae Takaichi, 2025 yılında Japonya'daki parti başkanları arasında en fazla siyasi bağış toplayan isim oldu.",
+     "de": "LDP-Chefin Sanae Takaichi erzielte 2025 unter den japanischen Parteivorsitzenden die höchsten Einnahmen an politischen Geldern."
     }
    },
    {
@@ -1586,14 +1596,17 @@
   "https://mainichi.jp/articles/20261128/k00/00m/040/213000c",
   "https://mainichi.jp/articles/20261130/k00/00m/040/075000c",
   "https://mainichi.jp/articles/20261130/k00/00m/200/176000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/040/147000c",
   "https://mainichi.jp/articles/20261202/k00/00m/030/141000c",
   "https://mainichi.jp/articles/20261202/k00/00m/030/230000c",
   "https://mainichi.jp/articles/20261202/k00/00m/040/026000c",
   "https://mainichi.jp/articles/20261202/k00/00m/200/119000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/054000c",
+  "https://mainichi.jp/articles/20261202/k00/00m/310/121000c",
   "https://mainichi.jp/articles/20261202/k00/00m/310/149000c",
   "https://mainichi.jp/articles/20261203/k00/00m/030/220000c",
   "https://mainichi.jp/articles/20261203/k00/00m/040/259000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/050/121000c",
   "https://mainichi.jp/articles/20261203/k00/00m/050/134000c",
   "https://mainichi.jp/articles/20261203/k00/00m/050/177000c",
   "https://mainichi.jp/articles/20261203/k00/00m/200/064000c",
@@ -1670,14 +1683,19 @@
   "https://mainichi.jp/articles/20261204/k00/00m/310/221000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/266000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/278000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/310/293000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/298000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/309000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/311000c",
   "https://mainichi.jp/articles/20261205/k00/00m/030/001000c",
   "https://mainichi.jp/articles/20261205/k00/00m/030/004000c",
   "https://mainichi.jp/articles/20261205/k00/00m/030/012000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/030/023000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/040/016000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/040/025000c",
   "https://mainichi.jp/articles/20261205/k00/00m/310/017000c",
   "https://mainichi.jp/articles/20261205/k00/00m/310/020000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/310/021000c",
   "https://news.web.nhk/newsweb/na/nd-20261204de86073",
   "https://news.web.nhk/newsweb/na/nd-20261204de86078",
   "https://news.web.nhk/newsweb/na/nd-20261204de86079",
@@ -1727,6 +1745,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261205de86680",
   "https://news.web.nhk/newsweb/na/nd-20261205de86685",
   "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+  "https://news.web.nhk/newsweb/na/nd-20261205de86704",
   "https://tr.euronews.com/2026/12/04/2026nin-en-iyi-10-dizisi-bu-yil-hangi-yapimlar-one-cikti",
   "https://tr.euronews.com/2026/12/04/ab-gurcu-hukumet-yetkililerine-yonelik-vize-kisitlamalarini-2029a-kadar-uzatacak",
   "https://tr.euronews.com/2026/12/04/abd-hukumeti-openai-ve-anthropicten-sifreleme-arastirmalarini-durdurmasini-istedi",
@@ -2049,10 +2068,13 @@
   "https://www.faz.net/aktuell/gesellschaft/trends-nischen/hertie-an-der-frankfurter-zeil-das-kaufhaus-als-weihnachtsversprechen-accg-201676465.html",
   "https://www.faz.net/aktuell/karriere-hochschule/uni-live/freunde-als-konkurrenten-im-studium-201740811.html",
   "https://www.faz.net/aktuell/politik/ausland/edmundo-gonzalez-kehrt-nach-venezuela-zurueck-was-plant-die-opposition-accg-201743159.html",
+  "https://www.faz.net/aktuell/politik/ausland/flugzeug-wirft-kritische-flugblaetter-ueber-havanna-ab-accg-201746855.html",
   "https://www.faz.net/aktuell/politik/ausland/fuenf-tote-bei-brand-in-russischem-kernforschungszentrum-in-sarow-accg-201743938.html",
   "https://www.faz.net/aktuell/politik/ausland/hizbullah-unter-druck-libanon-droht-eine-zerreissprobe-201743918.html",
+  "https://www.faz.net/aktuell/politik/ausland/ice-mitarbeiter-verletzt-mann-in-texas-mit-schuss-lebensgefaehrlich-accg-201746850.html",
   "https://www.faz.net/aktuell/politik/ausland/katholische-kirche-missbrauchsmeldungen-aus-orden-haben-stark-zugenommen-201744586.html",
   "https://www.faz.net/aktuell/politik/ausland/koenig-charles-iii-praesentiert-zehn-ki-grundsaetze-201744883.html",
+  "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-f-16-nahe-strasse-von-hormus-abgestuerzt-drohnenboot-rettet-piloten-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-fuer-eine-regierungsbildung-vollzieht-netanjahu-ploetzlich-eine-kehrtwende-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/inland/abschied-von-winfried-kretschmann-sein-wunsch-an-die-gruenen-201746702.html",
   "https://www.faz.net/aktuell/politik/inland/dem-parteitag-der-gruenen-droht-chaos-accg-201741165.html",
@@ -2192,6 +2214,7 @@
   "https://www.japantimes.co.jp/business/2026/12/04/economy/bessent-katayama-call-foreign-exchange/",
   "https://www.japantimes.co.jp/business/2026/12/04/jtb-domestic-trips-new-year/",
   "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/",
+  "https://www.japantimes.co.jp/business/2026/12/05/tech/huang-security-clearance/",
   "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
   "https://www.japantimes.co.jp/culture/2026/12/04/tv-streaming/2026-year-in-tv-co-productions/",
   "https://www.japantimes.co.jp/editorials/2026/12/04/warren-buffett-dies/",
@@ -2213,7 +2236,9 @@
   "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
   "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
   "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/russia-spy-japan-return/",
+  "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
   "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/",
+  "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
   "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
   "https://www.japantimes.co.jp/sports/2026/12/04/basketball/nba/thompson-allen-3-pointers/",
   "https://www.japantimes.co.jp/sports/2026/12/04/more-sports/chiefs-rams-tnf/",
@@ -2292,6 +2317,7 @@
   "https://www.spiegel.de/wissenschaft/technik/sarow-was-wir-ueber-die-explosion-am-russischen-atomzentrum-wissen-a-fabd478c-9818-4418-9663-06c3d5ecc4eb#ref=rss",
   "https://www.spiegel.de/wissenschaft/trump-schmiss-hunderte-meteorologen-raus-jetzt-treffen-die-sturmfluten-des-super-el-nino-auf-die-us-westkueste-a-172d63a8-f7b2-4ca8-a628-4966e159cd05#ref=rss",
   "https://www.spiegel.de/wissenschaft/usa-fast-30-millionen-menschen-ohne-krankenversicherung-a-8c8fc3a3-4572-42ed-97f8-6f2f743dc567#ref=rss",
+  "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
   "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
   "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
   "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
@@ -2348,6 +2374,7 @@
   "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
   "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
   "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+  "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
   "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
   "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
   "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
@@ -2358,6 +2385,7 @@
   "https://www.theguardian.com/society/2026/dec/04/nhs-dental-crisis-private-healthcare-clinics-upsell",
   "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
   "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+  "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
   "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
   "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
   "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
