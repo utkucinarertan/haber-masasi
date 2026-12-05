@@ -1,6 +1,6 @@
 {
  "since": "2026-12-05T05:15+01:00",
- "updatedAt": "2026-12-05T06:25+01:00",
+ "updatedAt": "2026-12-05T07:25+01:00",
  "countries": {
   "tr": [
    {
@@ -15,6 +15,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-05T06:00:19+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+    "importance": 2,
+    "text": {
+     "tr": "İçişleri Bakanı Shabana Mahmood, polis marşları hakkındaki açıklamalarının ardından LGBTQ+ milletvekilleriyle bir araya geldi.",
+     "de": "Innenministerin Shabana Mahmood hat nach umstrittenen Äußerungen über Polizeipräsenz bei Paraden Gespräche mit LGBTQ+-Abgeordneten geführt."
+    }
+   },
    {
     "time": "2026-12-05T04:54:37+00:00",
     "source": "The Guardian World",
@@ -56,6 +66,26 @@
     "text": {
      "tr": "Nvidia CEO'sunun ABD Kongresi'ndeki kapalı oturum tutanaklarında 138 kez \"hatırlamıyorum\" dediği ortaya çıktı.",
      "de": "Aus Protokollen geht hervor, dass sich der Nvidia-Chef bei Befragungen im US-Kongress 138-mal nicht erinnern konnte."
+    }
+   },
+   {
+    "time": "2026-12-05T05:48:49+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-26-tote-bei-brand-in-autobahntunnel-in-china-accg-201746897.html",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'deki bir otoyol tünelinde çıkan yangında en az 26 kişi hayatını kaybetti.",
+     "de": "Bei einem Autobahntunnelbrand in China sind mindestens 26 Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-05T05:21:35+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b139c825dd56e60f2c8e002/bsw-austritte-kein-team-mit-der-afd-millionen-spender-verlassen-wagenknecht-partei.html",
+    "importance": 2,
+    "text": {
+     "tr": "Milyoner bağışçılar, aşırı sağa açıldığı gerekçesiyle Sahra Wagenknecht'in partisinden ayrıldı.",
+     "de": "Millionenspender haben sich von der Wagenknecht-Partei BSW abgewandt, weil sie sich nach rechts öffne."
     }
    }
   ]
@@ -75,6 +105,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-05T06:00:19+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+    "importance": 2,
+    "text": {
+     "tr": "İçişleri Bakanı Shabana Mahmood, polis marşları hakkındaki açıklamalarının ardından LGBTQ+ milletvekilleriyle bir araya geldi.",
+     "de": "Innenministerin Shabana Mahmood hat nach umstrittenen Äußerungen über Polizeipräsenz bei Paraden Gespräche mit LGBTQ+-Abgeordneten geführt."
+    }
+   },
+   {
     "time": "2026-12-05T04:54:37+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
@@ -116,26 +156,72 @@
      "tr": "Nvidia CEO'sunun ABD Kongresi'ndeki kapalı oturum tutanaklarında 138 kez \"hatırlamıyorum\" dediği ortaya çıktı.",
      "de": "Aus Protokollen geht hervor, dass sich der Nvidia-Chef bei Befragungen im US-Kongress 138-mal nicht erinnern konnte."
     }
+   },
+   {
+    "time": "2026-12-05T05:48:49+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-26-tote-bei-brand-in-autobahntunnel-in-china-accg-201746897.html",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'deki bir otoyol tünelinde çıkan yangında en az 26 kişi hayatını kaybetti.",
+     "de": "Bei einem Autobahntunnelbrand in China sind mindestens 26 Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-05T05:21:35+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b139c825dd56e60f2c8e002/bsw-austritte-kein-team-mit-der-afd-millionen-spender-verlassen-wagenknecht-partei.html",
+    "importance": 2,
+    "text": {
+     "tr": "Milyoner bağışçılar, aşırı sağa açıldığı gerekçesiyle Sahra Wagenknecht'in partisinden ayrıldı.",
+     "de": "Millionenspender haben sich von der Wagenknecht-Partei BSW abgewandt, weil sie sich nach rechts öffne."
+    }
    }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261202/k00/00m/050/016000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/200/137000c",
   "https://mainichi.jp/articles/20261204/k00/00m/310/189000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/310/239000c",
   "https://mainichi.jp/articles/20261205/k00/00m/030/043000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/030/048000c",
   "https://mainichi.jp/articles/20261205/k00/00m/310/024000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/310/030000c",
   "https://news.web.nhk/newsweb/na/nd-20261205de86733",
   "https://news.web.nhk/newsweb/na/nd-20261205de86746",
+  "https://news.web.nhk/newsweb/na/nd-20261205de86751",
+  "https://news.web.nhk/newsweb/na/nd-20261205de86752",
+  "https://tr.euronews.com/2026/12/05/avrupada-sosyal-kiralik-konut-payi-hollanda-avusturya-ve-danimarka-onde",
+  "https://tr.euronews.com/2026/12/05/avrupanin-temiz-enerjiye-gecisi-kesinti-riski-artiyor-25-milyar-avroluk-cozum",
+  "https://tr.euronews.com/2026/12/05/rapor-235e-yakin-fasli-istihbarat-gorevlisinin-ceutaya-giris-yaptigi-tespit-edildi",
+  "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+  "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning",
   "https://www.evrensel.net/haber/6012579/fatih-te-3-katli-binada-yangin-1-cocuk-hayatini-kaybetti-2-kisi-dumandan-etkilendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012579/fatih-te-3-katli-binada-yangin-10-yasindaki-cocuk-hayatini-kaybetti-2-kisi-dumandan-etkilendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012580/abd-ye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012581/gazze-de-yerinden-edilmis-4-bin-filistinlinin-yasadigi-12-cadir-kampi-sular-altinda-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012582/trump-tan-emperyalist-haydutluk-mesajlari-iran-a-girebiliriz-venezuela-yi-biz-yonetiyoruz-kuba-yakinda-ozgurlesecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012583/zeytinburnu-nda-tekstil-atolyesinin-duvari-coktu-1-isci-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012584/nvidia-ceo-su-huang-temsilciler-meclisi-ndeki-ifadesinde-138-kez-hatirlamiyorum-dedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012585/bingol-universitesi-nde-tacize-dair-sorusturma-baslatildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012586/trump-abd-nin-bm-daimi-temsilcisi-waltz-u-beyaz-saray-basin-sozcusu-olarak-secti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-26-tote-bei-brand-in-autobahntunnel-in-china-accg-201746897.html",
+  "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-neue-explosionswellen-ueber-kiew-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-supreme-court-ermoeglicht-hinrichtung-von-fort-hood-attentaeter-faz-19444916.html",
+  "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
   "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
+  "https://www.spiegel.de/ausland/nvidia-chef-jensen-huang-vor-dem-senat-die-chip-show-im-senat-a-d5b34c04-c496-46d4-9323-56eeb546b889#ref=rss",
+  "https://www.spiegel.de/ausland/uno-botschafter-mike-waltz-wird-donald-trumps-neuer-pressesprecher-a-f2b9f6f2-1a45-43dc-bac0-6837ef311045#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-chaos-cdu-in-sachsen-anhalt-gruene-mit-richtungsstreit-hinrichtung-in-den-usa-a-b49c646d-1170-4060-9b57-465fe554b483#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+  "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
   "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
   "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-  "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election"
+  "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+  "https://www.welt.de/politik/deutschland/article6b139c825dd56e60f2c8e002/bsw-austritte-kein-team-mit-der-afd-millionen-spender-verlassen-wagenknecht-partei.html"
  ]
 }
