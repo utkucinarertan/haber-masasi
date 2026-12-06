@@ -1,12 +1,94 @@
 {
  "since": "2026-12-06T05:15+01:00",
- "updatedAt": "2026-12-06T05:15+01:00",
+ "updatedAt": "2026-12-06T06:16+01:00",
  "countries": {
-  "jp": [],
+  "jp": [
+   {
+    "time": "2026-12-06T14:00:14+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261206/k00/00m/040/015000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da yaşayan Kore kökenli bir kadın, atalarının izinsiz anılmasını önlemek amacıyla Yasukuni Tapınağı'na karşı dava açtı.",
+     "de": "In Japan hat erstmals eine Frau aus der koreanischen Minderheit Klage gegen die Totenehrung im Yasukuni-Schrein eingereicht."
+    }
+   },
+   {
+    "time": "2026-12-06T13:18:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Savunma Bakanı Hegseth, bölgesel güvenlik koşulları gerekçesiyle Japonya'ya savunma harcamalarını artırma çağrısında bulundu.",
+     "de": "US-Verteidigungsminister Hegseth hat Japan angesichts der Sicherheitslage zu höheren Verteidigungsausgaben aufgefordert."
+    }
+   }
+  ],
   "de": [],
   "tr": [],
-  "world": []
+  "world": [
+   {
+    "time": "2026-12-06T13:20:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+    "importance": 2,
+    "text": {
+     "tr": "YouTube, sanatçıların gelirini korumak amacıyla tamamen yapay zekâ ile üretilen müzikleri abonelik gelir paylaşımından çıkaracağını açıkladı.",
+     "de": "YouTube will rein KI-generierte Musik künftig von der Erlösbeteiligung ausschließen, um Einkünfte von Künstlern zu sichern."
+    }
+   }
+  ]
  },
- "archive": {},
- "seen": []
+ "archive": {
+  "jp": [
+   {
+    "time": "2026-12-06T14:00:14+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261206/k00/00m/040/015000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da yaşayan Kore kökenli bir kadın, atalarının izinsiz anılmasını önlemek amacıyla Yasukuni Tapınağı'na karşı dava açtı.",
+     "de": "In Japan hat erstmals eine Frau aus der koreanischen Minderheit Klage gegen die Totenehrung im Yasukuni-Schrein eingereicht."
+    }
+   },
+   {
+    "time": "2026-12-06T13:18:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Savunma Bakanı Hegseth, bölgesel güvenlik koşulları gerekçesiyle Japonya'ya savunma harcamalarını artırma çağrısında bulundu.",
+     "de": "US-Verteidigungsminister Hegseth hat Japan angesichts der Sicherheitslage zu höheren Verteidigungsausgaben aufgefordert."
+    }
+   }
+  ],
+  "de": [],
+  "tr": [],
+  "world": [
+   {
+    "time": "2026-12-06T13:20:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+    "importance": 2,
+    "text": {
+     "tr": "YouTube, sanatçıların gelirini korumak amacıyla tamamen yapay zekâ ile üretilen müzikleri abonelik gelir paylaşımından çıkaracağını açıkladı.",
+     "de": "YouTube will rein KI-generierte Musik künftig von der Erlösbeteiligung ausschließen, um Einkünfte von Künstlern zu sichern."
+    }
+   }
+  ]
+ },
+ "seen": [
+  "https://mainichi.jp/articles/20261204/k00/00m/030/407000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/310/265000c",
+  "https://mainichi.jp/articles/20261206/k00/00m/040/015000c",
+  "https://mainichi.jp/articles/20261206/k00/00m/310/055000c",
+  "https://news.web.nhk/newsweb/na/nd-20261206de86942",
+  "https://news.web.nhk/newsweb/na/nd-20261206de87062",
+  "https://news.web.nhk/newsweb/na/nd-20261206de87071",
+  "https://www.evrensel.net/haber/6012697/meteoroloji-den-11-il-icin-sari-kodlu-uyari-saganak-kar-ve-ruzgar-bekleniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/podcasts/nico-lange/weltraum-als-kriegsschauplatz-nico-lange-ueber-den-ruestungswettlauf-im-all-201746131.html",
+  "https://www.faz.net/podcasts/wirtschaftspodcast/christian-lindner-warnt-regierung-merz-plant-steuererhoehungen-und-sinkenden-lebensstandard-201742221.html",
+  "https://www.welt.de/politik/deutschland/article6b14e4ded08af517bfac00f8/expertin-sicher-prozesse-stoeren-und-aufbrechen-siegmund-waere-stoerfaktor-im-bundesrat.html",
+  "https://www.welt.de/politik/deutschland/article6b14e9fd5dd56e60f2c8f12f/unfalldrama-teenager-rutscht-von-spiegelglatter-strasse-und-stuerzt-abhang-hinter-tot.html"
+ ]
 }
