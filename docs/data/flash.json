@@ -1,8 +1,18 @@
 {
  "since": "2026-12-05T05:15+01:00",
- "updatedAt": "2026-12-06T02:26+01:00",
+ "updatedAt": "2026-12-06T03:26+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-06T11:11:55+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261206/k00/00m/050/047000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da düzenlenen Fukuoka Uluslararası Maratonu, bölgedeki şiddetli yağışlar ve güvenlik endişeleri nedeniyle iptal edildi.",
+     "de": "Der Fukuoka-Marathon in Japan ist wegen heftiger Regenfälle aus Sicherheitsgründen für die Läufer abgesagt worden."
+    }
+   },
    {
     "time": "2026-12-06T09:26:45+09:00",
     "source": "NHK News",
@@ -42,19 +52,19 @@
      "tr": "Uluslararası komisyon, Japonya'nın büyük Pasifik mavi yüzgeçli orkinos avlama kotasını yüzde 25 artırdı.",
      "de": "Eine internationale Kommission hat Japans Fangquote für große Pazifische Blauflossenthunfische um 25 Prozent angehoben."
     }
-   },
-   {
-    "time": "2026-12-05T20:42:25+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261205de86876",
-    "importance": 2,
-    "text": {
-     "tr": "Olimpiyat şampiyonu Japon snowboardcu Ayumu Hirano, antrenmanda köprücük kemiğini kırması nedeniyle tüm sezonu kapattı.",
-     "de": "Snowboard-Olympiasieger Ayumu Hirano verpasst nach einem Schlüsselbeinbruch im Training die gesamte Wintersaison."
-    }
    }
   ],
   "de": [
+   {
+    "time": "2026-12-06T01:46:21+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b14bcfc5dd56e60f2c8f046/stefanie-hubig-justizministerin-fordert-vorbereitung-eines-afd-verbots.html",
+    "importance": 2,
+    "text": {
+     "tr": "Rheinland-Pfalz Eyaleti Adalet Bakanı Stefanie Hubig, aşırı sağa karşı AfD için kapatma davası hazırlığı yapılması çağrısında bulundu.",
+     "de": "Die rheinland-pfälzische Justizministerin Stefanie Hubig hat die juristische Vorbereitung eines Verbotsverfahrens gegen die AfD gefordert."
+    }
+   },
    {
     "time": "2026-12-06T00:08:00+01:00",
     "source": "Der Spiegel",
@@ -93,16 +103,6 @@
     "text": {
      "tr": "Yeşiller Partisi kurultayında Sven Giegold, partinin tarihindeki ilk genel sekreter olarak seçildi.",
      "de": "Die Grünen haben Sven Giegold auf ihrem Parteitag in Berlin zum ersten Generalsekretär der Partei gewählt."
-    }
-   },
-   {
-    "time": "2026-12-05T17:40:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Mercedes-Benz, çalışanların çalışma sürelerini geçici olarak artırması karşılığında Almanya'daki tüm fabrikaların açık kalacağını duyurdu.",
-     "de": "Mercedes-Benz und der Betriebsrat haben sich auf den Erhalt aller deutschen Werke bei befristeter Mehrarbeit geeinigt."
     }
    }
   ],
@@ -758,6 +758,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-06T11:11:55+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261206/k00/00m/050/047000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da düzenlenen Fukuoka Uluslararası Maratonu, bölgedeki şiddetli yağışlar ve güvenlik endişeleri nedeniyle iptal edildi.",
+     "de": "Der Fukuoka-Marathon in Japan ist wegen heftiger Regenfälle aus Sicherheitsgründen für die Läufer abgesagt worden."
+    }
+   },
+   {
     "time": "2026-12-06T09:26:45+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261206de86976",
@@ -859,6 +869,16 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-06T01:46:21+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b14bcfc5dd56e60f2c8f046/stefanie-hubig-justizministerin-fordert-vorbereitung-eines-afd-verbots.html",
+    "importance": 2,
+    "text": {
+     "tr": "Rheinland-Pfalz Eyaleti Adalet Bakanı Stefanie Hubig, aşırı sağa karşı AfD için kapatma davası hazırlığı yapılması çağrısında bulundu.",
+     "de": "Die rheinland-pfälzische Justizministerin Stefanie Hubig hat die juristische Vorbereitung eines Verbotsverfahrens gegen die AfD gefordert."
+    }
+   },
    {
     "time": "2026-12-06T00:08:00+01:00",
     "source": "Der Spiegel",
@@ -1103,11 +1123,14 @@
  },
  "seen": [
   "https://mainichi.jp/articles/20261201/k00/00m/200/204000c",
+  "https://mainichi.jp/articles/20261201/k00/00m/200/226000c",
   "https://mainichi.jp/articles/20261202/k00/00m/050/016000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/040/149000c",
   "https://mainichi.jp/articles/20261203/k00/00m/100/118000c",
   "https://mainichi.jp/articles/20261203/k00/00m/100/193000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/104000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/120000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/310/241000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/319000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/236000c",
   "https://mainichi.jp/articles/20261204/k00/00m/040/047000c",
@@ -1168,8 +1191,10 @@
   "https://mainichi.jp/articles/20261205/k00/00m/310/101000c",
   "https://mainichi.jp/articles/20261206/k00/00m/040/017000c",
   "https://mainichi.jp/articles/20261206/k00/00m/040/035000c",
+  "https://mainichi.jp/articles/20261206/k00/00m/050/047000c",
   "https://mainichi.jp/articles/20261206/k00/00m/200/005000c",
   "https://mainichi.jp/articles/20261206/k00/00m/310/016000c",
+  "https://mainichi.jp/articles/20261206/k00/00m/310/038000c",
   "https://news.web.nhk/newsweb/na/nd-20261205de86680",
   "https://news.web.nhk/newsweb/na/nd-20261205de86700",
   "https://news.web.nhk/newsweb/na/nd-20261205de86733",
@@ -1203,6 +1228,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261206de86942",
   "https://news.web.nhk/newsweb/na/nd-20261206de86943",
   "https://news.web.nhk/newsweb/na/nd-20261206de86976",
+  "https://news.web.nhk/newsweb/na/nd-20261206de86994",
   "https://tr.euronews.com/2026/12/05/2027-secimleri-oncesinde-fransanin-yapay-zeka-sinavi-hangi-konular-one-cikiyor",
   "https://tr.euronews.com/2026/12/05/ab-ile-iliskilerini-guclendiren-kanada-basbakani-carneye-sarlman-odulu",
   "https://tr.euronews.com/2026/12/05/ab-rusyanin-ukraynadaki-saldirilari-savas-sucu-kapsamina-girebilir",
@@ -1479,6 +1505,7 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-siegt-dank-sven-ulreich-ich-hatte-heute-einen-zweiten-mann-mit-im-tor-accg-201746819.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/union-berlin-verliert-auch-unter-jess-thorup-hsv-trifft-spaet-in-der-alten-foersterei-accg-201714027.html",
   "https://www.faz.net/aktuell/sport/fussball/dfb-frauen-auch-zehn-tore-kaschieren-christian-wuecks-groesstes-problem-nicht-accg-201746785.html",
+  "https://www.faz.net/aktuell/sport/fussball/la-liga-fc-barcelona-schlaegt-celta-viga-4-1-accg-201748456.html",
   "https://www.faz.net/aktuell/sport/fussball/manchester-united-fans-blockieren-bus-spiel-startet-95-minuten-spaeter-201748237.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/mit-rekord-schwarz-schwimmt-zu-bronze-in-peking-accg-201747725.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-wie-sindarows-trainingspartner-einst-ein-echtes-opfer-brachte-201743954.html",
@@ -1554,8 +1581,14 @@
   "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
   "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-test-space-warfare/",
   "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+  "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/",
+  "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+  "https://www.japantimes.co.jp/news/2026/12/06/japan/data-breaches-outsourced-services/",
   "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/",
   "https://www.japantimes.co.jp/news/2026/12/06/world/politics/venezuela-opposition-chief-convoy-attacked/",
+  "https://www.japantimes.co.jp/sports/2026/12/06/more-sports/woods-improvement-golf-comeback/",
+  "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/",
+  "https://www.japantimes.co.jp/sports/2026/12/06/sumo/secret-world-sumo-okamisan/",
   "https://www.spiegel.de/ausland/armenien-und-aserbaidschan-was-wurde-aus-donald-trumps-frieden-im-suedkaukasus-a-eae8f7d1-4906-4c78-b644-363d07be18af#ref=rss",
   "https://www.spiegel.de/ausland/bierbrauerei-im-westjordanland-wie-israels-besatzung-eine-palaestinensische-erfolgsgeschichte-gefaehrdet-a-84f63a36-b056-4a42-8e8d-e1cf143e4ea6#ref=rss",
   "https://www.spiegel.de/ausland/burnham-macron-transkript-russland-experte-sieht-altes-muster-und-warnt-a-75d27e57-2e0c-4633-9d5c-e8e52ce8c825#ref=rss",
@@ -1643,6 +1676,7 @@
   "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
   "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
   "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
   "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
@@ -1725,6 +1759,7 @@
   "https://www.welt.de/politik/deutschland/article6b143000957a99ce123edfdb/ronzheimer-im-grunde-lassen-die-chinesen-russland-doch-ausbluten-diagnostiziert-robert-habeck.html",
   "https://www.welt.de/politik/deutschland/article6b1433ffd08af517bfabf7af/ab-100-millionen-euro-gruenen-spitze-unterliegt-auf-parteitag-bei-der-vermoegensteuer.html",
   "https://www.welt.de/politik/deutschland/article6b14a5af5dd56e60f2c8eff3/rentenreform-nicht-laenger-von-der-spd-treiben-lassen-ju-chef-nennt-rentenkompromiss-kurzfristigen-murks.html",
+  "https://www.welt.de/politik/deutschland/article6b14bcfc5dd56e60f2c8f046/stefanie-hubig-justizministerin-fordert-vorbereitung-eines-afd-verbots.html",
   "https://www.welt.de/politik/deutschland/plus6b11987fda8687562b850348/schwarz-rote-krise-fiese-pointe-eines-gebrauchten-jahres.html",
   "https://www.welt.de/politik/deutschland/plus6b12ccead08af517bfabddf2/franziska-brantner-herr-putin-sie-verstehen-ja-deutsch-also-hoeren-sie-gut-zu.html",
   "https://www.welt.de/politik/deutschland/plus6b12cd15d08af517bfabddf9/sachsen-anhalt-drei-tage-vor-der-wegweisenden-wahl-bleibt-die-cdu-orientierungslos.html",
