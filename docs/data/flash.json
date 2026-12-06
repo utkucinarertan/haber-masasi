@@ -1,6 +1,6 @@
 {
  "since": "2026-12-06T05:15+01:00",
- "updatedAt": "2026-12-06T22:16+01:00",
+ "updatedAt": "2026-12-06T23:16+01:00",
  "countries": {
   "tr": [
    {
@@ -54,7 +54,79 @@
     }
    }
   ],
+  "jp": [
+   {
+    "time": "2026-12-06T21:31:09+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87368",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'nın Kumamoto kentinde şiddetli yağış ve heyelan tehlikesi nedeniyle 143 bini aşkın kişi için tahliye talimatı verildi.",
+     "de": "Wegen schwerer Regenfälle und Erdrutschgefahr ordnete die japanische Stadt Kumamoto die Evakuierung von mehr als 143.000 Menschen an."
+    }
+   },
+   {
+    "time": "2026-12-06T20:39:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Başbakanı Takaichi, siyasi fon raporunda yer alan makyaj ve imaj danışmanlığı harcamalarını savundu.",
+     "de": "Japans Premierministerin Sanae Takaichi verteidigte in ihrem Rechenschaftsbericht deklarierte Ausgaben für Styling und Make-up."
+    }
+   },
+   {
+    "time": "2026-12-06T20:27:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
+    "importance": 2,
+    "text": {
+     "tr": "Çin Sahil Güvenliği, tartışmalı sularda karasularını ihlal ettiği gerekçesiyle bir Japon balıkçı teknesini uzaklaştırdığını duyurdu.",
+     "de": "Chinas Küstenwache hat nach eigenen Angaben ein japanisches Fischerboot aus umstrittenen Gewässern vertrieben."
+    }
+   },
+   {
+    "time": "2026-12-06T20:07:45+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87325",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'nın Sasebo kenti, şiddetli yağışlar sonrası verilen tahliye talimatını Uku bölgesi haricinde tüm kent için kaldırdı.",
+     "de": "Die japanische Stadt Sasebo hat die wegen Unwettern verhängte Evakuierungsanordnung für den Großteil des Gebiets aufgehoben."
+    }
+   },
+   {
+    "time": "2026-12-06T18:32:47+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261206/k00/00m/040/123000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Meteoroloji Ajansı, şiddetli yağış riski nedeniyle Kumamoto ve Oita prefektörlükleri için acil uyarı yayımladı.",
+     "de": "Die japanische Wetterbehörde hat für die Präfekturen Kumamoto und Oita Warnungen vor extremen Niederschlägen herausgegeben."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-12-06T22:03:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+    "importance": 1,
+    "text": {
+     "tr": "Avustralya'nın Yeni Güney Galler eyaletinde, Kongo Demokratik Cumhuriyeti'nden dönen bir kişi şüpheli Ebola vakası nedeniyle karantinaya alındı.",
+     "de": "In Australien wurde ein aus der Demokratischen Republik Kongo zurückgekehrter Reisender wegen eines Ebola-Verdachts vorsorglich isoliert."
+    }
+   },
+   {
+    "time": "2026-12-06T21:46:25+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+    "importance": 2,
+    "text": {
+     "tr": "Lübnan'da Hizbullah yanlıları, patlayıcı kaçakçılığıyla suçlanan kişilerin yargıya sevk edilmesi üzerine Beyrut Havalimanı yolunu kapattı.",
+     "de": "Im Libanon haben Hisbollah-Unterstützer nach der Überstellung mutmaßlicher Sprengstoffschmuggler an die Justiz die Zufahrt zum Flughafen Beirut blockiert."
+    }
+   },
    {
     "time": "2026-12-06T20:55:45+01:00",
     "source": "Euronews",
@@ -73,26 +145,6 @@
     "text": {
      "tr": "Meksika'da binlerce kişi, iktidar lehine görülen seçim düzenlemelerini protesto ederek bağımsız seçim kurulu talebiyle gösteri yaptı.",
      "de": "In Mexiko haben Tausende Menschen gegen neue Wahlregeln und für eine unabhängige Wahlbehörde demonstriert."
-    }
-   },
-   {
-    "time": "2026-12-06T20:17:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012759/trump-tan-fed-in-faiz-karari-oncesi-aciklama-kucuk-degil-devasa-bir-faiz-indirimi-istiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Trump, faizlerin çok yüksek olduğunu belirterek Fed'den devasa bir faiz indirimi talep etti.",
-     "de": "US-Präsident Trump hat vor der Zinsentscheidung der Notenbank Fed eine deutliche Zinssenkung gefordert."
-    }
-   },
-   {
-    "time": "2026-12-06T20:08:47+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Husiler, Suudi Arabistan'ın başkenti Riyad'da simge yapılardan Faysaliye Gökdeleni'ni bir mühimmatla hedef aldıklarını duyurdu.",
-     "de": "Die Huthi-Miliz hat den Faisalijah-Wolkenkratzer in der saudi-arabischen Hauptstadt Riad mit einem Geschoss angegriffen."
     }
    },
    {
@@ -155,58 +207,6 @@
     "text": {
      "tr": "BSW'de AfD ile ilişkilere yönelik anlaşmazlıklar nedeniyle üst düzey yöneticiler partiden istifa etti.",
      "de": "Im Streit über den Umgang mit der AfD haben hochrangige Parteivize das Bündnis Sahra Wagenknecht verlassen."
-    }
-   }
-  ],
-  "jp": [
-   {
-    "time": "2026-12-06T21:31:09+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87368",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'nın Kumamoto kentinde şiddetli yağış ve heyelan tehlikesi nedeniyle 143 bini aşkın kişi için tahliye talimatı verildi.",
-     "de": "Wegen schwerer Regenfälle und Erdrutschgefahr ordnete die japanische Stadt Kumamoto die Evakuierung von mehr als 143.000 Menschen an."
-    }
-   },
-   {
-    "time": "2026-12-06T20:39:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya Başbakanı Takaichi, siyasi fon raporunda yer alan makyaj ve imaj danışmanlığı harcamalarını savundu.",
-     "de": "Japans Premierministerin Sanae Takaichi verteidigte in ihrem Rechenschaftsbericht deklarierte Ausgaben für Styling und Make-up."
-    }
-   },
-   {
-    "time": "2026-12-06T20:27:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
-    "importance": 2,
-    "text": {
-     "tr": "Çin Sahil Güvenliği, tartışmalı sularda karasularını ihlal ettiği gerekçesiyle bir Japon balıkçı teknesini uzaklaştırdığını duyurdu.",
-     "de": "Chinas Küstenwache hat nach eigenen Angaben ein japanisches Fischerboot aus umstrittenen Gewässern vertrieben."
-    }
-   },
-   {
-    "time": "2026-12-06T20:07:45+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87325",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya'nın Sasebo kenti, şiddetli yağışlar sonrası verilen tahliye talimatını Uku bölgesi haricinde tüm kent için kaldırdı.",
-     "de": "Die japanische Stadt Sasebo hat die wegen Unwettern verhängte Evakuierungsanordnung für den Großteil des Gebiets aufgehoben."
-    }
-   },
-   {
-    "time": "2026-12-06T18:32:47+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261206/k00/00m/040/123000c",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya Meteoroloji Ajansı, şiddetli yağış riski nedeniyle Kumamoto ve Oita prefektörlükleri için acil uyarı yayımladı.",
-     "de": "Die japanische Wetterbehörde hat für die Präfekturen Kumamoto und Oita Warnungen vor extremen Niederschlägen herausgegeben."
     }
    }
   ]
@@ -620,6 +620,26 @@
   ],
   "world": [
    {
+    "time": "2026-12-06T22:03:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+    "importance": 1,
+    "text": {
+     "tr": "Avustralya'nın Yeni Güney Galler eyaletinde, Kongo Demokratik Cumhuriyeti'nden dönen bir kişi şüpheli Ebola vakası nedeniyle karantinaya alındı.",
+     "de": "In Australien wurde ein aus der Demokratischen Republik Kongo zurückgekehrter Reisender wegen eines Ebola-Verdachts vorsorglich isoliert."
+    }
+   },
+   {
+    "time": "2026-12-06T21:46:25+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+    "importance": 2,
+    "text": {
+     "tr": "Lübnan'da Hizbullah yanlıları, patlayıcı kaçakçılığıyla suçlanan kişilerin yargıya sevk edilmesi üzerine Beyrut Havalimanı yolunu kapattı.",
+     "de": "Im Libanon haben Hisbollah-Unterstützer nach der Überstellung mutmaßlicher Sprengstoffschmuggler an die Justiz die Zufahrt zum Flughafen Beirut blockiert."
+    }
+   },
+   {
     "time": "2026-12-06T20:55:45+01:00",
     "source": "Euronews",
     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
@@ -998,37 +1018,21 @@
      "tr": "ABD'de 2009'da Fort Hood üssünde 13 kişiyi öldüren Nidal Hasan, orduda 1961'den bu yana ilk kez uygulanan idamla kurşuna dizildi.",
      "de": "Die US-Armee hat den Fort-Hood-Attentäter Nidal Hasan hingerichtet, was die erste Militärexekution der USA seit 1961 darstellt."
     }
-   },
-   {
-    "time": "2026-12-06T08:32:22+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail'de hükümeti kurmakla görevlendirilen Gadi Eisenkot'un Netanyahu'yu iktidardan düşürecek kabineyi oluşturması için tanınan süre gece yarısı doluyor.",
-     "de": "Israels Regierungsbeauftragter Gadi Eisenkot steht vor einer Mitternachtsfrist, um eine Koalition zur Ablösung von Ministerpräsident Netanjahu zu bilden."
-    }
-   },
-   {
-    "time": "2026-12-06T08:28:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012699/iran-dan-izinsiz-guzergah-uyarisi-hurmuz-bogazi-nda-5-petrol-tankerinde-patlama-meydana-geldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "İran Devrim Muhafızları, Hürmüz Boğazı'nda izinsiz aktarım yapan beş petrol tankerinde patlama ve yangın çıktığını duyurdu.",
-     "de": "Die iranischen Revolutionsgarden meldeten Explosionen und Brände auf fünf Öltankern in der Straße von Hormus."
-    }
    }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261202/k00/00m/030/123000c",
   "https://mainichi.jp/articles/20261203/k00/00m/040/089000c",
   "https://mainichi.jp/articles/20261203/k00/00m/040/149000c",
   "https://mainichi.jp/articles/20261203/k00/00m/050/265000c",
   "https://mainichi.jp/articles/20261203/k00/00m/310/117000c",
+  "https://mainichi.jp/articles/20261203/k00/00m/310/326000c",
   "https://mainichi.jp/articles/20261204/k00/00m/020/181000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/407000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/136000c",
   "https://mainichi.jp/articles/20261204/k00/00m/040/152000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/040/167000c",
   "https://mainichi.jp/articles/20261204/k00/00m/040/331000c",
   "https://mainichi.jp/articles/20261204/k00/00m/040/334000c",
   "https://mainichi.jp/articles/20261204/k00/00m/100/196000c",
@@ -1110,6 +1114,7 @@
   "https://tr.euronews.com/2026/12/06/rusyanin-ukraynanin-zaporijya-bolgesine-saldirilarinda-5-kisi-oldu-40-kisi-yaralandi",
   "https://tr.euronews.com/2026/12/06/tatli-su-sedimanlari-antibiyotik-direnci-icin-gozden-kacan-rezervuarlar",
   "https://tr.euronews.com/2026/12/06/turkiyede-hiv-vakalar-artiyor-gec-tani-baslica-sorun",
+  "https://tr.euronews.com/video/2026/12/06/hollanda-laheyde-yuzlerce-kisi-ucmye-destek-icin-yurudu",
   "https://tr.euronews.com/video/2026/12/06/moldovanin-baskenti-chisinauda-noel-baba-gecidi-noel-pazari-acildi",
   "https://tr.euronews.com/video/2026/12/06/teksas-ve-arkansasi-vuran-hortumlar-evler-ve-binalar-yikildi",
   "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
@@ -1126,6 +1131,7 @@
   "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
   "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
   "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+  "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
   "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo",
   "https://www.bbc.com/turkce/articles/c6x29rq4pnl1o",
   "https://www.bbc.com/turkce/articles/ckjwjzdlvd05o",
@@ -1170,6 +1176,7 @@
   "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
   "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
   "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
+  "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
   "https://www.evrensel.net/haber/6012697/meteoroloji-den-11-il-icin-sari-kodlu-uyari-saganak-kar-ve-ruzgar-bekleniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012698/istanbul-da-kar-yagisi-basladi-sariyer-beyaza-burundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012699/iran-dan-izinsiz-guzergah-uyarisi-hurmuz-bogazi-nda-5-petrol-tankerinde-patlama-meydana-geldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1228,6 +1235,8 @@
   "https://www.evrensel.net/haber/6012753/kurtlar-vadisi-de-omer-babayi-oynamisti-kalp-krizi-geciren-emin-olcay-yogun-bakima-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012754/kolay-uykuya-dalmanin-pratik-yollari?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012755/besiktas-samsunspor-6-2?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012756/sizin-de-komsunuzun-oglu-amerika-da-tirci-olmak-istiyor-mu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012757/bu-nasil-millilik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012758/kibris-ta-oy-sayimina-baslandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012759/trump-tan-fed-in-faiz-karari-oncesi-aciklama-kucuk-degil-devasa-bir-faiz-indirimi-istiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012760/euro-2028-kura-cekimi-turkiye-nin-rakipleri-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1239,8 +1248,10 @@
   "https://www.evrensel.net/haber/6012765/elazig-da-isten-cikarilan-hastane-calisanlarindan-28-gun-eylemi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012766/hurdanin-ekonomi-politigi-avrupa-nin-atigindan-aliaga-nin-emek-cehennemine?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012767/israil-de-netanyahu-donemi-sona-eriyor-eisenkot-koalisyon-hukumetini-kurdugunu-duyurdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012768/zehir-sacan-tesise-yesil-sertifika?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012770/adana-da-36-kisilik-dagci-ekibi-kayboldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012770/adana-da-kaybolan-36-kisilik-dagci-ekibi-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012771/sendikalardan-12-aralik-mitingine-cagri-mucadeleyi-buyutelim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012772/fon-vurgununda-isim-aciklamislardi-yeni-partili-3-milletvekiline-25-milyon-liralik-tazminat-davasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/liebe/wann-faengt-betrug-in-der-beziehung-an-psychologe-erklaert-wie-microcheating-zum-problem-wird-accg-201702337.html",
   "https://www.faz.net/aktuell/besser-leben/stil/wie-passen-design-und-handwerk-zusammen-201673550.html",
@@ -1364,6 +1375,7 @@
   "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
   "https://www.france24.com/en/marine-le-pen-calls-for-ai-labelling-rules-which-the-eu-already-has",
   "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+  "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
   "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
   "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
   "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
@@ -1377,6 +1389,7 @@
   "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/",
   "https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/",
   "https://www.japantimes.co.jp/community/2026/12/06/pannacotta-adopt-cat/",
+  "https://www.japantimes.co.jp/community/2026/12/07/issues/afghanistan-refugees-japan/",
   "https://www.japantimes.co.jp/environment/2026/12/06/energy/steel-carbon-capture-project/",
   "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
   "https://www.japantimes.co.jp/news/2026/12/06/japan/china-expels-japanese-fishing-boat-senkakus/",
@@ -1447,6 +1460,7 @@
   "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
   "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
   "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
+  "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
   "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
   "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
@@ -1461,14 +1475,17 @@
   "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
   "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
   "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+  "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
   "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
   "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
   "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
   "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
   "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
+  "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
   "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
   "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+  "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
   "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
   "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
   "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
@@ -1498,6 +1515,7 @@
   "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
   "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
   "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+  "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
   "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
   "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
   "https://www.welt.de/debatte/plus6b0d8a0739eb86163fa23d68/kirchengeschichte-nikolaus-war-kein-tuerke-und-jesus-kein-palaestinenser.html",
@@ -1511,11 +1529,13 @@
   "https://www.welt.de/iconist/trends/article6b11922fd08af517bfabc478/mercedes-amg-cle-646-acht-zylinder-646-ps-und-ein-sound-zum-niederknien.html",
   "https://www.welt.de/kultur/article6b0957a946039c5f0be5c20b/otto-muehl-und-der-missbrauch-wenn-dem-kuenstler-alles-zum-material-wird-auch-andere-menschen.html",
   "https://www.welt.de/kultur/article6b1515f65dd56e60f2c8f368/kaulitz-zwillinge-landen-quotenhit-mit-wetten-dass-bleiben-aber-hinter-gottschalk-zurueck.html",
+  "https://www.welt.de/kultur/article6b15c8579c0057569438e759/virtuelle-buehne-drake-tritt-in-fortnite-vor-19-millionen-fans-auf-und-geht-gegen-universal-music-in-berufung.html",
   "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-ich-bin-mittlerweile-beim-neunten-therapeuten-mein-letzter-hat-mich-einfach-geghostet.html",
   "https://www.welt.de/kultur/plus6b116192d08af517bfabbbbb/wie-ehrlich-sollen-eltern-sein-mein-kleiner-sohn-ich-und-der-sex-shop-in-unserer-strasse.html",
   "https://www.welt.de/kultur/plus6b147a6538d09186b4b7e9b0/maler-neo-rauch-ich-gehoere-zu-den-heimatlos-gewordenen-konservativen.html",
   "https://www.welt.de/politik/article6b15b5065dd56e60f2c8ffd8/regierungsbildung-eisenkot-will-israel-mit-minderheitsregierung-fuehren.html",
   "https://www.welt.de/politik/article6b15bad35dd56e60f2c9005d/cdu-aussenpolitiker-ukraine-habe-einzige-europaeische-armee-die-den-modernen-krieg-beherrscht-sagt-kiesewetter.html",
+  "https://www.welt.de/politik/article6b15cd755dd56e60f2c90128/konkurrenz-fuer-siegmund-cdu-schickt-zieschang-in-ministerpraesidenten-wahl.html",
   "https://www.welt.de/politik/ausland/article6b150de05dd56e60f2c8f2c9/gazastreifen-israel-toetet-hamas-militaerchef-bei-luftangriff.html",
   "https://www.welt.de/politik/ausland/article6b154d0a5dd56e60f2c8f829/g-20-gipfel-selenskyj-nicht-in-den-usa-eingeladen-lawrow-dabei.html",
   "https://www.welt.de/politik/ausland/article6b154e7c5dd56e60f2c8f868/massaker-in-nigeria-konflikt-zwischen-muslimen-und-christen-eskaliert-mehr-als-50-tote-bei-angriffen.html",
