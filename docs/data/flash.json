@@ -1,8 +1,122 @@
 {
  "since": "2026-12-07T05:15+01:00",
- "updatedAt": "2026-12-07T13:34+01:00",
+ "updatedAt": "2026-12-07T14:35+01:00",
  "countries": {
+  "world": [
+   {
+    "time": "2026-12-07T14:12:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/purdy-49ers-giants/",
+    "importance": 1,
+    "text": {
+     "tr": "San Francisco 49ers, Giants'ı yenerek galibiyet serisini beş maça çıkardı ve NFL'in en iyi derecesine ulaştı.",
+     "de": "Die San Francisco 49ers bauten ihre Siegesserie gegen die Giants auf fünf Spiele aus und verbesserten sich auf eine 11-1 Bilanz in der NFL."
+    }
+   },
+   {
+    "time": "2026-12-07T14:05:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/verstappen-abu-dhabi/",
+    "importance": 1,
+    "text": {
+     "tr": "Max Verstappen, Abu Dhabi'deki sezonda son turda Oscar Piastri'yi geçerek rekor kırıp altıncı galibiyetini elde etti.",
+     "de": "Max Verstappen gewann zum Saisonabschluss in Abu Dhabi sein recordverdächtiges sechstes Rennen nach einem Überholmanöver gegen Oscar Piastri."
+    }
+   },
+   {
+    "time": "2026-12-07T13:08:27+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+    "importance": 2,
+    "text": {
+     "tr": "Nasdaq dahil beş ABD borsasında, haftada beş gün günde 23 saat işlem yapma dönemi başladı.",
+     "de": "An fünf US-Börsen, darunter die Technologiebörse Nasdaq, ist der Handel auf 23 Stunden täglich ausgeweitet worden."
+    }
+   },
+   {
+    "time": "2026-12-07T13:00:25+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+    "importance": 2,
+    "text": {
+     "tr": "Yeni bir rapora göre, göç politikaları nedeniyle ABD nüfusu 1970'ten bu yana yalnızca ikinci kez düşüş yaşayabilir.",
+     "de": "Einem Bericht zufolge könnte die US-Bevölkerung aufgrund der Einwanderungspolitik erst zum zweiten Mal seit 1970 sinken."
+    }
+   },
+   {
+    "time": "2026-12-07T11:27:23+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+    "importance": 3,
+    "text": {
+     "tr": "İsrail'de muhalefet lideri Gadi Eisenkot, Benjamin Netanyahu'yu devirmek amacıyla bir azınlık hükümeti kurduğunu açıkladı.",
+     "de": "Der israelische Oppositionsführer Gadi Eisenkot hat nach der Bildung einer Minderheitsregierung Gespräche zur Erweiterung seiner Koalition begonnen."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-07T15:43:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012890/a-milli-futbol-takimi-nin-euro-2028-elemeleri-ndeki-fiksturu-belli-oldu-ilk-mac-26-mart-2027-de-slovakya-ile-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "A Milli Futbol Takımı'nın 2028 Avrupa Şampiyonası Elemeleri'ndeki ilk maçı 26 Mart 2027'de Slovakya'ya karşı oynanacak.",
+     "de": "Die türkische Nationalmannschaft bestreitet ihr Auftaktspiel in der EM-Qualifikation 2028 am 26. März 2027 gegen die Slowakei."
+    }
+   },
+   {
+    "time": "2026-12-07T14:21:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012869/super-kupa-da-yari-final-maclarinin-adresleri-belli-oldu-yari-final-maclari-hangi-ilde-ne-zaman-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Süper Kupa yarı final kuralarına göre Galatasaray-Konyaspor maçı 4 Ocak'ta Adana'da, Trabzonspor-Fenerbahçe maçı 5 Ocak'ta İzmir'de oynanacak.",
+     "de": "Im türkischen Supercup treffen im Halbfinale am 4. Januar Galatasaray und Konyaspor in Adana sowie am 5. Januar Trabzonspor und Fenerbahçe in Izmir aufeinander."
+    }
+   },
+   {
+    "time": "2026-12-07T13:47:01+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/07/mh370-ucaginin-kaybolmasinin-uzerinden-12-yil-gecti-arama-calismalari-yeniden-basliyor",
+    "importance": 2,
+    "text": {
+     "tr": "Malezya hükümeti, 12 yıl önce kaybolan MH370 sefer sayılı uçak için Hint Okyanusu'nda arama çalışmalarının yeniden başladığını duyurdu.",
+     "de": "Die malaysische Regierung hat angekündigt, die Suche nach dem vor zwölf Jahren verschwundenen Flugzeug MH370 im Indischen Ozean wiederzuentnehmen."
+    }
+   },
+   {
+    "time": "2026-12-07T13:25:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012861/arac-kiralamada-yeni-donem-depozito-iadesine-7-gun-siniri-geliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Araç kiralama sektörüne yönelik yeni yönetmelik 1 Ocak 2027'de yürürlüğe girerek depozito iadelerine 7 gün sınır getirecek.",
+     "de": "Eine neue Verordnung für die Autovermietung tritt am 1. Januar 2027 in Kraft und begrenzt die Rückzahlung von Kautionen auf sieben Tage."
+    }
+   },
+   {
+    "time": "2026-12-07T12:06:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012837/yozgat-ta-sekerpancari-ureticisi-isyan-etti-urun-tarlada-curuyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Yozgat'taki şeker pancarı üreticileri, sökülen ürünlerinin teslim alınmaması nedeniyle tepki gösterdi.",
+     "de": "Yozgats Zuckerübenproduzenten sind verärgert, da ihre geernteten Rüben trotz Verzögerungen nicht abtransportiert werden."
+    }
+   }
+  ],
   "de": [
+   {
+    "time": "2026-12-07T13:17:21+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b16a32404572873b6dd5b98/sachsen-anhalt-afd-landet-in-neuer-umfrage-bei-48-prozent-linke-zieht-an-spd-und-gruenen-vorbei.html",
+    "importance": 2,
+    "text": {
+     "tr": "Sachsen-Anhalt'taki son Insa anketine göre AfD yüzde 48 oy oranına ulaşırken, eyalet seçimlerinde liderliği zorluyor.",
+     "de": "Laut einer neuen Insa-Umfrage kommt die AfD in Sachsen-Anhalt auf 48 Prozent und baut ihren Vorsprung aus."
+    }
+   },
    {
     "time": "2026-12-07T12:10:38+00:00",
     "source": "Die Welt",
@@ -41,120 +155,6 @@
     "text": {
      "tr": "AfD adayı Siegmund, Saksonya-Anhalt'ta başbakanlık için yarışırken siyasi rakipler seçim kampanyasında çelişkilere düşüyor.",
      "de": "AfD-Kandidat Siegmund könnte in Sachsen-Anhalt Ministerpräsident werden, während die politische Konkurrenz in Widersprüche gerät."
-    }
-   },
-   {
-    "time": "2026-12-07T10:16:35+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/regionales/hamburg/article6b16824c85c5a949b450bb30/urteil-zu-internet-mord-gericht-schreibt-rechtsgeschichte-lange-haft-fuer-internet-sadisten-white-tiger.html",
-    "importance": 2,
-    "text": {
-     "tr": "Hamburg'daki bir mahkeme, 13 yaşındaki bir çocuğun dijital manipülasyonunu cinayet olarak değerlendirerek 'White Tiger' lakaplı sanığı uzun hapis cezasına çarptırdı.",
-     "de": "Ein Hamburger Gericht hat die digitale Manipulation eines 13-Jährigen als Mord gewertet und den Internet-Sadisten zu langer Haft verurteilt."
-    }
-   }
-  ],
-  "tr": [
-   {
-    "time": "2026-12-07T14:21:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012869/super-kupa-da-yari-final-maclarinin-adresleri-belli-oldu-yari-final-maclari-hangi-ilde-ne-zaman-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Süper Kupa yarı final kuralarına göre Galatasaray-Konyaspor maçı 4 Ocak'ta Adana'da, Trabzonspor-Fenerbahçe maçı 5 Ocak'ta İzmir'de oynanacak.",
-     "de": "Im türkischen Supercup treffen im Halbfinale am 4. Januar Galatasaray und Konyaspor in Adana sowie am 5. Januar Trabzonspor und Fenerbahçe in Izmir aufeinander."
-    }
-   },
-   {
-    "time": "2026-12-07T13:25:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012861/arac-kiralamada-yeni-donem-depozito-iadesine-7-gun-siniri-geliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 1,
-    "text": {
-     "tr": "Araç kiralama sektörüne yönelik yeni yönetmelik 1 Ocak 2027'de yürürlüğe girerek depozito iadelerine 7 gün sınır getirecek.",
-     "de": "Eine neue Verordnung für die Autovermietung tritt am 1. Januar 2027 in Kraft und begrenzt die Rückzahlung von Kautionen auf sieben Tage."
-    }
-   },
-   {
-    "time": "2026-12-07T12:06:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012837/yozgat-ta-sekerpancari-ureticisi-isyan-etti-urun-tarlada-curuyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 1,
-    "text": {
-     "tr": "Yozgat'taki şeker pancarı üreticileri, sökülen ürünlerinin teslim alınmaması nedeniyle tepki gösterdi.",
-     "de": "Yozgats Zuckerübenproduzenten sind verärgert, da ihre geernteten Rüben trotz Verzögerungen nicht abtransportiert werden."
-    }
-   },
-   {
-    "time": "2026-12-07T12:03:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012834/spk-yatirim-fonlari-araciligiyla-islenen-suclarin-cezalarini-agirlastirmaya-hazirlaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 1,
-    "text": {
-     "tr": "Sermaye Piyasası Kurulu, yatırım fonları suçlarının cezalarını ağırlaştırmak için düzenleme hazırlıyor.",
-     "de": "Die türkische Kapitalmarktbehörde SPK bereitet härtere Strafen für Verbrechen im Zusammenhang mit Investmentfonds vor."
-    }
-   },
-   {
-    "time": "2026-12-07T11:58:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6012832/alperen-sengun-durdurulamadi-rockets-in-galibiyetinde-basrol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Alperen Şengün, Houston Rockets'ın Phoenix Suns'ı 121-110 yendiği maçta 35 sayı üretti.",
-     "de": "Alperen Şengün führte Houston Rockets mit 35 Punkten zu einem 121-110-Sieg gegen die Phoenix Suns."
-    }
-   }
-  ],
-  "world": [
-   {
-    "time": "2026-12-07T14:12:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/purdy-49ers-giants/",
-    "importance": 1,
-    "text": {
-     "tr": "San Francisco 49ers, Giants'ı yenerek galibiyet serisini beş maça çıkardı ve NFL'in en iyi derecesine ulaştı.",
-     "de": "Die San Francisco 49ers bauten ihre Siegesserie gegen die Giants auf fünf Spiele aus und verbesserten sich auf eine 11-1 Bilanz in der NFL."
-    }
-   },
-   {
-    "time": "2026-12-07T14:05:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/verstappen-abu-dhabi/",
-    "importance": 1,
-    "text": {
-     "tr": "Max Verstappen, Abu Dhabi'deki sezonda son turda Oscar Piastri'yi geçerek rekor kırıp altıncı galibiyetini elde etti.",
-     "de": "Max Verstappen gewann zum Saisonabschluss in Abu Dhabi sein recordverdächtiges sechstes Rennen nach einem Überholmanöver gegen Oscar Piastri."
-    }
-   },
-   {
-    "time": "2026-12-07T11:47:41+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
-    "importance": 2,
-    "text": {
-     "tr": "Malezya ulaştırma bakanlığı, 12 yıl önce kaybolan MH370 sefer sayılı uçak için Hint Okyanusu'nda arama çalışmalarının yeniden başladığını duyurdu.",
-     "de": "Malaysia hat im südlichen Indischen Ozean die Suche nach dem vor zwölf Jahren verschollenen Flugzeug MH370 wieder aufgenommen."
-    }
-   },
-   {
-    "time": "2026-12-07T11:46:23+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
-    "importance": 2,
-    "text": {
-     "tr": "Fransız medya patronu Vincent Bolloré, Togo ve Gine'deki seçim kampanyalarıyla ilgili yolsuzluk suçlamalarıyla Paris'te hakim karşısına çıktı.",
-     "de": "Der französische Medienmogul Vincent Bolloré steht in Paris wegen Korruptionsvorwürfen im Zusammenhang mit Wahlkämpfen vor Gericht."
-    }
-   },
-   {
-    "time": "2026-12-07T11:27:23+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
-    "importance": 3,
-    "text": {
-     "tr": "İsrail'de muhalefet lideri Gadi Eisenkot, Benjamin Netanyahu'yu devirmek amacıyla bir azınlık hükümeti kurduğunu açıkladı.",
-     "de": "Der israelische Oppositionsführer Gadi Eisenkot hat nach der Bildung einer Minderheitsregierung Gespräche zur Erweiterung seiner Koalition begonnen."
     }
    }
   ],
@@ -213,6 +213,16 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-07T13:17:21+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b16a32404572873b6dd5b98/sachsen-anhalt-afd-landet-in-neuer-umfrage-bei-48-prozent-linke-zieht-an-spd-und-gruenen-vorbei.html",
+    "importance": 2,
+    "text": {
+     "tr": "Sachsen-Anhalt'taki son Insa anketine göre AfD yüzde 48 oy oranına ulaşırken, eyalet seçimlerinde liderliği zorluyor.",
+     "de": "Laut einer neuen Insa-Umfrage kommt die AfD in Sachsen-Anhalt auf 48 Prozent und baut ihren Vorsprung aus."
+    }
+   },
    {
     "time": "2026-12-07T12:10:38+00:00",
     "source": "Die Welt",
@@ -393,6 +403,26 @@
     "text": {
      "tr": "Max Verstappen, Abu Dhabi'deki sezonda son turda Oscar Piastri'yi geçerek rekor kırıp altıncı galibiyetini elde etti.",
      "de": "Max Verstappen gewann zum Saisonabschluss in Abu Dhabi sein recordverdächtiges sechstes Rennen nach einem Überholmanöver gegen Oscar Piastri."
+    }
+   },
+   {
+    "time": "2026-12-07T13:08:27+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+    "importance": 2,
+    "text": {
+     "tr": "Nasdaq dahil beş ABD borsasında, haftada beş gün günde 23 saat işlem yapma dönemi başladı.",
+     "de": "An fünf US-Börsen, darunter die Technologiebörse Nasdaq, ist der Handel auf 23 Stunden täglich ausgeweitet worden."
+    }
+   },
+   {
+    "time": "2026-12-07T13:00:25+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+    "importance": 2,
+    "text": {
+     "tr": "Yeni bir rapora göre, göç politikaları nedeniyle ABD nüfusu 1970'ten bu yana yalnızca ikinci kez düşüş yaşayabilir.",
+     "de": "Einem Bericht zufolge könnte die US-Bevölkerung aufgrund der Einwanderungspolitik erst zum zweiten Mal seit 1970 sinken."
     }
    },
    {
@@ -608,6 +638,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-07T15:43:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012890/a-milli-futbol-takimi-nin-euro-2028-elemeleri-ndeki-fiksturu-belli-oldu-ilk-mac-26-mart-2027-de-slovakya-ile-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "A Milli Futbol Takımı'nın 2028 Avrupa Şampiyonası Elemeleri'ndeki ilk maçı 26 Mart 2027'de Slovakya'ya karşı oynanacak.",
+     "de": "Die türkische Nationalmannschaft bestreitet ihr Auftaktspiel in der EM-Qualifikation 2028 am 26. März 2027 gegen die Slowakei."
+    }
+   },
+   {
     "time": "2026-12-07T14:21:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6012869/super-kupa-da-yari-final-maclarinin-adresleri-belli-oldu-yari-final-maclari-hangi-ilde-ne-zaman-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -615,6 +655,16 @@
     "text": {
      "tr": "Süper Kupa yarı final kuralarına göre Galatasaray-Konyaspor maçı 4 Ocak'ta Adana'da, Trabzonspor-Fenerbahçe maçı 5 Ocak'ta İzmir'de oynanacak.",
      "de": "Im türkischen Supercup treffen im Halbfinale am 4. Januar Galatasaray und Konyaspor in Adana sowie am 5. Januar Trabzonspor und Fenerbahçe in Izmir aufeinander."
+    }
+   },
+   {
+    "time": "2026-12-07T13:47:01+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/07/mh370-ucaginin-kaybolmasinin-uzerinden-12-yil-gecti-arama-calismalari-yeniden-basliyor",
+    "importance": 2,
+    "text": {
+     "tr": "Malezya hükümeti, 12 yıl önce kaybolan MH370 sefer sayılı uçak için Hint Okyanusu'nda arama çalışmalarının yeniden başladığını duyurdu.",
+     "de": "Die malaysische Regierung hat angekündigt, die Suche nach dem vor zwölf Jahren verschwundenen Flugzeug MH370 im Indischen Ozean wiederzuentnehmen."
     }
    },
    {
@@ -965,6 +1015,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261207de87972",
   "https://news.web.nhk/newsweb/na/nd-20261207de87999",
   "https://news.web.nhk/newsweb/na/nd-20261207de88006",
+  "https://news.web.nhk/newsweb/na/nd-20261207de88018",
+  "https://news.web.nhk/newsweb/na/nd-20261207de88021",
+  "https://tr.euronews.com/2026/12/07/avrupada-2027-racecation-seyahat-etmeye-deger-maratonlar-ve-kosu-etkinlikleri",
   "https://tr.euronews.com/2026/12/07/avrupada-bu-hafta-naza-the-trip-ve-genc-kizlik-isyani-gundemde",
   "https://tr.euronews.com/2026/12/07/barcanin-camp-nou-yanina-26-bin-kolumbarium-futbol-stadyumlarinda-olumden-sonra-da-tarafta",
   "https://tr.euronews.com/2026/12/07/bloomsbury-anthropic-telif-davasi-ilk-odeme-86-milyon-euro",
@@ -981,6 +1034,7 @@
   "https://tr.euronews.com/2026/12/07/lufthansanin-tap-icin-2552-milyar-avro-teklifi-portekiz-hukumeti-tam-ozellestirme-istiyor",
   "https://tr.euronews.com/2026/12/07/lyon-isik-festivali-2026-kent-27-isik-enstalasyonuyla-yeniden-kesfediliyor",
   "https://tr.euronews.com/2026/12/07/mans-denizinde-11-yasindaki-turk-kiz-cocugunun-olumu-2-kisi-gozaltinda",
+  "https://tr.euronews.com/2026/12/07/mh370-ucaginin-kaybolmasinin-uzerinden-12-yil-gecti-arama-calismalari-yeniden-basliyor",
   "https://tr.euronews.com/2026/12/07/new-york-timesin-listesi-seyahati-degistiren-sekiz-oncu-avrupa-oteli",
   "https://tr.euronews.com/2026/12/07/new-york-timesin-t-magazine-listesi-seyahati-degistiren-avrupa-otelleri",
   "https://tr.euronews.com/2026/12/07/norvec-butce-uzlasisiyla-barents-denizinde-petrol-ve-gaz-yasagi-genisledi",
@@ -988,13 +1042,17 @@
   "https://tr.euronews.com/2026/12/07/openai-ve-anthropic-yapay-zeka-risklerinde-son-karari-hukumetler-vermeli",
   "https://tr.euronews.com/2026/12/07/osman-kavalanin-avukatlarindan-hsk-ve-adalet-bakanligina-basvrular",
   "https://tr.euronews.com/2026/12/07/polonya-baltik-denizi-uzerinde-rus-kesif-ucagini-onledi",
+  "https://tr.euronews.com/2026/12/07/spacex-ve-tesla-34-trilyon-dolarlik-birlesme-gorusmeleri-anlasma-olmadan-bitti",
   "https://tr.euronews.com/2026/12/07/spacex-ve-tesla-birlesme-icin-yurutulen-muzakereler-sona-erdi",
   "https://tr.euronews.com/2026/12/07/taskent-islam-medeniyeti-merkezi-biruni-ibn-sina-ve-harezmi-dijital-cagda",
   "https://tr.euronews.com/2026/12/07/trump-1947-narkotik-davasinda-caz-efsanesi-billie-holidayi-olumunden-sonra-affetti",
   "https://tr.euronews.com/2026/12/07/trump-john-waynenin-adi-havalimanindan-silinince-san-bernardino-ulusal-ormanina-verildi",
+  "https://tr.euronews.com/2026/12/07/turk-hava-yollari-ucagina-bomba-ihbari-zagreb-havalimaninda-ucuslar-aksadi",
   "https://tr.euronews.com/2026/12/07/turkiye-unesco-somut-olmayan-kulturel-miras-listesinde-dunya-ikincisi",
   "https://tr.euronews.com/2026/12/07/vincent-bolloreye-afrika-limanlari-davasinda-pariste-yolsuzluk-yargilamasi",
+  "https://tr.euronews.com/2026/12/07/yapay-zeka-tehdidi-teknoloji-devleri-mevcut-sifreleri-terk-ediyor",
   "https://tr.euronews.com/2026/12/07/yunanistanda-yatirim-yoluyla-oturum-izni-alan-turklerin-sayisi-1-yilda-2-katina-cikti",
+  "https://tr.euronews.com/2026/12/07/zelenskiy-abd-rusyaya-baski-yaparak-ukraynadaki-savasi-bitirebilir",
   "https://tr.euronews.com/video/2026/12/07/ekvadorda-sel-felaketi-en-az-uc-olu-yuzlerce-ev-hasarli",
   "https://tr.euronews.com/video/2026/12/07/gambiyada-adama-barrowun-secim-zaferi-banjulda-binlerce-kisi-kutladi",
   "https://tr.euronews.com/video/2026/12/07/rio-de-janeiroda-botafogo-plajinda-80-metrelik-dev-noel-agaci-acildi",
@@ -1010,6 +1068,7 @@
   "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
   "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
   "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+  "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
   "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
   "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
   "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -1030,12 +1089,16 @@
   "https://www.dw.com/de/neue-suche-nach-verschwundenem-flug-mh370-gestartet/a-80156857",
   "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734",
   "https://www.dw.com/de/un-fehlen-2027-milliarden-für-humanitäre-hilfe/a-80156487",
+  "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989",
   "https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407",
   "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413",
+  "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131",
   "https://www.dw.com/tr/14-yıl-önce-kapanmıştı-alman-kara-hava-savunma-birliği-geri-döndü/a-80158702",
   "https://www.dw.com/tr/abd-ordusu-açıkladı-hürmüz-deki-f-16-yanlış-hedefleme-sonucu-düştü/a-80154798",
   "https://www.dw.com/tr/almanya-da-her-sekiz-çalışandan-biri-düşük-ücretli-kim-az-kazanıyor/a-80156946",
   "https://www.dw.com/tr/doktorluktan-başbakanlığa-kuzey-kıbrıs-ın-ilk-kadın-başbakanı/a-80157652",
+  "https://www.dw.com/tr/i̇ran-i̇srail-de-hükümetin-değişmesi-bizim-için-fark-yaratmaz/a-80159098",
+  "https://www.dw.com/tr/kadınların-ne-giydiği-neden-tartışma-konusu/a-80159368",
   "https://www.dw.com/tr/kritik-oylama-öncesi-almanya-da-siyasi-tansiyon-yüksek/a-80156924",
   "https://www.dw.com/tr/kuzey-kıbrıs-ta-yeni-dönem-başbakan-üstel-in-partisi-kaybetti/a-80154376",
   "https://www.dw.com/tr/sipri-raporu-5-türk-şirketi-silah-geliri-14-5-milyar-dolar-oldu/a-80144068",
@@ -1047,8 +1110,10 @@
   "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
   "https://www.euronews.com/2026/12/07/german-president-steinmeier-visits-holocaust-memorial-warns-jews-face-growing-threats",
   "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+  "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels",
   "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
   "https://www.euronews.com/2026/12/07/meet-the-azerbaijani-weavers-behind-trumps-viral-silk-carpet",
+  "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
   "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
   "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026",
   "https://www.euronews.com/2026/12/07/uzbekistan-looks-to-deepen-economic-ties-with-qatar-and-the-gulf",
@@ -1152,20 +1217,33 @@
   "https://www.evrensel.net/haber/6012885/gediz-kirliligi-izmir-koordinasyonu-uydu-goruntulerindeki-alg-patlamalari-alarm-veriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012886/lask-fenerbahce-macini-portekizli-hakem-joo-pinheiro-yonetecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012887/cape-town-da-gecekondu-yangini-2-bin-kisi-evsiz-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012888/hakan-fidan-ve-abbas-arakci-bagdat-ve-erbil-i-ziyaret-edecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012889/israil-in-gazze-ye-yonelik-saldirilari-suruyor-son-24-saatte-6-filistinli-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012890/a-milli-futbol-takimi-nin-euro-2028-elemeleri-ndeki-fiksturu-belli-oldu-ilk-mac-26-mart-2027-de-slovakya-ile-oynanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012891/ses-yilin-kadinlari-2026-adaylari-aciklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012892/yasamina-son-veren-mehmet-akcal-mesai-arkadaslari-tarafindan-anildi-ek-is-yapmak-istemiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012893/balcali-da-saglik-emekcileri-ek-odemeler-icin-rektorluge-yurudu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012894/besiktas-tan-vlahovic-ve-murillo-icin-sakatlik-aciklamasi-bayer-leverkusen-macinda-oynayamayacaklar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012895/16-yasindaki-umut-bakim-merkezinde-hayatini-kaybetti-umut-un-sehrinde-gidebilecegi-tek-bakim-merkezi-dahi-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012896/birlik-ve-dayanisma-sendikasi-1-basamak-saglik-calisanlarinin-yuzde-277-si-meslegini-birakmayi-dusunuyor-yuzde-328-i-de-kararsiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/aelterwerden-die-gleitsichtbrille-zu-vermeiden-hilft-nicht-accg-201267370.html",
   "https://www.faz.net/aktuell/besser-leben/liebe/wenn-die-grosse-liebe-bereits-verheiratet-ist-paar-bekommt-18-jahre-spaeter-eine-zweite-chance-accg-201673877.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/krimi/diese-krimis-sollte-man-2026-gelesen-haben-buch-tipps-fuer-weihnachtsgeschenke-accg-201636487.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/erleben-wir-einen-stillen-crash-auf-dem-wohnungsmarkt-accg-201749439.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/besuch-im-neuen-memphis-art-museum-von-herzog-de-meuron-accg-201745126.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/oerr-nahm-2025-rund-zehn-milliarden-euro-ein-accg-201752008.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/oper/felix-mendelssohns-oratorium-elias-in-kassel-inszeniert-accg-201749585.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/oper/salzburger-festspiele-stehen-zu-vladislav-sulimsky-accg-201751808.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/tanz/trajal-harrells-tanzchoreographie-late-to-the-party-in-zuerich-accg-201749014.html",
   "https://www.faz.net/aktuell/finanzen/abfindung-auf-einen-schlag-oder-in-raten-was-ist-steuerlich-sinnvoller-accg-201696112.html",
   "https://www.faz.net/aktuell/finanzen/ki-absturz-an-asiens-boersen-seoul-ruestet-sich-mit-strengeren-regeln-accg-201750914.html",
+  "https://www.faz.net/aktuell/finanzen/neue-altersvorsorge-warum-sie-sich-bei-der-wahl-nicht-hetzen-lassen-sollten-201730688.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/flucht-aus-bruesseler-gefaengnis-wegen-mordes-verurteilte-frau-weiter-fluechtig-accg-201752481.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/sparkassen-einbruch-in-gelsenkirchen-schaden-auf-150-millionen-euro-gestiegen-accg-201752146.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/us-armee-toetet-zwei-menschen-bei-einsatz-gegen-drogenboot-in-der-karibik-accg-201751172.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/white-tiger-zu-haftstrafe-von-neun-jahren-und-sechs-monaten-verurteilt-accg-201744295.html",
   "https://www.faz.net/aktuell/gesellschaft/smalltalk/herzogin-meghan-in-rom-shopping-und-pasta-mit-freundinnen-accg-201751938.html",
+  "https://www.faz.net/aktuell/gesellschaft/smalltalk/wen-wuerden-sie-gern-als-wetten-dass-moderator-sehen-accg-201751568.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/brand-in-fluechtlingsheim-in-stadtlohn-zwei-menschen-sterben-accg-201751811.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/matrose-verletzt-schiffskollision-auf-der-ems-bei-papenburg-accg-201751019.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/surfer-in-australien-stirbt-durch-haiangriff-201750200.html",
@@ -1192,7 +1270,9 @@
   "https://www.faz.net/aktuell/sport/formel-1/motorsport/formel-1-deshalb-zaehlt-lando-norris-zu-den-verlierern-der-saison-accg-201750208.html",
   "https://www.faz.net/aktuell/sport/formel-1/pressestimmen-zur-formel-1-verstappens-meisterleistung-in-abu-dhabi-accg-201751185.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/bundesliga-bvb-gewinnt-umkaempftes-revierderby-bei-schalke-04-accg-201714044.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/ragnar-ache-im-faz-fragebogen-kevin-trapps-herz-zu-viele-daten-und-japanisch-accg-201745971.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/taktik-analyse-wie-viel-juergen-klopp-dna-steckt-in-der-bundesliga-accg-201722710.html",
+  "https://www.faz.net/aktuell/sport/fussball/dfb-team-juergen-klopps-em-mission-beginnt-in-aserbaidschan-oder-georgien-accg-201752717.html",
   "https://www.faz.net/aktuell/sport/fussball/mueller-trifft-doppelt-bei-halbfinal-einzug-von-vancouver-accg-201750711.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/37-punkte-franz-wagner-fuehrt-orlando-zum-sieg-gegen-cleveland-in-der-nba-accg-201751106.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/andreas-wolff-darum-staunt-die-handball-bundesliga-ueber-den-vfl-gummersbach-accg-201749117.html",
@@ -1201,11 +1281,13 @@
   "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/monobloc-auf-rollen-mschf-gibt-dem-plastik-klassiker-ein-upgrade-accg-201736287.html",
   "https://www.faz.net/aktuell/wirtschaft/kapitalmarktunion-europaparlament-stellt-sich-gegen-ausnahmen-fuer-deutsche-boerse-accg-201734053.html",
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/mercosur-in-der-krise-lula-und-milei-treiben-den-wirtschaftsblock-auseinander-accg-201747523.html",
+  "https://www.faz.net/aktuell/wirtschaft/ukraine-notenbankchef-andrij-pyschnyj-unser-feind-russland-will-uns-zerstoeren-accg-201745466.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bitcoin-erholt-sich-nach-preisrutsch-auf-ueber-48-000-dollar-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/fusion-von-tesla-und-spacex-vorerst-gescheitert-accg-201752389.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/robert-pattinson-alice-schwarzer-und-co-diese-koepfe-praegen-die-woche-accg-201734391.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/roland-busch-und-der-schwierige-aufbruch-von-siemens-201709506.html",
   "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/ki-nutzung-unter-gruendern-recherche-dominiert-laut-kfw-studie-accg-201744442.html",
+  "https://www.faz.net/aktuell/wissen/geist-soziales/in-der-ki-krise-braucht-die-mathematik-ethik-accg-201700829.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wie-geht-es-vor-der-ministerpraesidentenwahl-in-sachsen-anhalt-weiter-faz-fruehdenker-201750537.html",
   "https://www.faz.net/video/michael-jordan-trikot-und-schuhe-zur-auktion-201751963.html",
   "https://www.faz.net/video/trump-und-kushner-ueber-putin-eu-aussenbeauftragte-aeussert-bedenken-201751395.html",
@@ -1215,6 +1297,8 @@
   "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
   "https://www.france24.com/en/middle-east/20261207-gaza-documentary-naza-streams-online-worldwide-for-free-after-fierce-israeli-response",
   "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
+  "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+  "https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt",
   "https://www.france24.com/en/tv-shows/paris-des-arts/20261207-a-cultural-stroll-through-paris-with-singers-roberto-alagna-and-la-grande-sophie",
   "https://www.france24.com/en/tv-shows/press-review/20261207-france-s-m%C3%A9lenchon-urges-young-voters-to-emotionally-blackmail-grandparents-for-votes",
   "https://www.france24.com/en/tv-shows/sports/20261207-ligue-1-marseille-up-to-2nd-place-after-defeating-nice-at-home",
@@ -1262,6 +1346,7 @@
   "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/steelers-texans-boswell/",
   "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/verstappen-abu-dhabi/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/flix-midlife-crisis-eines-mobility-stars-a-5f548d38-a6e8-43e8-b4ed-befbd60a3f41#ref=rss",
+  "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-wie-der-vorstand-vw-und-audi-werker-gegeneinander-ausspielt-a-0204ed47-b577-4552-b99c-cfb90133dc39#ref=rss",
   "https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will-a-99680b65-d1ba-44a8-8821-4114b6c0ad9c#ref=rss",
   "https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss",
   "https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss",
@@ -1269,6 +1354,7 @@
   "https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss",
   "https://www.spiegel.de/kultur/toxische-maennlichkeit-bin-ich-ein-toxischer-mann-der-selbsttest-a-f35684fe-b2d0-4263-a08f-56ed6b6ab670#ref=rss",
   "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz-a-f76aaf05-09d9-4777-8e05-0654d6f8bec1#ref=rss",
+  "https://www.spiegel.de/kultur/tv/wetten-dass-wer-soll-naechstes-mal-moderieren-stimmen-sie-ab-a-c1be707d-ae8c-4d15-abf0-871240b7d361#ref=rss",
   "https://www.spiegel.de/kultur/wetten-dass-orf-distanziert-sich-per-einblendung-routinemaessig-und-vorsorglich-a-8d743af1-2d09-4234-9fb5-7ffb4a82db47#ref=rss",
   "https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss",
   "https://www.spiegel.de/netzwelt/temu-trash-die-verheerende-wirkung-der-wegwerfartikel-a-6ab5c9ae-0d25-4398-adaa-8d70579a7198#ref=rss",
@@ -1277,8 +1363,10 @@
   "https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss",
   "https://www.spiegel.de/panorama/frankreich-polizei-bewacht-austernbaenke-vor-den-feiertagen-a-510a82e2-588a-4b32-bb63-827ba9b8c9e8#ref=rss",
   "https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten-a-77c4b2e6-8b9f-4767-b123-9a04f1062738#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/gelsenkirchen-behoerden-schaetzen-beute-des-sparkassen-coups-auf-150-millionen-a-800164a0-fa40-4984-bb5a-43d1d5be54f8#ref=rss",
   "https://www.spiegel.de/panorama/justiz/white-tiger-prozess-in-hamburg-online-sadist-wegen-mordes-verurteilt-a-e636033c-088f-47d3-bd0b-97d5dd546b61#ref=rss",
   "https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser-a-0643d91d-d568-4e4c-b7af-bca48d643709#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-eine-liberale-demokratie-kann-viel-aushalten-auch-radikal-rechte-parteien-a-5762b13c-864b-429b-a78e-6a677c393deb#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-will-minderheitsregierung-bilden-cdu-in-sachsen-anhalt-nominiert-tamara-zieschang-urteil-im-prozess-gegen-white-tiger-a-7c9466a9-9026-4f91-b860-816cf7066ded#ref=rss",
   "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss",
   "https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss",
@@ -1297,9 +1385,11 @@
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
   "https://www.tagesschau.de/inland/regional/sachsenanhalt/ministerpraesidentenwahl-sachsen-anhalt-liveblog-100.html",
   "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+  "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
   "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
   "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+  "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
@@ -1308,6 +1398,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+  "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
   "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
   "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
   "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
@@ -1321,8 +1412,10 @@
   "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
   "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
   "https://www.theguardian.com/uk-news/2026/dec/07/british-table-football-champion-callum-oakes-detained-ice",
+  "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
   "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
   "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
+  "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
   "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
   "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
@@ -1332,6 +1425,7 @@
   "https://www.welt.de/debatte/plus6b1582a0054a9871c77f46bd/proteste-gegen-afd-auf-wiedersehen-in-magdeburg.html",
   "https://www.welt.de/geschichte/article6b0d44707855beb71c534514/marschall-von-frankreich-die-toten-kinder-beschlief-er-welche-die-schoensten-koepfe-hatten-liess-er-zur-schau-stellen.html",
   "https://www.welt.de/gesundheit/plus6b12a15d66480c799eaa48fd/alter-ich-werde-morgen-60-und-finde-das-leben-geiler-als-mit-45.html",
+  "https://www.welt.de/iconist/news/article6b1690545f60270cb38213be/pamela-reif-wirbt-fuer-ashwagandha-jetzt-klagt-foodwatch.html",
   "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b158052054a9871c77f4699/parlamentarischer-arbeitszeitbetrug-mit-der-neuen-demonstrative-gegen-die-magdeburger-lustreisen.html",
   "https://www.welt.de/politik/ausland/article6b1636285dd56e60f2c90392/frankreich-buergermeister-von-toulouse-verweigert-us-botschafter-den-empfang.html",
   "https://www.welt.de/politik/ausland/article6b164f2533e2a8e9010e033f/ukraine-krieg-das-zu-verfolgen-war-sehr-schmerzhaft-kallas-empoert-ueber-trumps-umgang-mit-putin.html",
@@ -1341,8 +1435,10 @@
   "https://www.welt.de/politik/ausland/article6b1691ec04572873b6dd5954/ukraine-bnd-soll-ziele-in-russland-ausspaehen-und-daten-an-kiew-liefern.html",
   "https://www.welt.de/politik/ausland/plus6b12b4a266480c799eaa4ba3/hinter-den-linien-maximal-zwei-stunden-bis-zum-tod-so-kontern-die-ukrainer-putins-infiltrationstrupps-aus.html",
   "https://www.welt.de/politik/ausland/plus6b12d4235dd56e60f2c8d532/vor-der-wahl-in-frankreich-rechts-oder-links-hauptsache-antideutsch.html",
+  "https://www.welt.de/politik/ausland/plus6b1665175dd56e60f2c90695/ukraine-wir-koennen-die-vereinigten-staaten-nicht-jeden-tag-bitten-uns-einzuladen.html",
   "https://www.welt.de/politik/ausland/plus6b167ba033e2a8e9010e08e4/regierungswechsel-in-israel-radikale-kursaenderung-was-gadi-eisenkot-anders-machen-will-als-benjamin-netanjahu.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-afd-fassungslos-ueber-spd-busreise-zum-fremdschaemen-was-uns-erwartet-so-das-bsw-liveticker.html",
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-drei-juristinnen-gegen-einen-parfuemverkaeufer-linke-kandidatin-spottet-ueber-siegmund-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-erste-fraktion-stellt-sich-gegen-cdu-kandidatin-siegmund-spricht-von-neuwahlen-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-siegmund-spricht-von-neuwahlen-spd-und-gruene-aendern-terminplan-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-zum-fremdschaemen-was-uns-in-sachsen-anhalt-erwartet-so-das-bsw-siegmund-spricht-von-neuwahlen-liveticker.html",
@@ -1350,13 +1446,17 @@
   "https://www.welt.de/politik/deutschland/article6b16559733e2a8e9010e03cb/gruene-fdp-general-teilt-verkuerztes-video-von-brantner-rede-die-sieht-verzweiflung.html",
   "https://www.welt.de/politik/deutschland/article6b16644533e2a8e9010e054e/kontrollgremium-cdu-abgeordneter-rechtfertigt-stimme-fuer-afd-politiker-mit-machtverhaeltnissen.html",
   "https://www.welt.de/politik/deutschland/article6b16656778b8fe1a6fcb2047/sachsen-anhalt-gruenen-klage-erfolgreich-gericht-erklaert-stimmzettel-bei-ministerpraesidentenwahl-fuer-ungueltig.html",
+  "https://www.welt.de/politik/deutschland/article6b16a32404572873b6dd5b98/sachsen-anhalt-afd-landet-in-neuer-umfrage-bei-48-prozent-linke-zieht-an-spd-und-gruenen-vorbei.html",
   "https://www.welt.de/politik/deutschland/plus6b144dc45dd56e60f2c8ec0a/frank-walter-steinmeier-der-scheidende-bundespraesident-und-seine-glanzlose-vermaechtnisreise.html",
   "https://www.welt.de/politik/deutschland/plus6b154e08054a9871c77f4173/haeftlinge-misshandelt-wie-susanne-b-im-angeblichen-musterknast-ein-schreckensregime-etabliert-haben-soll.html",
+  "https://www.welt.de/politik/deutschland/plus6b16543933e2a8e9010e03af/ministerpraesidenten-wahl-wie-sich-die-vier-parteien-front-gegen-siegmund-formiert.html",
   "https://www.welt.de/politik/video6b166d2433e2a8e9010e060c/sachsen-anhalt-das-ist-ein-versagen-der-parteien-der-demokratischen-mitte.html",
   "https://www.welt.de/regionales/hamburg/article6b16824c85c5a949b450bb30/mord-prozess-gericht-schreibt-rechtsgeschichte-lange-haft-fuer-internet-sadisten-white-tiger.html",
   "https://www.welt.de/regionales/hamburg/article6b16824c85c5a949b450bb30/urteil-zu-internet-mord-gericht-schreibt-rechtsgeschichte-lange-haft-fuer-internet-sadisten-white-tiger.html",
+  "https://www.welt.de/sport/fitness/article6b12d46866480c799eaa4fb8/ernaehrung-studie-belegt-viele-influencer-verbreiten-falsche-informationen.html",
   "https://www.welt.de/sport/fussball/article6b129922ddca4313c1252f1a/wembley-torschuetze-1966-immer-wenn-ich-fotos-von-unserer-mannschaft-sehe-kommen-mir-die-traenen-sagt-sir-geoffrey-hurst.html",
   "https://www.welt.de/sport/fussball/article6b165fa37cb5d51be75eb2a6/lazio-rom-als-mussolinis-urenkel-ein-tor-schiesst-wird-im-olympiastadion-der-roemische-gruss-gezeigt.html",
+  "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1698f385c5a949b450bde6/fc-bayern-vor-dem-ersten-endspiel-verkuendet-kompany-die-rueckkehr-eines-stars.html",
   "https://www.welt.de/vermischtes/article6b1662375dd56e60f2c9065b/new-york-minderjaehriger-springt-mann-mit-anlauf-auf-den-kopf-trump-schaltet-sich-nach-toedlicher-attacke-ein.html",
   "https://www.welt.de/vermischtes/article6b168e1d85c5a949b450bce5/niedersachsen-nach-kollision-auf-der-ems-binnenschiff-sinkt-mitten-in-schleuse.html",
   "https://www.welt.de/vermischtes/video6b1658bc5dd56e60f2c9053a/kind-in-bayreuth-entfuehrt-man-weiss-nichts-ueber-den-verbleib-des-vierjaehrigen-das-sitzt-hier-tief.html",
