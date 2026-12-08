@@ -1,6 +1,6 @@
 {
  "since": "2026-12-08T05:15+01:00",
- "updatedAt": "2026-12-08T07:33+01:00",
+ "updatedAt": "2026-12-08T08:33+01:00",
  "countries": {
   "jp": [
    {
@@ -15,6 +15,36 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-08T07:28:42+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+    "importance": 2,
+    "text": {
+     "tr": "Beşar Esad'ın devrilmesinden bu yana geçen iki yılda Suriye halkı yeniden yapılanma zorluklarıyla karşı karşıya bulunuyor.",
+     "de": "Zwei Jahre nach dem Sturz von Baschar al-Assad stehen die Menschen in Syrien vor großen Herausforderungen beim Wiederaufbau."
+    }
+   },
+   {
+    "time": "2026-12-08T06:53:47+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+    "importance": 2,
+    "text": {
+     "tr": "The New York Times, telif hakkı ihlali gerekçesiyle Elon Musk'ın yapay zeka şirketi Grok'a dava açtı.",
+     "de": "Die Tageszeitung New York Times verklagt das KI-Unternehmen von Elon Musk wegen Urheberrechtsverletzungen durch den Chatbot Grok."
+    }
+   },
+   {
+    "time": "2026-12-08T06:48:59+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya Merkez Bankası, yılın son toplantısında resmi faiz oranını yüzde 4,85'te sabit tuttu.",
+     "de": "Die Reserve Bank of Australia hat ihren Leitz bei der letzten Sitzung des Jahres bei 4,85 Prozent belassen."
+    }
+   },
    {
     "time": "2026-12-08T05:08:56+00:00",
     "source": "The Guardian World",
@@ -34,19 +64,39 @@
      "tr": "Bir rapora göre Avrupa Birliği nüfusunun yarısından fazlası konuşma ve protesto haklarının kısıtlandığı ülkelerde yaşıyor.",
      "de": "Einem Bericht zufolge leben mehr als die Hälfte der EU-Bürger in Ländern, in denen Rede- und Protestrechte eingeschränkt sind."
     }
-   },
-   {
-    "time": "2026-12-08T04:23:41+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Donald Trump, Kongrenin bütçe anlaşmasına varamaması durumunda Amerikan birliklerini geri çekmekle ve Ukrayna yardımlarını kesmekle tehdit etti.",
-     "de": "US-Präsident Donald Trump drohte mit dem Abzug US-amerikanischer Truppen und Kürzungen für die Ukraine, falls der Kongress einen Regierungsstillstand nicht abwendet."
-    }
    }
   ],
   "de": [
+   {
+    "time": "2026-12-08T08:17:33+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "NATO Genel Sekreteri Rutte, savaşın başından bu yana 700 bin Rus askerinin hayatını kaybettiğini açıkladı.",
+     "de": "NATO-Generalsekretär Rutte geht davon aus, dass seit Kriegsbeginn 700.000 russische Soldaten gefallen sind."
+    }
+   },
+   {
+    "time": "2026-12-08T07:57:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Ukrayna Devlet Başkanı Zelenskiy, ABD Başkanı Trump ile aralarında bir dostluk olmadığını belirtti.",
+     "de": "Der ukrainische Präsident Selenskyj betonte, es gebe keine Freundschaft zwischen ihm und US-Präsident Trump."
+    }
+   },
+   {
+    "time": "2026-12-08T07:41:08+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da koalisyon hükümeti emeklilik paketi için planlanan takvimi erteledi.",
+     "de": "Die schwarz-rote Koalition in Deutschland hat den Zeitplan für das Rentenpaket gekippt."
+    }
+   },
    {
     "time": "2026-12-08T07:03:14+01:00",
     "source": "tagesschau",
@@ -58,37 +108,37 @@
     }
    },
    {
-    "time": "2026-12-08T06:20:35+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+    "time": "2026-12-08T06:57:15+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/wirtschaft/plus6b16afa95f60270cb3821804/ausbleibende-steuerreform-weniger-netto-im-januar-jetzt-trifft-der-koalitionsstreit-millionen-arbeitnehmer.html",
     "importance": 2,
     "text": {
-     "tr": "Sachsen-Anhalt eyaletinde bugün ilk AfD'li başbakanı seçmek için oylama yapılırken, iki kadın siyasetçi rakip olarak yarışıyor.",
-     "de": "In Sachsen-Anhalt läuft die Wahl des Ministerpräsidenten, bei der zwei Politikerinnen gegen einen AfD-Kandidaten antreten."
-    }
-   },
-   {
-    "time": "2026-12-08T04:43:10+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/politik/inland/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
-    "importance": 2,
-    "text": {
-     "tr": "Medya haberlerine göre Almanya'da koalisyon hükümeti emeklilik reformunu gelecek yıla erteledi.",
-     "de": "Medienberichten zufolge verschiebt die Bundeskoalition die geplante Rentenreform auf das kommende Jahr."
-    }
-   },
-   {
-    "time": "2026-12-08T04:38:30+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/wirtschaft/chinas-handelsueberschuss-steuert-auf-rekord-zu-accg-201754219.html",
-    "importance": 2,
-    "text": {
-     "tr": "Çin'in kasım ayına kadar olan dış ticaret fazlası yapay zeka talebinin etkisiyle rekor seviyeye yaklaştı.",
-     "de": "Chinas Handelsüberschuss steuert angetrieben durch die Nachfrage nach KI-Hardware auf einen Rekord zu."
+     "tr": "Koalisyon anlaşmazlığı nedeniyle milyonlarca çalışan yeni yılın ilk ayında daha az net maaş alacak.",
+     "de": "Wegen des Koalitionsstreits erhalten Millionen Arbeitnehmer im Januar weniger Netto als versprochen."
     }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-08T09:35:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012959/ibb-ye-yeni-dalga-operasyonu-aralarinda-genel-sekreter-volkan-demir-in-de-oldugu-20-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "İstanbul Büyükşehir Belediyesi'ne yönelik soruşturmada Genel Sekreter Volkan Demir'in de aralarında bulunduğu 20 kişi gözaltına alındı.",
+     "de": "Bei einer neuen Operation gegen die Istanbuler Stadtverwaltung wurden 20 Personen, darunter Generalsekretär Volkan Demir, festgenommen."
+    }
+   },
+   {
+    "time": "2026-12-08T09:30:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012957/asgari-ucret-tespit-komisyonu-2027-yili-asgari-ucreti-icin-yarin-ilk-toplantisini-yapacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "2027 yılı asgari ücretini belirlemek üzere Asgari Ücret Tespit Komisyonu yarın ilk toplantısını yapacak.",
+     "de": "Die Kommission zur Festlegung des Mindestlohns wird morgen in der Türkei zu ihrer ersten Sitzung für das Jahr 2027 zusammentreten."
+    }
+   },
    {
     "time": "2026-12-08T08:20:00+03:00",
     "source": "Evrensel",
@@ -118,21 +168,41 @@
      "tr": "Türkiye'de bakanlar, MİT ve MGK yetkililerinden oluşan Koordinasyon Kurulu 10 Aralık'ta üçüncü kez toplanacak.",
      "de": "Der Koordinierungsrat aus Ministern, MİT- und MGK-Vertretern in der Türkei tritt am 10. Dezember zum dritten Mal zusammen."
     }
-   },
-   {
-    "time": "2026-12-08T05:49:55+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/08/ingilterede-16-yas-altina-sosyal-medya-yasagi-26-mayis-2027de-yururluge-girecek",
-    "importance": 2,
-    "text": {
-     "tr": "İngiltere'de 16 yaş altındakiler için sosyal medya yasağı 26 Mayıs 2027'de yürürlüğe girecek.",
-     "de": "Das Social-Media-Verbot für unter 16-Jährige in Großbritannien tritt am 26. Mai 2027 in Kraft."
-    }
    }
   ]
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-08T07:28:42+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+    "importance": 2,
+    "text": {
+     "tr": "Beşar Esad'ın devrilmesinden bu yana geçen iki yılda Suriye halkı yeniden yapılanma zorluklarıyla karşı karşıya bulunuyor.",
+     "de": "Zwei Jahre nach dem Sturz von Baschar al-Assad stehen die Menschen in Syrien vor großen Herausforderungen beim Wiederaufbau."
+    }
+   },
+   {
+    "time": "2026-12-08T06:53:47+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+    "importance": 2,
+    "text": {
+     "tr": "The New York Times, telif hakkı ihlali gerekçesiyle Elon Musk'ın yapay zeka şirketi Grok'a dava açtı.",
+     "de": "Die Tageszeitung New York Times verklagt das KI-Unternehmen von Elon Musk wegen Urheberrechtsverletzungen durch den Chatbot Grok."
+    }
+   },
+   {
+    "time": "2026-12-08T06:48:59+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya Merkez Bankası, yılın son toplantısında resmi faiz oranını yüzde 4,85'te sabit tuttu.",
+     "de": "Die Reserve Bank of Australia hat ihren Leitz bei der letzten Sitzung des Jahres bei 4,85 Prozent belassen."
+    }
+   },
    {
     "time": "2026-12-08T05:08:56+00:00",
     "source": "The Guardian World",
@@ -178,6 +248,36 @@
   ],
   "de": [
    {
+    "time": "2026-12-08T08:17:33+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "NATO Genel Sekreteri Rutte, savaşın başından bu yana 700 bin Rus askerinin hayatını kaybettiğini açıkladı.",
+     "de": "NATO-Generalsekretär Rutte geht davon aus, dass seit Kriegsbeginn 700.000 russische Soldaten gefallen sind."
+    }
+   },
+   {
+    "time": "2026-12-08T07:57:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Ukrayna Devlet Başkanı Zelenskiy, ABD Başkanı Trump ile aralarında bir dostluk olmadığını belirtti.",
+     "de": "Der ukrainische Präsident Selenskyj betonte, es gebe keine Freundschaft zwischen ihm und US-Präsident Trump."
+    }
+   },
+   {
+    "time": "2026-12-08T07:41:08+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da koalisyon hükümeti emeklilik paketi için planlanan takvimi erteledi.",
+     "de": "Die schwarz-rote Koalition in Deutschland hat den Zeitplan für das Rentenpaket gekippt."
+    }
+   },
+   {
     "time": "2026-12-08T07:03:14+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
@@ -185,6 +285,16 @@
     "text": {
      "tr": "ABD Başkanı Trump, bütçe konusunda anlaşılamazsa Amerikan birliklerinin Avrupa'dan çekilebileceğini ve Ukrayna yardımının kesilebileceğini belirtti.",
      "de": "Im US-Haushaltsstreit droht Präsident Trump bei einem möglichen Shutdown mit dem Abzug von US-Truppen aus Europa."
+    }
+   },
+   {
+    "time": "2026-12-08T06:57:15+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/wirtschaft/plus6b16afa95f60270cb3821804/ausbleibende-steuerreform-weniger-netto-im-januar-jetzt-trifft-der-koalitionsstreit-millionen-arbeitnehmer.html",
+    "importance": 2,
+    "text": {
+     "tr": "Koalisyon anlaşmazlığı nedeniyle milyonlarca çalışan yeni yılın ilk ayında daha az net maaş alacak.",
+     "de": "Wegen des Koalitionsstreits erhalten Millionen Arbeitnehmer im Januar weniger Netto als versprochen."
     }
    },
    {
@@ -219,6 +329,26 @@
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-08T09:35:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012959/ibb-ye-yeni-dalga-operasyonu-aralarinda-genel-sekreter-volkan-demir-in-de-oldugu-20-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "İstanbul Büyükşehir Belediyesi'ne yönelik soruşturmada Genel Sekreter Volkan Demir'in de aralarında bulunduğu 20 kişi gözaltına alındı.",
+     "de": "Bei einer neuen Operation gegen die Istanbuler Stadtverwaltung wurden 20 Personen, darunter Generalsekretär Volkan Demir, festgenommen."
+    }
+   },
+   {
+    "time": "2026-12-08T09:30:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6012957/asgari-ucret-tespit-komisyonu-2027-yili-asgari-ucreti-icin-yarin-ilk-toplantisini-yapacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "2027 yılı asgari ücretini belirlemek üzere Asgari Ücret Tespit Komisyonu yarın ilk toplantısını yapacak.",
+     "de": "Die Kommission zur Festlegung des Mindestlohns wird morgen in der Türkei zu ihrer ersten Sitzung für das Jahr 2027 zusammentreten."
+    }
+   },
    {
     "time": "2026-12-08T08:20:00+03:00",
     "source": "Evrensel",
@@ -265,6 +395,7 @@
   "https://mainichi.jp/articles/20261201/k00/00m/100/089000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/096000c",
   "https://mainichi.jp/articles/20261208/k00/00m/020/065000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/040/117000c",
   "https://mainichi.jp/articles/20261208/k00/00m/100/094000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/066000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/078000c",
@@ -290,17 +421,25 @@
   "https://tr.euronews.com/2026/12/08/ingiltere-ukraynaya-yeni-ve-kapsamli-storm-shadow-fuze-destegi-saglayacak",
   "https://tr.euronews.com/2026/12/08/ingilterede-16-yas-altina-sosyal-medya-yasagi-26-mayis-2027de-yururluge-girecek",
   "https://tr.euronews.com/2026/12/08/nasanin-roman-uzay-teleskobu-ilk-goruntuler-evrenin-enginligini-ortaya-koydu",
+  "https://tr.euronews.com/2026/12/08/nobel-ziyafeti-isvecin-usta-sefleri-125-yil-icin-gelenekli-menu-hazirliyor",
   "https://tr.euronews.com/2026/12/08/reza-deghatinin-4010-kayip-insan-kitabi-karabag-kayiplarinin-hikayesi",
   "https://tr.euronews.com/2026/12/08/trumpin-arc-de-trump-projesi-tiktok-uzlasmasindan-alinan-300-milyon-dolar-ile-insa-edilece",
   "https://tr.euronews.com/2026/12/08/trumptan-hukumetin-kapanmasi-halinde-abd-askerlerini-cekme-ve-ukraynaya-yardimi-kesme-tehd",
+  "https://tr.euronews.com/2026/12/08/ukrayna-cumhurbaskani-zelenskiy-finlandiyada-savunma-zirvesine-ev-sahipligi-yapacak",
+  "https://tr.euronews.com/video/2026/12/08/zelensky-ve-burnham-downing-streette-masa-tenisi-oynadi-protezlere-dikkat-cektiler",
   "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
   "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+  "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+  "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+  "https://www.bbc.com/turkce/articles/ckedqp1136jwo",
   "https://www.bbc.com/turkce/articles/cwzd97dee843o",
+  "https://www.dw.com/tr/almanya-nın-1945-ten-beri-korktuğu-senaryo-afd-iktidara-gelecek-mi/a-80139434",
   "https://www.dw.com/tr/eski-adalet-bakanı-bekir-bozdağ-hayatını-kaybetti/a-80163917",
   "https://www.dw.com/tr/kritik-oylama-bugün-almanya-da-siyasi-tansiyon-yüksek/a-80156924",
   "https://www.dw.com/tr/çatıdaki-çanta-kayıp-deliller-ve-kapanan-dosya-rabia-naz-nasıl-öldü/a-80160482",
   "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
   "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-morning",
+  "https://www.euronews.com/video/2026/12/08/uk-burnham-and-zelensky-play-ping-pong-at-downing-street",
   "https://www.evrensel.net/haber/6012946/cevdet-yilmaz-dan-surec-aciklamasi-koordinasyon-kurulu-10-aralik-ta-ucuncu-kez-toplanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012947/bkm-nin-kurucu-ortagi-necati-akpinar-64-yasinda-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012948/necati-akpinar-kimdir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -310,22 +449,40 @@
   "https://www.evrensel.net/haber/6012952/abd-den-ukrayna-ya-askeri-destegi-kesme-tehdidi-avrupa-daki-askerlerini-de-cekebilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012953/nijerya-da-koylere-saldiri-olu-sayisi-98-e-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6012954/bagcilar-da-evli-oldugu-kadini-ve-cocugunu-darbedip-kendini-eve-kilitleyen-saldirgan-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012955/musk-tan-butun-ulkelere-aihs-den-cekilme-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012956/aym-de-baskanlik-secimi-yapilacak-yarin-sandik-basina-gidiliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012957/asgari-ucret-tespit-komisyonu-2027-yili-asgari-ucreti-icin-yarin-ilk-toplantisini-yapacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012958/bekir-bozdag-kimdir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012959/ibb-ye-yeni-dalga-operasyonu-aralarinda-genel-sekreter-volkan-demir-in-de-oldugu-20-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012960/selim-kose-apartmani-davasinda-9-kamu-gorevlisine-sorusturma-izni-eski-akp-li-antakya-belediye-baskani-sorusturma-disinda-tutuldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012961/fenerbahce-lask-maci-ne-zaman-saat-kacta-hangi-kanalda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6012962/dem-partili-kocyigit-ten-hakan-fidan-a-kars-gumru-demir-yolu-ve-sinir-kapilari-sorusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/familie/wenn-der-partner-sich-kurz-nach-der-geburt-des-kindes-trennt-vier-muetter-berichten-accg-201750139.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/hannes-heer-gestorben-ein-leben-fuer-das-deutsche-geschichtsbewusstsein-accg-201752904.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/joachim-fest-ueber-albert-speer-archivinterview-von-2000-accg-201687338.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/joachim-fest-zum-100-das-buergertum-ist-tot-doch-die-buergerlichkeit-lebt-accg-201743056.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/new-york-mordanklage-gegen-jugendliche-nach-u-bahn-attacke-accg-201754530.html",
   "https://www.faz.net/aktuell/politik/ausland/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
+  "https://www.faz.net/aktuell/politik/inland/die-wahl-die-die-kanzlerin-fuer-unverzeihlich-hielt-accg-201751360.html",
   "https://www.faz.net/aktuell/politik/inland/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
+  "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-heghseth-bereitet-offenbar-stopp-der-ukrainehilfen-vor-faz-110683325.html",
+  "https://www.faz.net/aktuell/rhein-main/dieburg-zwei-verletzte-bei-auffahrunfall-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/georg-nagel-nobelpreistraeger-legte-grundlagen-seiner-forschung-in-frankfurt-accg-201733640.html",
   "https://www.faz.net/aktuell/rhein-main/offenbach-dwd-warnt-vor-glaette-in-hessen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-deutscher-wetterdienst-warnt-vor-glaette-accg-201754437.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessisches-landessozialgericht-fragt-eugh-verstoesst-sozialhilfe-regel-gegen-eu-grundrechte-accg-201751262.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/opel-teststrecke-in-dudenhofen-was-triwo-als-neuer-betreiber-plant-accg-201742929.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/muhammad-ali-act-das-ende-des-gesetzes-zum-schutz-der-boxer-accg-201751362.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/nba-wettskandal-jontay-porter-setzte-halbe-milliarde-dollar-accg-201754470.html",
+  "https://www.faz.net/aktuell/technik-motor/motor/motorraeder-aus-fernost-besser-als-ihr-ruf-accg-201737505.html",
   "https://www.faz.net/aktuell/wirtschaft/chinas-handelsueberschuss-steuert-auf-rekord-zu-accg-201754219.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/friedhelm-loh-unternehmer-sammler-und-die-frage-der-nachfolge-accg-201712794.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/totalenergies-chef-pouyanne-droht-deutschland-mit-klage-im-offshore-streit-accg-201751642.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wird-die-rentenreform-zur-belastungsprobe-fuer-die-union-faz-fruehdenker-201753900.html",
   "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+  "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+  "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
   "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/politics/india-bangladesh-water-treaty-expire/",
   "https://www.japantimes.co.jp/news/2026/12/08/japan/kobe-vacant-condo-tax/",
   "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/japan-us-defense-spending-koizumi/",
@@ -334,27 +491,46 @@
   "https://www.japantimes.co.jp/news/2026/12/08/world/politics/serbia-students-powerful-president/",
   "https://www.japantimes.co.jp/sports/2026/12/08/basketball/nba/curry-warriors-return-scoring/",
   "https://www.japantimes.co.jp/sports/2026/12/08/more-sports/seahawks-cowboys-mnf/",
+  "https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss",
   "https://www.spiegel.de/kultur/papst-franziskus-wie-ernst-ist-sein-privates-tagebuch-zu-nehmen-a-d04f0894-3dee-43a0-83a6-28526ddb7bbb#ref=rss",
   "https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss",
   "https://www.spiegel.de/panorama/deutscher-wetterdienst-warnt-vor-erhoehter-glatteisgefahr-a-7758f077-a530-4ab0-965b-5e5cb4d66b69#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachsen-anhalt-chinas-uebermacht-waechst-kuenftiger-kita-personalbedarf-a-b46d9dcc-c713-4fe6-8edd-a1638204a9b5#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-wird-ulrich-siegmund-regierungschef-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss",
+  "https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss",
   "https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss",
+  "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
+  "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
   "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
   "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
   "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+  "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
   "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+  "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
   "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
+  "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+  "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
   "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
   "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
   "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
   "https://www.welt.de/geschichte/article6b07e825d4a4a3142c5743bd/untergang-der-faehre-ss-heraklion-als-nichts-mehr-zu-machen-war-sprang-ich-in-die-kochende-see.html",
+  "https://www.welt.de/gesundheit/article6b1668805dd56e60f2c906ce/gesunder-darm-das-besondere-mikrobiom-von-hundertjaehrigen.html",
+  "https://www.welt.de/kultur/plus6b129a68d08af517bfabd552/schlaganfall-wachkoma-locked-in-syndrom-ich-verlange-zu-leben-du-arschloch.html",
+  "https://www.welt.de/politik/ausland/article6b179f4b9131fa5726bd0aed/ukraine-krieg-neun-von-zehn-soldaten-finden-dabei-den-tod-militaerexperte-sieht-perfide-russische-taktik.html",
+  "https://www.welt.de/politik/ausland/plus6b155da9054a9871c77f42ee/nahost-drei-optionen-liegen-auf-dem-tisch-sie-sind-alle-schlecht-oder-extrem-schlecht.html",
   "https://www.welt.de/politik/ausland/plus6b177d0d5f60270cb3822467/usa-trumps-neueste-drohung-welche-fuerchterlichen-auswirkungen-ein-shutdown-fuer-europa-haette.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-cdu-plant-expertenregierung-unter-fuehrung-von-tamara-zieschang-landtag-wird-zur-sperrzone-liveticker.html",
-  "https://www.welt.de/politik/deutschland/video6b179b759131fa5726bd0a99/ministerpraesidenten-kandidatenflut-gemeinschaftliche-kapitulation-der-politischen-mitte-von-mitte-rechts-bis-mitte-links.html"
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-hunderte-demonstranten-vor-ort-cdu-plant-expertenregierung-unter-zieschang-spott-ueber-demo-reise-liveticker.html",
+  "https://www.welt.de/politik/deutschland/video6b179b759131fa5726bd0a99/ministerpraesidenten-kandidatenflut-gemeinschaftliche-kapitulation-der-politischen-mitte-von-mitte-rechts-bis-mitte-links.html",
+  "https://www.welt.de/wirtschaft/plus6b12cbca66480c799eaa4e5f/exklusive-auswertung-die-neue-dispo-falle-warum-banken-ihren-kunden-ploetzlich-den-letzten-puffer-streichen.html",
+  "https://www.welt.de/wirtschaft/plus6b16afa95f60270cb3821804/ausbleibende-steuerreform-weniger-netto-im-januar-jetzt-trifft-der-koalitionsstreit-millionen-arbeitnehmer.html",
+  "https://www.welt.de/wissenschaft/article6b16d351b7d040826c9239cb/100-000-feuersteine-ich-bin-seit-vierzig-jahren-archaeologe-und-habe-so-etwas-noch-nie-gesehen.html"
  ]
 }
