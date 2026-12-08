@@ -1,0 +1,569 @@
+{
+ "date": "2026-12-08",
+ "updatedAt": "2026-12-08T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "3fd55197cb368bf0",
+   "overview": "Im Zentrum der deutschen Berichterstattung stehen die bevorstehende Ministerpräsidentenwahl in Sachsen-Anhalt sowie die Verschiebung des umstrittenen Rentenpakets durch die Koalition. In der Wirtschaft sorgen die Audi-Pläne für ein US-Werk bei gleichzeitigen Sorgen um den Standort Neckarsulm sowie veränderte Importstrukturen bei Maschinen aus China für Gesprächsstoff. Technologisch dominiert der Deutschlandstart von Metas KI-Agenten Muse sowie das wegweisende Urteil im Missbrauchsfall 'White Tiger'. Sportlich und kulturell prägen die Handball-EM der Frauen sowie die Golden-Globe-Nominierungen für Sandra Hüller das Bild.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Kritische Ministerpräsidentenwahl in Sachsen-Anhalt",
+     "summary": "Im Landtag von Sachsen-Anhalt steht heute die Wahl eines neuen Ministerpräsidenten an. Nach dem Rückzug der SPD-Politikerin Petra Grimm-Benne unterstützen SPD und Grüne die CDU-Kandidatin Tamara Zieschang. In Magdeburg sind im Vorfeld zahlreiche Proteste angekündigt.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+     "time": "2026-12-08T04:00:21+01:00"
+    },
+    {
+     "title": "ARD-Umfrage: Wahrnehmung des Parteienspektrums polarisierter",
+     "summary": "Laut einer repräsentativen Umfrage im Auftrag der ARD nehmen die Deutschen das politische Parteienspektrum im Land zunehmend polarisiert wahr. Die Befragten verorten sich im Schnitt exakt in der politischen Mitte. Die Erhebung zeigt leichte Verschiebungen in der gesellschaftlichen Wahrnehmung.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+     "time": "2026-12-07T19:20:32+01:00"
+    },
+    {
+     "title": "Mordurteil gegen früheren Stasi-Offizier rechtskräftig",
+     "summary": "Der Bundesgerichtshof hat die Verurteilung eines früheren Stasi-Mitarbeiters wegen Mordes an einem Familienvater am Berliner Grenzübergang Friedrichstraße vor 52 Jahren bestätigt. Damit ist das Urteil gegen den Täter endgültig rechtskräftig.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Spiegel",
+     "url": "https://www.spiegel.de/panorama/justiz/berlin-mordurteil-gegen-frueheren-stasi-offizier-rechtskraeftig-choreografie-einer-hinrichtung-a-ae1aaae1-744f-493d-a5c9-129abcb94200#ref=rss",
+     "time": "2026-12-07T19:11:00+01:00"
+    },
+    {
+     "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
+     "summary": "Gefrorene Böden trafen in Teilen Deutschlands auf Regen und Schnee, was zu zahlreichen Verkehrsunfällen und Stürzen von Fußgängern führte. Der Deutsche Wetterdienst rief in betroffenen Regionen zu erhöhter Vorsicht auf.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
+     "time": "2026-12-07T17:47:55+01:00"
+    },
+    {
+     "title": "Audi billigt US-Werk und stellt Neckarsulm unter Vorbehalt",
+     "summary": "Der Aufsichtsrat von Audi hat den Bau eines neuen Werks in den USA gebilligt. Während der Standort Neckarsulm unter der Bedingung sinkender Kosten eine Perspektive erhalten soll, befürchtet der Betriebsrat den Wegfall Tausender Arbeitsplätze in Deutschland.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+     "time": "2026-12-07T19:09:17+01:00"
+    },
+    {
+     "title": "Koalition verschiebt Beschluss zum Rentenpaket auf 2027",
+     "summary": "Entgegen dem Wunsch von Bundeskanzler Friedrich Merz soll das Rentenpaket erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise bestätigten entsprechende Berichte über die Verschiebung des zentralen Reformprojekts.",
+     "category": "Politik",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+     "time": "2026-12-08T03:47:30+01:00"
+    },
+    {
+     "title": "Deutschland importiert mehr Maschinen aus China als umgekehrt",
+     "summary": "Erstmals importiert Deutschland mehr Maschinen aus China als umgekehrt, was einen historischen Einschnitt darstellt. Deutsche Maschinenbauer fordern angesichts dieser Entwicklung einen besseren Schutz vor unfairem Wettbewerb.",
+     "category": "Aussenhandel",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/china-deutschland-importiert-mehr-maschinen-aus-china-als-umgekehrt-a-a00a4c59-5c62-4aed-b238-af6ab4c58034#ref=rss",
+     "time": "2026-12-07T20:23:00+01:00"
+    },
+    {
+     "title": "FlixTrain-Tickets ab sofort über DB-Portal buchbar",
+     "summary": "Reisende können Tickets des Anbieters FlixTrain ab sofort auch über die Plattformen der Deutschen Bahn erwerben. Zudem sollen Verbindungen beider Unternehmen künftig miteinander kombinierbar sein.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
+     "time": "2026-12-07T10:57:42+01:00"
+    },
+    {
+     "title": "Bürgerproteste gegen neue KI-Rechenzentren in Deutschland",
+     "summary": "Geplante gigantische KI-Rechenzentren stoßen vielerorts in Deutschland auf den Widerstand der Bevölkerung. Bürgerinnen und Bürger torpedieren Pläne von Wirtschaft und Politik, wobei ein Projekt in Bayern an der Stromversorgung zu scheitern droht.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren-a-0750aaaa-a750-48a3-bfce-b46e2d4aa101#ref=rss",
+     "time": "2026-12-07T09:57:00+01:00"
+    },
+    {
+     "title": "Metas neuer KI-Agent Muse in Deutschland gestartet",
+     "summary": "Meta schaltet seinen persönlichen KI-Assistenten Muse ab sofort auch in Deutschland frei. Der digitale Helfer soll Aufgaben selbstständig abarbeiten und wird von Anwendern und Testern genauer unter die Lupe genommen.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss",
+     "time": "2026-12-07T17:17:00+01:00"
+    },
+    {
+     "title": "Urteil im Fall 'White Tiger' in Hamburg wirft Fragen auf",
+     "summary": "Das Landgericht Hamburg hat im Fall 'White Tiger' ein Urteil mit Signalwirkung gegen einen Online-Täter gesprochen. Beobachter betonen jedoch, dass die Politik weiterhin vor großen Herausforderungen im Kampf gegen sadistische Onlineszenen steht.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/white-tiger-urteil-in-hamburg-die-gefahr-fuer-kinder-im-netz-ing-noch-lange-nicht-vorbei-a-112fa201-26fb-4c9c-9d7d-5a5821b6afc9#ref=rss",
+     "time": "2026-12-07T13:25:00+01:00"
+    },
+    {
+     "title": "Deutscher Handball-EM-Auftakt: Fokus im Team stimmt",
+     "summary": "Nach einem starken Auftakt bei der Handball-EM der Frauen blicken die deutschen Spielerinnen auf die kommenden Aufgaben. Nationalspielerin Emily Vogel betonte im Interview, wie wichtig es sei, den Fokus zu behalten.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/handball/frauen-em/emily-vogel-wichtig-dass-man-fokus-behaelt,video-handball-interview-vogel-100.html",
+     "time": "2026-12-07T20:19:38+01:00"
+    },
+    {
+     "title": "Handball-Champions-League: Unterschiedliche Vorzeichen für Bundesligisten",
+     "summary": "Die drei deutschen Teams in der Handball-Champions-League erleben einen kontrastreichen Saisonverlauf. Während Magdeburg souverän auf Kurs bleibt, müssen die Vertreter aus Berlin und Melsungen um ihre sportlichen Ziele bangen.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/handball/championsleague/drei-bundesligisten-im-rennen-nur-einer-auf-kurs,bericht-deutsche-teams-100.html",
+     "time": "2026-12-07T22:35:04+01:00"
+    },
+    {
+     "title": "Ehrenamt in der Krise: Sportvereine kämpfen ums Überleben",
+     "summary": "Der DOSB verzeichnet zwar so viele Mitgliedschaften wie nie zuvor, doch zahlreiche Vereine schlagen Alarm. Es mangelt zunehmend an Personen, die bereit sind, ein ehrenamtliches Amt zu übernehmen.",
+     "category": "Vereine",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.ardsounds.de/sendung/sport-inside-dein-deep-dive-in-den-sport/urn:ard:show:3ee924fa40060d39/",
+     "time": "2026-12-08T04:30:00+01:00"
+    },
+    {
+     "title": "Sandra Hüller für gleich zwei Golden Globes nominiert",
+     "summary": "Die deutsche Schauspielerin Sandra Hüller hat bei den 84. Golden Globes Chancen auf gleich zwei Auszeichnungen für ihre Rollen in den Filmen 'Rose' und 'Vaterland'.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss",
+     "time": "2026-12-07T15:21:00+01:00"
+    },
+    {
+     "title": "Magnum-Starfotograf Micha Bar-Am mit 96 Jahren gestorben",
+     "summary": "Der als Kind vor den Nazis geflohene Fotograf Micha Bar-Am, der unter anderem den Eichmann-Prozess und das Treffen zwischen Ben-Gurion und Konrad Adenauer begleitete, ist im Alter von 96 Jahren gestorben.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss",
+     "time": "2026-12-07T18:29:00+01:00"
+    },
+    {
+     "title": "Deutscher Buchhandlungspreis fördert kleine Buchläden",
+     "summary": "Der Deutsche Buchhandlungspreis soll inhabergeführte Buchhandlungen stärken. Dafür wurden die Vergabekriterien geändert, sodass sich Buchhändler künftig in drei verschiedenen Kategorien bewerben können.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/deutscher-buchhandlungspreis-foerdert-kleine-buchlaeden-201753592.html",
+     "time": "2026-12-07T17:27:29+00:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "c31f5594b2fd0310",
+   "overview": "Türkiye ist mit einer dichten Agenda in den Bereichen Innenpolitik und Wirtschaft in die Woche gestartet. Während im Parlament die Haushaltsberatungen für 2027 und die Verhandlungen über den Mindestlohn begannen, beeinträchtigen heftige Schneefälle das öffentliche Leben. In der Kulturwelt löste der Tod des renommierten Komponisten Erol Sayan große Trauer aus.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Haushaltsberatungen für 2027 im türkischen Parlament begonnen",
+     "summary": "In der Großen Nationalversammlung der Türkei haben offiziell die Beratungen über das Zentralhaushaltsgesetz für das Jahr 2027 begonnen. Die ersten Sitzungstage wurden von den jüngsten Fonds-Ermittlungen und wirtschaftlichen Debatten geprägt. Der Haushaltsmarathon, der von heftigen Auseinandersetzungen zwischen den Parteien begleitet wird, wird in den kommenden Tagen fortgesetzt.",
+     "category": "Parlament",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cqvg20j88lrno",
+     "time": "2026-12-07T21:45:57+00:00"
+    },
+    {
+     "title": "Schneefälle führen in der Türkei zu Schulunterbrechungen",
+     "summary": "Anhaltende starke Schneefälle und eisige Temperaturen beeinträchtigen das öffentliche Leben in der Türkei. Aufgrund der widrigen Wetterbedingungen wurde in zahlreichen Provinzen und Landkreisen der Schulunterricht vorübergehend ausgesetzt. Meteorologische Dienste warnten vor Glatteis und Frost.",
+     "category": "Wetter",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cqwy03d6n56yo",
+     "time": "2026-12-07T20:35:02+00:00"
+    },
+    {
+     "title": "Sieben Festnahmen nach Tod eines 16-Jährigen in Pflegeheim",
+     "summary": "Nach dem verdächtigen Tod des 16-jährigen Umut Erol in einem privaten Pflegeheim in Akşehir, Konya, wurden Ermittlungen eingeleitet. Sieben Mitarbeiter wurden im Zusammenhang mit dem Vorfall festgenommen, während das Ministerium für Familie und Soziale Dienste Inspektoren entsandte.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/12/07/16-yasindaki-umut-erolun-bakim-merkezinde-olumuyle-ilgili-yedi-personel-gozaltina-alindi",
+     "time": "2026-12-07T12:24:38+00:00"
+    },
+    {
+     "title": "Bürgermeister nach Angriff auf Mitarbeiter im Gesundheitswesen suspendiert",
+     "summary": "Das Innenministerium hat den Bürgermeister von Karakeçili in Kırıkkale, Hüseyin Özçelik, vom Amt suspendiert, nachdem dieser wegen vorsätzlicher Körperverletzung an einem Mitarbeiter des Gesundheitswesens festgenommen worden war. Der Vorfall hatte in der Öffentlichkeit für scharfe Kritik gesorgt.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/saglik-calisanini-yaralayan-karakecili-belediye-baskani-ozcelik-gorevden-uzaklastirildi/",
+     "time": "2026-12-07T21:18:25+00:00"
+    },
+    {
+     "title": "Präsident Erdoğan gratuliert CTP-Chefin zum Wahlsieg in der TRNC",
+     "summary": "Der türkische Präsident Recep Tayyip Erdoğan hat die Vorsitzende der Republikanisch-Türkischen Partei (CTP), Sıla Usar Imcirli, angerufen und ihr zum Wahlsieg bei den Parlamentswahlen in der Türkischen Republik Nordzypern (TRNC) gratuliert. Während des Gesprächs wurden die bilateralen Beziehungen und die Wahlergebnisse erörtert.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/12/07/erdogandan-kktc-secimlerini-kazanan-ctp-lideri-sila-usar-incirliye-tebrik-telefonu/",
+     "time": "2026-12-07T12:01:27+00:00"
+    },
+    {
+     "title": "Verhandlungen über den Mindestlohn 2027 beginnen",
+     "summary": "Der Countdown für die Sitzungen der Mindestlohnbestimmungskommission für das Jahr 2027 unter dem Vorsitz des Ministeriums für Arbeit und soziale Sicherheit hat begonnen. Vertreter von Arbeitnehmern, Arbeitgebern und der Regierung werden am 9. Dezember zu ihrem ersten Treffen zusammenkommen. Vor den Gesprächen kursieren in politischen Kreisen verschiedene Erhöhungsszenarien.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/2027-asgari-ucret-gorusmeleri-resmes-basliyor-ilk-toplanti-tarihi-ve-masadaki-4-zam-senaryosu-2562670",
+     "time": "2026-12-07T10:32:00+03:00"
+    },
+    {
+     "title": "Preissenkung bei Dieselkraftstoff erwartet",
+     "summary": "Infolge der Schwankungen bei den Kraftstoffpreisen wird eine deutliche Preissenkung bei Diesel erwartet. Die neuen Tarife sollen ab Mitternacht an den Zapfsäulen wirksam werden. Autofahrer verfolgen die Preisentwicklung aufmerksam.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
+     "time": "2026-12-07T16:41:00+03:00"
+    },
+    {
+     "title": "JPMorgan nennt neuen Zinsprognose-Termin für die türkische Zentralbank",
+     "summary": "Das internationale Finanzinstitut JPMorgan hat seine Erwartungen hinsichtlich der Zinspolitik der Zentralbank der Republik Türkei aktualisiert. Die Institution prognostiziert mögliche Zinssenkungen für den 18. März und geht davon aus, dass die strenge Geldpolitik noch einige Zeit beibehalten wird.",
+     "category": "Banken",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-icin-yeni-faiz-senaryosu-jpmorgan-18-mart-i-isaret-etti-2562771",
+     "time": "2026-12-07T14:38:00+03:00"
+    },
+    {
+     "title": "Tarifvertrag bei OMSA Metal unterzeichnet: Löhne steigen",
+     "summary": "Die von der Gewerkschaft Birleşik Metal-İş geführten Tarifverhandlungen im OMSA-Metal-Werk in Kocaeli wurden mit einer Einigung abgeschlossen. Mit dem neuen Vertrag wurden die Gehälter der Beschäftigten deutlich angehoben und regelmäßige Lohnerhöhungen für das Jahr festgelegt.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/sendikal-orgutlenme-sonrasi-maaslar-ikiye-katlandi-omsa-metal-de-ucretler-belli-oldu-2562791",
+     "time": "2026-12-07T15:28:00+03:00"
+    },
+    {
+     "title": "Kritik an Heiratsklausel in TOKİ-Sozialwohnungsverordnung",
+     "summary": "Der Mieterverband und der Verband der Alleinerziehenden Mütter kritisierten die Heiratsklauseln in den Richtlinien für TOKİ-Sozialwohnungen. Die Organisationen forderten, dass beim Zugang zu Wohnraum nicht der Familienstand, sondern der tatsächliche Wohnbedarf und das Einkommensniveau zugrunde gelegt werden.",
+     "category": "Immobilien",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/toki-nin-kiralik-sosyal-konutlarinda-evlilik-sartina-tepki-iki-kurulustan-iptal-cagrisi",
+     "time": "2026-12-07T14:52:00+03:00"
+    },
+    {
+     "title": "Künstliche Intelligenz stellt Jahrhundert-Hypothese in der Mathematik infrage",
+     "summary": "OpenAI hat behauptet, Beweise entwickelt zu haben, die eine der seit langem ungelösten mathematischen Probleme, die vierdimensionale glatte Poincaré-Vermutung, widerlegen. Die in sechs wissenschaftlichen Arbeiten vorgelegten Ergebnisse wurden von unabhängigen Mathematikern noch nicht verifiziert, sorgten jedoch in akademischen Kreisen für großes Aufsehen.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/bir-asirlik-varsayim-curutuldu-mu-yapay-zekadan-matematik-dunyasini-sarsan-iddia-2562710",
+     "time": "2026-12-07T11:47:00+03:00"
+    },
+    {
+     "title": "Datendiebstahl bei Uber: Informationen von Tausenden Personen entwendet",
+     "summary": "Cyber-Angreifer drangen über die Systeme des KI-Infrastrukturanbieters Fireworks AI in die Uber-Daten ein und erbeuteten die persönlichen Daten von rund 150.000 Menschen. Es wurde bekannt, dass Namen, Adressen, Geburtsdaten und Führerscheindauern von Fahrern gestohlen wurden.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Karar",
+     "url": "https://www.karar.com/teknoloji-haberleri/uber-veri-ihlalinde-kac-kisinin-bilgisi-calındı-uber-suruculerinin-2088715",
+     "time": "2026-12-08T02:24:00+03:00"
+    },
+    {
+     "title": "Künstliche Intelligenz beschleunigt Entwicklung von Anti-Aging-Medikamenten",
+     "summary": "Professor David Sinclair von der Harvard Medical School erklärte, dass künstliche Intelligenz die Entwicklung einer Anti-Aging-Pille beschleunigt, indem sie Laborprozesse auf Wochen verkürzt. Experten gaben an, dass bei menschlichen Versuchen Verbesserungen der Sehkraft verzeichnet wurden.",
+     "category": "Biotechnologie",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-yaslanma-karsiti-ilacin-gelistirilmesini-hizlandiriyor-2562909",
+     "time": "2026-12-07T23:12:00+03:00"
+    },
+    {
+     "title": "Instagram führt neue Bearbeitungsfunktion für Stories ein",
+     "summary": "Instagram rollt eine neue Funktion aus, die es Nutzern ermöglicht, geteilte Stories innerhalb der ersten 15 Minuten nach der Veröffentlichung zu bearbeiten. Dadurch können Tippfehler behoben werden, während bestehende Interaktionsdaten erhalten bleiben.",
+     "category": "Soziale Medien",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Karar",
+     "url": "https://www.karar.com/teknoloji-haberleri/instagram-hikaye-nasil-duzenlenir-duzenleme-sure-siniri-kac-dakika-2088717",
+     "time": "2026-12-08T02:31:00+03:00"
+    },
+    {
+     "title": "SAB-Steueranpassung für Tesla Model Y in der Türkei",
+     "summary": "Mit der Änderung der Sonderverbrauchssteuer (SAB) wurde auch der Einstiegspreis des Tesla Model Y in der Türkei nach oben angepasst. Nach der prozentualen Erhöhung überschritt der Einstiegspreis eine neue Schwelle, während die Preise für höhere Pakete stabil blieben.",
+     "category": "Automotive",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/tesla-model-y-baslangic-fiyati-3-2-milyon-tl-esigini-asti-h230126",
+     "time": "2026-12-07T17:53:11+03:00"
+    },
+    {
+     "title": "Alperen Şengün zum Spieler der Woche in der NBA-Western Conference ernannt",
+     "summary": "Der türkische Nationalspieler Alperen Şengün, der für die Houston Rockets spielt, wurde dank seiner herausragenden Leistungen zum Spieler der Woche in der Western Conference der National Basketball Association (NBA) ernannt.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/alperen-sengun-nba-bati-konferansinda-haftanin-oyuncusu/",
+     "time": "2026-12-07T21:40:52+00:00"
+    },
+    {
+     "title": "Fenerbahçe Medicana reagiert auf Spekulationen um Melissa Vargas",
+     "summary": "Fenerbahçe Medicana aus der Volleyball-Sultanlar-Liga hat eine scharfe Erklärung zu den Spekulationen über den Gesundheitszustand der Nationalspielerin Melissa Vargas abgegeben. Der Verein erklärte, dass die Gerüchte nicht der Wahrheit entsprechen.",
+     "category": "Volleyball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-dan-melissa-vargas-iddialarina-sert-tepki-2562913",
+     "time": "2026-12-07T23:23:00+03:00"
+    },
+    {
+     "title": "Galatasaray vor AEK-Spiel auf Sieg fokussiert",
+     "summary": "Galatasaray-Nationalspieler Abdülkerim Bardakcı erklärte auf einer Pressekonferenz vor dem UEFA-Champions-League-Spiel gegen AEK, dass man gewinnen und einen Rekord brechen wolle. Auch Cheftrainer Okan Buruk betonte die Bedeutung der Begegnung.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/abdulkerim-bardakci-dan-aek-maci-aciklamasi-galip-gelip-rekor-kirmak-istiyoruz-2562907",
+     "time": "2026-12-07T23:07:00+03:00"
+    },
+    {
+     "title": "Beşiktaş Fuzul siegt auswärts",
+     "summary": "Beşiktaş Fuzul besiegte Pizzabulls Bordo Bandırma am 10. Spieltag der Basketball-Superliga auswärts mit 87:80. Die Schwarz-Weißen setzten damit ihren Lauf in der Liga fort.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/besiktas-fuzul-pizzabulls-bordo-bandirma-deplasmaninda-guldu-2562904",
+     "time": "2026-12-07T22:57:00+03:00"
+    },
+    {
+     "title": "Kasımpaşa und Göztepe teilen die Punkte",
+     "summary": "Kasımpaşa und Göztepe trafen am 14. Spieltag der Süper Lig aufeinander. Das Spiel endete nach Toren auf beiden Seiten 1-1 unentschieden, wobei Göztepe den Punkt in den Schlussminuten rettete.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/goztepe-kasimpasa-deplasmaninda-puani-son-anlarda-kurtardi-2562889",
+     "time": "2026-12-07T22:06:00+03:00"
+    },
+    {
+     "title": "Türkischer Musikmeister Erol Sayan verstorben",
+     "summary": "Erol Sayan, einer der bedeutendsten Komponisten und Pädagogen der klassischen türkischen Musik, ist im Alter von 90 Jahren gestorben. Der Tod des Künstlers, der Hunderte von Werken schuf, löste in der Musikwelt große Trauer aus.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turk-sanat-muziginin-aci-kaybi-erol-sayan-hayatini-kaybetti-2562829",
+     "time": "2026-12-07T16:42:00+03:00"
+    },
+    {
+     "title": "Türkei auf dem zweiten Platz der UNESCO-Liste des immateriellen Kulturerbes",
+     "summary": "Die Zahl der in den Listen des immateriellen Kulturerbes der UNESCO eingetragenen Elemente der Türkei ist in den letzten Jahren deutlich gestiegen. Mit der Aufnahme von Baklava, Joghurtzubereitung und Filzkunst ist die Türkei auf den zweiten Platz aufgestiegen.",
+     "category": "Kulturerbe",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/07/turkiye-unesco-somut-olmayan-kulturel-miras-listesinde-dunya-ikincisi",
+     "time": "2026-12-07T09:53:33+01:00"
+    },
+    {
+     "title": "Dokumentarfilm „Dönüş“ von Orhan Tekeoğlu wird auf Festivals gezeigt",
+     "summary": "Der Dokumentarfilm „Dönüş“ unter der Regie von Orhan Tekeoğlu erzählt die Geschichte einer Migration von Uzungöl in den Landkreis Özalp in Van und das Zusammenleben verschiedener Kulturen. Der Film wird auf zwei verschiedenen Festivals gezeigt.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/orhan-tekeoglu-nun-yonettigi-donus-belgeseli-iki-festivalde-gosterilecek-bir-goc-hikayesi",
+     "time": "2026-12-08T04:00:00+03:00"
+    },
+    {
+     "title": "Borusan Istanbul Philharmonic Orchestra eröffnet neue Saison",
+     "summary": "Das Borusan Istanbul Philharmonic Orchestra (BİFO) eröffnet seine neue Kunstsaison am 10. Dezember mit einem Konzert unter der Leitung des Ehrendirigenten Gürer Aykal und der jungen Pianistin İlyun Bürkev als Solistin.",
+     "category": "Konzert",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/borusan-sanat-muduru-aydin-dorsay-gelenekle-gelecegi-bulusturacaklari-yeni-sezonu-anlatti-2562591",
+     "time": "2026-12-07T04:00:00+03:00"
+    },
+    {
+     "title": "31. Türkische Philosophie-Olympiade ausgetragen",
+     "summary": "Die von der Türkischen Philosophischen Gesellschaft organisierte 31. Türkische Philosophie-Olympiade wurde über elf Zentren online durchgeführt. Die Veranstaltung, auf die Jugendliche großes Interesse zeigten, ging erfolgreich zu Ende.",
+     "category": "Bildung",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/31-turkiye-felsefe-olimpiyadi-yapildi-2562845",
+     "time": "2026-12-07T17:25:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "9899979e2c1ae42a",
+   "overview": "In Japan stehen heute Wirtschaftsindikatoren und internationale Entwicklungen im Mittelpunkt. Die Ernennung von Premierministerin Sanae Takaichi zur mächtigsten Frau der Welt durch Forbes sowie nach unten revidierte BIP-Daten prägen das Tagesgeschehen. Im Sportbereich bestimmen internationale Erfolge und personelle Neubesetzungen die Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Takaichi von Forbes zur mächtigsten Frau der Welt ernannt",
+     "summary": "Das US-Wirtschaftsmagazin Forbes hat Japans Premierministerin Sanae Takaichi auf den ersten Platz der Liste der mächtigsten Frauen der Welt gewählt. Das Magazin hob ihren klaren Wahlsieg bei den Unterhauswahlen im Februar sowie das Vertrauen der Öffentlichkeit in ihren harten Kurs hervor. Takaichi verwies damit Führungspersönlichkeiten wie EU-Kommissionspräsidentin Ursula von der Leyen und Italiens Regierungschefin Giorgia Meloni auf die Plätze.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107",
+     "time": "2026-12-08T11:04:42+09:00"
+    },
+    {
+     "title": "Koikes Äußerungen belasten die Beziehungen zu China",
+     "summary": "Äußerungen der Tokyoter Gouverneurin Yuriko Koike über chinesische Medienberichte und anti-japanische Filme haben in beiden Ländern heftige Reaktionen hervorgerufen. Diese Kontroverse rückt die ohnehin angespannten Beziehungen zwischen Japan und China erneut in den Fokus. Politische Kreise beobachten die Entwicklung der diplomatischen Kanäle mit großer Aufmerksamkeit.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/japan-china-relations-koike/",
+     "time": "2026-12-08T13:13:00+09:00"
+    },
+    {
+     "title": "Japans BIP-Wachstum für das dritte Quartal nach unten revidiert",
+     "summary": "Die revidierten Bruttoinlandsprodukt-Daten für Japan im Zeitraum Juli bis September wurden angesichts schwächerer Exporte und neuer Statistiken nach unten korrigiert. Die annualisierte reale Wachstumsrate verschlechterte sich von einem anfänglichen Rückgang von 0,1 Prozent auf minus 0,8 Prozent. Dies verdeutlicht anhaltende Reibungspunkte in dem von der Regierung angestrebten wirtschaftlichen Kreislauf.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105",
+     "time": "2026-12-08T11:09:33+09:00"
+    },
+    {
+     "title": "Japans Konsumausgaben im Oktober den elften Monat in Folge rückläufig",
+     "summary": "Die Konsumausgaben von Mehrpersonenhaushalten in Japan sind im Oktober im Vorjahresvergleich real um 1,4 Prozent gesunken, bereinigt um Preisschwankungen. Damit hält der Abwärtstrend bereits den elften Monat in Folge an. Das Ministerium für Innere Angelegenheiten und Kommunikation stellte fest, dass Haushalte bei alltäglichen Ausgaben sparen, während für Bereiche wie Reisen weiterhin Geld ausgegeben wird.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88104",
+     "time": "2026-12-08T11:48:00+09:00"
+    },
+    {
+     "title": "Japanischer Leistungsbilanzüberschuss im Oktober geschrumpft",
+     "summary": "Nach Angaben des Finanzministeriums verzeichnete Japan im Oktober einen Leistungsbilanzüberschuss von 1,9034 Billionen Yen. Der Überschuss hielt damit den vierten Monat in Folge an, fiel jedoch im Vergleich zum Vorjahresmonat geringer aus. Maßgeblich für das Ergebnis waren unter anderem Einnahmen aus ausländischen Tochtergesellschaften.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88127",
+     "time": "2026-12-08T10:20:56+09:00"
+    },
+    {
+     "title": "Unautorisierter Zugriff auf Online-Shop PAL CLOSET: Millionen Daten abgegriffen",
+     "summary": "Der offizielle E-Commerce-Shop „PAL CLOSET“ der Pal Corporation, zu der bekannte Marken wie 3COINS gehören, wurde Opfer eines unbefugten Zugriffs. Dabei wurden Daten von rund 9,6 Millionen Mitgliedern, einschließlich ehemaliger Nutzer, ins Internet entwendet. Etwa 4,08 Millionen Datensätze betreffen dabei konkrete Bestellinformationen.",
+     "category": "Cyber-Sicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+     "time": "2026-12-08T13:20:46+09:00"
+    },
+    {
+     "title": "Japanische Expertenkommission fordert verbindliche Sicherheitsvorgaben für KI",
+     "summary": "Angesichts wachsender Bedenken hinsichtlich des Missbrauchs und unkontrollierter Risiken leistungsstarker Künstlicher Intelligenz hat eine staatliche Expertengruppe Empfehlungen vorgelegt. Darin wird gefordert, Anbieter von KI-Diensten gesetzlich zur Gewährleistung von Sicherheitsmaßnahmen zu verpflichten. Die geplanten Änderungen sollen die Regulierung in diesem Sektor stärken.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261207de87949",
+     "time": "2026-12-07T19:01:00+09:00"
+    },
+    {
+     "title": "Nadeshiko Japan bei Frauen-WM-Auslosung in Lostopf 1 gesetzt",
+     "summary": "In der neuesten Weltrangliste des Frauenfußballs belegt die japanische Nationalmannschaft Nadeshiko Japan unverändert den fünften Platz. Damit gehört das Team bei der Auslosung für die Weltmeisterschaft in Brasilien am 11. Dezember zu den acht bestplatzierten Mannschaften im „Lostopf 1“.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261207de88019",
+     "time": "2026-12-07T21:51:29+09:00"
+    },
+    {
+     "title": "Akiji Iijima tritt Amt als neuer Commissioner des japanischen Baseballs an",
+     "summary": "Der ehemalige Vizepräsident der Wirtschaftsvereinigung Keidanren, Akiji Iijima, hat sein Amt als neuer Commissioner des japanischen Profibaseballs angetreten. Bei seinem Amtsantritt betonte er, die Lücke im Geschäftsumfang zur US-amerikanischen Major League Baseball verringern zu wollen. Dabei skizzierte er die Ziele für seine Amtszeit.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261207de87961",
+     "time": "2026-12-07T20:59:17+09:00"
+    },
+    {
+     "title": "Japanische Filme für Golden Globes nominiert",
+     "summary": "Die Nominierungen für die renommierten US-amerikanischen Golden Globe Awards wurden bekanntgegeben. Ryusuke Hamaguchis Film „Kyu ni Guai ga Waruku Naru“ erhielt Nominierungen in mehreren Kategorien, darunter als bestes Filmdrama. Zudem wurde Takashi Yamazakis „Godzilla -0.0“ in der Kategorie für kommerziellen Erfolg nominiert.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88072",
+     "time": "2026-12-08T07:27:24+09:00"
+    }
+   ]
+  }
+ ]
+}
