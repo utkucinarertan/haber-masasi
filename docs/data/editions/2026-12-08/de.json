@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T05:15+01:00",
+ "updatedAt": "2026-12-08T05:35+01:00",
  "lang": "de",
  "countries": [
   {
@@ -448,6 +448,270 @@
      "source": "Cumhuriyet Kültür-Sanat",
      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/31-turkiye-felsefe-olimpiyadi-yapildi-2562845",
      "time": "2026-12-07T17:25:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "96b9e6fd7badea98",
+   "overview": "Im Zentrum des weltweiten Geschehens stehen politische Spannungen wie die Regierungsbildung durch Gadi Eisenkot in Israel und haushaltspolitische Konflikte in den USA. Wirtschaftlich prägen das Scheitern der Fusionsgespräche zwischen Tesla und SpaceX sowie die Übernahme von Letterboxd durch die New York Times die Märkte. Im Technologiesektor sorgen derweil zunehmende Bedenken hinsichtlich Künstlicher Intelligenz und regulatorische Schritte für Aufmerksamkeit.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Gadi Eisenkot bildet neue Regierung in Israel, um Benjamin Netanjahu abzulösen",
+     "summary": "In Israel hat der Oppositionsführer Gadi Eisenkot die Bildung einer neuen Koalitionsregierung angekündigt, um Premierminister Benjamin Netanjahu abzulösen. Die geplante Regierung muss sich noch einem Vertrauensvotum in der Knesset stellen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NPR World",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "time": "2026-12-06T17:49:07-05:00"
+    },
+    {
+     "title": "Donald Trump droht mit Truppenabzug und Kürzungen für die Ukraine bei US-Haushaltssperre",
+     "summary": "US-Präsident Donald Trump hat gedroht, amerikanische Truppen aus Asien und Europa abzuziehen und die Finanzierung für die Ukraine weiter zu kürzen, falls der Kongress einen Regierungsstillstand vor Weihnachten nicht abwendet.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+     "time": "2026-12-08T04:23:41+00:00"
+    },
+    {
+     "title": "Großbritannien führt ab Mai 2027 umfassendes Social-Media-Verbot für unter 16-Jährige ein",
+     "summary": "Die britische Regierung hat angekündigt, dass der Zugang zu sozialen Medien für Kinder unter 16 Jahren ab dem 26. Mai 2027 verboten wird. Das Verbot umfasst Plattformen wie TikTok, Instagram, Facebook und YouTube.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+     "time": "2026-12-07T22:52:37+00:00"
+    },
+    {
+     "title": "Australischer Buchhalter unter Spionageverdacht für China in Sydney festgenommen",
+     "summary": "Ein 40-jähriger Buchhalter in Sydney soll laut der australischen Bundespolizei für das chinesische Staatssicherheitsministerium spioniert haben. Dem Verdächtigen wird vorgeworfen, Informationen über australische Führungspersönlichkeiten zusammengetragen zu haben.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+     "time": "2026-12-08T04:06:58+00:00"
+    },
+    {
+     "title": "Jemenitische Huthis verüben Drohnenangriffe auf Wolkenkratzer in Riad und Kraftwerk in Saudi-Arabien",
+     "summary": "Die von Iran unterstützten Huthi-Rebellen haben einen markanten Wolkenkratzer in Riad sowie ein Kraftwerk auf der saudi-arabischen Insel Farasan im Roten Meer angegriffen. Dies führt zu einer Eskalation der Spannungen in der Region.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "time": "2026-12-08T02:59:17+00:00"
+    },
+    {
+     "title": "Tesla und SpaceX beenden Gespräche über Mega-Fusion",
+     "summary": "Die Unternehmen des Milliardärs Elon Musk, Tesla und SpaceX, haben überraschend die Gespräche über eine mögliche Mega-Fusion abgebrochen. Laut einer Mitteilung an die US-Börse konnten sich die Unternehmen nicht auf die Bedingungen einigen.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "time": "2026-12-07T18:08:42+00:00"
+    },
+    {
+     "title": "New York Times übernimmt Filmplattform Letterboxd für 330 Millionen Dollar",
+     "summary": "Die New York Times Company hat eine Vereinbarung zum Kauf von Letterboxd, dem sozialen Netzwerk für Filmliebhaber, für 330 Millionen Dollar getroffen. Das Unternehmen teilte mit, dass die Plattform weiterhin kostenlos zugänglich bleiben soll.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+     "time": "2026-12-07T14:36:36+00:00"
+    },
+    {
+     "title": "Australische Zentralbank hält Leitzins bei 4,85 Prozent",
+     "summary": "Bei ihrer letzten Sitzung im Jahr 2026 hat die Reserve Bank of Australia den offiziellen Leitzins bei 4,85 Prozent belassen. Damit vermeidet die Notenbank eine weitere Zinserhöhung inmitten von Warnungen vor einer konjunkturellen Verlangsamung.",
+     "category": "Notenbank",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+     "time": "2026-12-08T03:42:16+00:00"
+    },
+    {
+     "title": "Nvidia ging laut Kongressaussagen unoffizielle Auflagen für China-Deal ein",
+     "summary": "Demnach hat Nvidia chinesischen Regulierungsbehörden zugestimmt, um die Genehmigung für ein wichtiges Geschäft zu erhalten. Die Enthüllung erfolgt vor dem Hintergrund zunehmender nationaler Sicherheitsbedenken gegenüber dem Chiphersteller.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+     "time": "2026-12-08T01:52:27+00:00"
+    },
+    {
+     "title": "Klimakrise verteuert Weihnachtsschokolade und lässt Packungsgrößen schrumpfen",
+     "summary": "Steigende Kakaopreise infolge der Klimakrise haben das Weihnachtsgebäck und festliche Schokoladenpackungen hart getroffen. Viele Produkte sind deutlich teurer geworden und in ihrer Menge reduziert worden, da Hersteller mit explodierenden Rohstoffkosten kämpfen.",
+     "category": "Rohstoffe",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+     "time": "2026-12-07T06:00:17+00:00"
+    },
+    {
+     "title": "NASA-Weltraumteleskop Roman enthüllt erste spektakuläre Aufnahmen des Universums",
+     "summary": "Die NASA hat die ersten Bilder des im August gestarteten Nancy Grace Roman-Weltraumteleskops veröffentlicht. Die Aufnahmen zeigen das Zentrum der Milchstraße sowie ferne Galaxien und sollen bei der Erforschung dunkler Materie helfen.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+     "time": "2026-12-07T22:38:52+00:00"
+    },
+    {
+     "title": "Weltweite Warnungen vor Sicherheitsrisiken durch KI und Quantencomputer häufen sich",
+     "summary": "Regierungsbehörden und Technologiekonzerne warnen vor den Risiken, die Fortschritte bei Künstlicher Intelligenz und Quantencomputing für bestehende Verschlüsselungssysteme darstellen. Unternehmen werden aufgefordert, rechtzeitig auf post-quanten-kryptografische Verfahren umzustellen.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
+     "time": "2026-12-07T22:19:06+00:00"
+    },
+    {
+     "title": "Neues Abnehmmedikament Retatrutide erweist sich in Studie als wirksamstes Mittel bisher",
+     "summary": "Direkten Vergleichen zufolge zeigt das neue Adipositas-Medikament Retatrutide eine beispiellose Wirksamkeit. In klinischen Tests verloren Probanden bis zu 29 Prozent ihres Körpergewichts.",
+     "category": "Gesundheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+     "time": "2026-12-07T22:07:54+00:00"
+    },
+    {
+     "title": "Supermarkt-Kette Woolworths schaltet Online-Shopping nach Cyberangriffen in Australien ab",
+     "summary": "Nach einer zweiten Cyberattacke innerhalb weniger Tage hat der Supermarktriese Woolworths seine Online-Einkaufsdienste in Australien und Yeni Zelanda vorübergehend offline genommen. Kunden können vorerst weder über die App noch über die Website bestellen.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+     "time": "2026-12-08T04:27:25+00:00"
+    },
+    {
+     "title": "Kalifornien verpflichtet Mobilfunkanbieter zur Veröffentlichung genauer Netzabdeckungskarten",
+     "summary": "Die US-Telekommunikationsaufsicht in Kalifornien hat AT&T, Verizon und T-Mobile angewiesen, präzise und öffentlich zugängliche Karten zur Signalstärke bereitzustellen, um mehr Transparenz für Kunden zu schaffen.",
+     "category": "Politik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+     "time": "2026-12-07T21:41:12+00:00"
+    },
+    {
+     "title": "Gukesh besiegt Sindarov bei Schach-Weltmeisterschaft im elften Spiel",
+     "summary": "Der indische Großmeister Gukesh Dommaraju hat in einer kräftezehrenden Partie gegen Javokhir Sindarov seinen ersten Sieg im laufenden Weltmeisterschaftsmatch errungen. Damit hält er seine Chancen auf die Titelverteidigung am Leben.",
+     "category": "Schach",
+     "topic": "spor",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win",
+     "time": "2026-12-07T21:42:49+00:00"
+    },
+    {
+     "title": "Knicks-Eigentümer James Dolan überreicht Donald Trump NBA-Meisterschaftsring",
+     "summary": "New-York-Knicks-Besitzer James Dolan hat US-Präsident Donald Trump einen Meisterschaftsring und ein Trikot überreicht, um den im Juni errungenen NBA-Titel des Lieblingsteams des Präsidenten zu würdigen.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan",
+     "time": "2026-12-07T23:44:46+00:00"
+    },
+    {
+     "title": "Positive Fortschritte bei Genesung von Eagles-Quarterback Jalen Hurts nach Blutgerinnseln",
+     "summary": "Der Quarterback der Philadelphia Eagles, Jalen Hurts, macht laut Angaben seiner Agentur Fortschritte bei der Behandlung von Blutgerinnseln. Tests zeigten eine Verringerung der Thrombosen, während die Rückkehr auf das Spielfeld noch offen ist.",
+     "category": "American Football",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
+     "time": "2026-12-07T23:32:36+00:00"
+    },
+    {
+     "title": "Matildas in Lostopf 2 für Gruppenphase der Frauen-Weltmeisterschaft 2027 eingeteilt",
+     "summary": "Australiens Fußballerinnen wurden nach der Veröffentlichung der FIFA-Weltrangliste in den zweiten Lostopf für die Weltmeisterschaft 2027 gesetzt. Dem Team drohen starke Gegner wie Spanien, England oder Gastgeber Brasilien.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
+     "time": "2026-12-08T02:55:09+00:00"
+    },
+    {
+     "title": "Ehemalige englische Kapitänin Heather Knight beendet professionelle Cricket-Karriere",
+     "summary": "Die frühere englische Cricket-Kapitänin Heather Knight hat ihren vollständigen Rücktritt vom professionellen Sport erklärt. Die 35-Jährige absolvierte in ihrer Laufbahn 320 internationale Einsätze für das Nationalteam.",
+     "category": "Cricket",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket",
+     "time": "2026-12-07T22:49:38+00:00"
+    },
+    {
+     "title": "Christopher Nolans Epos 'The Odyssey' führt Golden-Globe-Nominierungen 2027 an",
+     "summary": "Mit neun Nominierungen geht Christopher Nolans Blockbuster 'The Odyssey' als Favorit in die diesjährige Verleihung der Golden Globes. Auch bekannte Hollywood-Stars wie Zendaya und Robert Pattinson erhielten Nominierungen für ihre schauspielerischen Leistungen.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
+     "time": "2026-12-07T14:31:24+00:00"
+    },
+    {
+     "title": "Künstler boykottieren Kulturzentrum in Brooklyn wegen Ausrichtung einer Palantir-Party",
+     "summary": "Das New Yorker Kunst- und Kulturzentrum Pioneer Works gerät nach der Ausrichtung einer Weihnachtsfeier für das Datenanalyseunternehmen Palantir in die Kritik. Mehr als 30 Aussteller zogen ihre Teilnahme an bevorstehenden Veranstaltungen zurück.",
+     "category": "Kunst",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+     "time": "2026-12-07T15:57:22+00:00"
+    },
+    {
+     "title": "Neues Banksy-Graffiti zu Ehren von Michael Caine in London aufgetaucht",
+     "summary": "In der Nähe von Whitehall in London ist ein neues Kunstwerk des Street-Art-Künstlers Banksy entdeckt worden. Die Arbeit nutzt zwei Überwachungskameras als Augen und ist dem britischen Schauspieler Michael Caine gewidmet.",
+     "category": "Street Art",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro",
+     "time": "2026-12-07T18:02:07+00:00"
+    },
+    {
+     "title": "Bericht: KI-generierte Musik wird auf grossen Streaming-Plattformen oft nicht gekennzeichnet",
+     "summary": "Einem Branchenbericht zufolge werden künstlich erzeugte Musiktitel mit Millionen von Aufrufen auf Plattformen wie Spotify und Apple Music häufig ohne entsprechenden Hinweis gestreamt. Dies sorgt für Diskussionen in der Musikindustrie.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+     "time": "2026-12-07T06:00:17+00:00"
+    },
+    {
+     "title": "Neue Buntglasfenster in der Pariser Kathedrale Notre-Dame enthüllt",
+     "summary": "In der nach dem Brand von 2019 restaurierten Pariser Kathedrale Notre-Dame sind neue Buntglasfenster installiert worden. Sie ersetzen ältere Glasarbeiten aus den 1860er Jahren, die das verheerende Feuer überstanden hatten.",
+     "category": "Erbe",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+     "time": "2026-12-07T13:43:25+00:00"
     }
    ]
   },

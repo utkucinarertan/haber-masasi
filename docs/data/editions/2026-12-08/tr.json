@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updatedAt": "2026-12-08T05:15+01:00",
+ "updatedAt": "2026-12-08T05:35+01:00",
  "lang": "tr",
  "countries": [
   {
@@ -448,6 +448,270 @@
      "source": "Cumhuriyet Kültür-Sanat",
      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/31-turkiye-felsefe-olimpiyadi-yapildi-2562845",
      "time": "2026-12-07T17:25:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "96b9e6fd7badea98",
+   "overview": "Küresel gündemde, İsrail'de Gadi Eisenkot'un yeni hükümeti kurma çalışmaları ve ABD'de federal bütçe krizi ekseninde yaşanan siyasi gerilimler öne çıkıyor. Ekonomide Tesla ve SpaceX arasındaki birleşme görüşmelerinin sonuçsuz kalması ile New York Times'ın Letterboxd'u satın alması piyasaları hareketlendirdi. Teknoloji alanında ise yapay zeka riskleri ve ABD'deki düzenleyici baskılar geniş yankı uyandırıyor.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Gadi Eisenkot, İsrail'de Binyamin Netanyahu'yu düşürecek yeni koalisyonu kurdu",
+     "summary": "İsrail'de muhalefet lideri Gadi Eisenkot, Başbakan Binyamin Netanyahu'yu görevden alacak yeni bir koalisyon hükümeti kurduğunu açıkladı. Eisenkot'un hazırladığı hükümet planının Knesset'ten güvenoyu alması gerekiyor.",
+     "category": "Siyaset",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "NPR World",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "time": "2026-12-06T17:49:07-05:00"
+    },
+    {
+     "title": "Donald Trump'tan bütçe krizi nedeniyle asker ve Ukrayna yardımı kesintisi tehdidi",
+     "summary": "ABD Başkanı Donald Trump, Kongre'nin Noel öncesi olası bir hükümet kapanmasını önleyememesi durumunda Amerikan birliklerini Asya ve Avrupa'dan çekmekle tehdit etti. Trump ayrıca bütçe krizinin aşılmaması halinde Ukrayna'ya yapılan yardımların daha da kesileceğini belirtti.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+     "time": "2026-12-08T04:23:41+00:00"
+    },
+    {
+     "title": "İngiltere'de 16 yaş altı çocuklar için sosyal medya yasağı Mayıs 2027'de başlıyor",
+     "summary": "İngiltere hükümeti, 16 yaşından küçük çocukların sosyal medya platformlarına erişimini yasaklayan düzenlemenin 26 Mayıs 2027'de yürürlüğe gireceğini açıkladı. Yasak; TikTok, Instagram, Facebook ve YouTube gibi popüler platformları kapsayacak.",
+     "category": "Toplum",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+     "time": "2026-12-07T22:52:37+00:00"
+    },
+    {
+     "title": "Sidney'de Çin adına casusluk yaptığı öne sürülen muhasebeci tutuklandı",
+     "summary": "Avustralya Federal Polisi, Sidney'de yaşayan 40 yaşındaki bir muhasebecinin Çin devlet güvenliği için casusluk yaptığını ve Avustralyalı liderler hakkında dosya derlediğini açıkladı. Şüpheli Yixin Shen gözaltına alındı.",
+     "category": "Güvenlik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+     "time": "2026-12-08T04:06:58+00:00"
+    },
+    {
+     "title": "Yemen'deki Husiler Riyad'daki gökdeleni ve Suudi Arabistan'daki elektrik santralini vurdu",
+     "summary": "Yemenli Husiler, Suudi Arabistan'ın başkenti Riyad'daki simge yapılardan Al Faisaliah Kulesi'ne ve Kızıldeniz'deki Farasan Adası'nda bulunan bir elektrik santraline saldırı düzenledi. Saldırılar bölgedeki gerilimi artırdı.",
+     "category": "Güvenlik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "time": "2026-12-08T02:59:17+00:00"
+    },
+    {
+     "title": "Tesla ve SpaceX dev birleşme görüşmelerini sonlandırdı",
+     "summary": "Milyarder Elon Musk'ın şirketleri Tesla ve SpaceX, olası bir dev birleşme hakkındaki görüşmelerden vazgeçti. Tesla tarafından borsa yetkililerine yapılan bildirime göre şirketler, değerleme konusundaki anlaşmazlıklar nedeniyle uzlaşma sağlayamadı.",
+     "category": "Şirketler",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+     "time": "2026-12-07T18:08:42+00:00"
+    },
+    {
+     "title": "New York Times, sinema platformu Letterboxd'u 330 milyon dolara satın alıyor",
+     "summary": "The New York Times Company, sinemaseverler için popüler bir sosyal ağ olan Letterboxd'u 330 milyon dolar karşılığında satın almak üzere anlaşmaya vardığını duyurdu. Şirket, platformun ücretsiz erişime ve ücretli abonelik modellerine aynı şekilde devam edeceğini açıkladı.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+     "time": "2026-12-07T14:36:36+00:00"
+    },
+    {
+     "title": "Avustralya Merkez Bankası faiz oranlarını sabit tuttu",
+     "summary": "Avustralya Merkez Bankası (RBA), yılın son toplantısında resmi nakit faiz oranını yüzde 4,85'te tuttu. Karar, olası bir ekonomik yavaşlama uyarıları ve üst üste gelen faiz artırımlarının ardından konut sahiplerine Noel öncesi rahat bir nefes aldırdı.",
+     "category": "Merkez Bankası",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+     "time": "2026-12-08T03:42:16+00:00"
+    },
+    {
+     "title": "Nvidia'nın kilit bir anlaşma için Çinli düzenleyicilerin şartlarını kabul ettiği ortaya çıktı",
+     "summary": "Kongre tarafından yayınlanan ifadelere göre çip üreticisi Nvidia, kritik bir anlaşmayı onaylatmak amacıyla Çinli düzenleyicilerin gizli koşullarını kabul etti. Gelişme, şirketin CEO'su Jensen Huang'ın ulusal güvenlik endişeleriyle karşı karşıya olduğu bir dönemde yaşandı.",
+     "category": "Piyasalar",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+     "time": "2026-12-08T01:52:27+00:00"
+    },
+    {
+     "title": "İklim krizi Noel çikolatası fiyatlarını ve kutu boyutlarını vurdu",
+     "summary": "Kakaonun rekor seviyedeki maliyet artışları ve iklim krizinin etkileri, bayram döneminde satılan çikolata kutularının küçülmesine ve fiyatların iki katına çıkmasına yol açtı. Üreticiler artan ham madde maliyetleriyle başa çıkmakta zorlanıyor.",
+     "category": "Emtia",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
+     "time": "2026-12-07T06:00:17+00:00"
+    },
+    {
+     "title": "NASA'nın Nancy Grace Roman Uzay Teleskobu ilk evren fotoğraflarını yayınladı",
+     "summary": "NASA, ağustos ayında fırlatılan Nancy Grace Roman Uzay Teleskobu'nun ilk görüntülerini kamuoyuyla paylaştı. Gözlemevi tarafından çekilen fotoğraflar Samanyolu'nun merkezini ve uzak galaksileri gözler önüne sererken, karanlık enerji ve madde araştırmalarına katkı sağlaması bekleniyor.",
+     "category": "Uzay",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+     "time": "2026-12-07T22:38:52+00:00"
+    },
+    {
+     "title": "Yapay zeka ve kuantum bilişim risklerine karşı küresel uyarılar artıyor",
+     "summary": "Dev teknoloji firmaları ve hükümet kurumları, yapay zeka ile kuantum bilişimindeki ilerlemelerin mevcut şifreleme sistemlerini tehdit edebileceği konusunda uyardı. Uzmanlar, işletmeleri acilen kuantum sonrası kriptografi sistemlerine geçmeye çağırıyor.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
+     "time": "2026-12-07T22:19:06+00:00"
+    },
+    {
+     "title": "Yeni obezite ilacı retatrutide şimdiye kadarki en güçlü zayıflama ilacı olarak doğrulandı",
+     "summary": "Yapılan yeni klinik karşılaştırmalar, retatrutide adlı deneysel obezite ilacının şimdiye kadar geliştirilen en etkili tedavi olduğunu gösterdi. Araştırmada ilacı kullanan hastaların yüzde 29'a varan oranlarda kilo kaybı yaşadığı tespit edildi.",
+     "category": "Sağlık",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+     "time": "2026-12-07T22:07:54+00:00"
+    },
+    {
+     "title": "Siber saldırıya uğrayan Woolworths Avustralya ve Yeni Zelanda'da online alışverişi durdurdu",
+     "summary": "Süpermarket zinciri Woolworths, birkaç gün içinde gerçekleşen ikinci siber saldırının ardından Avustralya ve Yeni Zelanda'daki online alışveriş hizmetlerini geçici olarak kapattı. Müşteriler uygulama ve web sitesine erişemezken şirket güvenlik önlemlerini artırıyor.",
+     "category": "Siber Güvenlik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+     "time": "2026-12-08T04:27:25+00:00"
+    },
+    {
+     "title": "Kaliforniya telekom operatörlerine sinyal gücü haritalarını yayınlama emri verdi",
+     "summary": "Kaliforniya düzenleyicileri AT&T, Verizon ve T-Mobile gibi büyük kablosuz operatörlerin doğru sinyal gücü haritalarını kamuoyuyla paylaşmasını zorunlu kıldı. Operatörler iç kapsam verilerini gizli tutmaya çalışsa da yeni karar tüketicilerin şeffaflık talebini karşılıyor.",
+     "category": "Politika",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+     "time": "2026-12-07T21:41:12+00:00"
+    },
+    {
+     "title": "Gukesh, Sindarov'u yenerek Dünya Satranç Şampiyonası'ndaki iddiasını sürdürdü",
+     "summary": "Hindistanlı satranççı Gukesh Dommaraju, Dünya Satranç Şampiyonası'nın 11. oyununda rakibi Javokhir Sindarov'u siyah taşlarla mağlup etti. Bu galibiyet, Gukesh'in unvanını koruma mücadelesinde kritik bir geri dönüş yapmasını sağladı.",
+     "category": "Satranç",
+     "topic": "spor",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/gukesh-sindarov-world-chess-championship-game-11-win",
+     "time": "2026-12-07T21:42:49+00:00"
+    },
+    {
+     "title": "New York Knicks sahibi James Dolan, Donald Trump'a şampiyonluk yüzüğü hediye etti",
+     "summary": "New York Knicks'in sahibi James Dolan, NBA şampiyonluğunu kazanan takımın onuruna ABD Başkanı Donald Trump'a özel bir şampiyonluk yüzüğü ve forma takdim etti. Tören pazartesi günü gerçekleştirildi.",
+     "category": "Basketbol",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan",
+     "time": "2026-12-07T23:44:46+00:00"
+    },
+    {
+     "title": "Philadelphia Eagles'ın oyun kurucusu Jalen Hurts'ün sağlık durumunda olumlu gelişmeler var",
+     "summary": "Derin ven trombozu tedavisi gören Philadelphia Eagles'ın oyun kurucusu Jalen Hurts'ün kan pıhtılarında azalma görüldü. Menajeri, oyuncunun iyileşme sürecinde pozitif ilerleme kaydettiğini açıkladı.",
+     "category": "Amerikan Futbolu",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
+     "time": "2026-12-07T23:32:36+00:00"
+    },
+    {
+     "title": "2027 Kadınlar Dünya Kupası kura çekimi öncesi Avustralya ikinci torbada yer aldı",
+     "summary": "Avustralya kadın milli futbol takımı Matildas, 2027 Kadınlar Dünya Kupası grup kura çekimi için ikinci torbada yer buldu. FIFA'nın güncellenmiş sıralamasına göre İspanya, İngiltere veya ev sahibi Brezilya olası rakipler arasında bulunuyor.",
+     "category": "Futbol",
+     "topic": "spor",
+     "importance": 1,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/football/2026/dec/08/matildas-australia-womens-world-cup-group-stage-draw-pots",
+     "time": "2026-12-08T02:55:09+00:00"
+    },
+    {
+     "title": "Eski İngiltere kriket kaptanı Heather Knight profesyonel kariyerini noktaladı",
+     "summary": "Temmuz ayında uluslararası kriketten çekilen eski İngiltere milli takımı kaptanı Heather Knight, profesyonel kriket kariyerini tamamen sonlandırdığını açıkladı. 35 yaşındaki sporcu ülke formasıyla 320 maça çıkmıştı.",
+     "category": "Kriket",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket",
+     "time": "2026-12-07T22:49:38+00:00"
+    },
+    {
+     "title": "Christopher Nolan'ın 'The Odyssey' filmi 2027 Altın Küre adaylıklarında zirvede yer aldı",
+     "summary": "Christopher Nolan'ın yönettiği epik yapım 'The Odyssey', 2027 Altın Küre Ödülleri'nde dokuz adaylık elde ederek yarışın favorisi oldu. Film ödül sezonuna damgasını vururken, adaylıklar arasında Zendaya ve Robert Pattinson gibi yıldızlar da yer aldı.",
+     "category": "Sinema",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
+     "time": "2026-12-07T14:31:24+00:00"
+    },
+    {
+     "title": "Brooklyn'deki sanat merkezi, Palantir partisine ev sahipliği yaptığı için boykot ediliyor",
+     "summary": "New York'un Brooklyn bölgesindeki kar amacı gütmeyen sanat ve sergi mekânı Pioneer Works, veri analitiği şirketi Palantir'in yılbaşı partisine ev sahipliği yapması nedeniyle sanatçıların boykotuyla karşı karşıya kaldı. 30'dan fazla katılımcı etkinliklerden çekildi.",
+     "category": "Sanat",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+     "time": "2026-12-07T15:57:22+00:00"
+    },
+    {
+     "title": "Londra'da aktör Michael Caine anısına Banksy eseri ortaya çıktı",
+     "summary": "Londra'da Whitehall yakınlarındaki tuğla bir duvarda, ünlü sokak sanatçısı Banksy'ye ait olduğu belirtilen yeni bir eser görüldü. Eser, göz olarak kullanılan iki güvenlik kamerasıyla aktör Michael Caine'e saygı duruşunda bulunuyor.",
+     "category": "Sokak Sanatı",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro",
+     "time": "2026-12-07T18:02:07+00:00"
+    },
+    {
+     "title": "Milyonlarca kez dinlenen yapay zeka müzikleri platformlarda etiketlenmiyor",
+     "summary": "Müzik endüstrisinden sızdırılan bir rapora göre Spotify, YouTube ve Apple Music gibi büyük akış platformlarında milyonlarca dinlenmeye ulaşan yapay zeka ürünü şarkılar herhangi bir uyarı etiketi taşımıyor. Durum sektörde endişeye yol açıyor.",
+     "category": "Müzik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+     "time": "2026-12-07T06:00:17+00:00"
+    },
+    {
+     "title": "Paris'teki Notre-Dame Katedrali'ne yeni vitray pencereler eklendi",
+     "summary": "2019 yılındaki büyük yangında büyük hasar gören ve restore edilen Paris'teki tarihi Notre-Dame Katedrali'ne yeni vitray pencereler yerleştirildi. Yeni pencereler, yangından sağ çıkan 1860 yapımı pencerelerin yerini alıyor.",
+     "category": "Miras",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+     "time": "2026-12-07T13:43:25+00:00"
     }
    ]
   },
