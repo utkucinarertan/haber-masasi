@@ -1,8 +1,18 @@
 {
  "since": "2026-12-07T05:15+01:00",
- "updatedAt": "2026-12-08T01:49+01:00",
+ "updatedAt": "2026-12-08T02:49+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-08T01:48:33+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alman reasürans şirketi Munich Re ve İsviçreli gıda grubu Nestlé siber saldırıların hedefi olduklarını bildirdi.",
+     "de": "Der Rückversicherer Munich Re und der Lebensmittelkonzern Nestlé sind ins Visier von Hackerangriffen geraten."
+    }
+   },
    {
     "time": "2026-12-08T00:35:59+00:00",
     "source": "Die Welt",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Federal hükümet, Hessen eyaletinin önerisi doğrultusunda Frankfurt Merkez Tren Garı'nda pilot erişim kontrolleri uygulamayı planlıyor.",
      "de": "Der Bund erwägt nach hessischer Initiative ein Pilotprojekt für Zugangskontrollen am Frankfurter Hauptbahnhof zur Erhöhung der Sicherheit."
-    }
-   },
-   {
-    "time": "2026-12-07T18:22:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Çin'in uzaya fırlattığı Shiyan-33 uydusunun uzayda bir silah testi gerçekleştirdiği iddia edilerek ABD'de endişe yarattı.",
-     "de": "Chinas Test des Satelliten Shiyan-33 mit einer mutmaßlichen Weltraumwaffe hat in den USA Besorgnis ausgelöst."
     }
    }
   ],
@@ -160,33 +160,33 @@
   ],
   "world": [
    {
-    "time": "2026-12-08T00:33:51+00:00",
+    "time": "2026-12-08T10:10:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
+    "importance": 2,
+    "text": {
+     "tr": "Yüzden fazla ülke, uluslararası insancıl hukuka ve savaş kurallarına saygı gösterilmesini talep eden ortak bildiriyi imzaladı.",
+     "de": "Mehr als 100 Staaten haben eine Erklärung zur strikten Einhaltung der völkerrechtlichen Kriegsregeln unterzeichnet."
+    }
+   },
+   {
+    "time": "2026-12-08T01:55:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/wissenschaft/nancy-grace-roman-nasa-zeigt-erste-bilder-des-neuen-weltraumteleskops-a-47b70da4-4482-43af-87fe-71d0cc6fd273#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "NASA, evrenin derinliklerini inceleyecek yeni uzay teleskobu Nancy Grace Roman'ın çektiği ilk görüntüleri yayımladı.",
+     "de": "Die US-Raumfahrtbehörde Nasa hat erste Testbilder ihres neuen Weltraumteleskops Nancy Grace Roman veröffentlicht."
+    }
+   },
+   {
+    "time": "2026-12-08T01:19:54+00:00",
     "source": "The Guardian World",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-    "importance": 2,
+    "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+    "importance": 1,
     "text": {
-     "tr": "Avustralya'da Çin adına casusluk yaptığından şüphelenilen 40 yaşındaki bir Avustralya vatandaşı Sidney'de gözaltına alındı.",
-     "de": "In Sydney wurde ein 40-jähriger Australier unter dem Verdacht der Spionage für den chinesischen Geheimdienst festgenommen."
-    }
-   },
-   {
-    "time": "2026-12-07T21:44:09+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
-    "importance": 2,
-    "text": {
-     "tr": "Birleşik Krallık, Ukrayna'ya ocak ayından itibaren yeni Storm Shadow seyir füzesi sevkiyatı yapacağını duyurdu.",
-     "de": "Großbritannien hat der Ukraine ab Januar eine neue Lieferung von Storm-Shadow-Marschflugkörpern zugesagt."
-    }
-   },
-   {
-    "time": "2026-12-07T21:39:01+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
-    "importance": 2,
-    "text": {
-     "tr": "Donald Trump, olası bir hükümet kapanmasında ordu bütçesinde ve Ukrayna yardımlarında kesintiye gidilebileceği uyarısında bulundu.",
-     "de": "US-Präsident Trump drohte bei einem möglichen Regierungsstillstand mit Kürzungen beim Militär und den Ukraine-Hilfen."
+     "tr": "Vietnam hükümeti, Hanoi'de inşa edilecek 86 katlı ve 360 metre yüksekliğindeki Trump Tower projesini duyurdu.",
+     "de": "Vietnam hat Pläne für den Bau eines 86 Stockwerke hohen Trump Towers in der Hauptstadt Hanoi vorgestellt."
     }
    },
    {
@@ -213,6 +213,16 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-08T01:48:33+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alman reasürans şirketi Munich Re ve İsviçreli gıda grubu Nestlé siber saldırıların hedefi olduklarını bildirdi.",
+     "de": "Der Rückversicherer Munich Re und der Lebensmittelkonzern Nestlé sind ins Visier von Hackerangriffen geraten."
+    }
+   },
    {
     "time": "2026-12-08T00:35:59+00:00",
     "source": "Die Welt",
@@ -505,6 +515,46 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-08T10:10:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
+    "importance": 2,
+    "text": {
+     "tr": "Yüzden fazla ülke, uluslararası insancıl hukuka ve savaş kurallarına saygı gösterilmesini talep eden ortak bildiriyi imzaladı.",
+     "de": "Mehr als 100 Staaten haben eine Erklärung zur strikten Einhaltung der völkerrechtlichen Kriegsregeln unterzeichnet."
+    }
+   },
+   {
+    "time": "2026-12-08T01:55:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/wissenschaft/nancy-grace-roman-nasa-zeigt-erste-bilder-des-neuen-weltraumteleskops-a-47b70da4-4482-43af-87fe-71d0cc6fd273#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "NASA, evrenin derinliklerini inceleyecek yeni uzay teleskobu Nancy Grace Roman'ın çektiği ilk görüntüleri yayımladı.",
+     "de": "Die US-Raumfahrtbehörde Nasa hat erste Testbilder ihres neuen Weltraumteleskops Nancy Grace Roman veröffentlicht."
+    }
+   },
+   {
+    "time": "2026-12-08T01:19:54+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+    "importance": 1,
+    "text": {
+     "tr": "Vietnam hükümeti, Hanoi'de inşa edilecek 86 katlı ve 360 metre yüksekliğindeki Trump Tower projesini duyurdu.",
+     "de": "Vietnam hat Pläne für den Bau eines 86 Stockwerke hohen Trump Towers in der Hauptstadt Hanoi vorgestellt."
+    }
+   },
+   {
+    "time": "2026-12-08T01:18:58+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b17591a5f60270cb382239a/u-16-verbot-stellen-kinder-ueber-die-profite-der-tech-giganten-briten-schraenken-nutzung-sozialer-medien-ein.html",
+    "importance": 2,
+    "text": {
+     "tr": "Birleşik Krallık, 16 yaş altındaki kişilere sosyal medya kullanımını Mayıs 2027 itibarıyla yasaklayacağını açıkladı.",
+     "de": "Großbritannien untersagt Jugendlichen unter 16 Jahren ab Mai 2027 die Nutzung fast aller sozialen Medien."
+    }
+   },
    {
     "time": "2026-12-08T00:33:51+00:00",
     "source": "The Guardian World",
@@ -863,46 +913,6 @@
     "text": {
      "tr": "Birleşmiş Milletler, Gazze, Sudan ve Ukrayna'daki çatışmalar nedeniyle 2027 yılı için 34 milyar dolarlık insani yardım çağrısında bulundu.",
      "de": "Die UN appellieren für humanitäre Hilfe im Jahr 2027 an 34 Milliarden Euro, angesichts anhaltender Konflikte in Gaza, Sudan und der Ukraine."
-    }
-   },
-   {
-    "time": "2026-12-07T06:27:18+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families",
-    "importance": 2,
-    "text": {
-     "tr": "Malezya, 2014 yılında Hint Okyanusu'nda kaybolan MH370 sefer sayılı uçak için arama çalışmalarını yeniden başlattı.",
-     "de": "Malaysia hat die Suche nach dem 2014 verschollenen Flug MH370 im Indischen Ozean wieder aufgenommen, um den Familien Gewissheit zu geben."
-    }
-   },
-   {
-    "time": "2026-12-07T05:38:25+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
-    "importance": 2,
-    "text": {
-     "tr": "ABD ordusu, Hürmüz Boğazı yakınlarında düşen bir F-16 savaş uçağının kendi güçleri tarafından yanlışlıkla hedef alındığını açıkladı.",
-     "de": "Ein in der Straße von Hormus abgestürzter US-Kampfjet wurde laut US-Militär irrtümlicherweise von den eigenen Streitkräften ins Visier genommen."
-    }
-   },
-   {
-    "time": "2026-12-07T05:00:16+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review",
-    "importance": 2,
-    "text": {
-     "tr": "Marmot incelemesine göre, İngiltere'deki sağlık eşitsizliklerinin ülkeye maliyeti yılda en az 100 milyar sterlinu buluyor.",
-     "de": "Gesundheitliche Ungleichheiten in England kosten die Regierung laut einem Bericht mindestens 100 Milliarden Pfund jährlich."
-    }
-   },
-   {
-    "time": "2026-12-07T05:00:16+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-    "importance": 1,
-    "text": {
-     "tr": "İngiltere'nin en büyük işverenleri, ekonomi ve yapay zeka endişeleri nedeniyle iş gücü piyasasında yavaşlama yaşandığı konusunda uyardı.",
-     "de": "Größte britische Arbeitgeber warnen vor einer Abkühlung des Arbeitsmarktes angesichts von Bedenken hinsichtlich der Wirtschaft und KI."
     }
    }
   ],
@@ -1337,6 +1347,7 @@
   "https://mainichi.jp/articles/20261207/k00/00m/010/223000c",
   "https://mainichi.jp/articles/20261207/k00/00m/010/228000c",
   "https://mainichi.jp/articles/20261207/k00/00m/010/233000c",
+  "https://mainichi.jp/articles/20261207/k00/00m/020/062000c",
   "https://mainichi.jp/articles/20261207/k00/00m/020/196000c",
   "https://mainichi.jp/articles/20261207/k00/00m/020/200000c",
   "https://mainichi.jp/articles/20261207/k00/00m/020/231000c",
@@ -1369,6 +1380,7 @@
   "https://mainichi.jp/articles/20261207/k00/00m/100/014000c",
   "https://mainichi.jp/articles/20261207/k00/00m/100/111000c",
   "https://mainichi.jp/articles/20261207/k00/00m/100/186000c",
+  "https://mainichi.jp/articles/20261207/k00/00m/310/009000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/016000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/032000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/068000c",
@@ -1387,6 +1399,7 @@
   "https://mainichi.jp/articles/20261207/k00/00m/310/201000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/205000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/216000c",
+  "https://mainichi.jp/articles/20261207/k00/00m/310/227000c",
   "https://mainichi.jp/articles/20261208/k00/00m/030/009000c",
   "https://mainichi.jp/articles/20261208/k00/00m/030/012000c",
   "https://mainichi.jp/articles/20261208/k00/00m/030/015000c",
@@ -1784,6 +1797,7 @@
   "https://www.faz.net/aktuell/politik/ausland/schweiz-svp-muss-regierungskandidat-nach-pruegelaffaere-austauschen-201740165.html",
   "https://www.faz.net/aktuell/politik/ausland/treffen-in-rom-warum-meloni-und-le-pen-jetzt-enger-zusammenruecken-201752195.html",
   "https://www.faz.net/aktuell/politik/inland/e-scooter-zu-viele-jugendliche-sterben-bei-unfaellen-in-deutschland-201749474.html",
+  "https://www.faz.net/aktuell/politik/inland/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-bsw-lehnt-cdu-kandidatin-zieschang-ab-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-cdu-draengt-auf-einigung-mit-spd-und-gruenen-vor-ministerpraesidentenwahl-in-sachsen-anhalt-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-spd-und-gruene-unterstuetzen-zieschang-faz-110093143.html",
@@ -1926,6 +1940,7 @@
   "https://www.japantimes.co.jp/commentary/2026/12/07/world/taxing-oligarchs-not-enough/",
   "https://www.japantimes.co.jp/environment/2026/12/07/climate-change/kazakh-city-threat-caspian-sea/",
   "https://www.japantimes.co.jp/environment/2026/12/07/climate-change/smoke-brazilian-amazon-burns/",
+  "https://www.japantimes.co.jp/environment/2026/12/08/climate-change/un-climate-diplomacy-failures/",
   "https://www.japantimes.co.jp/news/2026/12/07/asia-pacific/china-fighters-drones-us-officers/",
   "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/sri-lankan-detainee-supporter/",
   "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/tokyo-train-push-one-week/",
@@ -1940,7 +1955,11 @@
   "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/",
   "https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/",
   "https://www.japantimes.co.jp/news/2026/12/08/asia-pacific/malaysia-myanmar-migrant-rohingya/",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/fighting-amazon-fires/",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
   "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/rain-gaza-displacement-camps/",
+  "https://www.japantimes.co.jp/news/2026/12/08/world/science-health/ebola-death-high-violence-congo/",
   "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/purdy-49ers-giants/",
   "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/steelers-texans-boswell/",
   "https://www.japantimes.co.jp/sports/2026/12/07/more-sports/verstappen-abu-dhabi/",
@@ -1991,6 +2010,7 @@
   "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-mann-ulrich-siegmund-will-ministerpraesident-werden-die-szenarien-a-5466821f-9297-41aa-90a5-ea783b58becf#ref=rss",
   "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss",
   "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss",
+  "https://www.spiegel.de/politik/rentenpaket-soll-auf-2027-verschoben-werden-a-f11332bb-3e69-4097-bb01-b426e6801879#ref=rss",
   "https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss",
   "https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss",
   "https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem-a-8d705e5a-b51e-4ffb-a25c-d974a1c63257#ref=rss",
@@ -2004,6 +2024,7 @@
   "https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss",
   "https://www.spiegel.de/wissenschaft/mannheim-tote-tauben-waren-mit-newcastle-krankheit-infiziert-a-3ecee72b-b39c-44d0-a136-0cc34deb1dd4#ref=rss",
   "https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss",
+  "https://www.spiegel.de/wissenschaft/nancy-grace-roman-nasa-zeigt-erste-bilder-des-neuen-weltraumteleskops-a-47b70da4-4482-43af-87fe-71d0cc6fd273#ref=rss",
   "https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik-a-ac922bae-74ba-4ecd-9aee-340a6b6fb6fe#ref=rss",
   "https://www.spiegel.de/wissenschaft/weltall/geminiden-hoehepunkt-des-sternschnuppenspektakels-in-diesem-jahr-um-den-14-dezember-a-0e053aef-5b70-4822-9a1b-8b2dd496d09a#ref=rss",
   "https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss",
@@ -2019,6 +2040,7 @@
   "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
   "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
   "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
+  "https://www.tagesschau.de/inland/gesellschaft/white-tiger-mordprozess-hamburg-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html",
@@ -2032,6 +2054,7 @@
   "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
   "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+  "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
   "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
@@ -2103,6 +2126,7 @@
   "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
   "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
   "https://www.theguardian.com/world/2026/dec/07/thomas-begay-second-world-war-navajo-code-talkers-dies",
+  "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
   "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
   "https://www.welt.de/debatte/plus6b1582a0054a9871c77f46bd/proteste-gegen-afd-auf-wiedersehen-in-magdeburg.html",
   "https://www.welt.de/debatte/plus6b15a64474f0c32b51819e11/union-in-der-krise-was-fuer-die-operation-offensive-spricht.html",
@@ -2125,6 +2149,7 @@
   "https://www.welt.de/politik/ausland/article6b1691ec04572873b6dd5954/ukraine-bnd-soll-ziele-in-russland-ausspaehen-und-daten-an-kiew-liefern.html",
   "https://www.welt.de/politik/ausland/article6b16c4dab7d040826c9237c4/putin-erhielt-rosigere-einschaetzungen-ueber-ukraine-lage-sagt-der-cia-chef-und-gibt-prognose-ab.html",
   "https://www.welt.de/politik/ausland/article6b171dce5f60270cb382223b/donald-trump-wenn-demokraten-shutdown-erzwingen-us-praesident-droht-mit-weltweitem-truppenabzug.html",
+  "https://www.welt.de/politik/ausland/article6b17591a5f60270cb382239a/u-16-verbot-stellen-kinder-ueber-die-profite-der-tech-giganten-briten-schraenken-nutzung-sozialer-medien-ein.html",
   "https://www.welt.de/politik/ausland/plus6afc668bbf787977ad3db73b/bundeswehr-ich-haette-mir-nie-vorstellen-koennen-deutsche-einmal-so-reden-zu-hoeren.html",
   "https://www.welt.de/politik/ausland/plus6b12b4a266480c799eaa4ba3/hinter-den-linien-maximal-zwei-stunden-bis-zum-tod-so-kontern-die-ukrainer-putins-infiltrationstrupps-aus.html",
   "https://www.welt.de/politik/ausland/plus6b12d4235dd56e60f2c8d532/vor-der-wahl-in-frankreich-rechts-oder-links-hauptsache-antideutsch.html",
@@ -2163,6 +2188,7 @@
   "https://www.welt.de/vermischtes/article6b16da94b7d040826c923af9/bill-kaulitz-gericht-untersagt-musiker-vorlaeufig-bestimmte-aeusserungen-ueber-stadtmitarbeiter.html",
   "https://www.welt.de/vermischtes/article6b16e3d1045d4ed36ee939c1/wetter-in-deutschland-warnungen-vor-glatteis-ausnahmezustand-in-dresden.html",
   "https://www.welt.de/vermischtes/article6b1741705f60270cb3822332/neues-weltraumteleskop-nasa-veroeffentlicht-bilder-die-aussehen-wie-das-cover-eines-pink-floyd-albums.html",
+  "https://www.welt.de/vermischtes/article6b175d775f60270cb38223aa/tod-ihres-sohnes-kann-mir-nicht-vorstellen-jemals-wieder-freude-zu-empfinden-crawfords-bewegende-nachricht.html",
   "https://www.welt.de/vermischtes/video6b1658bc5dd56e60f2c9053a/kind-in-bayreuth-entfuehrt-man-weiss-nichts-ueber-den-verbleib-des-vierjaehrigen-das-sitzt-hier-tief.html",
   "https://www.welt.de/wirtschaft/article6b1668a74c3fcf93ffb14004/deutsche-industrie-erleidet-deutlichen-auftragsrueckgang-auf-dem-boden-der-tatsachen-zurueck.html",
   "https://www.welt.de/wirtschaft/article6b16a1795f60270cb38216cd/tesla-und-spacex-brechen-fusionsgespraeche-ab-mega-deal-gescheitert.html",
