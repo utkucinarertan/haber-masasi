@@ -1,8 +1,18 @@
 {
  "since": "2026-12-08T05:15+01:00",
- "updatedAt": "2026-12-08T23:54+01:00",
+ "updatedAt": "2026-12-09T00:54+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-08T22:37:46+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "importance": 2,
+    "text": {
+     "tr": "Anthropic şirketi, Claude adlı yapay zeka sohbet botunun internet iletişimindeki şifreleme sistemlerini kırmak amacıyla kullanılmasını yasakladığını duyurdu.",
+     "de": "Anthropic hat angekündigt, die Nutzung seines KI-Chatbots Claude für die Forschung zum Knacken von Verschlüsselungssystemen zu verbieten."
+    }
+   },
    {
     "time": "2026-12-08T21:41:20+00:00",
     "source": "The Guardian World",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Kara Şövalye ve Günah Şehri gibi eserlerin yaratıcısı Amerikalı çizgi roman sanatçısı Frank Miller 69 yaşında öldü.",
      "de": "Der US-amerikanische Comic-Künstler und Filmemacher Frank Miller ist im Alter von 69 Jahren gestorben."
-    }
-   },
-   {
-    "time": "2026-12-08T18:54:32+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-    "importance": 2,
-    "text": {
-     "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD'nin Avrupa'daki birliklerini çekmemesi çağrısında bulundu.",
-     "de": "Der ukrainische Präsident Wolodymyr Selenskyj hat die USA aufgefordert, ihre Truppen nicht aus Europa abzuziehen."
     }
    }
   ],
@@ -160,6 +160,16 @@
   ],
   "de": [
    {
+    "time": "2026-12-08T22:58:45+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b188a19e1dfb4489f2d9f56/sanktionen-usa-entsetzt-russe-sorgt-fuer-heimlichen-transport-von-iranischem-oel.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, gizli ortaklıklar aracılığıyla İran petrolünün taşınmasını sağlayan Ukrayna asıllı Rus vatandaşlığına sahip Viktor Baranski'ye yaptırım uyguladı.",
+     "de": "US-Präsident Donald Trump hat Sanktionen gegen den gebürtigen Ukrainer Viktor Baranski verhängt, der über Scheinfirmen den Transport von iranischem Öl organisierte."
+    }
+   },
+   {
     "time": "2026-12-08T22:03:39+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
@@ -177,16 +187,6 @@
     "text": {
      "tr": "Batman ve Sin City gibi kült eserlerin yaratıcısı ABD'li çizgi roman yazarı ve yönetmen Frank Miller 69 yaşında New York'ta hayatını kaybetti.",
      "de": "Der US-Comic-Autor und Regisseur Frank Miller, Schöpfer von Werken wie Batman und Sin City, ist mit 69 Jahren in New York gestorben."
-    }
-   },
-   {
-    "time": "2026-12-08T20:54:27+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
-    "importance": 2,
-    "text": {
-     "tr": "ABD'li yetkililer, Singapur merkezli Megaspeed firmasının Nvidia çiplerinin Çin'e kaçakçılığını kolaylaştıran ihracat kontrollerini bypas ettiğini açıkladı.",
-     "de": "US-Ermittler erklärten offiziell, die Singapurer Firma Megaspeed habe Exportkontrollen umgangen, um den Chip-Schmuggel von Nvidia nach China zu ermöglichen."
     }
    },
    {
@@ -213,6 +213,16 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-08T22:37:46+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "importance": 2,
+    "text": {
+     "tr": "Anthropic şirketi, Claude adlı yapay zeka sohbet botunun internet iletişimindeki şifreleme sistemlerini kırmak amacıyla kullanılmasını yasakladığını duyurdu.",
+     "de": "Anthropic hat angekündigt, die Nutzung seines KI-Chatbots Claude für die Forschung zum Knacken von Verschlüsselungssystemen zu verbieten."
+    }
+   },
    {
     "time": "2026-12-08T21:41:20+00:00",
     "source": "The Guardian World",
@@ -667,6 +677,16 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-08T22:58:45+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b188a19e1dfb4489f2d9f56/sanktionen-usa-entsetzt-russe-sorgt-fuer-heimlichen-transport-von-iranischem-oel.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, gizli ortaklıklar aracılığıyla İran petrolünün taşınmasını sağlayan Ukrayna asıllı Rus vatandaşlığına sahip Viktor Baranski'ye yaptırım uyguladı.",
+     "de": "US-Präsident Donald Trump hat Sanktionen gegen den gebürtigen Ukrainer Viktor Baranski verhängt, der über Scheinfirmen den Transport von iranischem Öl organisierte."
+    }
+   },
    {
     "time": "2026-12-08T22:03:39+01:00",
     "source": "tagesschau",
@@ -1324,6 +1344,7 @@
  "seen": [
   "https://mainichi.jp/articles/20261201/k00/00m/100/089000c",
   "https://mainichi.jp/articles/20261204/k00/00m/100/073000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/030/097000c",
   "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
   "https://mainichi.jp/articles/20261206/k00/00m/020/086000c",
   "https://mainichi.jp/articles/20261207/k00/00m/040/048000c",
@@ -1331,6 +1352,7 @@
   "https://mainichi.jp/articles/20261207/k00/00m/310/018000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/077000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/079000c",
+  "https://mainichi.jp/articles/20261207/k00/00m/310/155000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/213000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/096000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/148000c",
@@ -1366,9 +1388,11 @@
   "https://mainichi.jp/articles/20261208/k00/00m/040/223000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/233000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/248000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/050/056000c",
   "https://mainichi.jp/articles/20261208/k00/00m/050/099000c",
   "https://mainichi.jp/articles/20261208/k00/00m/100/026000c",
   "https://mainichi.jp/articles/20261208/k00/00m/100/094000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/310/024000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/066000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/078000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/081000c",
@@ -1512,6 +1536,7 @@
   "https://www.bbc.com/turkce/articles/cqlykpn9d74yo",
   "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo",
   "https://www.bbc.com/turkce/articles/crp3epqnvn58o",
+  "https://www.bbc.com/turkce/articles/cvx2x174lyzeo",
   "https://www.bbc.com/turkce/articles/cw1432l1jpero",
   "https://www.bbc.com/turkce/articles/cwly4p781rzzo",
   "https://www.bbc.com/turkce/articles/cwy80290m3pdo",
@@ -1723,6 +1748,7 @@
   "https://www.evrensel.net/haber/6013102/yeni-partili-gunaydin-30-40-milletvekili-icin-fon-vurgunu-iddiasi-var?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013103/9-aralik-carsamba-gunu-hangi-il-ve-ilcelerde-okullar-tatil-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013104/sampiyonlar-ligi-nde-6-hafta-basladi-slavia-prag-dan-bayern-e-karsi-tarihi-galibiyet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013105/dem-parti-figen-yuksekdag-a-cumhurbaskanina-hakaret-suclamasiyla-acilan-davada-ceza-verilmesi-hukuksuzlukta-israrin-bir-baska-gostergesidir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/hot-pot-zu-hause-selbst-machen-mit-diesem-rezept-geht-es-ganz-leicht-accg-201738783.html",
   "https://www.faz.net/aktuell/besser-leben/familie/wenn-der-partner-sich-kurz-nach-der-geburt-des-kindes-trennt-vier-muetter-berichten-accg-201750139.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jochen-bung-auch-angst-gehoert-zum-kern-der-demokratie-accg-201688232.html",
@@ -1953,6 +1979,8 @@
   "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss",
   "https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss",
   "https://www.spiegel.de/sport/formel1/mclaren-in-der-formel-1-haekkinen-tochter-faehrt-in-der-nachwuchsserie-f1-academy-a-67889b55-5a7a-4925-a1d0-b0c00596da62#ref=rss",
+  "https://www.spiegel.de/sport/fussball/champions-league-fc-barcelona-besiegt-manchester-city-tor-von-umworbenem-erling-haaland-reicht-nicht-a-9802bb62-c6dd-474c-b5e6-4119d6dc441b#ref=rss",
+  "https://www.spiegel.de/sport/fussball/champions-league-fc-bayern-muenchen-erlebt-debakel-gegen-slavia-prag-a-c8822f4b-c5ce-4722-a6d7-82825e9d84fb#ref=rss",
   "https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss",
   "https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete-a-4e065b2f-ea7e-4c96-9eee-729433aa6e23#ref=rss",
   "https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss",
@@ -1988,6 +2016,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
   "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html",
   "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
   "https://www.tagesschau.de/kommentar/afd-regierung-sachsen-anhalt-100.html",
@@ -2038,6 +2067,7 @@
   "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
   "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
   "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+  "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
   "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
   "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
   "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
@@ -2052,6 +2082,7 @@
   "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
   "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
   "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
+  "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
   "https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond",
   "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
   "https://www.theguardian.com/us-news/2026/dec/08/buffalo-shooter-new-york-hate-crime",
@@ -2096,14 +2127,17 @@
   "https://www.welt.de/kultur/article6b16a3b285c5a949b450bf49/letzte-emma-ausgabe-was-obszoen-ist-wird-hier-auch-obszoen-genannt.html",
   "https://www.welt.de/kultur/article6b182aacb5206dfde86160fd/moderations-dreamteam-brugger-und-schoeneberger-moderieren-erneut-escvorentscheid-ard-lobt-schlagfertigkeit-des-duos.html",
   "https://www.welt.de/kultur/article6b1871428c516cfc71cee830/von-batman-bis-daredevil-comic-autor-frank-miller-im-alter-von-69-jahren-gestorben.html",
+  "https://www.welt.de/kultur/literarischewelt/plus6b16aa9eb7d040826c9231ab/franziskus-und-der-teufel-dann-versuchte-er-sich-mir-zu-naehern-und-ich-floh.html",
   "https://www.welt.de/kultur/plus6b129a68d08af517bfabd552/schlaganfall-wachkoma-locked-in-syndrom-ich-verlange-zu-leben-du-arschloch.html",
   "https://www.welt.de/politik/article6b182214853f354b68cf36c2/ernennung-zum-finanzstaatssekretaer-cdu-fuehrung-strebt-parteiausschluss-mohrings-an.html",
   "https://www.welt.de/politik/article6b1827d26ed2cca5f41789ee/zweifel-an-moskaus-zahlen-wir-bewegen-uns-zuversichtlich-auf-den-sieg-zu-medwedew-verkuendet-russlands-rekrutierungserfolg.html",
   "https://www.welt.de/politik/article6b182bf19e6dcacb71411d4c/nach-wahl-siegmunds-wer-steigbuegelhalter-spielt-darf-sich-nicht-ueber-den-ritt-wundern-kerkeling-attackiert-die-cdu.html",
   "https://www.welt.de/politik/article6b184672206802ca31d1f669/wahl-des-bundespraesidenten-wir-brauchen-in-diesem-land-aussoehnung-und-ein-neues-wir-gefuehl-fordert-afdkandidat-berthold.html",
+  "https://www.welt.de/politik/article6b18798fb5206dfde86166d0/chrupalla-im-heute-journal-michel-friedman-missbraucht-den-holocaust-um-seinen-hass-gegenueber-der-afd-auszukippen.html",
   "https://www.welt.de/politik/ausland/article6b179f4b9131fa5726bd0aed/ukraine-krieg-neun-von-zehn-soldaten-finden-dabei-den-tod-militaerexperte-sieht-perfide-russische-taktik.html",
   "https://www.welt.de/politik/ausland/article6b17bcb49131fa5726bd0d80/ukraine-krieg-wir-lachen-alle-ueber-sie-russische-beamte-nehmen-trumps-ukraine-verhandler-nicht-ernst.html",
   "https://www.welt.de/politik/ausland/article6b1834e1206802ca31d1f4f4/statt-praesidentschaftskandidatur-treffe-die-entscheidung-nicht-leichtfertig-demokratin-ocasio-cortez-kandidiert-fuer-den-us-senat.html",
+  "https://www.welt.de/politik/ausland/article6b188a19e1dfb4489f2d9f56/sanktionen-usa-entsetzt-russe-sorgt-fuer-heimlichen-transport-von-iranischem-oel.html",
   "https://www.welt.de/politik/ausland/plus6b155da9054a9871c77f42ee/nahost-drei-optionen-liegen-auf-dem-tisch-sie-sind-alle-schlecht-oder-extrem-schlecht.html",
   "https://www.welt.de/politik/ausland/plus6b177d0d5f60270cb3822467/usa-trumps-neueste-drohung-welche-fuerchterlichen-auswirkungen-ein-shutdown-fuer-europa-haette.html",
   "https://www.welt.de/politik/ausland/plus6b17d810cdffd8080a375033/verzweiflung-und-gewalt-kollegen-brechen-buchstaeblich-zusammen-an-frankreichs-schulen-herrscht-ein-klima-der-angst.html",
@@ -2141,6 +2175,7 @@
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-pflichtaufgabe-gegen-prag-upamecano-und-olise-zurueck-in-bayerns-startelf.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-prag-erzielt-das-fuenfte-tor-bayern-droht-eine-blamage.html",
   "https://www.welt.de/sport/fussball/champions-league/article6b187d7419d806d775f2cff0/blamage-gegen-slavia-prag-defensiv-bodenlos-eine-hochgradig-peinliche-leistung-der-bayern.html",
+  "https://www.welt.de/sport/fussball/champions-league/article6b18825bb5206dfde8616743/fuenf-gegentore-gegen-prag-diese-blamage-muss-den-bayern-zu-denken-geben.html",
   "https://www.welt.de/vermischtes/article6b17a8605f60270cb3822663/hart-aber-fair-so-politisch-naiv-koennen-sie-doch-gar-nicht-sein-cdu-politikerin-attackiert-bsw-landeschef.html",
   "https://www.welt.de/vermischtes/article6b17b4e85f60270cb382275a/sie-wohnten-schon-zusammen-liebes-aus-bei-bettina-wulff-ex-first-lady-und-barkeeper-christian-schulze-haben-sich-getrennt.html",
   "https://www.welt.de/vermischtes/article6b17b70252c1d70cd415d219/nach-schwerem-unfall-ingo-appelt-sagt-alle-auftritte-ab-mit-schulterschlinge-unter-dem-weihnachtsbaum.html",
