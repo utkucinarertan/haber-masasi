@@ -1,60 +1,28 @@
 {
  "since": "2026-12-08T05:15+01:00",
- "updatedAt": "2026-12-08T21:54+01:00",
+ "updatedAt": "2026-12-08T22:54+01:00",
  "countries": {
-  "de": [
-   {
-    "time": "2026-12-08T19:29:00+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/deutschland/article6b184f429e6dcacb71412041/sachsen-anhalt-mein-ruf-wurde-gezielt-kaputtgemacht-moniert-mohring-merz-leitet-parteiausschlussverfahren-ein.html",
-    "importance": 2,
-    "text": {
-     "tr": "CDU lideri Friedrich Merz, AfD yönetimindeki bir eyalette görev alan eski siyasetçi Mike Mohring hakkında parti ihraç süreci başlattı.",
-     "de": "Bundeskanzler Friedrich Merz hat ein Parteiausschlussverfahren gegen den früheren CDU-Politiker Mike Mohring eingeleitet."
-    }
-   },
-   {
-    "time": "2026-12-08T19:12:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Mercedes'te uzun çalışma saatleri karşılığında alınan tarihî yerleşke garantisi anlaşması çalışanların onayına sunuldu.",
-     "de": "Bei Mercedes entscheidet die Belegschaft über eine historische Einigung zu längeren Arbeitszeiten gegen Standortgarantien."
-    }
-   },
-   {
-    "time": "2026-12-08T17:45:13+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-    "importance": 3,
-    "text": {
-     "tr": "Thüringen eski CDU lideri Mohring, AfD'li Saksonya-Anhalt hükümetinde devlet sekreteri olmasının ardından CDU yönetimi ihraç sürecini başlattı.",
-     "de": "Thüringens Ex-CDU-Chef Mohring wird Staatssekretär in der AfD-Regierung von Sachsen-Anhalt, woraufhin die CDU-Führung seinen Parteiausschluss anstrebt."
-    }
-   },
-   {
-    "time": "2026-12-08T15:40:28+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/wirtschaft/plus6b17f4e765acc5264b6b9076/konzernumbau-thyssenkrupp-bereitet-den-radikalsten-schritt-seiner-geschichte-vor.html",
-    "importance": 3,
-    "text": {
-     "tr": "Alman sanayi devi Thyssenkrupp, çelik bölümündeki çoğunluk hissedarlığından vazgeçerek tarihinin en radikal adımını atıyor.",
-     "de": "Thyssenkrupp plant die Trennung von der Mehrheit seines Stahlgeschäfts und bereitet damit den radikalsten Schritt seiner Geschichte vor."
-    }
-   },
-   {
-    "time": "2026-12-08T11:38:30+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-afd-politiker-ulrich-siegmund-zum-ministerpraesidenten-von-sachsen-anhalt-gewaehlt-faz-110093143.html",
-    "importance": 3,
-    "text": {
-     "tr": "AfD'li Ulrich Siegmund, Saksonya-Anhalt eyalet parlamentosundaki ikinci tur oylamada 44 oyla eyalet başbakanı seçildi.",
-     "de": "Ulrich Siegmund von der AfD ist im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt worden."
-    }
-   }
-  ],
   "world": [
+   {
+    "time": "2026-12-08T21:41:20+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+    "importance": 3,
+    "text": {
+     "tr": "İran ile yaşanan savaş döneminde görev yapan 14 ABD'li denizcinin intihar etmesi, operasyonel baskı ve savaş yönetimi konusunda soru işaretleri yarattı.",
+     "de": "Vierzehn US-Matrosen begangen während des Iran-Konflikts in diesem Jahr Suizid, was Fragen zur psychischen Belastung und Kriegsführung aufwirft."
+    }
+   },
+   {
+    "time": "2026-12-08T21:08:57+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+    "importance": 2,
+    "text": {
+     "tr": "Donald Trump'ın Beyaz Saray iletişim direktörü Steven Cheung, özel sektöre odaklanmak üzere yönetimden ayrılacağını açıkladı.",
+     "de": "Steven Cheung, White House Communications Director und enger Verbündeter von Donald Trump, hat seinen Rücktritt aus der Administration angekündigt."
+    }
+   },
    {
     "time": "2026-12-08T19:34:20+00:00",
     "source": "The Guardian World",
@@ -83,78 +51,6 @@
     "text": {
      "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD'nin Avrupa'daki birliklerini çekmemesi çağrısında bulundu.",
      "de": "Der ukrainische Präsident Wolodymyr Selenskyj hat die USA aufgefordert, ihre Truppen nicht aus Europa abzuziehen."
-    }
-   },
-   {
-    "time": "2026-12-08T18:22:05+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Adalet Bakanlığı, Nvidia teknolojili sunucuları yasa dışı yollarla Çin'e kaçırmakla suçlanan üç kişiye dava açtı.",
-     "de": "Das US-Justizministerium hat drei Personen wegen der mutmaßlich illegalen Ausfuhr von Servern mit Nvidia-Chips nach China angeklagt."
-    }
-   },
-   {
-    "time": "2026-12-08T18:05:44+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
-    "importance": 2,
-    "text": {
-     "tr": "Kara Şövalye Dönüyor ve Günah Şehri gibi kült eserlerin yaratıcısı Amerikalı çizgi roman efsanesi Frank Miller, 69 yaşında öldü.",
-     "de": "US-Comic-Autor Frank Miller, Schöpfer von Werken wie Batman: The Dark Knight Returns und Sin City, ist mit 69 Jahren gestorben."
-    }
-   }
-  ],
-  "jp": [
-   {
-    "time": "2026-12-08T22:42:33+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678",
-    "importance": 1,
-    "text": {
-     "tr": "Kyodo News, Niigata bürosundaki 20'li yaşlardaki bir muhabiri intihal ve haber uydurma gerekçesiyle işten çıkardı.",
-     "de": "Kyodo News hat einen 20-jährigen Reporter wegen Plagiats und erfundener Aussagen entlassen."
-    }
-   },
-   {
-    "time": "2026-12-08T20:42:24+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261208/k00/00m/030/234000c",
-    "importance": 2,
-    "text": {
-     "tr": "Çin ve Rus üst düzey yetkilileri, Başbakan Takaiçi hükümetine karşı Japonya'nın yeniden silahlanmasını engelleyeceklerini bildirdi.",
-     "de": "Hochrangige Vertreter Chinas und Russlands kündigten bei einem Treffen an, eine Wiederbewaffnung Japans entschieden zu verhindern."
-    }
-   },
-   {
-    "time": "2026-12-08T20:31:02+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261208/k00/00m/040/219000c",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya Sağlık Bakanlığı, geçim yardımı ödemelerini artırma kararını yıl sonuna kadar netleştirmeyi planlıyor.",
-     "de": "Japans Sozialministerium plant, die Erhöhung der Sozialhilfesätze noch vor Jahresende grundsätzlich zu beschließen."
-    }
-   },
-   {
-    "time": "2026-12-08T19:57:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'da şirket iflasları kasım ayında yüzde 14,6 artarak 2012'den bu yana en yüksek seviyeye çıktı.",
-     "de": "Die Firmenpleiten in Japan stiegen im November um 14,6 Prozent auf den höchsten Stand für diesen Monat seit 2012."
-    }
-   },
-   {
-    "time": "2026-12-08T13:28:29+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261208/k00/00m/020/065000c",
-    "importance": 1,
-    "text": {
-     "tr": "Maliye Bakanı Katayama, gelir bağlantılı yardımların erkeklerin yüzde 50'sini ve kadınların yüzde 70'ini kapsayacağını açıkladı.",
-     "de": "Finanzministerin Katayama erklärte, dass einkommensabhängige Leistungen 50 Prozent der Männer und 70 Prozent der Frauen betreffen werden."
     }
    }
   ],
@@ -209,10 +105,134 @@
      "de": "Der ehemalige türkische Justizminister Bekir Bozdağ ist im Alter von 61 Jahren verstorben."
     }
    }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-09T06:18:06+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya hükümeti, gelecek yılın savunma bütçesi için ilk etapta vergi artışına gitmeyerek artan vergi gelirleriyle finansman sağlama planını değerlendiriyor.",
+     "de": "Die japanische Regierung prüft für den Verteidigungsetat im kommenden Jahr einen Plan ohne sofortige Steuererhöhungen, finanziert durch Steuermehreinnahmen."
+    }
+   },
+   {
+    "time": "2026-12-09T05:50:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88722",
+    "importance": 1,
+    "text": {
+     "tr": "Nagano'da 'özel eğitim' adı altında katıldığı toplantı sonrası fenalaşan 20'li yaşlardaki bir Kara Öz Savunma Kuvvetleri mensubu hayatını kaybetti.",
+     "de": "Ein zwanzigjähriger Soldat der Bodenselbstverteidigungsstreitkräfte starb in Nagano, nachdem er nach einer sogenannten privaten Übung bewegungsunfähig war."
+    }
+   },
+   {
+    "time": "2026-12-08T22:42:33+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678",
+    "importance": 1,
+    "text": {
+     "tr": "Kyodo News, Niigata bürosundaki 20'li yaşlardaki bir muhabiri intihal ve haber uydurma gerekçesiyle işten çıkardı.",
+     "de": "Kyodo News hat einen 20-jährigen Reporter wegen Plagiats und erfundener Aussagen entlassen."
+    }
+   },
+   {
+    "time": "2026-12-08T20:42:24+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261208/k00/00m/030/234000c",
+    "importance": 2,
+    "text": {
+     "tr": "Çin ve Rus üst düzey yetkilileri, Başbakan Takaiçi hükümetine karşı Japonya'nın yeniden silahlanmasını engelleyeceklerini bildirdi.",
+     "de": "Hochrangige Vertreter Chinas und Russlands kündigten bei einem Treffen an, eine Wiederbewaffnung Japans entschieden zu verhindern."
+    }
+   },
+   {
+    "time": "2026-12-08T20:31:02+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261208/k00/00m/040/219000c",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Sağlık Bakanlığı, geçim yardımı ödemelerini artırma kararını yıl sonuna kadar netleştirmeyi planlıyor.",
+     "de": "Japans Sozialministerium plant, die Erhöhung der Sozialhilfesätze noch vor Jahresende grundsätzlich zu beschließen."
+    }
+   }
+  ],
+  "de": [
+   {
+    "time": "2026-12-08T22:03:39+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Saksonya-Anhalt'ta AfD'li Ulrich Siegmund'un başbakan seçilmesinin ardından Almanya genelinde binlerce kişi protesto gösterisi düzenledi.",
+     "de": "Nach der Wahl von Ulrich Siegmund zum AfD-Ministerpräsidenten in Sachsen-Anhalt demonstrierten bundesweit Tausende Menschen."
+    }
+   },
+   {
+    "time": "2026-12-08T21:14:04+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/kultur/article6b1871428c516cfc71cee830/von-batman-bis-daredevil-comic-autor-frank-miller-im-alter-von-69-jahren-gestorben.html",
+    "importance": 2,
+    "text": {
+     "tr": "Batman ve Sin City gibi kült eserlerin yaratıcısı ABD'li çizgi roman yazarı ve yönetmen Frank Miller 69 yaşında New York'ta hayatını kaybetti.",
+     "de": "Der US-Comic-Autor und Regisseur Frank Miller, Schöpfer von Werken wie Batman und Sin City, ist mit 69 Jahren in New York gestorben."
+    }
+   },
+   {
+    "time": "2026-12-08T20:54:27+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'li yetkililer, Singapur merkezli Megaspeed firmasının Nvidia çiplerinin Çin'e kaçakçılığını kolaylaştıran ihracat kontrollerini bypas ettiğini açıkladı.",
+     "de": "US-Ermittler erklärten offiziell, die Singapurer Firma Megaspeed habe Exportkontrollen umgangen, um den Chip-Schmuggel von Nvidia nach China zu ermöglichen."
+    }
+   },
+   {
+    "time": "2026-12-08T17:45:13+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Thüringen eski CDU lideri Mohring, AfD'li Saksonya-Anhalt hükümetinde devlet sekreteri olmasının ardından CDU yönetimi ihraç sürecini başlattı.",
+     "de": "Thüringens Ex-CDU-Chef Mohring wird Staatssekretär in der AfD-Regierung von Sachsen-Anhalt, woraufhin die CDU-Führung seinen Parteiausschluss anstrebt."
+    }
+   },
+   {
+    "time": "2026-12-08T15:40:28+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/wirtschaft/plus6b17f4e765acc5264b6b9076/konzernumbau-thyssenkrupp-bereitet-den-radikalsten-schritt-seiner-geschichte-vor.html",
+    "importance": 3,
+    "text": {
+     "tr": "Alman sanayi devi Thyssenkrupp, çelik bölümündeki çoğunluk hissedarlığından vazgeçerek tarihinin en radikal adımını atıyor.",
+     "de": "Thyssenkrupp plant die Trennung von der Mehrheit seines Stahlgeschäfts und bereitet damit den radikalsten Schritt seiner Geschichte vor."
+    }
+   }
   ]
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-08T21:41:20+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+    "importance": 3,
+    "text": {
+     "tr": "İran ile yaşanan savaş döneminde görev yapan 14 ABD'li denizcinin intihar etmesi, operasyonel baskı ve savaş yönetimi konusunda soru işaretleri yarattı.",
+     "de": "Vierzehn US-Matrosen begangen während des Iran-Konflikts in diesem Jahr Suizid, was Fragen zur psychischen Belastung und Kriegsführung aufwirft."
+    }
+   },
+   {
+    "time": "2026-12-08T21:08:57+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+    "importance": 2,
+    "text": {
+     "tr": "Donald Trump'ın Beyaz Saray iletişim direktörü Steven Cheung, özel sektöre odaklanmak üzere yönetimden ayrılacağını açıkladı.",
+     "de": "Steven Cheung, White House Communications Director und enger Verbündeter von Donald Trump, hat seinen Rücktritt aus der Administration angekündigt."
+    }
+   },
    {
     "time": "2026-12-08T19:34:20+00:00",
     "source": "The Guardian World",
@@ -576,6 +596,26 @@
   ],
   "jp": [
    {
+    "time": "2026-12-09T06:18:06+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya hükümeti, gelecek yılın savunma bütçesi için ilk etapta vergi artışına gitmeyerek artan vergi gelirleriyle finansman sağlama planını değerlendiriyor.",
+     "de": "Die japanische Regierung prüft für den Verteidigungsetat im kommenden Jahr einen Plan ohne sofortige Steuererhöhungen, finanziert durch Steuermehreinnahmen."
+    }
+   },
+   {
+    "time": "2026-12-09T05:50:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88722",
+    "importance": 1,
+    "text": {
+     "tr": "Nagano'da 'özel eğitim' adı altında katıldığı toplantı sonrası fenalaşan 20'li yaşlardaki bir Kara Öz Savunma Kuvvetleri mensubu hayatını kaybetti.",
+     "de": "Ein zwanzigjähriger Soldat der Bodenselbstverteidigungsstreitkräfte starb in Nagano, nachdem er nach einer sogenannten privaten Übung bewegungsunfähig war."
+    }
+   },
+   {
     "time": "2026-12-08T22:42:33+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678",
@@ -627,6 +667,36 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-08T22:03:39+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Saksonya-Anhalt'ta AfD'li Ulrich Siegmund'un başbakan seçilmesinin ardından Almanya genelinde binlerce kişi protesto gösterisi düzenledi.",
+     "de": "Nach der Wahl von Ulrich Siegmund zum AfD-Ministerpräsidenten in Sachsen-Anhalt demonstrierten bundesweit Tausende Menschen."
+    }
+   },
+   {
+    "time": "2026-12-08T21:14:04+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/kultur/article6b1871428c516cfc71cee830/von-batman-bis-daredevil-comic-autor-frank-miller-im-alter-von-69-jahren-gestorben.html",
+    "importance": 2,
+    "text": {
+     "tr": "Batman ve Sin City gibi kült eserlerin yaratıcısı ABD'li çizgi roman yazarı ve yönetmen Frank Miller 69 yaşında New York'ta hayatını kaybetti.",
+     "de": "Der US-Comic-Autor und Regisseur Frank Miller, Schöpfer von Werken wie Batman und Sin City, ist mit 69 Jahren in New York gestorben."
+    }
+   },
+   {
+    "time": "2026-12-08T20:54:27+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'li yetkililer, Singapur merkezli Megaspeed firmasının Nvidia çiplerinin Çin'e kaçakçılığını kolaylaştıran ihracat kontrollerini bypas ettiğini açıkladı.",
+     "de": "US-Ermittler erklärten offiziell, die Singapurer Firma Megaspeed habe Exportkontrollen umgangen, um den Chip-Schmuggel von Nvidia nach China zu ermöglichen."
+    }
+   },
    {
     "time": "2026-12-08T19:29:00+00:00",
     "source": "Die Welt",
@@ -1253,8 +1323,12 @@
  },
  "seen": [
   "https://mainichi.jp/articles/20261201/k00/00m/100/089000c",
+  "https://mainichi.jp/articles/20261204/k00/00m/100/073000c",
+  "https://mainichi.jp/articles/20261205/k00/00m/040/120000c",
+  "https://mainichi.jp/articles/20261206/k00/00m/020/086000c",
   "https://mainichi.jp/articles/20261207/k00/00m/050/248000c",
   "https://mainichi.jp/articles/20261207/k00/00m/310/018000c",
+  "https://mainichi.jp/articles/20261207/k00/00m/310/079000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/096000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/148000c",
   "https://mainichi.jp/articles/20261208/k00/00m/010/166000c",
@@ -1297,6 +1371,7 @@
   "https://mainichi.jp/articles/20261208/k00/00m/310/081000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/107000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/112000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/310/124000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/157000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/160000c",
   "https://mainichi.jp/articles/20261208/k00/00m/310/164000c",
@@ -1331,8 +1406,12 @@
   "https://news.web.nhk/newsweb/na/nd-20261208de88635",
   "https://news.web.nhk/newsweb/na/nd-20261208de88673",
   "https://news.web.nhk/newsweb/na/nd-20261208de88678",
+  "https://news.web.nhk/newsweb/na/nd-20261208de88698",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88707",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88722",
   "https://news.web.nhk/newsweb/na/nd-20261209de88724",
   "https://news.web.nhk/newsweb/na/nd-20261209de88725",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88742",
   "https://tr.euronews.com/2026/12/08/ab-amazon-ve-microsoft-bulut-hizmetlerini-dma-kapsamina-aldi",
   "https://tr.euronews.com/2026/12/08/abd-buyukelcisi-hanuka-tartismasinda-polonya-cumhurbaskanini-savundu",
   "https://tr.euronews.com/2026/12/08/aihm-ali-ismail-korkmazin-olumune-iliskin-sorusturma-etkili-yurutulmedi",
@@ -1396,6 +1475,7 @@
   "https://tr.euronews.com/video/2026/12/08/afdli-siegmund-saksonya-anhalt-basbakani-secildi-ii-dunya-savasindan-beri-ilk-asiri-sagci",
   "https://tr.euronews.com/video/2026/12/08/afdnin-almanyada-saksonya-anhaltta-ilk-eyalet-hukumetini-kurma-ihtimaline-karsi-protesto",
   "https://tr.euronews.com/video/2026/12/08/beyrutta-hizbullah-yanlilari-gosterilerde-polisle-catisti-havai-fisek-attilar",
+  "https://tr.euronews.com/video/2026/12/08/kopenhagda-kai-yuzme-kompleksi-acildi-japon-onsen-kulturu-limana-tasindi",
   "https://tr.euronews.com/video/2026/12/08/new-york-metrosunda-oldurulen-cinli-liang-adalet-protestosu",
   "https://tr.euronews.com/video/2026/12/08/volcji-potok-arboretumu-noel-isiklariyla-slovenyanin-en-cok-ziyaret-edilen-botanik-bahcesi",
   "https://tr.euronews.com/video/2026/12/08/zelensky-ve-burnham-downing-streette-masa-tenisi-oynadi-protezlere-dikkat-cektiler",
@@ -1405,6 +1485,7 @@
   "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
   "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
   "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+  "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
   "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
   "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
   "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
@@ -1474,6 +1555,7 @@
   "https://www.dw.com/tr/çatıdaki-çanta-kayıp-deliller-ve-kapanan-dosya-rabia-naz-nasıl-öldü/a-80160482",
   "https://www.dw.com/tr/özgür-özel-hakkındaki-mustafa-sarıgül-fezlekesi-bakanlığa-gönderildi/a-80165575",
   "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
+  "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
   "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
   "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
   "https://www.euronews.com/2026/12/08/norways-foreign-minister-warns-world-could-get-worse-quickly-in-2027",
@@ -1484,6 +1566,7 @@
   "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit",
   "https://www.euronews.com/2026/12/08/two-years-after-al-assads-fall-syrian-minorities-in-homs-say-attacks-continue",
   "https://www.euronews.com/2026/12/08/wedged-between-russia-and-china-mongolia-pitches-itself-as-an-ai-data-hub",
+  "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
   "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
   "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-evening",
   "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-midday",
@@ -1585,11 +1668,15 @@
   "https://www.evrensel.net/haber/6013055/70-lerden-2026-ya-bu-makinelerin-sesi-hic-degismemis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013056/agri-dagi-nda-yonunu-kaybeden-kisi-donarak-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013057/ankara-universitesi-nde-imamoglu-nun-gozaltina-alinmasini-protesto-eden-5-ogrenciye-dava-acildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013058/perdedeki-antikomunist-fisilti-gunesli-gunler-kimin-icin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013059/malatya-da-insaatta-bir-erkege-ait-cansiz-beden-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013060/yunanistan-sinemasi-gunleri-sona-erdi-25-film-2-binin-uzerinde-izleyici?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013061/kamu-gorevlilerinin-de-ismi-verildi-savcilik-sorusturma-baslatti-sabiha-gokcen-de-uyusturucu-ve-altin-kacakciligi-iddiasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013062/ttk-ya-borcunu-odemeyen-hattat-ruhsatla-odullendirildi-madenlerinde-en-az-6-isci-yasamini-yitirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013063/akp-milletvekili-serkan-bayram-dan-fatma-betul-sayan-kaya-nin-tahliyesine-tepki-aldiysaniz-niye-birakiyorsunuz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013064/emep-izmir-il-orgutunden-kapsamli-habas-raporu-katliamin-sorumlulari-olasi-kastla-yargilanmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013065/aihm-den-ali-ismail-korkmaz-karari-yasam-hakki-usul-yonunden-ihlal-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013066/kamu-hastaneleri-mnt-nin-veznesi-gibi-ihaleleri-aliyor-hastayi-kapiyor-parayi-devlet-oduyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013067/azerbaycan-da-tek-muhalif-parti-lideri-ali-kerimli-icin-17-yil-hapis-karari-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013068/birtek-sen-patronlar-ucreti-baskilamak-icin-yalan-soyluyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013070/ahmet-sik-tan-adalet-bakani-gurlek-e-vakif-katilim-ve-fon-krizi-sorusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1616,6 +1703,7 @@
   "https://www.evrensel.net/haber/6013091/israil-hapishanelerinde-837-filistinliye-uyuz-teshisi-konuldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013092/fransa-da-hukumet-2027-sosyal-guvenlik-butcesini-oylamadan-gecirdi-118-imzali-gensoru-hazirlaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013093/netanyahu-dan-meclis-onunde-protesto-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013094/sampiyonlar-ligi-nde-6-hafta-aek-galatasaray-macinda-ikinci-yari-oynaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013094/sampiyonlar-ligi-nde-6-hafta-aek-galatasaray-macinda-ilk-11-ler-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013094/sampiyonlar-ligi-nde-6-hafta-aek-galatasaray-macinda-ilk-yari-oynaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013095/tupras-iscileri-krdan-paylarina-duseni-istiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1623,9 +1711,13 @@
   "https://www.evrensel.net/haber/6013097/cev-erkekler-sampiyonlar-ligi-galatasaray-panathinaikos-a-set-vermedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013098/elazig-da-9-aralik-carsamba-gunu-okullar-tatil-mi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013099/budo-nun-yarinki-8-seferi-olumsuz-hava-kosullari-nedeniyle-yapilamayacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013100/rtuk-ten-aksehir-de-bakimevinde-hayatini-kaybeden-cocuga-iliskin-haberlere-yayin-yasagi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013101/yargitay-daki-chp-kurultayina-iliskin-mutlak-butlan-dosyasi-inceleme-asamasina-gecti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013102/yeni-partili-gunaydin-30-40-milletvekili-icin-fon-vurgunu-iddiasi-var?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/hot-pot-zu-hause-selbst-machen-mit-diesem-rezept-geht-es-ganz-leicht-accg-201738783.html",
   "https://www.faz.net/aktuell/besser-leben/familie/wenn-der-partner-sich-kurz-nach-der-geburt-des-kindes-trennt-vier-muetter-berichten-accg-201750139.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jochen-bung-auch-angst-gehoert-zum-kern-der-demokratie-accg-201688232.html",
+  "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/warum-hatte-das-roemische-reich-einen-so-langen-atem-accg-201733314.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/die-afd-ist-im-inneren-des-staates-angekommen-201756622.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/hannes-heer-gestorben-ein-leben-fuer-das-deutsche-geschichtsbewusstsein-accg-201752904.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/joachim-fest-ueber-albert-speer-archivinterview-von-2000-accg-201687338.html",
@@ -1654,12 +1746,14 @@
   "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/die-zukunft-wissenschaftlicher-qualitaetssicherung-accg-201695569.html",
   "https://www.faz.net/aktuell/politik/ausland/australier-der-spionage-fuer-china-beschuldigt-accg-201754953.html",
   "https://www.faz.net/aktuell/politik/ausland/evp-suspendiert-fruehere-serbische-regierungspartei-201756228.html",
+  "https://www.faz.net/aktuell/politik/ausland/nach-treffen-mit-le-pen-was-hat-meloni-in-europa-vor-201756037.html",
   "https://www.faz.net/aktuell/politik/ausland/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
   "https://www.faz.net/aktuell/politik/ausland/strenger-als-australien-auch-london-fuehrt-altersgrenze-fuer-social-media-ein-201755376.html",
   "https://www.faz.net/aktuell/politik/frankreichs-haushalt-2027-kann-sich-lecornu-auf-marine-le-pen-verlassen-201754735.html",
   "https://www.faz.net/aktuell/politik/inland/afd-in-sachsen-anhalt-der-wahlsieg-von-ulrich-siegmund-und-die-pflicht-von-kanzler-friedrich-merz-201756208.html",
   "https://www.faz.net/aktuell/politik/inland/die-wahl-die-die-kanzlerin-fuer-unverzeihlich-hielt-accg-201751360.html",
   "https://www.faz.net/aktuell/politik/inland/ermittler-rechtsradikaler-plante-16-menschen-zu-toeten-201756206.html",
+  "https://www.faz.net/aktuell/politik/inland/integration-warum-die-zweite-generation-ihre-meinung-aendert-201755506.html",
   "https://www.faz.net/aktuell/politik/inland/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-afd-politiker-ulrich-siegmund-zum-ministerpraesidenten-von-sachsen-anhalt-gewaehlt-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-das-ist-die-regierung-von-ulrich-siegmund-in-sachsen-anhalt-faz-110093143.html",
@@ -1703,6 +1797,8 @@
   "https://www.faz.net/aktuell/sport/mehr-sport/muhammad-ali-act-das-ende-des-gesetzes-zum-schutz-der-boxer-accg-201751362.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/nba-wettskandal-jontay-porter-setzte-halbe-milliarde-dollar-accg-201754470.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-jawochir-sindarow-gewinnt-an-seinem-21-geburtstag-und-steht-kurz-vor-dem-wm-titel-201757597.html",
+  "https://www.faz.net/aktuell/sport/rhein-main-sport/basketball-und-tanz-frankfurter-projekt-verbindet-beide-sportarten-201677534.html",
+  "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-armin-kraaz-rueckt-wieder-an-den-profifussball-heran-201755815.html",
   "https://www.faz.net/aktuell/sport/sport-tipps/frauen-in-menopause-wie-sport-in-den-wechseljahren-helfen-kann-accg-201677526.html",
   "https://www.faz.net/aktuell/technik-motor/motor/motorraeder-aus-fernost-besser-als-ihr-ruf-accg-201737505.html",
   "https://www.faz.net/aktuell/wirtschaft/chinas-handelsueberschuss-steuert-auf-rekord-zu-accg-201754219.html",
@@ -1725,6 +1821,7 @@
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/totalenergies-chef-pouyanne-droht-deutschland-mit-klage-im-offshore-streit-accg-201751642.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/toyota-investiert-in-deutsches-start-up-hyiron-fuer-gruenes-eisen-aus-namibia-201754047.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/toyota-steigt-bei-deutschem-start-up-hyiron-ein-nichts-ist-unmoeglich-201755988.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/vci-praesident-markus-steilemann-chemieindustrie-erlebt-groesste-krise-seit-30-jahren-201756048.html",
   "https://www.faz.net/aktuell/wissen/forschung-politik/ki-und-preprints-rollt-die-intelligenzwelle-ueber-die-wissenschaft-hinweg-201751582.html",
   "https://www.faz.net/aktuell/wissen/weltraum/nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-accg-201754045.html",
@@ -1755,6 +1852,7 @@
   "https://www.france24.com/en/tv-shows/perspective/20261208-syrians-want-the-film-industry-to-show-their-country-in-a-positive-light",
   "https://www.france24.com/en/tv-shows/press-review/20261208-inside-the-battle-to-replace-antonio-gutteres-as-un-president",
   "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
+  "https://www.france24.com/en/tv-shows/spotlight/20261208-afd-embraces-good-old-times-of-gdr-quite-ironic-far-right-seeks-to-capture-soviet-nostalgia",
   "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
   "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
   "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
@@ -1819,6 +1917,7 @@
   "https://www.spiegel.de/kultur/papst-franziskus-wie-ernst-ist-sein-privates-tagebuch-zu-nehmen-a-d04f0894-3dee-43a0-83a6-28526ddb7bbb#ref=rss",
   "https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss",
   "https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss",
+  "https://www.spiegel.de/netzwelt/games/deutscher-entwicklerpreis-2026-anno-117-als-bestes-deutsches-spiel-ausgezeichnet-a-3ba24a6b-2c60-402d-a9e6-66212cb2b758#ref=rss",
   "https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar-a-ee7ef7b3-c99a-4e03-88b2-223d6d3d6f69#ref=rss",
   "https://www.spiegel.de/netzwelt/usa-cyberangriff-auf-system-des-us-aussenministeriums-bestaetigt-a-ccbed73b-bd32-478c-ac74-c75c5344634b#ref=rss",
   "https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss",
@@ -1832,6 +1931,7 @@
   "https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss",
   "https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss",
   "https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden-a-e7dd0434-8080-4771-b7d7-afcde7197155#ref=rss",
+  "https://www.spiegel.de/panorama/leute/ski-star-lindsey-vonn-entfernt-ihre-faeden-nach-unfall-selbst-a-8d55bdd7-df78-470a-a3f4-61d5b136e928#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachsen-anhalt-chinas-uebermacht-waechst-kuenftiger-kita-personalbedarf-a-b46d9dcc-c713-4fe6-8edd-a1638204a9b5#ref=rss",
   "https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss",
@@ -1867,6 +1967,7 @@
   "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
   "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
+  "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
@@ -1944,8 +2045,10 @@
   "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
   "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
   "https://www.theguardian.com/us-news/2026/dec/08/in-n-out-california-disability-discrimination",
+  "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
   "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
   "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+  "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
   "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
   "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
   "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
@@ -1978,6 +2081,7 @@
   "https://www.welt.de/gesundheit/plus6893341225b84e6d4210c563/beziehung-oder-trennung-was-braucht-eine-partnerschaft-wirklich-um-langfristig-zu-bestehen.html",
   "https://www.welt.de/kultur/article6b16a3b285c5a949b450bf49/letzte-emma-ausgabe-was-obszoen-ist-wird-hier-auch-obszoen-genannt.html",
   "https://www.welt.de/kultur/article6b182aacb5206dfde86160fd/moderations-dreamteam-brugger-und-schoeneberger-moderieren-erneut-escvorentscheid-ard-lobt-schlagfertigkeit-des-duos.html",
+  "https://www.welt.de/kultur/article6b1871428c516cfc71cee830/von-batman-bis-daredevil-comic-autor-frank-miller-im-alter-von-69-jahren-gestorben.html",
   "https://www.welt.de/kultur/plus6b129a68d08af517bfabd552/schlaganfall-wachkoma-locked-in-syndrom-ich-verlange-zu-leben-du-arschloch.html",
   "https://www.welt.de/politik/article6b182214853f354b68cf36c2/ernennung-zum-finanzstaatssekretaer-cdu-fuehrung-strebt-parteiausschluss-mohrings-an.html",
   "https://www.welt.de/politik/article6b1827d26ed2cca5f41789ee/zweifel-an-moskaus-zahlen-wir-bewegen-uns-zuversichtlich-auf-den-sieg-zu-medwedew-verkuendet-russlands-rekrutierungserfolg.html",
@@ -2008,17 +2112,20 @@
   "https://www.welt.de/politik/deutschland/article6b17fba4cdffd8080a3755bb/manuel-hagel-darf-elif-eralp-nicht-als-clan-buergermeisterin-bezeichnen.html",
   "https://www.welt.de/politik/deutschland/article6b18051a7d0b967444a5d245/sachsen-anhalt-ex-cdu-landeschef-wird-staatssekretaer-das-ist-das-kabinett-von-ulrich-siegmund.html",
   "https://www.welt.de/politik/deutschland/article6b184f429e6dcacb71412041/sachsen-anhalt-mein-ruf-wurde-gezielt-kaputtgemacht-moniert-mohring-merz-leitet-parteiausschlussverfahren-ein.html",
+  "https://www.welt.de/politik/deutschland/article6b185ea2b5206dfde861651d/schreiben-der-generalsekretaerin-verrat-an-den-werten-der-cdu-mit-diesem-brief-fordert-hoppermann-den-parteiaustritt-mohrings.html",
   "https://www.welt.de/politik/deutschland/plus6b16e2db85c5a949b450ca09/afd-in-sachsen-anhalt-was-sie-sich-von-ulrich-siegmund-erhoffe-alles.html",
   "https://www.welt.de/politik/deutschland/plus6b17c27e9131fa5726bd0e9f/afd-ministerpraesident-ulrich-siegmund-der-erste.html",
   "https://www.welt.de/politik/deutschland/plus6b17c4059131fa5726bd0ecf/rentenreform-vertagt-eigentlich-muesste-der-kanzler-sagen-jetzt-reicht-es.html",
   "https://www.welt.de/politik/deutschland/plus6b1804f9a99f76c7278dd27e/wahl-von-ulrich-siegmund-wir-werden-jetzt-durch-die-hoelle-gehen-heisst-es-in-der-cdu.html",
   "https://www.welt.de/politik/deutschland/video6b179b759131fa5726bd0a99/ministerpraesidenten-kandidatenflut-gemeinschaftliche-kapitulation-der-politischen-mitte-von-mitte-rechts-bis-mitte-links.html",
+  "https://www.welt.de/politik/deutschland/video6b1853e62bda5d489883156f/sachsen-anhalt-krumbiegel-protest-ordnungsrufe-und-ein-feueralarm-die-stoeraktionen-zur-siegmund-wahl-im-video.html",
   "https://www.welt.de/politik/video6b17d4e0cdffd8080a374f7d/weidel-zur-ministerpraesidentenwahl-sie-werden-sehen-dass-die-stimmen-im-zweiten-wahlgang-reichen-werden.html",
   "https://www.welt.de/politik/video6b17f1a5cdffd8080a375402/sachsen-anhalt-ich-wuensche-mir-dass-diese-menschen-das-ihr-leben-lang-bereuen.html",
   "https://www.welt.de/sport/fussball/article6b17c72f5f60270cb3822988/juventus-turin-woltemade-kriegt-die-kurve-alte-dame-auf-den-schultern-eines-riesen.html",
   "https://www.welt.de/sport/fussball/article6b1807417d0b967444a5d286/das-sind-die-transferplaene-des-fc-bayern-muenchen.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-desolate-defensive-bayern-droht-gegen-prag-eine-blamage.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-pflichtaufgabe-gegen-prag-upamecano-und-olise-zurueck-in-bayerns-startelf.html",
+  "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1854fe2bda5d489883158b/champions-league-prag-erzielt-das-fuenfte-tor-bayern-droht-eine-blamage.html",
   "https://www.welt.de/vermischtes/article6b17a8605f60270cb3822663/hart-aber-fair-so-politisch-naiv-koennen-sie-doch-gar-nicht-sein-cdu-politikerin-attackiert-bsw-landeschef.html",
   "https://www.welt.de/vermischtes/article6b17b4e85f60270cb382275a/sie-wohnten-schon-zusammen-liebes-aus-bei-bettina-wulff-ex-first-lady-und-barkeeper-christian-schulze-haben-sich-getrennt.html",
   "https://www.welt.de/vermischtes/article6b17b70252c1d70cd415d219/nach-schwerem-unfall-ingo-appelt-sagt-alle-auftritte-ab-mit-schulterschlinge-unter-dem-weihnachtsbaum.html",
