@@ -1,8 +1,29 @@
 {
  "since": "2026-12-09T05:15+01:00",
- "updatedAt": "2026-12-09T05:23+01:00",
+ "updatedAt": "2026-12-09T06:23+01:00",
  "countries": {
-  "world": [],
+  "world": [
+   {
+    "time": "2026-12-09T05:59:12+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/09/husiler-riyaddaki-99-katli-krallik-kulesini-vurdu-13-kisi-yaralandi",
+    "importance": 2,
+    "text": {
+     "tr": "Husilerin Riyad'daki 99 katlı Krallık Kulesi'ne düzenlediği saldırıda 13 kişi yaralandı.",
+     "de": "Bei einem Angriff der Houthi-Miliz auf den 99-stöckigen Kingdom Tower in Riad wurden 13 Menschen verletzt."
+    }
+   },
+   {
+    "time": "2026-12-09T04:31:29+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+    "importance": 2,
+    "text": {
+     "tr": "Yeni Zelanda Yüksek Mahkemesi, ülkenin sera gazı emisyonlarını azaltma planını zayıf ve belirsiz olduğu gerekçesiyle yasadışı ilan etti.",
+     "de": "Neuseelands High Court hat den Klimaschutzplan der Regierung wegen unzureichender und vager Vorgaben für ungesetzlich erklärt."
+    }
+   }
+  ],
   "de": [
    {
     "time": "2026-12-09T20:53:00+00:00",
@@ -12,6 +33,16 @@
     "text": {
      "tr": "AfD'li siyasetçi Ulrich Siegmund, Saksonya-Anhalt eyaletinin yeni başbakanı oldu.",
      "de": "Ulrich Siegmund von der AfD ist neuer Ministerpräsident von Sachsen-Anhalt geworden."
+    }
+   },
+   {
+    "time": "2026-12-09T05:26:13+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da ocak-kasım döneminde vicdani ret başvurularının sayısı hızla artarak 18 binin üzerine çıktı.",
+     "de": "In Deutschland ist die Zahl der Anträge auf Kriegsdienstverweigerung von Januar bis November auf über 18.000 gestiegen."
     }
    }
   ],
@@ -29,11 +60,71 @@
      "tr": "AfD'li siyasetçi Ulrich Siegmund, Saksonya-Anhalt eyaletinin yeni başbakanı oldu.",
      "de": "Ulrich Siegmund von der AfD ist neuer Ministerpräsident von Sachsen-Anhalt geworden."
     }
+   },
+   {
+    "time": "2026-12-09T05:26:13+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da ocak-kasım döneminde vicdani ret başvurularının sayısı hızla artarak 18 binin üzerine çıktı.",
+     "de": "In Deutschland ist die Zahl der Anträge auf Kriegsdienstverweigerung von Januar bis November auf über 18.000 gestiegen."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-09T05:59:12+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/09/husiler-riyaddaki-99-katli-krallik-kulesini-vurdu-13-kisi-yaralandi",
+    "importance": 2,
+    "text": {
+     "tr": "Husilerin Riyad'daki 99 katlı Krallık Kulesi'ne düzenlediği saldırıda 13 kişi yaralandı.",
+     "de": "Bei einem Angriff der Houthi-Miliz auf den 99-stöckigen Kingdom Tower in Riad wurden 13 Menschen verletzt."
+    }
+   },
+   {
+    "time": "2026-12-09T04:31:29+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+    "importance": 2,
+    "text": {
+     "tr": "Yeni Zelanda Yüksek Mahkemesi, ülkenin sera gazı emisyonlarını azaltma planını zayıf ve belirsiz olduğu gerekçesiyle yasadışı ilan etti.",
+     "de": "Neuseelands High Court hat den Klimaschutzplan der Regierung wegen unzureichender und vager Vorgaben für ungesetzlich erklärt."
+    }
    }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261208/k00/00m/040/222000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/030/008000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/050/059000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/050/060000c",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88760",
   "https://news.web.nhk/newsweb/na/nd-20261209de88919",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88931",
+  "https://news.web.nhk/newsweb/na/nd-20261209de88934",
+  "https://tr.euronews.com/2026/12/09/husiler-riyaddaki-99-katli-krallik-kulesini-vurdu-13-kisi-yaralandi",
+  "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459",
+  "https://www.evrensel.net/haber/6013112/cagla-tugaltay-cinayeti-sorusturmasinda-yeni-operasyon-5-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013113/istanbul-da-lodos-etkili-oldu-bazi-deniz-seferleri-iptal-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/finanzen/tipps-von-profis-wie-sie-mit-wertpapieren-die-rente-aufbessern-accg-201740776.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-new-yorks-buergermeister-mamdani-plant-hoehere-reichensteuer-faz-19444916.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/luchse-in-hessen-population-waechst-aber-langfristiges-ueberleben-ist-noch-unsicher-accg-201744887.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wie-geht-es-nach-der-wahl-von-ulrich-siegmund-weiter-faz-fruehdenker-201757653.html",
+  "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/",
+  "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/imai-detention/",
+  "https://www.japantimes.co.jp/news/2026/12/09/japan/tokyo-imperial-palace-new-offerings/",
+  "https://www.spiegel.de/kultur/jensen-huang-und-manuel-neuer-warum-wir-urteile-ueber-prominente-liebesdramen-hinterfragen-sollten-a-347277a2-8b92-456a-b0da-978391b32614#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-beschwichtigt-nach-siegmund-wahl-bundestag-stimmt-ueber-widerspruchsloesung-bei-organspenden-ab-strompreise-teuer-wie-lange-nicht-a-0c108ab8-c462-4643-9446-71b7e0326821#ref=rss",
+  "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+  "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+  "https://www.tagesschau.de/investigativ/swr/schoenheits-ops-augenlider-100.html",
+  "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+  "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+  "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+  "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+  "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-siegmund-will-unkontrollierte-migration-als-erstes-vorhaben-angehen-cdu-stimmen-fuer-afd-mp-merz-weist-zurueck-liveticker.html"
  ]
 }
