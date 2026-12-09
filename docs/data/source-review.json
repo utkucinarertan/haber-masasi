@@ -1,5 +1,5 @@
 {
- "reviewedAt": "2026-12-03T11:29+01:00",
+ "reviewedAt": "2026-12-10T00:36+01:00",
  "countries": [
   {
    "code": "de",
@@ -8,45 +8,50 @@
    "avoid": [
     {
      "domain": "rt.com",
-     "reason": "Rus devlet kontrolundeki medya kurulusu oldugundan tarafsiz ve bagimsiz degildir."
+     "reason": "Rus devlet kontrolünde ve Avrupa'da yayin yasaklari ile manipülasyon gecmisi bulunmaktadir."
     },
     {
-     "domain": "de.sputniknews.com",
-     "reason": "Rus devletine bagli propaganda agi icindedir."
+     "domain": "sputniknews.com",
+     "reason": "Rusya devletine bagli propaganda agidir, bagimsiz degildir."
     }
    ]
   },
   {
    "code": "tr",
    "added": [],
-   "removed": [
-    {
-     "name": "Cumhuriyet Son Dakika",
-     "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
-     "use": "flash",
-     "reason": "akış çalışmıyor ya da son bir haftada haber yok"
-    }
-   ],
+   "removed": [],
    "avoid": [
     {
-     "domain": "sozcu.com.tr",
-     "reason": "Hukumet veya trustee denetim/degisim riski tasiyan, sahiplik yapisi degisen mecralar arasinda."
-    },
-    {
-     "domain": "sabah.com.tr",
-     "reason": "Devlet ve hukumet yanlisi yayin politikasi izlemektedir."
-    },
-    {
-     "domain": "yenisafak.com",
-     "reason": "Hukumete yakin ve dogrudan bagli medya grubudur."
-    },
-    {
-     "domain": "trthaber.com",
-     "reason": "Devlet kontrolundeki resmi yayin kurulusudur."
+     "domain": "trt.net.tr",
+     "reason": "Devletin dogrudan kontrolunde olan resmi yayin organi."
     },
     {
      "domain": "aa.com.tr",
-     "reason": "Devlet kontrolundeki resmi haber ajansidir."
+     "reason": "Devlet kontrolundeki resmi ajans."
+    },
+    {
+     "domain": "sabah.com.tr",
+     "reason": "Hukumet yanlisi medya grubuna ait."
+    },
+    {
+     "domain": "yenisafak.com",
+     "reason": "Hukumet siyasetini dogrudan destekleyen iktidar yanlisi medya."
+    },
+    {
+     "domain": "aksam.com.tr",
+     "reason": "Hukumet yanlisi Turkmedya grubunun parcasi."
+    },
+    {
+     "domain": "milliyet.com.tr",
+     "reason": "Demiroren medya grubu bunyesinde iktidar yanlisi cizgiye sahip."
+    },
+    {
+     "domain": "hurriyet.com.tr",
+     "reason": "Demiroren medya grubu bunyesinde iktidar yanlisi cizgiye sahip."
+    },
+    {
+     "domain": "trthaber.com",
+     "reason": "Devlet radyo ve televizyon kurumunun haber portali."
     }
    ]
   },
@@ -57,26 +62,33 @@
    "avoid": [
     {
      "domain": "sputniknews.com",
-     "reason": "Rus devlet kontrolunde ve propaganda amacli yayin yapan medya kurulusu."
+     "reason": "Rus devlet kontrolunde propaganda yayini yapan ajans."
     },
     {
      "domain": "rt.com",
-     "reason": "Rus devletine bagli ve bagimsiz olmayan yayin agi."
+     "reason": "Rusya devletine bagli, editoryal bagimsizligi olmayan yayin kurulusu."
     },
     {
      "domain": "globaltimes.cn",
-     "reason": "Cin devletinin resmi veya yarı resmi kontrolundeki yayin organi."
+     "reason": "Cin devletinin resmi politikalari dogrultusunda yayin yapan organ."
     }
    ]
   },
   {
    "code": "jp",
-   "added": [],
+   "added": [
+    {
+     "name": "Japan Today",
+     "url": "https://japantoday.com/feed",
+     "use": "both",
+     "reason": "Japonya odaklı bağımsız haber ve toplum portalıdır."
+    }
+   ],
    "removed": [],
    "avoid": [
     {
-     "domain": "sputniknews.jp",
-     "reason": "Rus devlet kontrolündeki medya kuruluşunun Japonca uzantısıdır, bağımsız değildir."
+     "domain": "sputniknews.vn",
+     "reason": "Rus devlet kontrolündeki medya kuruluşudur, bağımsız değildir."
     }
    ]
   }
