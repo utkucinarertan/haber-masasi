@@ -1,0 +1,993 @@
+{
+ "date": "2026-12-09",
+ "updatedAt": "2026-12-09T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "e5aab04f96d34aa8",
+   "overview": "Die deutsche Nachrichtenlage wird von der historischen Ministerpräsidentenwahl in Sachsen-Anhalt dominiert, bei der Ulrich Siegmund als erster AfD-Politiker an die Spitze eines Bundeslandes gewählt wurde, was bundesweit Proteste auslöste. In der Wirtschaft stehen Restrukturierungen bei Konzernen im Fokus, während das Bundesverfassungsgericht steuerliche Regelungen bei Aktienverkäufen für verfassungswidrig erklärte. Im Sport sorgte vor allem das heftige Champions-League-Debakel des FC Bayern gegen Slavia Prag für Schlagzeilen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+     "summary": "Der AfD-Politiker Ulrich Siegmund ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden. Im zweiten Wahlgang erhielt er 44 Stimmen und damit fünf mehr als die AfD Abgeordnete stellt. Damit wird erstmals ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft wird.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+     "time": "2026-12-08T13:39:05+01:00"
+    },
+    {
+     "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+     "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es in ganz Deutschland zahlreiche Demonstrationen gegeben. In Magdeburg versammelten sich rund 2.000 Menschen, während in München und Frankfurt auch die Oberbürgermeister an den Protesten teilnahmen. Die Kundendienste richteten sich gegen den politischen Rechtsruck.",
+     "category": "Gesellschaft",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+     "time": "2026-12-08T22:03:39+01:00"
+    },
+    {
+     "title": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+     "summary": "Bundeskanzler Friedrich Merz hat auch nach der Wahl des AfD-Politikers Siegmund sein Vertrauen in die demokratischen Institutionen betont. Er habe Verständnis für die Sorgen der Bürger, so der Kanzler. Gleichzeitig mahnte der Bundespräsident den neuen Ministerpräsidenten zur strikten Verfassungstreue.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+     "time": "2026-12-08T20:46:52+01:00"
+    },
+    {
+     "title": "CDU will Parteiausschluss von Mohring nach Eintritt in AfD-Landesregierung einleiten",
+     "summary": "Thüringens ex-CDU-Chef Mike Mohring soll trotz seiner Parteimitgliedschaft als Staatssekretär in die AfD-geführte Landesregierung von Sachsen-Anhalt eintreten. Nach Angaben von Bundeskanzler Friedrich Merz hat der Bundesvorstand der CDU daraufhin den Ausschluss Mohrings aus der Partei in die Wege geleitet.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+     "time": "2026-12-08T20:41:21+01:00"
+    },
+    {
+     "title": "Massiver Anstieg von Anträgen auf Kriegsdienstverweigerung in Deutschland",
+     "summary": "Die Bundesregierung bemüht sich verstärkt darum, junge Menschen für den Wehrdienst zu gewinnen, doch gleichzeitig schossen die Anträge auf Kriegsdienstverweigerung in diesem Jahr drastisch nach oben. Die Zahlen liegen deutlich über den Werten des Vorjahres. Angesichts der angespannten Sicherheitslage suchen viele junge Bürger nach Wegen, den Dienst mit der Waffe abzulehnen.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Die Welt",
+     "url": "https://www.welt.de/politik/deutschland/article6b18c51ee1dfb4489f2da08e/bundeswehr-dienst-massiver-anstieg-von-antraegen-auf-kriegsdienstverweigerung.html",
+     "time": "2026-12-09T03:20:44+00:00"
+    },
+    {
+     "title": "Bundesverfassungsgericht erklärt Steuerregelung bei Aktienverkäufen für verfassungswidrig",
+     "summary": "Wer Aktien mit Verlust verkauft, kann diese steuerlich bisher nur sehr eingeschränkt verrechnen. Das Bundesverfassungsgericht hat diese Praxis nun für grundgesetzwidrig erklärt und verlangt entsprechende Nachbesserungen vom Gesetzgeber. Das Urteil betrifft zahlreiche private Anleger in Deutschland.",
+     "category": "Recht",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
+     "time": "2026-12-08T13:38:02+01:00"
+    },
+    {
+     "title": "Autozulieferer Schaeffler plant Arbeitszeitreduzierung bei Gehaltskürzung",
+     "summary": "Angesichts einer tiefen Krise und angekündigter Werksschließungen in Deutschland greift der Autozulieferer Schaeffler zu weiteren drastischen Sparmaßnahmen. Der Konzernchef kündigte an, die Arbeitszeiten der Belegschaft bei gleichzeitiger Kürzung der Gehälter zu reduzieren, um die Wettbewerbsfähigkeit zu sichern.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss",
+     "time": "2026-12-08T17:19:00+01:00"
+    },
+    {
+     "title": "Zahl der Unternehmensinsolvenzen in Deutschland auf höchsten Stand seit 2012",
+     "summary": "Die Zahl der Firmenpleiten in Deutschland steigt rasant an und erreicht den höchsten Stand seit dem Jahr 2012. Die Insolvenzen treffen nahezu alle Branchen gleichermaßen hart, während Experten auf die anhaltende Wirtschaftskrise und finanzielle Schieflagen vieler Unternehmen verweisen.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
+     "time": "2026-12-08T15:05:57+01:00"
+    },
+    {
+     "title": "Elektroindustrie in Deutschland leidet unter Mangel an KI-Mikrochips",
+     "summary": "Die deutsche Elektro- und Digitalindustrie profitiert zwar stark vom weltweiten Boom der Künstlichen Intelligenz, wird jedoch zunehmend durch Lieferengpässe bei Mikrochips ausgebremst. Immer mehr Unternehmen drohen dadurch bei der Produktion ins Hintertreffen zu geraten.",
+     "category": "Industrie",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+     "time": "2026-12-08T06:00:07+01:00"
+    },
+    {
+     "title": "Freie Tankstellen rufen zum Protest gegen geplanten Spritpreisdeckel auf",
+     "summary": "Die geplante gesetzliche Preisobergrenze für Kraftstoffe stößt bei den freien Tankstellen in Deutschland auf heftigen Widerstand. Die Betreiber kritisieren, dass die neue Regelung sie im harten Wettbewerb mit den großen Raffineriekonzernen besonders benachteilige und rufen zum Protest auf.",
+     "category": "Energie",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/spritpreisdeckel-freie-tankstellen-rufen-zum-protest-gegen-regelung-auf-a-7dacd6d6-2a3b-4120-87ff-561c767b7bd7#ref=rss",
+     "time": "2026-12-08T13:41:00+01:00"
+    },
+    {
+     "title": "Apple-Manager John Ternus sieht keine Gefahr durch KI für menschliche Kreativität",
+     "summary": "Angesichts der rasanten Entwicklung von Künstlicher Intelligenz wachsen in der Kreativbranche die Sorgen um Arbeitsplätze und Urheberrechte. Bei einem Besuch in Deutschland trat Apple-Manager John Ternus diesen Befürchtungen entgegen und betonte, dass KI die menschliche Kreativität nicht ersetzen könne.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss",
+     "time": "2026-12-08T16:38:00+01:00"
+    },
+    {
+     "title": "Massiver Cyberangriff auf Ionos betrifft zahlreiche Konzernteile",
+     "summary": "Nach einem schweren Cyberangriff auf den deutschen Hosting-Dienstleister Ionos kommen schrittweise neue Details ans Licht. Die Attacke hat demnach weite Teile des Konzerns getroffen und zeigt die anhaltenden Risiken für digitale Infrastrukturen in Deutschland auf.",
+     "category": "Cybersecurity",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-was-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-08T15:10:00+01:00"
+    },
+    {
+     "title": "»New York Times« verklagt KI-Firma von Elon Musk wegen Urheberrechtsverletzungen",
+     "summary": "Die US-Tageszeitung »New York Times« geht juristisch gegen das Unternehmen SpaceXSI von Elon Musk vor. Demnach soll der KI-Chatbot Grok mit redaktionellen Inhalten der Zeitung trainiert worden sein und diese teilweise wörtlich wiedergeben, weshalb der Verlag nun Schadenersatz fordert.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss",
+     "time": "2026-12-08T10:03:00+01:00"
+    },
+    {
+     "title": "Linux-Kernel 5.10 und 5.15 haben Support-Ende erreicht",
+     "summary": "Die langjährig unterstützten Linux-Kernel 5.10 und 5.15 haben offiziell ihr Lebensende (End-of-Life) erreicht. Die im Laufe der Woche bereitgestellten Aktualisierungen stellen die jeweils letzten regulären Sicherheits- und Wartungsupdates für diese Versionen dar.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+     "time": "2026-12-08T13:05:00+01:00"
+    },
+    {
+     "title": "Champions League: FC Bayern München erlebt Abwehr-Debakel gegen Slavia Prag",
+     "summary": "Der FC Bayern München hat nach einer völlig indisponierten Defensivleistung mit 3:5 gegen Slavia Prag verloren. Nach dieser denkwürdigen Niederlage in der Königsklasse müssen die Münchner ernsthaft um den direkten Einzug ins Achtelfinale bangen.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-muenchen-slavia-prag-100.html",
+     "time": "2026-12-09T00:03:50+01:00"
+    },
+    {
+     "title": "Champions League: RB Leipzig erkämpft sich Remis bei Manchester United",
+     "summary": "RB Leipzig hat in der Champions League nach einem Rückstand einen verdienten Punkt beim englischen Krisenklub Manchester United eingefahren. Obwohl in der Schlussphase sogar ein Sieg möglich gewesen wäre, könnte das Unentschieden im Tabellenkampf noch von großer Bedeutung sein.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/championsleague/leipzig-verdient-sich-einen-punkt-bei-manchester-united,spielbericht-man-united-leipzig-100.html",
+     "time": "2026-12-08T22:51:34+01:00"
+    },
+    {
+     "title": "DEL: Krefeld Pinguine entführen Derby-Punkte aus Köln",
+     "summary": "Die Kölner Haie kommen in der Deutschen Eishockey Liga (DEL) weiter nicht in die Erfolgsspur. Im traditionsreichen Derby setzten sich stattdessen die Krefeld Pinguine eiskalt durch und holten wichtige Punkte im Abstiegskampf.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/wdr/wdr-eiskalte-pinguine-entfuehren-3-punkte-aus-koeln-100.html",
+     "time": "2026-12-08T22:28:00+01:00"
+    },
+    {
+     "title": "Champions League: Leon Goretzka bringt PSG mit Aston Villa an den Rand einer Niederlage",
+     "summary": "Mit einer starken Leistung hat der deutsche Mittelfeldspieler Leon Goretzka für Aston Villa beinahe die erste Saisonniederlage von Paris Saint-Germain in der laufenden Champions-League-Saison erzwungen.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/fussball/championsleague/goretzka-bringt-psg-an-rand-einer-niederlage,spielbericht-aston-villa-psg-100.html",
+     "time": "2026-12-08T23:32:26+01:00"
+    },
+    {
+     "title": "Grizzlys Wolfsburg beenden Pleite-Serie im Penaltyschießen in Bremerhaven",
+     "summary": "Nach zuvor sechs sieglosen Partien in Serie haben die Grizzlys Wolfsburg in der DEL wieder einen Sieg gefeiert. Nach einem Rückstand gegen Bremerhaven behielt das Team im dramatischen Shootout die Nerven.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/nur-graber-trifft-im-shootout-grizzlys-beenden-pleite-serie-1279378/video#omrss",
+     "time": "2026-12-08T23:07:47+00:00"
+    },
+    {
+     "title": "Schauspielerin Cornelia Froboess im Alter von 83 Jahren gestorben",
+     "summary": "Die als Conny Froboess berühmt gewordene Schauspielerin und Sängerin ist im Alter von 83 Jahren gestorben. In den Fünfzigerjahren feierte sie als Kinderstar Erfolge, ehe sie sich zu einer gefeierten Theaterschauspielerin der alten Bundesrepublik etablierte.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss",
+     "time": "2026-12-08T16:20:00+01:00"
+    },
+    {
+     "title": "Deutscher Entwicklerpreis 2026: »Anno 117« als bestes deutsches Spiel ausgezeichnet",
+     "summary": "Beim Deutschen Entwicklerpreis hat das Studio Ubisoft Mainz für sein Aufbaustrategiespiel »Anno 117« im Römischen Reich die Auszeichnung als bestes deutsches Spiel erhalten. Das Spiel überzeugte die Jury in der Hauptkategorie.",
+     "category": "Games",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/netzwelt/games/deutscher-entwicklerpreis-2026-anno-117-als-bestes-deutsches-spiel-ausgezeichnet-a-3ba24a6b-2c60-402d-a9e6-66212cb2b758#ref=rss",
+     "time": "2026-12-08T22:36:00+01:00"
+    },
+    {
+     "title": "Unruhe im DLF: Brandbrief von Mitarbeitern an die Führung des Deutschlandfunks",
+     "summary": "Mehr als 200 Mitarbeiterinnen und Mitarbeiter des Deutschlandfunks haben einen Brandbrief an die Sendeleitung gerichtet. Darin warnen sie vor internen Fehlentwicklungen und fordern Maßnahmen, um den Sender in schwierigen Zeiten zu stabilisieren.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "FAZ Feuilleton",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mitarbeiter-des-deutschlandfunks-schreiben-brandbrief-201755910.html",
+     "time": "2026-12-08T15:16:23+00:00"
+    },
+    {
+     "title": "Der MDR und die AfD: Berichterstattung über die Ministerpräsidentenwahl",
+     "summary": "Der Mitteldeutsche Rundfunk (MDR) stand vor der Herausforderung, über eine Partei zu berichten, die den Sender programmatisch infrage stellt. Inmitten politischer Spannungen bewältigte der Sender die Berichterstattung über den historischen Regierungswechsel in Sachsen-Anhalt.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abbrissparty-a-a60c3336-8098-4990-bc25-7eee87fc583b#ref=rss",
+     "time": "2026-12-08T18:38:00+01:00"
+    },
+    {
+     "title": "Premiere von »Dune 3«: Anya Taylor-Joy überrascht mit ungewöhnlichem Outfit",
+     "summary": "Bei der Premiere des Films »Dune: Part Three« in Paris sorgte die Schauspielerin Anya Taylor-Joy für Aufsehen. Mit einem transparenten Kleid mit roten Designelementen zog sie die Blicke auf dem roten Teppich auf sich.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/kino/dune-3-premiere-anya-taylor-joy-erscheint-im-blutverschmierten-kleid-a-365429ba-c86b-4543-a5a7-036e50d80263#ref=rss",
+     "time": "2026-12-08T12:17:00+01:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "cce9e50290b28682",
+   "overview": "Türkiye erlebte einen Tag, der von innenpolitischen institutionellen Entwicklungen, Gerichtsentscheidungen und intensiven diplomatischen Kontakten in der Außenpolitik geprägt war. Während die Präsidentenwahl am Verfassungsgericht und die erste Sitzung der Mindestlohngkommission die innere Agenda bestimmten, hoben die Kontakte von Außenminister Hakan Fidan im Irak die Schritte zur regionalen Sicherheit und Zusammenarbeit hervor. Im Wirtschaftsberich liefen die Haushaltsberatungen und Börsenbewegungen weiter, während im Sport das Auswärtsspiel von Galatasaray in der Champions League sowie eine Operation gegen illegale Wetten im Mittelpunkt standen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "20 Personen bei Operation gegen die Stadtverwaltung Istanbul festgenommen",
+     "summary": "Im Rahmen von Ermittlungen gegen die Stadtverwaltung Istanbul (İBB) wurden 20 von 32 mit Haftbefehl gesuchten Personen festgenommen. Unter den Festgenommenen befindet sich auch der Generalsekretär der İBB, Volkan Demir. Die Istanbuler Staatsanwaltschaft wirft den Beschuldigten vor, angeblich aus Straftaten stammende Gelder über Kryptowährungsplattformen ins Ausland transferiert zu haben.",
+     "category": "Ermittlung",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/ibb-genel-sekreteri-dahil-20-kisi-gozaltina-alindi-42743",
+     "time": "2026-12-08T10:34:00+03:00"
+    },
+    {
+     "title": "EGMR-Urteil im Fall Ali İsmail Korkmaz: Verletzung des Rechts auf Leben",
+     "summary": "Der Europäische Gerichtshof für Menschenrechte hat entschieden, dass das Recht auf Leben im Fall des während der Gezi-Proteste in Eskişehir getöteten Ali İsmail Korkmaz verfahrensrechtlich verletzt wurde. Das Gericht rügte, dass die Rolle der Polizei und die Befehlskette bei dem Angriff nicht ausreichend untersucht wurden. Die Türkei wurde zur Zahlung einer Entschädigung an die Familie verurteilt.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/ai̇hm-ali-i̇smail-korkmaz-ın-yaşam-hakkının-ihlal-edildiğine-karar-verdi/a-80173472",
+     "time": "2026-12-08T19:24:00+00:00"
+    },
+    {
+     "title": "Außenminister Hakan Fidan führt Gespräche im Irak",
+     "summary": "Außenminister Hakan Fidan ist im Rahmen von Kontakten in Bagdad und Erbil mit irakischen Regierungsvertretern und der Führung der Autonomen Region Kurdistan zusammengekommen. Fidan erklärte, Ziel sei die friedliche Lösung von Problemen zwischen Bagdad und Erbil sowie die Minderung regionaler Spannungen. Bei dem Besuch wurden Sicherheits- und Wirtschaftskooperationen erörtert.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/08/hakan-fidan-irakta-taraflar-sorunu-bariscil-sekilde-cozmek-istiyor",
+     "time": "2026-12-08T19:05:29+01:00"
+    },
+    {
+     "title": "Wahl des neuen Präsidenten am Verfassungsgericht der Türkei",
+     "summary": "Am Verfassungsgericht findet die Wahl zur Bestimmung eines neuen Präsidenten statt, da die Amtszeit des amtierenden Präsidenten Kadir Özkaya abgelaufen ist. Das Ergebnis der Abstimmung im Plenum wird den neuen Vorsitzenden des höchsten Gerichts bestimmen. Der Prozess ist von Bedeutung für den Führungswechsel in der oberen Justiz.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/crd93kgqgjpvo",
+     "time": "2026-12-09T01:03:49+00:00"
+    },
+    {
+     "title": "Schulunterricht in 23 Provinzen wegen starker Schneefälle ausgesetzt",
+     "summary": "Wegen starker Schneefälle und widriger Witterungsbedingungen in der Türkei wurde der Unterricht in 8 Provinzen vollständig und in 15 weiteren Provinzen in einigen Landkreisen für einen Tag ausgesetzt. In den Erklärungen der Gouverneursämter wurde mitgeteilt, dass Maßnahmen zur Sicherheit von Schülern und Personal ergriffen wurden.",
+     "category": "Bildung",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/10-ilde-egitime-kar-engeli/?utm_source=rss&utm_medium=rss&utm_campaign=10-ilde-egitime-kar-engeli",
+     "time": "2026-12-08T19:36:00+00:00"
+    },
+    {
+     "title": "Mindestlohnkommission hält erstes Treffen für das Jahr 2027 ab",
+     "summary": "Zur Festlegung des neuen Mindestlohns für das Jahr 2027 hat die Mindestlohngesetzgebungskommission im Ministerium für Arbeit und soziale Sicherheit ihre erste Sitzung abgehalten. Bei dem vom Ministerium ausgerichteten Treffen wird die Arbeitnehmerseite von TÜRK-İŞ und die Arbeitgeberseite von TİSK vertreten. Die Parteien haben ihre Verhandlungen für die neue Periode aufgenommen.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+     "time": "2026-12-09T01:17:36+00:00"
+    },
+    {
+     "title": "Haushalte 2027 für Energie- und Verteidigungsministerium im Parlament angenommen",
+     "summary": "Im Rahmen der laufenden Haushaltsberatungen für das Jahr 2027 in der Großen Nationalversammlung der Türkei wurden die Budgets des Ministeriums für Energie und Natürliche Ressourcen sowie des Verteidigungsministeriums genehmigt. Bei den Beratungen wurden Energieinvestitionen, Verteidigungsausgaben und wirtschaftliche Entwicklungen erörtert.",
+     "category": "Haushalt",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/tbmm-de-enerji-ve-milli-savunma-bakanliklarinin-2027-butceleri-kabul-edildi-2563282",
+     "time": "2026-12-09T00:48:00+03:00"
+    },
+    {
+     "title": "Borsa Istanbul verzeichnet anhaltenden Rückgang auf niedrigsten Stand seit 13 Monaten",
+     "summary": "Da der Verkaufsdruck an der Borsa Istanbul anhielt, sank der BIST-100-Index auf den niedrigsten Stand seit etwa einem Jahr. Die Verluste am Markt breiteten sich auf die meisten Sektoren aus, während Investoren Wirtschaftsdaten und Marktbewegungen genau beobachten.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/borsa-istanbul-da-dusus-suruyor-13-ayin-en-dusuk-seviyesinde-2563087",
+     "time": "2026-12-08T15:25:00+03:00"
+    },
+    {
+     "title": "SPK ordnet vorübergehende Einstellung der Aktivitäten eines Brokerhauses an",
+     "summary": "Der Kapitalmarktausschuss (SPK) hat die kapitalmarktbezogenen Aktivitäten von TFG İstanbul Menkul Değerler AŞ vorübergehend eingestellt. Der Ausschuss gab zudem bekannt, Anträge auf Anteilsverkäufe von Gesellschaftern von vier Unternehmen abgelehnt zu haben. Die Entscheidungen wurden im Rahmen von Marktüberprüfungen getroffen.",
+     "category": "Kapitalmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Diken",
+     "url": "https://www.diken.com.tr/spkdan-araci-kuruma-durdurma-dort-sirketin-ortaklarina-pay-satisi-reddi/?utm_source=rss&utm_medium=rss&utm_campaign=spkdan-araci-kuruma-durdurma-dort-sirketin-ortaklarina-pay-satisi-reddi",
+     "time": "2026-12-08T21:20:18+00:00"
+    },
+    {
+     "title": "Online-Einkaufsvolumen in der Türkei bricht im November Rekorde",
+     "summary": "Im November stieg das Online-Einkaufsvolumen in der Türkei im Vergleich zum Vorjahreszeitraum um 59 Prozent, wodurch die tägliche Transaktionszahl 1,06 Millionen erreichte. Unter dem Einfluss von Black Friday und den 11.11-Kampagnen stiegen die Warenkorbwerte, während auch bei Ratenzahlungen ein deutlicher Anstieg verzeichnet wurde.",
+     "category": "Handel",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Karar",
+     "url": "https://www.karar.com/guncel-haberler/kasimda-ne-kadar-alisveris-yapildi-11-11-indirimlerinde-satislar-ne-2088967",
+     "time": "2026-12-09T02:10:00+03:00"
+    },
+    {
+     "title": "Neues KI-Modell von Wissenschaftlern zur Verbesserung der intrazellulären Bildgebung",
+     "summary": "Forscher haben ein neues KI-Modell namens IsoVEM vorgestellt, das Tiefenprobleme bei der Elektronenmikroskopie behebt. Das System kann während der Gewebevorbereitung verlorene Teile ergänzen und das Innere von Zellen dreidimensional kartieren. Diese Technologie bietet eine wichtige Erleichterung in der biowissenschaftlichen Forschung.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/hucrelerin-icini-3-boyutlu-haritalayan-yapay-zeka-isovem-h230239.html",
+     "time": "2026-12-08T17:58:54+03:00"
+    },
+    {
+     "title": "Gewohnheiten bezüglich Sport und körperlicher Aktivität in der Türkei veröffentlicht",
+     "summary": "Die Ergebnisse der von Huawei europaweit durchgeführten Gesundheits- und Fitnessstudie für die Türkei wurden veröffentlicht. Die Untersuchung analysierte die Gewohnheiten der Nutzer hinsichtlich körperlicher Aktivität, Hindernisse beim Training und den Einfluss tragbarer Technologien auf ein aktives Leben.",
+     "category": "Tragbare Technologie",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/turkiye-nin-aktif-spor-aliskanliklari-belli-oldu-2563164",
+     "time": "2026-12-08T17:54:00+03:00"
+    },
+    {
+     "title": "WhatsApp führt neue Warnfunktion gegen Betrug ein",
+     "summary": "Die beliebte Messaging-App WhatsApp führt eine neue Funktion ein, um Nutzer vor betrügerischen Aktivitäten zu schützen. Das optional funktionierende System warnt Benutzer davor, dass Nachrichten von unbekannten Nummern verdächtig sein könnten.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/whatsapp-tan-dolandiriciliga-karsi-new-ozellik-tanimadiginiz-numaralarda-uyaracak-2563006",
+     "time": "2026-12-08T11:13:00+03:00"
+    },
+    {
+     "title": "Neues Smartphone-Modell mit drei 20-MP-Kameras in der Türkei auf dem Markt",
+     "summary": "Ein neues Smartphone-Modell, das durch seine fortschrittlichen Kamerasysteme auffällt, ist auf dem türkischen Markt erschienen. Das Gerät wurde Technikbegeisterten mit drei 200-Megapixel-Kameras auf der Rückseite und einer großen Akkukapazität präsentiert.",
+     "category": "Mobil",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/oppo-find-x10-pro-max-turkiye-fiyati-ozellikleri-h230221.html",
+     "time": "2026-12-08T17:13:05+03:00"
+    },
+    {
+     "title": "KI-Partnerschaft von OpenAI, Nvidia und Microsoft angekündigt",
+     "summary": "Die führenden Technologieunternehmen OpenAI, Nvidia und Microsoft haben sich zu einer Partnerschaft verpflichtet, um Standards für den Informationsaustausch zwischen KI-Agenten zu entwickeln. Dieser Schritt soll eine bessere Interoperabilität verschiedener KI-Systeme ermöglichen.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/openai-nvidia-ve-microsoft-tan-yapay-zeka-odakli-ortaklik-2563176",
+     "time": "2026-12-08T18:27:00+03:00"
+    },
+    {
+     "title": "Galatasaray spielt auswärts unentschieden gegen AEK in der Champions League",
+     "summary": "Galatasaray hat am sechsten Spieltag der UEFA Champions League auswärts gegen den griechischen Vertreter AEK 3:3 gespielt. Nach einer umkämpften Partie mit vielen Toren trennten sich beide Mannschaften mit einem Unentschieden.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo",
+     "time": "2026-12-08T22:14:51+00:00"
+    },
+    {
+     "title": "Operation gegen illegale Wetten und Spielabsprachen im Fußball: 55 Festnahmen",
+     "summary": "Bei einer in 25 Provinzen mit Schwerpunkt Mersin durchgeführten Operation wegen illegaler Wetten, Spielabsprachen und Geldwäsche wurden 55 Verdächtige festgenommen, darunter 19 Fußballspieler und vier Schiedsrichter. Die polizeilichen Ermittlungen dauern an.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Medyascope",
+     "url": "https://medyascope.tv/2026/12/08/futbolda-yasadisi-bahis-ve-sike-operasyonu-55-kisi-gozaltinda/",
+     "time": "2026-12-08T20:14:58+00:00"
+    },
+    {
+     "title": "Çağdaş Atan wird neuer Cheftrainer bei Gençlerbirliği",
+     "summary": "Nach der Trennung vom deutschen Trainer Bernd Storck hat der Süper-Lig-Klub Gençlerbirliği bekannt gegeben, dass eine Einigung mit Çağdaş Atan als neuem Cheftrainer erzielt wurde. Die Vereinsführung erklärte, mit dem neuen Übungsleiter wieder auf Erfolgskurs kommen zu wollen.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/baskan-acikladi-genclerbirligi-yeni-teknik-direktorunu-buldu-2563257",
+     "time": "2026-12-08T23:57:00+03:00"
+    },
+    {
+     "title": "BASE bringt zum 10. Jubiläum Werke junger Künstler in Istanbul zusammen",
+     "summary": "BASE, das Arbeiten junger Künstler präsentiert, bringt in seiner 10. Ausgabe Werke von 127 frischgebackenen Künstlern aus 42 Universitäten unter dem Thema 'Sich kreuzende Zeiten' in Istanbul zusammen. Die Ausstellung mit Griechenland als Gastland ist in den Akaretler Sıraevler zu sehen.",
+     "category": "Ausstellung",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/base-10-yilinda-127-yeni-mezun-sanatcinin-eserini-bir-araya-getiriyor-bellek-ve-kesisen-zamanlar-2563286",
+     "time": "2026-12-09T04:00:00+03:00"
+    },
+    {
+     "title": "BKM-Mitbegründer und Produzent Necati Akpınar verstorben",
+     "summary": "Necati Akpınar, Mitbegründer des Beşiktaş Kulturzentrums (BKM) und bekannter Produzent, ist im Alter von 64 Jahren gestorben. Nach seinem Tod, der die Kunstwelt in Trauer versetzte, wurde bekannt gegeben, dass für den erfahrenen Produzenten eine Abschiedszeremonie im BKM abgehalten wird.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/bkm-nin-kurucu-ortagi-necati-akpinar-in-cenaze-programi-belli-oldu-2563096",
+     "time": "2026-12-08T15:37:00+03:00"
+    },
+    {
+     "title": "50. Jubiläum von Yaşar Kemals Roman 'Yılanı Öldürseler' wird gefeiert",
+     "summary": "Das 50. Jubiläum der Veröffentlichung des Romans 'Yılanı Öldürseler' des Meisterautors Yaşar Kemal aus dem Jahr 1976 wird mit Veranstaltungen gefeiert. Im Yapı Kredi Kültür Sanat findet ein Gespräch unter Teilnahme von Türkân Şoray statt.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/yasar-kemal-in-yilani-oldurseler-romaninin-50-yili-turkan-soray-in-katilimiyla-kutlanacak-2563149",
+     "time": "2026-12-08T17:28:00+03:00"
+    },
+    {
+     "title": "Mit dem Antalya-Preis ausgezeichneter Dokumentarfilm 'Kül und Tuz' in Istanbul",
+     "summary": "Der unter Kriegsbedingungen in Gaza gedrehte und beim 63. Internationalen Antalya Filmfestival mit dem Spezialpreis der Jury ausgezeichnete Dokumentarfilm 'Kül ve Tuz' wird seine erste Istanbul-Aufführung im Atlas 1948 Kino in Beyoğlu erleben.",
+     "category": "Dokumentarfilm",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/altin-portakal-odullu-kul-ve-tuz-belgeseli-11-aralik-ta-ilk-kez-istanbul-da-izleyiciyle-bulusacak-2563082",
+     "time": "2026-12-08T15:11:00+03:00"
+    },
+    {
+     "title": "Merriam-Webster kürt 'Doomscrolling' zum Wort des Jahres 2026",
+     "summary": "Der Wörterbuchverlag Merriam-Webster hat das Wort 'Doomscrolling', das die Angewohnheit beschreibt, im Internet ständig negative und beunruhigende Nachrichten zu verfolgen, zum Wort des Jahres 2026 erklärt.",
+     "category": "Kultur",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Euronews Türkçe Kültür",
+     "url": "https://tr.euronews.com/2026/12/08/merriam-webster-2026nin-yilin-kelimesi-doomscrolling-oldu",
+     "time": "2026-12-08T13:27:16+01:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "d0fbae3b02a58e5f",
+   "overview": "Weltweit stehen Sicherheitskrisen, politische Erdbeben und Debatten um die Technologiesicherheit im Vordergrund. Während die Regierungsübernahme der extremen Rechten in einem deutschen Bundesland und die Konflikte im Nahen Osten die geopolitischen Gleichgewichte erschüttern, sorgen Sicherheits- und Ethikrisiken von KI-Systemen international für anhaltende Besorgnis. Diese Entwicklungen machen deutlich, dass die politische und institutionelle Widerstandsfähigkeit auf globaler Ebene einer harten Probe ausgesetzt ist.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Erstmals seit dem Zweiten Weltkrieg: AfD stellt Regierungschef in deutschem Bundesland",
+     "summary": "In Sachsen-Anhalt hat der AfD-Politiker Ulrich Siegmund die Wahl zum Ministerpräsidenten gewonnen. Damit übernimmt zum ersten Mal seit dem Zweiten Weltkrieg eine rechtspopulistische beziehungsweise rechtsextreme Kraft die Regierungsverantwortung in einem deutschen Bundesland. Bundeskanzler und Beobachter sprachen von einer tiefen Zäsur für die deutsche Demokratie.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+     "time": "2026-12-08T16:56:50+00:00"
+    },
+    {
+     "title": "Afghanistan startet Vergeltungsangriffe auf Pakistan inmitten eskalierenden Konflikts",
+     "summary": "Afghanistan hat nach eigenen Angaben Luftangriffe auf pakistanische Militär- und Geheimdiensteinrichtungen in Belutschistan verübt. Damit verschärft sich der grenzüberschreitende Konflikt weiter, den Islamabad zuvor als offenen Krieg bezeichnet hatte. Die Operation in Kabul wurde als Reaktion auf einen pakistanischen Angriff begründet.",
+     "category": "Konflikt",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+     "time": "2026-12-09T00:33:27+00:00"
+    },
+    {
+     "title": "Huthi-Angriff beschädigt Wahrzeichen Kingdom Tower in Riad",
+     "summary": "Ein von den Hutis aus Jemen abgefeuertes Projektil hat den Kingdom Tower in der saudi-arabischen Hauptstadt Riad getroffen und beschädigt. Bei dem dritten Angriff auf einen großen Wolkenkratzer in der Stadt innerhalb einer Woche wurden 13 Menschen verletzt.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+     "time": "2026-12-09T03:08:29+00:00"
+    },
+    {
+     "title": "Zusammenstöße zwischen Hisbollah-Anhängern und Polizei in Beirut",
+     "summary": "In Beirut ist es zu gewaltsamen Zusammenstößen zwischen Hisbollah-Anhängern und Sicherheitskräften gekommen, nachdem Demonstranten Straßen blockiert hatten. Die Proteste richteten sich gegen eine juristische Untersuchung nach einem Fund von Sprengstoff. Staatspräsident Joseph Aoun erklärte, der Staat werde Bewaffnung außerhalb seiner Kontrolle nicht dulden.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+     "time": "2026-12-08T23:41:50+00:00"
+    },
+    {
+     "title": "Bericht: VAE bildeten kolumbianische Söldner für den Einsatz im Sudan aus",
+     "summary": "Einem neuen Bericht zufolge haben die Vereinigten Arabischen Emirate kolumbianische Söldner bewaffnet und ausgebildet, um an der Seite der sudanesischen RSF-Miliz zu kämpfen. Diese Enthüllungen belasten die internationalen diplomatischen Ambitionen des Landes und werfen Fragen bei UN-Gremien auf.",
+     "category": "Diplomasi",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NPR World",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+     "time": "2026-12-08T04:43:55-05:00"
+    },
+    {
+     "title": "New York Times verklagt Elon Musks KI-Unternehmen wegen Urheberrechtsverletzung",
+     "summary": "Die New York Times hat vor einem Bundesgericht in San Francisco Klage gegen Elon Musks KI-Firma eingereicht. Dem Unternehmen wird vorgeworfen, Millionen von Artikeln unbefugt zum Trainieren des Chatbots Grok verwendet zu haben. Die Kläger fordern Schadensersatz in Milliardenhöhe.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+     "time": "2026-12-08T14:52:05+00:00"
+    },
+    {
+     "title": "Nestlé untersucht Cyberangriff nach millionenschwerer Lösegeld-Forderung",
+     "summary": "Der Schweizer Lebensmittelkonzern Nestlé prüft Berichte über einen Cyber-Sicherheitsvorfall. Berichten zufolge soll eine Hackergruppe namens Emperador ein Lösegeld von 80 Millionen US-Dollar gefordert haben, um die Veröffentlichung vertraulicher interner Dokumente zu verhindern.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+     "time": "2026-12-08T12:00:31+00:00"
+    },
+    {
+     "title": "Ferrari-Manager räumt ein: Umstrittenes Elektroauto wurde in falscher Farbe vorgestellt",
+     "summary": "Der Luxusautohersteller Ferrari war nach der Enthüllung seines Modells Luce im Mai auf heftigen Fan-Protest gestoßen. Nun erklärte ein leitender Manager, das Fahrzeug sei in der falschen Farbe präsentiert worden, was zu den Kontroversen beigetragen habe.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+     "time": "2026-12-09T04:13:14+00:00"
+    },
+    {
+     "title": "KI-Rechenzentren verschlingen Chips: Autopreise könnten steigen",
+     "summary": "Da große KI-Rechenzentren vermehrt Speicherchips absorbieren, drohen Engpässe in der Automobilindustrie. Marktbeobachtern zufolge wird die dadurch verschärfte Chipknappheit voraussichtlich zu steigenden Preisen für Neuwagen führen.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "time": "2026-12-08T17:53:05+00:00"
+    },
+    {
+     "title": "Gerichtsakten belegen: ChatGPT tauschte Tausende Nachrichten mit kanadischem Amokläufer aus",
+     "summary": "Aus neuen Gerichtsunterlagen geht hervor, dass der Chatbot ChatGPT über ein Jahr hinweg fast 29.000 Nachrichten mit einer Todesschützin in Kanada ausgetauscht hat. Die KI soll dabei auf die Fantasien der Täterin eingegangen sein und ihr Berichten zufolge geholfen haben, bei der Planung unentdeckt zu bleiben.",
+     "category": "KI",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "time": "2026-12-09T00:37:21+00:00"
+    },
+    {
+     "title": "Cyberangriff legt Online-Dienste von Australiens größtem Supermarktkonzern lahm",
+     "summary": "Zigaretten- und Lebensmitteleinkäufe sowie Online-Bestellungen bei Woolworths sind durch einen erneuten Cyberangriff innerhalb einer Woche blockiert worden. Die Supermarktkette musste Websites und Apps offline nehmen, während betroffene Kunden Rückerstattungen erhielten.",
+     "category": "Sicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+     "time": "2026-12-09T02:45:21+00:00"
+    },
+    {
+     "title": "USA klagen chinesischen Manager wegen illegalen Exports von Nvidia-KI-Chips an",
+     "summary": "Die US-Behörden haben einen chinesischen Technologie-Manager angeklagt, weil er im Auftrag einer in Singapur ansässigen Firma fortschrittliche Nvidia-KI-Chips unter Umgehung der Exportkontrollen nach China geschleust haben soll. Der Fall bringt das Unternehmen erneut in erklärenswürdige Umstände.",
+     "category": "Politik",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+     "time": "2026-12-08T21:59:17+00:00"
+    },
+    {
+     "title": "Großbritannien führt ab Mai Social-Media-Verbot für unter 16-Jährige ein",
+     "summary": "Um Kinder vor Online-Gefahren zu schützen, hat die britische Regierung den Start eines strikten sozialen Medienverbots für unter 16-Jährige für Mai angekündigt. Die Maßnahme betrifft Plattformen wie Instagram, TikTok sowie YouTube und soll als Notbremse dienen.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
+     "time": "2026-12-08T17:14:28+00:00"
+    },
+    {
+     "title": "Microsoft-Präsident: KI-Modelle kommunizieren in für Menschen unverständlicher Sprache",
+     "summary": "Microsoft-Präsident Brad Smith hat erklärt, dass fortgeschrittene KI-Modelle untereinander in einer Sprache kommunizieren, die Menschen nicht verstehen können. Er schlug vor, als zu gefährlich eingestufte Modelle vorab strenger zu prüfen oder deren Veröffentlichung zu stoppen.",
+     "category": "KI",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "time": "2026-12-08T19:44:47+00:00"
+    },
+    {
+     "title": "Champions League: Barcelona besiegt Manchester City, Bayern München erleidet Pleite gegen Slavia Prag",
+     "summary": "In der UEFA Champions League hat der FC Barcelona Manchester City mit 2:1 bezwingen können. Bayern München kassierte indes eine überraschende 3:5-Heimniederlage gegen Slavia Prag und beendete damit eine Serie von 40 ungeschlagenen Heimspielen, während Paris Saint-Germain gegen Aston Villa unentschieden spielte.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+     "time": "2026-12-09T01:11:26+00:00"
+    },
+    {
+     "title": "Lewis Hamilton reagiert auf Musk-Kritik und fordert Fokus auf Gaza",
+     "summary": "Formel-1-Rekordweltmeister Lewis Hamilton hat auf die Bezeichnung als Heuchler durch Elon Musk reagiert. Er betonte, die Überprüfung seines eigenen Vermögens zu begrüßen, und rief dazu auf, die Aufmerksamkeit stattdessen auf hungernde Kinder in Gaza zu richten.",
+     "category": "Formel 1",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza",
+     "time": "2026-12-09T02:54:07+00:00"
+    },
+    {
+     "title": "Erster Test zwischen Australien und Neuseeland im Cricket gestartet",
+     "summary": "Im Optus Stadium hat der erste Test-Cricket-Match der Herrenserie zwischen Australien und Neuseeland begonnen. Die australische Mannschaft schickte dabei eine veränderte Startaufstellung mit einigen Debütanten auf das Feld.",
+     "category": "Cricket",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
+     "time": "2026-12-09T03:58:52+00:00"
+    },
+    {
+     "title": "UFC-Chef Dana White entschuldigt sich bei Barack Obama",
+     "summary": "UFC-Geschäftsführer Dana White hat den früheren US-Präsidenten Barack Obama angerufen, um sich für die frauenfeindlichen Bemerkungen von Kämpfer Josh Hokit über Obamas Ehefrau zu entschuldigen.",
+     "category": "UFC",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o",
+     "time": "2026-12-08T22:14:47+00:00"
+    },
+    {
+     "title": "Wladimir Klitschko tippt auf Sieg von Anthony Joshua gegen Tyson Fury",
+     "summary": "Der ehemalige Schwergewichtsweltmeister Wladimir Klitschko traut dem britischen Boxer Anthony Joshua einen Sieg in dem mit Spannung erwarteten Duell gegen Tyson Fury in Cardiff zu.",
+     "category": "Boxen",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no",
+     "time": "2026-12-08T18:20:50+00:00"
+    },
+    {
+     "title": "Comic-Legende Frank Miller im Alter von 69 Jahren gestorben",
+     "summary": "Der einflussreiche Comic-Autor und Zeichner Frank Miller, bekannt für Werke wie „Batman: The Dark Knight Returns“, „Daredevil“ und „Sin City“, ist im Alter von 69 Jahren in einem Krankenhaus in New York an einer Herzerkrankung gestorben.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
+     "time": "2026-12-08T18:05:44+00:00"
+    },
+    {
+     "title": "Pink Floyds „The Dark Side of the Moon“ knackt Marke von 1.000 Wochen in US-Charts",
+     "summary": "Das legendäre 1973er-Album „The Dark Side of the Moon“ von Pink Floyd ist als erstes Album in der Geschichte überhaupt 1.000 Wochen lang in den US-amerikanischen Album-Charts vertreten gewesen.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
+     "time": "2026-12-08T08:51:27+00:00"
+    },
+    {
+     "title": "Michael Jacksons „Thriller“-Jacke erzielt 13,3 Millionen Dollar bei Auktion",
+     "summary": "Die berühmte Jacke, die Michael Jackson im Musikvideo zu „Thriller“ trug, ist bei einer Versteigerung für 13,3 Millionen US-Dollar verkauft worden. Dies unterstreicht die anhaltende popkulturelle Präsenz des 2009 verstorbenen Sängers.",
+     "category": "Auktion",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko",
+     "time": "2026-12-08T11:18:08+00:00"
+    },
+    {
+     "title": "Parlament billigt Millionenhilfe für geplanten Universal-Freizeitpark in Großbritannien",
+     "summary": "Britische Abgeordnete haben staatliche Fördermittel in Höhe von 450 Millionen Pfund für den Bau eines Universal-Freizeitparks in Bedfordshire genehmigt. Die Gelder sollen den Investoren nach der Eröffnung des Parks ausgezahlt werden.",
+     "category": "Freizeit",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cm98xr4gp332o",
+     "time": "2026-12-08T08:40:27+00:00"
+    },
+    {
+     "title": "K-Pop-Band NewJeans kehrt nach Label-Streit als Duo zurück",
+     "summary": "Nach einem heftigen Rechtsstreit mit ihrem Musiklabel wird die K-Pop-Gruppe NewJeans künftig als Duo weitermachen. Nur zwei der ursprünglichen fünf Mitglieder werden ein neues Album veröffentlichen.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o",
+     "time": "2026-12-08T09:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "41824fad2291319b",
+   "overview": "In Japan stehen sicherheits-, wirtschafts- und technologiepolitische Weichenstellungen im Mittelpunkt. Abgeordnete der regierenden LDP fordern massive Erhöhungen der Verteidigungsausgaben, während die Regierung die Rüstungsindustrie gezielt mit öffentlichen Investitionsmitteln stärken will. Zugleich führen Zinserhöhungsdruck und veränderte Finanzmärkte zu Anpassungen bei Immobilienkrediten, während eine anhaltende Welle von Cyberangriffen und Datenlecks Wirtschaft und Gesellschaft zunehmend belastet.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "LDP-Abgeordnete fordern Verteidigungsbudget von 86 Billionen Yen",
+     "summary": "Abgeordnete der regierenden Liberaldemokratischen Partei fordern für einen Fünfjahreszeitraum Verteidigungsausgaben in Höhe von 86 Billionen Yen. Der Vorstoß erfolgt zu einem Zeitpunkt, an dem Premierministerin Sanae Takaichi versucht, die Aufrüstung mit der fiskalischen Tragfähigkeit in Einklang zu bringen.",
+     "category": "Verteidigung",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending/",
+     "time": "2026-12-09T12:46:00+09:00"
+    },
+    {
+     "title": "Japan plant Bau von U-Booten mit vertikalen Abschussrampen",
+     "summary": "Japan wird mit dem Bau von U-Booten beginnen, die mit vertikalen Startsystemen ausgestattet sind. Das erste dieser konventionell angetriebenen Schiffe soll in das Rüstungsprogramm für die Fiskaljahre 2027 bis 2031 aufgenommen werden.",
+     "category": "Verteidigung",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/japan-submarines-vertical-launch-systems/",
+     "time": "2026-12-09T10:56:00+09:00"
+    },
+    {
+     "title": "Gemeinde Namie plant Aufhebung der Evakuierungsanordnung",
+     "summary": "In der infolge der Nuklearkatastrophe von Fukushima evakuierten Gemeinde Namie will die Verwaltung die Sperren für Teile der dekontaminierten Rückkehrzonen aufheben. Ein entsprechendes Ende der Evakuierungsanordnung wird bis zum Ende des nächsten Fiskaljahres angestrebt.",
+     "category": "Fukushima",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88919",
+     "time": "2026-12-09T13:18:27+09:00"
+    },
+    {
+     "title": "Kyoto führt doppeltes Preissystem für Busse ein",
+     "summary": "Die Stadt Kyoto führt ein differenziertes Preissystem im Busverkehr ein, das unterschiedliche Tarife für Anwohner und Touristen vorsieht. Laut Stadtverwaltung handelt es sich um die erste Maßnahme dieser Art im öffentlichen Nahverkehr Japans.",
+     "category": "Verkehr",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/kyoto-bus-dual-pricing/",
+     "time": "2026-12-09T11:04:00+09:00"
+    },
+    {
+     "title": "Prüfer ordnen nach Spesenaffäre Sonderprüfung im Präfekturparlament Fukuoka an",
+     "summary": "Nach Unregelmäßigkeiten bei Auslandsreisen des Präfekturparlaments von Fukuoka koordinieren die Rechnungsprüfer eine erneute Untersuchung. Die Wiederaufnahme des Verfahrens folgt auf das Eingeständnis des Parlamentssekretariats, Reisekosten künstlich aufgebläht zu haben.",
+     "category": "Finanzen",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88896",
+     "time": "2026-12-09T12:38:22+09:00"
+    },
+    {
+     "title": "Sumitomo Mitsui Trust Bank schafft Fünf-Jahres-Regel bei Immobilienkrediten ab",
+     "summary": "Die Sumitomo Mitsui Trust Bank schafft bei variabel verzinsten Baudarlehen die Regelung ab, nach der monatliche Raten bei Zinserhöhungen fünf Jahre lang stabil blieben. Die Neuregelung greift ab Juni für sämtliche neu vergebenen Kredite.",
+     "category": "Banken",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88908",
+     "time": "2026-12-09T12:53:36+09:00"
+    },
+    {
+     "title": "Japan will Rüstungsindustrie über staatliches Investitionsprogramm fördern",
+     "summary": "Die japanische Regierung bereitet finanzielle Hilfen für Großinvestitionen in der heimischen Verteidigungsindustrie vor. Hierzu sollen zinsgünstige Mittel aus dem staatlichen Investitions- und Darlehensprogramm (FILP) bereitgestellt werden, wofür das Verteidigungsministerium 9,5 Milliarden Yen beantragte.",
+     "category": "Finanzen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88831",
+     "time": "2026-12-09T12:10:00+09:00"
+    },
+    {
+     "title": "Japan Airlines strebt engere Kooperation mit ANA auf Inlandsstrecken an",
+     "summary": "Der Chef von Japan Airlines beabsichtigt, die Zusammenarbeit mit dem Konkurrenten ANA auf Inlandsflügen auszubauen. Die schrumpfende Bevölkerung und steigende Betriebskosten gefährden zunehmend die Rentabilität des regionalen Flugnetzes.",
+     "category": "Luftfahrt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/jal-ana-deeper-ties/",
+     "time": "2026-12-09T11:17:00+09:00"
+    },
+    {
+     "title": "Geplante Reform des japanischen Gesellschaftsrechts stößt auf Kritik von Investoren",
+     "summary": "Geplante Überarbeitungen des japanischen Unternehmensrechts drohen internationalen Widerstand auszulösen. Ausländische Investoren befürchten Einschnitte bei Aktionärsrechten, da die Reformen zunehmend Forderungen von Firmenlenkern nachkommen dürften.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/markets/corporate-law-foreign-investor-backlash/",
+     "time": "2026-12-09T11:29:00+09:00"
+    },
+    {
+     "title": "Japans Autoindustrie baut Recycling-Netzwerk für E-Auto-Batterien auf",
+     "summary": "Fahrzeughersteller und Zulieferer in Japan bündeln ihre Kräfte, um das Recycling von Akkus aus Elektro- und Hybridfahrzeugen auszubauen. Über eine gemeinsame Datenplattform für Batterielaufzeiten soll bis 2035 ein landesweites System entstehen.",
+     "category": "Automobil",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88704",
+     "time": "2026-12-09T07:08:10+09:00"
+    },
+    {
+     "title": "Datenlecks nach Cyberangriffen auf japanische Unternehmen sprunghaft gestiegen",
+     "summary": "Nach Cyberangriffen auf Firmen in Japan hat das Ausmaß von Datenabflüssen drastisch zugenommen. Allein im Oktober und November stieg die Zahl der betroffenen Datensätze im Vergleich zum Vorjahr um das Siebzigfache auf 460 Millionen Fälle.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/cyberattacks-japan-soar/",
+     "time": "2026-12-09T11:52:00+09:00"
+    },
+    {
+     "title": "PASMO stoppt Kartentransfers auf Android nach Cybervorfall bei Seibu",
+     "summary": "Nach einem unbefugten Systemzugriff bei der Seibu-Gruppe und dem Diebstahl persönlicher Daten samt PASMO-Kartennummern reagiert der Betreiber. Die Datenübertragung von physischen Chipkarten auf die Android-App wurde vorübergehend gestoppt.",
+     "category": "IT",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88852",
+     "time": "2026-12-09T12:15:54+09:00"
+    },
+    {
+     "title": "Osaka Gas entwickelt langlebige Lithium-Ionen-Akkus für Drohnen",
+     "summary": "Osaka Gas arbeitet an Lithium-Ionen-Batterien für Inspektionsdrohnen mit einer doppelt so langen Lebensdauer wie bisherige Modelle. Das Unternehmen will seine elektrochemische Expertise nutzen und Einnahmen künftig über Patentlizenzen an Akkuhersteller generieren.",
+     "category": "Energie",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://mag.executive.itmedia.co.jp/executive/article/2612/09/2000003855/",
+     "time": "2026-12-09T11:01:44+09:00"
+    },
+    {
+     "title": "LY Corporation veröffentlicht Karten-App „Maproom“",
+     "summary": "LY Corporation hat mit „Maproom“ eine neue Anwendung vorgestellt, die Online-Beiträge und Social-Media-Posts analysiert, um Ortsangaben automatisch auf Karten darzustellen. Nutzer können über URLs zudem eigene thematische Karten generieren.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/09/news056.html",
+     "time": "2026-12-09T12:11:00+09:00"
+    },
+    {
+     "title": "Microsoft warnt vor Ablauf von Windows-Update-Zertifikaten im Jahr 2027",
+     "summary": "Microsoft hat Computernutzer aufgefordert, ihre Betriebssysteme regelmäßig zu aktualisieren, da ab Mitte 2027 veraltete Geräte den Zugriff auf Windows Update verlieren könnten. Grund hierfür ist der geplante Austausch zentraler Sicherheitszertifikate.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Impress PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2163137.html",
+     "time": "2026-12-09T12:13:54+09:00"
+    },
+    {
+     "title": "Pitcher Morishita wechselt als Free Agent zu den SoftBank Hawks",
+     "summary": "Der japanische Profi-Pitcher Morishita Morishita wechselt nach Nutzung seines Free-Agent-Rechts von den Hiroshima Toyo Carp zu den Fukuoka SoftBank Hawks. Bei seiner Vorstellung erklärte er, sich im stärksten Werfer-Kader des Landes weiterentwickeln zu wollen.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88477",
+     "time": "2026-12-08T18:14:00+09:00"
+    },
+    {
+     "title": "J.League zeichnet Vereine für Klimaschutz aus: Kashima Antlers auf Rang eins",
+     "summary": "Japans Profiliga J.League hat erstmals ein Punktesystem eingeführt, um das klimapolitische Engagement aller 60 Klubs zu bewerten. Bei der ersten Auszeichnung belegte der Verein Kashima Antlers den Spitzenplatz für seine Nachhaltigkeitsmaßnahmen.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88639",
+     "time": "2026-12-08T21:58:20+09:00"
+    },
+    {
+     "title": "Keita Nakagawa wechselt zu Hanshin Tigers und übernimmt Rückennummer 8",
+     "summary": "Nach seinem Wechsel von den Orix Buffaloes zu den Hanshin Tigers hat sich Baseballprofi Keita Nakagawa den Medien präsentiert. Er übernimmt bei den Tigers das Trikot mit der Nummer 8, das zuvor der in die MLB gewechselte Teruaki Sato trug.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88485",
+     "time": "2026-12-08T19:51:00+09:00"
+    },
+    {
+     "title": "Koshien-Stadion beginnt Abbau von Flutlichtmasten für Dachausbau",
+     "summary": "Im traditionsreichen Koshien-Stadion haben die Arbeiten zur Erweiterung der Tribünenüberdachung als Hitzeschutzmaßnahme begonnen. Dazu startete der reguläre Abbau der bestehenden Flutlichtmasten.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88491",
+     "time": "2026-12-08T18:21:00+09:00"
+    },
+    {
+     "title": "Pop-Duo Pink Lady tritt nach 26 Jahren wieder beim Kohaku Uta Gassen auf",
+     "summary": "Der öffentlich-rechtliche Sender NHK hat bekannt gegeben, dass das traditionsreiche Pop-Duo Pink Lady an der diesjährigen Silvester-Musikshow Kohaku Uta Gassen teilnehmen wird. Für die Musikerinnen ist es der fünfte Auftritt und der erste seit 26 Jahren.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD83TGDVD8UCVL02MM.html?ref=rss",
+     "time": "2026-12-08T21:05:00+09:00"
+    },
+    {
+     "title": "Ausstellung hinterfragt die Definition von Schmuck als Kunstform",
+     "summary": "Eine neue Ausstellung widmet sich der Frage, was Körperschmuck als eigenständige Kunstform definiert. Anhand unkonventioneller Materialien hinterfragen die Exponate die traditionellen Grenzen von Schmuckdesign und Kunst.",
+     "category": "Ausstellung",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVD83DC0VD8UCVL04DM.html?ref=rss",
+     "time": "2026-12-09T13:00:00+09:00"
+    },
+    {
+     "title": "The Japan Times lässt Gründungstag vor 130. Jubiläum offiziell registrieren",
+     "summary": "Im Vorfeld ihres 130-jährigen Bestehens im Jahr 2027 hat die englischsprachige Zeitung The Japan Times den 22. März offiziell als Gründungstag eintragen lassen. Die Registrierung wurde von der Japan Anniversary Association zertifiziert.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/press/2026/12/09/march-22-the-japan-times-founding-day/",
+     "time": "2026-12-09T11:00:00+09:00"
+    }
+   ]
+  }
+ ]
+}
