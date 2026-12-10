@@ -1,43 +1,7 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-10T06:23+01:00",
+ "updatedAt": "2026-12-10T07:23+01:00",
  "countries": {
-  "world": [
-   {
-    "time": "2026-12-10T04:31:44+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-    "importance": 2,
-    "text": {
-     "tr": "Avustralya'da yaşanan siber saldırılar ve veri ihlallerinden en az 14 şirket etkilendi.",
-     "de": "Mindestens 14 australische Unternehmen sind von einer neuen Welle von Cyberangriffen betroffen."
-    }
-   }
-  ],
-  "tr": [
-   {
-    "time": "2026-12-10T07:56:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Brezilya'nın Minas Gerais eyaletinde yüksek gerilim hattı kulesinin çökmesi sonucu 6 işçi hayatını kaybetti.",
-     "de": "In Brasilien sind bei einem Einsturz eines Hochspannungsmastens sechs Arbeiter ums Leben gekommen."
-    }
-   }
-  ],
-  "jp": [
-   {
-    "time": "2026-12-10T13:58:00+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
-    "importance": 2,
-    "text": {
-     "tr": "Asikaga olayında yeniden yargılanarak beraat eden Toshikazu Sugaya 80 yaşında hayatını kaybetti.",
-     "de": "Toshikazu Sugaya, der im Asikaga-Fall freigesprochen wurde, ist im Alter von 80 Jahren gestorben."
-    }
-   }
-  ],
   "de": [
    {
     "time": "2026-12-10T05:36:00+01:00",
@@ -70,6 +34,16 @@
     }
    },
    {
+    "time": "2026-12-10T05:33:21+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun 2029 yılında hayata geçirilmesi planlanan yasal çerçevesi üzerinde uzlaştı.",
+     "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll."
+    }
+   },
+   {
     "time": "2026-12-10T04:21:15+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
@@ -77,6 +51,72 @@
     "text": {
      "tr": "FBI Başkanı sürpriz bir ziyaretle Moskova'ya giderek Rus mevkidaşıyla görüştü ve Rusya'nın güneyindeki saldırılarda ölü ve yaralılar olduğu bildirildi.",
      "de": "Der FBI-Chef reiste überraschend nach Moskau, traf seinen russischen Amtskollegen, und Behörden meldeten Tote und Verletzte bei Angriffen im Süden Russlands."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-10T09:09:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013274/gazze-de-firtina-nedeniyle-2-bina-coktu-1-i-cocuk-2-filistinli-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Gazze'de fırtına nedeniyle hasarlı iki binanın çökmesi sonucu 1'i çocuk 2 Filistinli yaşamını yitirdi.",
+     "de": "In Gaza sind infolge eines Sturms zwei beschädigte Gebäude eingestürzt, wobei ein Kind und ein weiterer Mensch starben."
+    }
+   },
+   {
+    "time": "2026-12-10T04:31:44+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da yaşanan siber saldırılar ve veri ihlallerinden en az 14 şirket etkilendi.",
+     "de": "Mindestens 14 australische Unternehmen sind von einer neuen Welle von Cyberangriffen betroffen."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-10T15:08:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, Hokkaido Shimbun gazetecisi Yuki Imai'nin gözaltı süresini 13 Mart'a kadar uzattı.",
+     "de": "Russland hat die Haftzeit des japanischen Journalisten Yuki Imai bis mindestens 13. März verlängert."
+    }
+   },
+   {
+    "time": "2026-12-10T14:14:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da LDP, gelire dayalı destek ödemelerinin 2029'dan itibaren kişi başı yıllık 10 bin yeni kadar olmasını öngören taslağı onayladı.",
+     "de": "Die LDP hat in Japan die Grundzüge einer einkommensabhängigen Unterstützung von bis zu 100.000 Yen pro Person ab 2029 gebilligt."
+    }
+   },
+   {
+    "time": "2026-12-10T13:58:00+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
+    "importance": 2,
+    "text": {
+     "tr": "Asikaga olayında yeniden yargılanarak beraat eden Toshikazu Sugaya 80 yaşında hayatını kaybetti.",
+     "de": "Toshikazu Sugaya, der im Asikaga-Fall freigesprochen wurde, ist im Alter von 80 Jahren gestorben."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-10T07:56:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Brezilya'nın Minas Gerais eyaletinde yüksek gerilim hattı kulesinin çökmesi sonucu 6 işçi hayatını kaybetti.",
+     "de": "In Brasilien sind bei einem Einsturz eines Hochspannungsmastens sechs Arbeiter ums Leben gekommen."
     }
    }
   ]
@@ -114,6 +154,16 @@
     }
    },
    {
+    "time": "2026-12-10T05:33:21+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun 2029 yılında hayata geçirilmesi planlanan yasal çerçevesi üzerinde uzlaştı.",
+     "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll."
+    }
+   },
+   {
     "time": "2026-12-10T04:21:15+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
@@ -138,6 +188,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-10T09:09:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013274/gazze-de-firtina-nedeniyle-2-bina-coktu-1-i-cocuk-2-filistinli-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Gazze'de fırtına nedeniyle hasarlı iki binanın çökmesi sonucu 1'i çocuk 2 Filistinli yaşamını yitirdi.",
+     "de": "In Gaza sind infolge eines Sturms zwei beschädigte Gebäude eingestürzt, wobei ein Kind und ein weiterer Mensch starben."
+    }
+   },
+   {
     "time": "2026-12-10T04:31:44+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
@@ -149,6 +209,26 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-10T15:08:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, Hokkaido Shimbun gazetecisi Yuki Imai'nin gözaltı süresini 13 Mart'a kadar uzattı.",
+     "de": "Russland hat die Haftzeit des japanischen Journalisten Yuki Imai bis mindestens 13. März verlängert."
+    }
+   },
+   {
+    "time": "2026-12-10T14:14:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89402",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da LDP, gelire dayalı destek ödemelerinin 2029'dan itibaren kişi başı yıllık 10 bin yeni kadar olmasını öngören taslağı onayladı.",
+     "de": "Die LDP hat in Japan die Grundzüge einer einkommensabhängigen Unterstützung von bis zu 100.000 Yen pro Person ab 2029 gebilligt."
+    }
+   },
    {
     "time": "2026-12-10T13:58:00+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -165,34 +245,76 @@
   "https://mainichi.jp/articles/20261203/k00/00m/040/178000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/113000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/050/127000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/008000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/109000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/110000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/112000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/140000c",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89402",
   "https://news.web.nhk/newsweb/na/nd-20261210de89457",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89540",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89574",
+  "https://tr.euronews.com/2026/12/10/almanyada-organ-bagisi-icin-yeni-donem-itiraz-etmeyenler-bagisci-sayilacak",
+  "https://tr.euronews.com/2026/12/10/bagirsak-bakterilerinin-dnada-biraktigi-izler-kanser-riskini-ortaya-cikarabilir",
   "https://tr.euronews.com/2026/12/10/gayrimenkul-yatirimcilari-icin-avrupa-sehirleri-uzmanlara-gore-one-cikan-adresler",
+  "https://tr.euronews.com/2026/12/10/kolombiya-cumhurbaskaninin-helikopterine-iha-saldirisi-bir-kisi-oldu",
+  "https://tr.euronews.com/2026/12/10/pinterestin-2027-seyahat-trendleri-apprenticetrips-ve-detourcore-one-cikiyor",
+  "https://tr.euronews.com/2026/12/10/yogun-sis-avrupada-acil-elektrik-fiyatini-mwh-basina-15-bin-avroya-cikardi",
+  "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619",
+  "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856",
+  "https://www.dw.com/tr/fransa-da-aşırı-sağ-iktidara-yaklaşıyor-le-pen-için-hazırlık-başladı/a-80177214",
+  "https://www.dw.com/tr/i̇srail-de-netanyahu-iktidarı-bugün-son-mu-bulacak/a-80177720",
+  "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning",
   "https://www.evrensel.net/haber/6013267/adana-da-balikcilarin-agina-erkek-cesedi-takildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013268/akp-darica-da-istifalar-pes-pese-yonetimden-ayrilanlarin-sayisi-3-e-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013269/bursa-da-oto-galeriye-silahli-saldiri?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013270/gazze-de-yagis-sonrasi-cadir-kamplari-sular-altinda-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013272/cankiri-devlet-hastanesinin-maliyeti-4-e-katlandi-44-milyarlik-yeni-ihale-akp-li-muteahhide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013273/artvin-de-tunel-girisinde-heyelan-yol-tek-seritten-ulasima-acildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013274/gazze-de-firtina-nedeniyle-2-bina-coktu-1-i-cocuk-2-filistinli-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/afd-will-alle-rundfunkstaatsvertraege-kuendigen-bsw-macht-mit-accg-201761950.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/tv-kritik-maischberger-wie-weiter-nach-sachsen-anhalt-accg-201761849.html",
+  "https://www.faz.net/aktuell/gesellschaft/wetter-in-deutschland-schnee-in-den-alpen-dauerregen-im-schwarzwald-accg-201761983.html",
   "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/adhs-ist-keine-modediagnose-wie-betroffenen-kindern-der-weg-durch-die-schule-gelingt-accg-201734686.html",
+  "https://www.faz.net/aktuell/politik/inland/die-widerspruchsregelung-ist-der-falsche-weg-es-muss-eine-organspende-bleiben-201759128.html",
+  "https://www.faz.net/aktuell/politik/inland/pistorius-plant-150-neue-verbaende-bundeswehr-vor-grossem-umbau-201760182.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-hier-erhalten-die-buerger-im-katastrophenfall-hilfe-accg-201759657.html",
+  "https://www.faz.net/aktuell/rhein-main/zwei-verletzte-bei-unfall-in-ruesselsheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/nba-star-lebron-james-zeigt-bei-youtube-was-er-im-golf-nicht-kann-accg-201759220.html",
+  "https://www.faz.net/aktuell/wirtschaft/feiertage-2027-warum-das-jahr-besonders-arbeitsreich-wird-accg-201757068.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wird-eisenkot-neuer-israelischer-ministerpraesident-faz-fruehdenker-201761501.html",
   "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/",
   "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/sdf-officer-death/",
+  "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/imai-detention-russia/",
   "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/",
+  "https://www.spiegel.de/ausland/israel-avigdor-lieberman-soll-verteidigungsminister-werden-jair-lapid-aussenminister-a-a5eee1db-965d-4251-8525-6a8961902cde#ref=rss",
+  "https://www.spiegel.de/karriere/rente-doppelt-kassieren-vor-rentenbeginn-wann-sich-das-muenchener-modell-lohnt-a-e1ad07c0-1454-4f4d-b80d-c1a04a0cf668#ref=rss",
   "https://www.spiegel.de/kultur/kennedy-center-was-hinter-donald-trumps-plaenen-fuer-den-dekorierten-tempelbau-steckt-a-9292b0d7-027c-45dd-801f-97b402110d45#ref=rss",
+  "https://www.spiegel.de/mobilitaet/auto/fuehrerschein-bevoelkerung-sieht-massnahmen-eher-kritisch-zeigt-spiegel-ipsos-monitor-a-36f043d3-4d48-4e40-831b-12891635af46#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-sich-zur-anklageerhebung-in-los-angeles-vor-gericht-verantworten-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/heimattreue-deutsche-jugend-dieser-mann-hier-im-video-tanzte-mit-neonazis-kuenftig-ist-er-ulrich-siegmunds-staatssekretaer-a-f220007b-69ec-40ec-b089-980df2ec3719#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/spd-manuela-schwesig-laesst-partner-fuer-doppelspitze-offen-a-f158c4f2-5902-458d-8950-3b048abf42d9#ref=rss",
   "https://www.spiegel.de/start/sicherheitspersonal-bei-der-db-mitarbeiterin-ueber-gehalt-aufgaben-und-anfoderungen-a-5e718db0-f18c-48c2-8afa-e12eb85e3254#ref=rss",
   "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+  "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
   "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
   "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
+  "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
   "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+  "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
   "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+  "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+  "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+  "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
   "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
-  "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
+  "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+  "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b198fa8d4dc44904665ecfd/mohring-in-afd-kabinett-fuer-ulrich-siegmund-ist-das-natuerlich-ein-gefundenes-fressen.html",
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-vorgaengerin-bleibt-amtsuebergabe-an-minister-fern-richterbund-warnt-vor-afd-einfluss-liveticker.html"
  ]
 }
