@@ -1,7 +1,111 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-10T17:23+01:00",
+ "updatedAt": "2026-12-10T18:23+01:00",
  "countries": {
+  "jp": [
+   {
+    "time": "2026-12-10T23:40:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
+    "importance": 2,
+    "text": {
+     "tr": "Avrupa Birliği üye ülkeleri ve Avrupa Parlamentosu, \"dijital euro\"nun oluşturulması konusunda anlaştı.",
+     "de": "Die EU-Mitgliedstaaten und das Europäische Parlament haben sich auf die Einführung des „Digitalen Euro“ geeinigt."
+    }
+   },
+   {
+    "time": "2026-12-10T22:43:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89862",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Futbol Federasyonu, eski Avispa Fukuoka teknik direktörü Kim Myung-hee'nin lisansını iptal etti.",
+     "de": "Der japanische Fußballverband hat dem ehemaligen Avispa-Fukuoka-Trainer Kim Myung-hee die Lizenz entzogen."
+    }
+   },
+   {
+    "time": "2026-12-10T22:03:22+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89861",
+    "importance": 2,
+    "text": {
+     "tr": "Tokyo Electric Power, Nisan ayında yeniden faaliyete geçen Niigata'daki Kashiwazaki-Kariwa Nükleer Santrali 6 numaralı reaktörünün terörle mücadele tesisi inşaat takvimini gözden geçiriyor.",
+     "de": "Tepco prüft eine Überarbeitung des Zeitplans für den Bau von Antiterroreinrichtungen am Atomkraftwerk Kashiwazaki-Kariwa in Niigata."
+    }
+   },
+   {
+    "time": "2026-12-10T20:48:56+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261210/k00/00m/030/315000c",
+    "importance": 2,
+    "text": {
+     "tr": "Güney Kore parlamentosu, sıkıyönetim davalarıyla ilgili olarak Anayasa Mahkemesi'nde yargılanması önünü açacak şekilde Yüksek Mahkeme Başkanı hakkında ilk kez azil kararı aldı.",
+     "de": "Das südkoreanische Parlament hat in einem historischen Schritt das Amtsenthebungsverfahren gegen den Obersten Richter beschlossen."
+    }
+   },
+   {
+    "time": "2026-12-10T19:38:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/",
+    "importance": 2,
+    "text": {
+     "tr": "Güney Kore parlamentosu, sıkıyönetim davalarıyla ilgili olarak anayasa tarihinde ilk kez Yüksek Mahkeme Başsavcısını görevden uzaklaştırdı.",
+     "de": "Das südkoreanische Parlament hat in einem beispiellosen Schritt den obersten Richter des Landes im Zusammenhang mit Kriegsrecht-Fällen impeacht."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-10T17:41:11+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/10/brukselde-diplomatlardan-costanin-ab-butce-zirvesini-erteleme-kararina-tepki",
+    "importance": 1,
+    "text": {
+     "tr": "Brüksel'deki diplomatlar, AB bütçe müzakerelerini sonuçlandırması beklenen aralık zirvesinin iptal edilmesine tepki gösterdi.",
+     "de": "Diplomaten in Brüssel kritisierten die überraschende Absage des EU-Haushaltsgipfels."
+    }
+   },
+   {
+    "time": "2026-12-10T15:50:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "importance": 1,
+    "text": {
+     "tr": "JPMorgan, Londra'nın finans merkezi Canary Wharf'ta Thames Nehri kıyısında dev bir cam piramit merkez inşa edecek.",
+     "de": "JPMorgan plant den Bau einer riesigen gläsernen Pyramide als neue Zentrale am Fluss Themse in London."
+    }
+   },
+   {
+    "time": "2026-12-10T14:29:25+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+    "importance": 3,
+    "text": {
+     "tr": "Rusya Devlet Başkanı Vladimir Putin, yıllık basın toplantısında Ukrayna savaşındaki kararlılığını yineledi.",
+     "de": "Russlands Präsident Wladimir Putin hat auf seiner Jahrespressekonferenz am Krieg in der Ukraine festgehalten."
+    }
+   },
+   {
+    "time": "2026-12-10T13:04:40+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "importance": 3,
+    "text": {
+     "tr": "İsrail Parlamentosu, eski ordu şefi Gadi Eisenkot'un Binyamin Netanyahu'nun yerine başbakan olacağı yeni hükümeti oylayacak.",
+     "de": "Das israelische Parlament stimmt über eine neue Regierung ab, in der Gadi Eisenkot voraussichtlich Benjamin Netanjahu als Premierminister ablöst."
+    }
+   },
+   {
+    "time": "2026-12-10T07:08:53+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
+    "importance": 3,
+    "text": {
+     "tr": "Hindistan'ın Telangana eyaletinde ölümcül Nipah virüsü nedeniyle en az 5 kişi hayatını kaybetti ve yaklaşık 700 kişi karantinaya alındı.",
+     "de": "Im indischen Bundesstaat Telangana sind mindestens fünf Menschen am Nipah-Virus gestorben und fast 700 unter Quarantäne gestellt worden."
+    }
+   }
+  ],
   "tr": [
    {
     "time": "2026-12-10T18:37:00+03:00",
@@ -54,111 +158,17 @@
     }
    }
   ],
-  "world": [
-   {
-    "time": "2026-12-10T15:50:52+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
-    "importance": 1,
-    "text": {
-     "tr": "JPMorgan, Londra'nın finans merkezi Canary Wharf'ta Thames Nehri kıyısında dev bir cam piramit merkez inşa edecek.",
-     "de": "JPMorgan plant den Bau einer riesigen gläsernen Pyramide als neue Zentrale am Fluss Themse in London."
-    }
-   },
-   {
-    "time": "2026-12-10T15:14:45+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-    "importance": 1,
-    "text": {
-     "tr": "İngiltere merkezli yapay zeka veri merkezi şirketi Nscale, finansman baskıları nedeniyle ABD'deki çalışmalarını durdurdu.",
-     "de": "Das in London ansässige KI-Rechenzentrumszunternehmen Nscale hat Bauarbeiten in den USA wegen Finanzierungsdrucks gestoppt."
-    }
-   },
-   {
-    "time": "2026-12-10T14:29:25+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-    "importance": 3,
-    "text": {
-     "tr": "Rusya Devlet Başkanı Vladimir Putin, yıllık basın toplantısında Ukrayna savaşındaki kararlılığını yineledi.",
-     "de": "Russlands Präsident Wladimir Putin hat auf seiner Jahrespressekonferenz am Krieg in der Ukraine festgehalten."
-    }
-   },
-   {
-    "time": "2026-12-10T13:04:40+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-    "importance": 3,
-    "text": {
-     "tr": "İsrail Parlamentosu, eski ordu şefi Gadi Eisenkot'un Binyamin Netanyahu'nun yerine başbakan olacağı yeni hükümeti oylayacak.",
-     "de": "Das israelische Parlament stimmt über eine neue Regierung ab, in der Gadi Eisenkot voraussichtlich Benjamin Netanjahu als Premierminister ablöst."
-    }
-   },
-   {
-    "time": "2026-12-10T07:08:53+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
-    "importance": 3,
-    "text": {
-     "tr": "Hindistan'ın Telangana eyaletinde ölümcül Nipah virüsü nedeniyle en az 5 kişi hayatını kaybetti ve yaklaşık 700 kişi karantinaya alındı.",
-     "de": "Im indischen Bundesstaat Telangana sind mindestens fünf Menschen am Nipah-Virus gestorben und fast 700 unter Quarantäne gestellt worden."
-    }
-   }
-  ],
-  "jp": [
-   {
-    "time": "2026-12-10T22:43:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89862",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya Futbol Federasyonu, eski Avispa Fukuoka teknik direktörü Kim Myung-hee'nin lisansını iptal etti.",
-     "de": "Der japanische Fußballverband hat dem ehemaligen Avispa-Fukuoka-Trainer Kim Myung-hee die Lizenz entzogen."
-    }
-   },
-   {
-    "time": "2026-12-10T22:03:22+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89861",
-    "importance": 2,
-    "text": {
-     "tr": "Tokyo Electric Power, Nisan ayında yeniden faaliyete geçen Niigata'daki Kashiwazaki-Kariwa Nükleer Santrali 6 numaralı reaktörünün terörle mücadele tesisi inşaat takvimini gözden geçiriyor.",
-     "de": "Tepco prüft eine Überarbeitung des Zeitplans für den Bau von Antiterroreinrichtungen am Atomkraftwerk Kashiwazaki-Kariwa in Niigata."
-    }
-   },
-   {
-    "time": "2026-12-10T20:48:56+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261210/k00/00m/030/315000c",
-    "importance": 2,
-    "text": {
-     "tr": "Güney Kore parlamentosu, sıkıyönetim davalarıyla ilgili olarak Anayasa Mahkemesi'nde yargılanması önünü açacak şekilde Yüksek Mahkeme Başkanı hakkında ilk kez azil kararı aldı.",
-     "de": "Das südkoreanische Parlament hat in einem historischen Schritt das Amtsenthebungsverfahren gegen den Obersten Richter beschlossen."
-    }
-   },
-   {
-    "time": "2026-12-10T19:38:00+09:00",
-    "source": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/",
-    "importance": 2,
-    "text": {
-     "tr": "Güney Kore parlamentosu, sıkıyönetim davalarıyla ilgili olarak anayasa tarihinde ilk kez Yüksek Mahkeme Başsavcısını görevden uzaklaştırdı.",
-     "de": "Das südkoreanische Parlament hat in einem beispiellosen Schritt den obersten Richter des Landes im Zusammenhang mit Kriegsrecht-Fällen impeacht."
-    }
-   },
-   {
-    "time": "2026-12-10T19:08:54+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261210/k00/00m/020/272000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Merkez Bankası, enflasyonu kontrol altına almak amacıyla faiz oranını yüzde 1,5'e yükseltmeye hazırlanıyor.",
-     "de": "Die Bank of Japan will zur Inflationsbekämpfung den Leitzins auf 1,5 Prozent anheben."
-    }
-   }
-  ],
   "de": [
+   {
+    "time": "2026-12-10T17:29:28+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+    "importance": 2,
+    "text": {
+     "tr": "Wirecard davasında savcılık, eski CEO Markus Braun için 13 yıl hapis cezası talep etti.",
+     "de": "Im Wirecard-Prozess hat die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun gefordert."
+    }
+   },
    {
     "time": "2026-12-10T17:11:44+01:00",
     "source": "tagesschau",
@@ -190,16 +200,6 @@
     }
    },
    {
-    "time": "2026-12-10T15:35:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Wirecard davasında savcılık, eski CEO Markus Braun için 13 yıl hapis cezası talep etti.",
-     "de": "Im Wirecard-Prozess hat die Staatsanwaltschaft 13 Jahre Haft für den früheren Chef Markus Braun gefordert."
-    }
-   },
-   {
     "time": "2026-12-10T05:36:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
@@ -213,6 +213,16 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-10T17:29:28+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+    "importance": 2,
+    "text": {
+     "tr": "Wirecard davasında savcılık, eski CEO Markus Braun için 13 yıl hapis cezası talep etti.",
+     "de": "Im Wirecard-Prozess hat die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun gefordert."
+    }
+   },
    {
     "time": "2026-12-10T17:11:44+01:00",
     "source": "tagesschau",
@@ -708,6 +718,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-10T17:41:11+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/10/brukselde-diplomatlardan-costanin-ab-butce-zirvesini-erteleme-kararina-tepki",
+    "importance": 1,
+    "text": {
+     "tr": "Brüksel'deki diplomatlar, AB bütçe müzakerelerini sonuçlandırması beklenen aralık zirvesinin iptal edilmesine tepki gösterdi.",
+     "de": "Diplomaten in Brüssel kritisierten die überraschende Absage des EU-Haushaltsgipfels."
+    }
+   },
+   {
     "time": "2026-12-10T15:50:52+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
@@ -899,6 +919,16 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-10T23:40:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
+    "importance": 2,
+    "text": {
+     "tr": "Avrupa Birliği üye ülkeleri ve Avrupa Parlamentosu, \"dijital euro\"nun oluşturulması konusunda anlaştı.",
+     "de": "Die EU-Mitgliedstaaten und das Europäische Parlament haben sich auf die Einführung des „Digitalen Euro“ geeinigt."
+    }
+   },
    {
     "time": "2026-12-10T22:43:00+09:00",
     "source": "NHK News",
@@ -1124,7 +1154,10 @@
   "https://news.web.nhk/newsweb/na/nd-20261210de89860",
   "https://news.web.nhk/newsweb/na/nd-20261210de89861",
   "https://news.web.nhk/newsweb/na/nd-20261210de89862",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89881",
   "https://news.web.nhk/newsweb/na/nd-20261210de89884",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89901",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89902",
   "https://tr.euronews.com/2026/12/10/5-ab-ulkesinden-harcanmamis-ab-fonlariyla-sanayi-elektrigine-destek-talebi",
   "https://tr.euronews.com/2026/12/10/ab-butce-zirvesi-ertelendi-pedro-sanchezin-talebiyle-ocak-ayina-alindi",
   "https://tr.euronews.com/2026/12/10/ab-dijital-euro-icin-yasal-cercevede-anlasti-kullanim-2029da-hedefleniyor",
@@ -1141,6 +1174,7 @@
   "https://tr.euronews.com/2026/12/10/avrupada-ucretli-bulut-hizmetleri-sirketlerin-en-cok-kullandigi-ulkeler",
   "https://tr.euronews.com/2026/12/10/bagirsak-bakterilerinin-dnada-biraktigi-izler-kanser-riskini-ortaya-cikarabilir",
   "https://tr.euronews.com/2026/12/10/bm-libya-temsilcisi-rusya-ukrayna-savasi-yeniden-libyaya-tasinabilir",
+  "https://tr.euronews.com/2026/12/10/brukselde-diplomatlardan-costanin-ab-butce-zirvesini-erteleme-kararina-tepki",
   "https://tr.euronews.com/2026/12/10/bulgaristan-ve-danimarka-rusyaya-yonelik-yeni-ab-yaptirim-paketini-engelliyor",
   "https://tr.euronews.com/2026/12/10/cenevrede-bir-dairede-bulunan-rodin-heykeli-78-milyon-dolara-satildi",
   "https://tr.euronews.com/2026/12/10/cinin-arac-ihracati-10-milyonu-asti-avrupada-baski-artiyor",
@@ -1180,11 +1214,13 @@
   "https://tr.euronews.com/video/2026/12/10/hong-kong-insan-robot-kosusu-yarista-ve-sahnede-robot-gosterisi",
   "https://tr.euronews.com/video/2026/12/10/israilde-sagcilar-eisenkotun-arap-destekli-hukumetine-karsi-meydanda",
   "https://tr.euronews.com/video/2026/12/10/new-yorkta-trump-epstein-iliskisini-tiye-alan-dev-kar-kuresi-noele-siyasi-taslama",
+  "https://tr.euronews.com/video/2026/12/10/suudi-liderligindeki-koalisyon-yemende-genis-capli-saldirilar-baslatti",
   "https://tr.euronews.com/video/2026/12/10/tianwen-2-sondasi-yakin-dunya-asteroidinden-ornek-topladi-cin-ucuncu-ulke",
   "https://tr.euronews.com/video/2026/12/10/ukraynanin-cernihiv-kentindeki-avm-saldirisinda-bir-kadin-olu-bulundu",
   "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
   "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
   "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
+  "https://www.bbc.co.uk/news/articles/c6y97r848515o",
   "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
   "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
   "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
@@ -1206,6 +1242,7 @@
   "https://www.bbc.com/turkce/articles/cmd61pnldv58o",
   "https://www.bbc.com/turkce/articles/cq3dg2z111pzo",
   "https://www.bbc.com/turkce/articles/cr5y1zdj4g0po",
+  "https://www.bbc.com/turkce/articles/cw772mjmmn1ro",
   "https://www.bbc.com/turkce/articles/cwx2e65yevlno",
   "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530",
   "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963",
@@ -1219,6 +1256,7 @@
   "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637",
   "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619",
   "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619",
+  "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629",
   "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629",
   "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297",
   "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856",
@@ -1233,22 +1271,28 @@
   "https://www.dw.com/tr/i̇srail-de-netanyahu-iktidarı-bugün-son-mu-bulacak/a-80177720",
   "https://www.dw.com/tr/kuzey-kıbrıs-ta-solun-zaferi-kıbrıs-müzakerelerine-nefes-aldırır-mı/a-80190569",
   "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396",
+  "https://www.dw.com/tr/nobel-barış-ödülü-nü-alan-pillay-abd-nin-yaptırımları-utanç-verici/a-80193898",
   "https://www.dw.com/tr/onlar-tv-kararı-youtube-ne-yapıyor-vpn-işe-yarar-mı/a-80190196",
   "https://www.dw.com/tr/türkiye-cumhuriyet-merkez-bankası-faizi-yüzde-36-da-sabit-tuttu/a-80189814",
+  "https://www.dw.com/tr/türkiye-nin-i̇nsan-hakları-günü-karnesi-lgbti̇-sanık-sandalyesinde/a-80191424",
   "https://www.dw.com/tr/türkiye-s-400-lere-alıcı-buldu-iddiası/a-80187938",
   "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
   "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india",
   "https://www.euronews.com/2026/12/10/ecuador-troops-find-crocodiles-at-drug-gang-torture-centre",
+  "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
   "https://www.euronews.com/2026/12/10/moscow-court-jails-investigative-journalist-over-personal-data-case",
   "https://www.euronews.com/2026/12/10/qatar-and-the-netherlands-sign-defence-mediation-and-food-security-agreements-during-royal",
   "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
   "https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane",
+  "https://www.euronews.com/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador",
   "https://www.euronews.com/video/2026/12/10/gaza-winter-floods-devastate-camps-as-strawberry-cultivation-resumes",
   "https://www.euronews.com/video/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york",
   "https://www.euronews.com/video/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills",
+  "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening",
   "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-midday",
   "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning",
   "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government",
+  "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
   "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
   "https://www.evrensel.net/haber/6013267/adana-da-balikcilarin-agina-erkek-cesedi-takildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013268/akp-darica-da-istifalar-pes-pese-yonetimden-ayrilanlarin-sayisi-3-e-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1365,9 +1409,16 @@
   "https://www.evrensel.net/haber/6013397/trump-erdogan-in-ile-14-aralik-ta-miami-de-gorusecegiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013398/chp-li-vekiller-2027-butcesini-elestirdi-kopru-garantileri-ve-hatay-in-ulasim-sorunlari-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013399/viyana-da-it-calisanlarindan-ucret-artisi-protestosu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013400/basaksehir-de-sahte-dolar-basimina-operasyonda-bir-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013401/new-york-ta-jacky-liang-icin-adalet-gosterisi-duzenlendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013402/israil-de-eisenkot-un-hukumeti-icin-guven-oylamasi-gergin-basladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013403/berlin-de-afd-li-siegmund-a-protesto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013404/lubnan-da-hizbullah-destekcilerinin-protestosu-bakanlar-kurulunu-erteletti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013405/bursa-da-83-isciyi-isten-atan-ve-haklarini-odemeyecegini-soyleyen-ozyildiz-compin-onunde-eylem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/millionen-austern-vor-sylt-ziehen-ins-winterquartier-platz-wird-knapp-accg-201762060.html",
   "https://www.faz.net/aktuell/besser-leben/essen/sternekoch-vincent-klink-nur-was-sie-gern-essen-tut-ihnen-auch-gut-accg-201636357.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/autoren/raymond-geuss-wird-80-fuer-politik-gilt-kein-reinheitsgebot-accg-201751649.html",
+  "https://www.faz.net/aktuell/feuilleton/buecher/literatur/anne-hartmanns-kulturkader-studie-verstrickte-subjekte-201681097.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/fehler-eingestehen-was-edgar-selge-uns-lehrt-201603573.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/753-mal-schoenen-tannenbaum-carsten-maschmeyers-plumpes-networking-201759403.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/martin-reichardt-und-ulrich-froeschle-in-sachsen-anhalt-accg-201759315.html",
@@ -1400,7 +1451,9 @@
   "https://www.faz.net/aktuell/politik/ausland/wie-deutsche-soldaten-in-litauen-den-abwehrkampf-ueben-201737885.html",
   "https://www.faz.net/aktuell/politik/inland/afd-und-ulrich-siegmund-wie-die-extreme-rechte-unterhaltsam-wurde-accg-201259751.html",
   "https://www.faz.net/aktuell/politik/inland/die-widerspruchsregelung-ist-der-falsche-weg-es-muss-eine-organspende-bleiben-201759128.html",
+  "https://www.faz.net/aktuell/politik/inland/integration-einwanderer-vertrauen-der-bundeswehr-201758816.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-finanzminister-von-sachsen-anhalt-erlaesst-haushaltssperre-faz-110093143.html",
+  "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-merz-spricht-nach-mpk-von-guter-atmosphaere-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-kritik-an-merz-nicht-mit-fehlendem-vertrauen-gleichsetzen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-will-auch-ein-zeichen-fuer-frauen-setzen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-die-frau-die-weiss-wie-man-ein-linkes-buendnis-schmiedet-201762305.html",
@@ -1416,10 +1469,12 @@
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-hier-erhalten-die-buerger-im-katastrophenfall-hilfe-accg-201759657.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/gleichgeschlechtliche-paare-im-tanzsport-oeffnung-mit-vielen-einschraenkungen-accg-201756398.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/klimawandel-was-praehistorische-landwirtschaft-uns-heute-lehren-kann-accg-201752277.html",
+  "https://www.faz.net/aktuell/rhein-main/ihk-frankfurt-benennt-amtierende-hauptgeschaeftsfuehrerin-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/kultur/neue-frankfurter-weihnachts-schule-pit-knorr-mit-erna-der-baum-nadelt-accg-201759567.html",
   "https://www.faz.net/aktuell/rhein-main/kultur/wichteln-statt-krawatten-warum-dieses-weihnachtsritual-so-begeistert-201749357.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/ramin-mohabat-sein-weg-vom-kriegsfotografen-zum-naturfotografen-im-taunus-accg-201724572.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/seilbahn-am-feldberg-gescheitert-wo-das-konzept-wirklich-sinn-ergibt-201759957.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/streit-um-schwenke-gruene-opposition-im-landtag-von-hessen-isoliert-201763589.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/weinempfehlung-sechs-rotweine-fuer-die-weihnachtstage-accg-201756173.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/frankfurt-decathlon-zieht-in-frueheres-karstadthaus-an-der-zeil-201760982.html",
   "https://www.faz.net/aktuell/rhein-main/zwei-verletzte-bei-unfall-in-ruesselsheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
@@ -1427,9 +1482,11 @@
   "https://www.faz.net/aktuell/sport/fussball/bvb-trainer-kovac-nennt-inter-foul-an-beier-lebensgefaehrlich-accg-201762107.html",
   "https://www.faz.net/aktuell/sport/fussball/champions-league/kommentar-ueber-bvb-profi-maxi-beier-und-die-pflicht-zum-selbstschutz-201763758.html",
   "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-emery-verlaengert-bei-aston-villa-18134600.html",
+  "https://www.faz.net/aktuell/sport/fussball/regionalliga-reform-kompassmodell-soll-laut-dfb-kommen-201764849.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/emilien-jacquelin-vom-biathlon-star-zum-radprofi-mit-schmerzhaftem-auftakt-accg-201759009.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/nba-star-lebron-james-zeigt-bei-youtube-was-er-im-golf-nicht-kann-accg-201759220.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-2026-dschawochir-sindarow-vor-titelgewinn-gegen-gukesh-accg-201759779.html",
+  "https://www.faz.net/aktuell/sport/rhein-main-sport/sc-1880-frankfurt-hoffen-auf-anton-segner-effekt-im-deutschen-rugby-201763685.html",
   "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/bmw-m3-mit-vier-elektromotoren-850-ps-und-650-km-reichweite-201734969.html",
   "https://www.faz.net/aktuell/wall-street-journal/invasive-art-erstickt-lake-austin-und-kostet-hausbesitzer-tausende-dollar-201762922.html",
   "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/ge-vernova-will-mini-atomkraftwerke-in-europa-bauen-strom-ab-2031-accg-201741044.html",
@@ -1457,9 +1514,21 @@
   "https://www.faz.net/video/social-media-verbot-fuer-jugendliche-in-australien-201762982.html",
   "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
   "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
+  "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
   "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+  "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
+  "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+  "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+  "https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
   "https://www.france24.com/en/tv-shows/sports/20261210-champions-league-real-madrid-deliver-a-statement-victory-against-arsenal",
   "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
+  "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+  "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
+  "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions",
+  "https://www.france24.com/en/video/20261210-france-hard-left-leader-faces-fresh-antisemitism-allegations",
+  "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+  "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+  "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
   "https://www.japantimes.co.jp/business/2026/12/10/companies/australia-corporate-hacker-targets/",
   "https://www.japantimes.co.jp/business/2026/12/10/private-company-trump-minerals/",
   "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
@@ -1494,6 +1563,7 @@
   "https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss",
   "https://www.spiegel.de/ausland/russland-oleg-roldugin-von-der-zeitung-nowaja-gaseta-zu-mehrjaehriger-haft-verurteilt-a-e613dab2-d31b-4a1f-a8fb-e7fe835a1b56#ref=rss",
   "https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss",
+  "https://www.spiegel.de/ausland/sachsen-anhalt-und-die-afd-gerade-in-polen-und-frankreich-sitzt-die-angst-tief-a-745e83cd-8cf3-49e4-bb40-132a8b561ab2#ref=rss",
   "https://www.spiegel.de/ausland/trumps-migrationspolitik-ice-einsaetze-und-die-folgen-fuer-die-us-regierung-a-955e241b-4560-4b04-b887-f634ff6ce978#ref=rss",
   "https://www.spiegel.de/deinspiegel/geschenkideen-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss",
   "https://www.spiegel.de/geschichte/nazi-archiv-wehrmacht-offiziere-sa-ss-ns-frauenschaft-recherchieren-sie-ihre-familiengeschichte-a-eaa2fa5a-42f3-4cfa-a4a0-7c7cfcc628d9#ref=rss",
@@ -1507,6 +1577,7 @@
   "https://www.spiegel.de/mobilitaet/bus-bahn/duesseldorf-dortmund-fernzuege-verlieren-vorrang-auf-belasteter-nrw-strecke-a-072bee44-58c4-40d1-95a0-f9035b7ac31f#ref=rss",
   "https://www.spiegel.de/netzwelt/web/chatgpt-und-sein-strom-und-wasserverbrauch-neue-zahlen-von-openai-a-ba5dd876-767a-4da0-8ddc-dbc4efdf6d70#ref=rss",
   "https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock-a-08e33078-9bf6-49fa-9c20-faa5ac9d2436#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/hochschule-hannover-verdaechtiger-nach-angriff-auf-professor-gefasst-a-73fb4ff1-98c3-47cf-9c5b-96f052ad092d#ref=rss",
   "https://www.spiegel.de/panorama/justiz/italien-fuenf-maenner-sollen-schueler-einer-akademie-bei-rom-missbraucht-haben-a-5cf796ac-1b0a-4881-a47e-49292e8472c8#ref=rss",
   "https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-sich-zur-anklageerhebung-in-los-angeles-vor-gericht-verantworten-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss",
   "https://www.spiegel.de/panorama/leute/chris-brown-einigt-sich-nach-hundeangriff-mit-ehemaliger-haushaelterin-a-ff388b27-352c-4eec-abfc-40982c489e7a#ref=rss",
@@ -1516,6 +1587,7 @@
   "https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss",
   "https://www.spiegel.de/politik/deutschland/heimattreue-deutsche-jugend-dieser-mann-hier-im-video-tanzte-mit-neonazis-kuenftig-ist-er-ulrich-siegmunds-staatssekretaer-a-f220007b-69ec-40ec-b089-980df2ec3719#ref=rss",
   "https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-spd-vorsitz-cdu-kanzler-friedrich-merz-kann-sich-warm-anziehen-a-cb1b8a42-a4dc-46df-a688-31ecd15f7cc3#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-des-tages-markus-soeder-mpk-neues-nazi-archiv-wladimir-putin-a-7a78b965-a080-4859-a47e-63107e9ad516#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
   "https://www.spiegel.de/politik/deutschland/organspende-patientenschuetzer-nennen-widerspruchs-beschluss-pseudosieg-a-33c31851-6fa6-41d7-a550-3c4853c4ead8#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-manuela-schwesig-laesst-partner-fuer-doppelspitze-offen-a-f158c4f2-5902-458d-8950-3b048abf42d9#ref=rss",
@@ -1544,6 +1616,7 @@
   "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html",
+  "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/kuendigung-runfdunkstaatsvertraege-sachsen-anhalt-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
@@ -1560,6 +1633,7 @@
   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+  "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
@@ -1589,6 +1663,7 @@
   "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
   "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick",
   "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
+  "https://www.theguardian.com/society/2026/dec/10/life-expectancy-uk-highest-on-record",
   "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
   "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
   "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
@@ -1598,6 +1673,7 @@
   "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
   "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
   "https://www.theguardian.com/uk-news/2026/dec/10/ofcom-teenagers-verify-age-uk-social-media-ban",
+  "https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told",
   "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
   "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
   "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
@@ -1612,6 +1688,7 @@
   "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
   "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+  "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
   "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
   "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
   "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
@@ -1644,6 +1721,7 @@
   "https://www.welt.de/politik/ausland/plus6b1a9d36916d214ba02bbb30/fragerunde-an-putin-schon-mit-seiner-ersten-antwort-zeigt-der-kremlchef-dass-er-in-seiner-eigenen-welt-lebt.html",
   "https://www.welt.de/politik/ausland/video6b1a988b1a5bf36a2c77efb8/wladimir-putin-droht-der-nato-mit-aufruestung-in-kaliningrad-und-atomwaffen-paul-ronzheimer-sieht-propaganda-zur-ablenkung-vom-ukraine-krieg.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-laenderchefs-beraten-zuerst-ohne-siegmund-gemeinsames-mittagessen-gestrichen-liveticker.html",
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-merz-betont-nach-mpk-verbot-von-tonaufnahmen-siegmunds-finanzminister-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-siegmund-schweigt-bei-erster-mpk-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-siegmund-will-kuendigung-der-medienstaatsvertraege-vorantreiben-liveticker.html",
@@ -1657,6 +1735,8 @@
   "https://www.welt.de/politik/deutschland/article6b1a8eb9638220b07f4876e8/stuttgart-sanierung-von-oezdemirs-dienstvilla-geht-in-die-millionen.html",
   "https://www.welt.de/politik/deutschland/article6b1aa7af02a74c0ab7847e0f/sachsen-anhalt-mir-platzt-fast-der-kragen-dieter-bohlen-von-siegmund-debatte-irritiert.html",
   "https://www.welt.de/politik/deutschland/article6b1ab22c02a74c0ab7848029/sachsen-anhalt-antrag-der-afd-fraktion-landtag-befasst-sich-mit-kuendigung-der-rundfunkvertraege.html",
+  "https://www.welt.de/politik/deutschland/article6b1ac1bbcb5b5040a94f469c/manuela-schwesig-spd-muesste-koalition-verlassen-fordert-linken-chefin-nach-kandidatur.html",
+  "https://www.welt.de/politik/deutschland/plus6b195da084185c01b82b7c04/aufruestung-fortsetzung-dieses-weges-ist-fuer-die-spd-politisch-selbstzerstoererisch.html",
   "https://www.welt.de/politik/deutschland/plus6b19690f84185c01b82b7e36/erste-afd-regierung-ich-rechne-mit-einem-erheblichen-aufstand-von-schuelern-und-lehrern.html",
   "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b1a477dfea5b9236a197c22/borussia-dortmund-reife-leistung-kultiger-matchwinner-der-bvb-hat-blut-geleckt.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1a5d0efea5b9236a197dcb/fc-bayern-neue-marktwerte-erster-star-der-bundesliga-knackt-die-200-millionen-marke.html",
