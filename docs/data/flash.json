@@ -1,7 +1,59 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-10T22:23+01:00",
+ "updatedAt": "2026-12-10T23:23+01:00",
  "countries": {
+  "de": [
+   {
+    "time": "2026-12-10T22:15:57+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/fussball/bayer-04-leverkusen-besiegt-besiktas-istanbul-in-europa-league-4-0-201210597.html",
+    "importance": 1,
+    "text": {
+     "tr": "UEFA Avrupa Ligi maçında Bayer Leverkusen, Beşiktaş'ı sahasında 4-0 mağlup etti.",
+     "de": "Bayer Leverkusen hat Beşiktaş Istanbul in der Europa League souverän mit 4:0 besiegt."
+    }
+   },
+   {
+    "time": "2026-12-10T21:43:01+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "AB Komisyonu Başkanı Ursula von der Leyen, 2029 yılındaki mevcut görev süresinin ardından üçüncü bir dönem için aday olmayacağını açıkladı.",
+     "de": "EU-Kommissionspräsidentin Ursula von der Leyen kündigte an, nach Ablauf ihrer Amtszeit im Jahr 2029 nicht für eine dritte Amtszeit zur Verfügung zu stehen."
+    }
+   },
+   {
+    "time": "2026-12-10T21:26:23+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/article6b1aec74d4bc975648bf4ff9/drittliga-aufstieg-nur-noch-vier-statt-fuenf-ligen-dfb-meldet-durchbruch-bei-regionalliga-reform.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Futbol Federasyonu, dördüncü ligdeki grup sayısını beşten dörde indiren reformu kabul etti.",
+     "de": "Der DFB hat eine Reform der Regionalliga beschlossen und reduziert die Anzahl der Staffeln von fünf auf vier."
+    }
+   },
+   {
+    "time": "2026-12-10T21:16:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss",
+    "importance": 3,
+    "text": {
+     "tr": "Gadi Eisenkot, Knesset'teki güven oylamasını kazanarak Binyamin Netanyahu'nun yerine İsrail'in yeni başbakanı oldu.",
+     "de": "Gadi Eisenkot ist nach einer erfolgreichen Vertrauensabstimmung in der Knesset neuer israelischer Ministerpräsident und löst Benjamin Netanyahu ab."
+    }
+   },
+   {
+    "time": "2026-12-10T05:36:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+    "importance": 3,
+    "text": {
+     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
+     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
+    }
+   }
+  ],
   "jp": [
    {
     "time": "2026-12-11T03:05:24+09:00",
@@ -44,17 +96,37 @@
     }
    },
    {
-    "time": "2026-12-10T20:48:56+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261210/k00/00m/030/315000c",
-    "importance": 2,
+    "time": "2026-12-10T21:40:04+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/politics/websites-of-japan-opposition-party-tax-agency-hit-by-cyberattacks",
+    "importance": 1,
     "text": {
-     "tr": "Güney Kore parlamentosu, sıkıyönetim davalarıyla ilgili olarak Anayasa Mahkemesi'nde yargılanması önünü açacak şekilde Yüksek Mahkeme Başkanı hakkında ilk kez azil kararı aldı.",
-     "de": "Das südkoreanische Parlament hat in einem historischen Schritt das Amtsenthebungsverfahren gegen den Obersten Richter beschlossen."
+     "tr": "Japonya'da muhalefetteki DPP partisinin ve Ulusal Vergi Dairesinin internet siteleri siber saldırıya uğradı.",
+     "de": "Die Websites der japanischen Oppositionspartei DPP und der Steuerbehörde wurden Ziel von Cyberangriffen."
     }
    }
   ],
   "world": [
+   {
+    "time": "2026-12-11T00:05:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013423/new-york-times-iceriklerini-yetkisiz-kullandigi-gerekcesiyle-spacex-in-yapay-zeka-birime-dava-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "New York Times, haberlerinin yapay zekâ eğitiminde izinsiz kullanıldığı gerekçesiyle SpaceX'e dava açtı.",
+     "de": "Die New York Times verklagt die KI-Sparte von SpaceX wegen mutmaßlich unerlaubter Nutzung journalistischer Texte."
+    }
+   },
+   {
+    "time": "2026-12-10T22:12:53+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/boerse-sorgen-um-ki-finanzierung-und-zinsen-druecken-wall-street-tief-ins-minus-201765356.html",
+    "importance": 2,
+    "text": {
+     "tr": "Faiz oranları ve yapay zekâ yatırımlarına ilişkin endişeler New York borsasında sert kayıplara yol açtı.",
+     "de": "Sorgen um Zinsen und hohe KI-Investitionen haben die New Yorker Wall Street tief ins Minus gedrückt."
+    }
+   },
    {
     "time": "2026-12-10T22:00:00+09:00",
     "source": "NHK News",
@@ -63,26 +135,6 @@
     "text": {
      "tr": "AB iklim kurumu, kasım ayında küresel ortalama sıcaklığın sanayi devrimi öncesine kıyasla ilk kez 2 dereceyi aştığını açıkladı.",
      "de": "Die EU-Klimaagentur hat mitgeteilt, dass die globale Durchschnittstemperatur im November erstmals zwei Grad über dem vorindustriellen Niveau lag."
-    }
-   },
-   {
-    "time": "2026-12-10T20:12:34+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-    "importance": 2,
-    "text": {
-     "tr": "Kanada Başbakanı Mark Carney, ülkenin ilk dış istihbarat teşkilatının kurulacağını duyurdu.",
-     "de": "Kanada kündigt die Gründung seines ersten Auslandssicherheitsdienstes an, um nach jahrzehntelanger US-Abhängigkeit mehr strategische Autonomie zu erlangen."
-    }
-   },
-   {
-    "time": "2026-12-10T19:23:11+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-    "importance": 2,
-    "text": {
-     "tr": "Yetkililer, Rusya'nın Taganrog şehrine düzenlenen Ukrayna saldırısında 14 kişinin hayatını kaybettiğini açıkladı.",
-     "de": "Bei einem ukrainischen Angriff auf die russische Stadt Taganrog sind nach Behördenangaben 14 Menschen getötet worden."
     }
    },
    {
@@ -108,6 +160,26 @@
   ],
   "tr": [
    {
+    "time": "2026-12-11T00:44:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013425/fivb-kulupler-dunya-sampiyonasi-vakifbank-ve-eczacibasi-set-vermeden-yari-finalde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "VakıfBank ve Eczacıbaşı, FIVB Kadınlar Kulüpler Dünya Şampiyonası'nda set vermeden yarı finale yükseldi.",
+     "de": "VakıfBank und Eczacıbaşı sind bei der Klub-Weltmeisterschaft der Frauen ohne Satzverlust ins Halbfinale eingezogen."
+    }
+   },
+   {
+    "time": "2026-12-11T00:21:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013389/kidem-tazminati-kendiliginden-kalkacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Anayasa Mahkemesi, kıdem tazminatına uygulanan yasal tavan sınırının Anayasa'ya uygun olduğuna karar verdi.",
+     "de": "Das türkische Verfassungsgericht hat die gesetzliche Obergrenze für Abfindungen von Arbeitnehmern als verfassungskonform bestätigt."
+    }
+   },
+   {
     "time": "2026-12-10T22:29:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013415/javokhir-sindarov-dunya-satranc-sampiyonu-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -128,26 +200,6 @@
     }
    },
    {
-    "time": "2026-12-10T20:56:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013410/abd-lubnanli-gocmenlerin-gecici-koruma-statusunu-kaldiriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 1,
-    "text": {
-     "tr": "ABD, Lübnan vatandaşlarına sağlanan geçici koruma statüsünü sona erdirme kararı aldı.",
-     "de": "Die USA heben den vorübergehenden Schutzstatus für libanesische Staatsbürger auf."
-    }
-   },
-   {
-    "time": "2026-12-10T20:26:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013406/iran-abd-ye-ait-ucuncu-insansiz-denizaltiyi-ele-gecirdik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "İran Devrim Muhafızları, ABD'ye ait üçüncü insansız denizaltının ele geçirildiğini öne sürdü.",
-     "de": "Die iranischen Revolutionsgarden gaben an, ein drittes unbemanntes US-U-Boot erbeutet zu haben."
-    }
-   },
-   {
     "time": "2026-12-10T14:02:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013342/merkez-bankasi-faiz-kararini-acikladi-ihtiyac-halinde-para-politikasi-daha-da-sikilastirilabilir-vurgusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -157,63 +209,21 @@
      "de": "Die türkische Zentralbank hat den Leitzins bei der letzten Sitzung des Jahres unverändert bei 36 Prozent belassen."
     }
    }
-  ],
-  "de": [
-   {
-    "time": "2026-12-10T21:43:01+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "AB Komisyonu Başkanı Ursula von der Leyen, 2029 yılındaki mevcut görev süresinin ardından üçüncü bir dönem için aday olmayacağını açıkladı.",
-     "de": "EU-Kommissionspräsidentin Ursula von der Leyen kündigte an, nach Ablauf ihrer Amtszeit im Jahr 2029 nicht für eine dritte Amtszeit zur Verfügung zu stehen."
-    }
-   },
-   {
-    "time": "2026-12-10T21:16:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss",
-    "importance": 3,
-    "text": {
-     "tr": "Gadi Eisenkot, Knesset'teki güven oylamasını kazanarak Binyamin Netanyahu'nun yerine İsrail'in yeni başbakanı oldu.",
-     "de": "Gadi Eisenkot ist nach einer erfolgreichen Vertrauensabstimmung in der Knesset neuer israelischer Ministerpräsident und löst Benjamin Netanyahu ab."
-    }
-   },
-   {
-    "time": "2026-12-10T20:04:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/mercedes-sparpaket-abgesegnet-vorstand-verzichtet-auf-teil-der-boni-a-48514610-e00d-4e2f-bc05-c338dca2ac6b#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Mercedes, çalışanlar ve yönetim kurulu için ikramiyeleri azaltan tasarruf paketini onayladı.",
-     "de": "Mercedes hat ein Sparpaket abgesegnet, das unter anderem geringere Boni für den Vorstand vorsieht."
-    }
-   },
-   {
-    "time": "2026-12-10T19:37:29+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Trump, ocak ayında sona erecek Çin ile gümrük vergisi arasını uzatmayı planlıyor.",
-     "de": "US-Präsident Trump hat eine Verlängerung der im Januar endenden Zollpause mit China in Aussicht gestellt."
-    }
-   },
-   {
-    "time": "2026-12-10T05:36:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
-    "importance": 3,
-    "text": {
-     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
-     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
-    }
-   }
   ]
  },
  "archive": {
   "de": [
    {
+    "time": "2026-12-10T22:15:57+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/fussball/bayer-04-leverkusen-besiegt-besiktas-istanbul-in-europa-league-4-0-201210597.html",
+    "importance": 1,
+    "text": {
+     "tr": "UEFA Avrupa Ligi maçında Bayer Leverkusen, Beşiktaş'ı sahasında 4-0 mağlup etti.",
+     "de": "Bayer Leverkusen hat Beşiktaş Istanbul in der Europa League souverän mit 4:0 besiegt."
+    }
+   },
+   {
     "time": "2026-12-10T21:43:01+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
@@ -221,6 +231,16 @@
     "text": {
      "tr": "AB Komisyonu Başkanı Ursula von der Leyen, 2029 yılındaki mevcut görev süresinin ardından üçüncü bir dönem için aday olmayacağını açıkladı.",
      "de": "EU-Kommissionspräsidentin Ursula von der Leyen kündigte an, nach Ablauf ihrer Amtszeit im Jahr 2029 nicht für eine dritte Amtszeit zur Verfügung zu stehen."
+    }
+   },
+   {
+    "time": "2026-12-10T21:26:23+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/article6b1aec74d4bc975648bf4ff9/drittliga-aufstieg-nur-noch-vier-statt-fuenf-ligen-dfb-meldet-durchbruch-bei-regionalliga-reform.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Futbol Federasyonu, dördüncü ligdeki grup sayısını beşten dörde indiren reformu kabul etti.",
+     "de": "Der DFB hat eine Reform der Regionalliga beschlossen und reduziert die Anzahl der Staffeln von fünf auf vier."
     }
    },
    {
@@ -592,29 +612,29 @@
      "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun yasal çerçevesi üzerinde uzlaşmaya vardı.",
      "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt."
     }
-   },
-   {
-    "time": "2026-12-10T05:33:21+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun 2029 yılında hayata geçirilmesi planlanan yasal çerçevesi üzerinde uzlaştı.",
-     "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll."
-    }
-   },
-   {
-    "time": "2026-12-10T04:21:15+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
-    "importance": 2,
-    "text": {
-     "tr": "FBI Başkanı sürpriz bir ziyaretle Moskova'ya giderek Rus mevkidaşıyla görüştü ve Rusya'nın güneyindeki saldırılarda ölü ve yaralılar olduğu bildirildi.",
-     "de": "Der FBI-Chef reiste überraschend nach Moskau, traf seinen russischen Amtskollegen, und Behörden meldeten Tote und Verletzte bei Angriffen im Süden Russlands."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-11T00:44:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013425/fivb-kulupler-dunya-sampiyonasi-vakifbank-ve-eczacibasi-set-vermeden-yari-finalde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "VakıfBank ve Eczacıbaşı, FIVB Kadınlar Kulüpler Dünya Şampiyonası'nda set vermeden yarı finale yükseldi.",
+     "de": "VakıfBank und Eczacıbaşı sind bei der Klub-Weltmeisterschaft der Frauen ohne Satzverlust ins Halbfinale eingezogen."
+    }
+   },
+   {
+    "time": "2026-12-11T00:21:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013389/kidem-tazminati-kendiliginden-kalkacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Anayasa Mahkemesi, kıdem tazminatına uygulanan yasal tavan sınırının Anayasa'ya uygun olduğuna karar verdi.",
+     "de": "Das türkische Verfassungsgericht hat die gesetzliche Obergrenze für Abfindungen von Arbeitnehmern als verfassungskonform bestätigt."
+    }
+   },
    {
     "time": "2026-12-10T22:29:00+03:00",
     "source": "Evrensel",
@@ -828,6 +848,26 @@
   ],
   "world": [
    {
+    "time": "2026-12-11T00:05:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013423/new-york-times-iceriklerini-yetkisiz-kullandigi-gerekcesiyle-spacex-in-yapay-zeka-birime-dava-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "New York Times, haberlerinin yapay zekâ eğitiminde izinsiz kullanıldığı gerekçesiyle SpaceX'e dava açtı.",
+     "de": "Die New York Times verklagt die KI-Sparte von SpaceX wegen mutmaßlich unerlaubter Nutzung journalistischer Texte."
+    }
+   },
+   {
+    "time": "2026-12-10T22:12:53+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/boerse-sorgen-um-ki-finanzierung-und-zinsen-druecken-wall-street-tief-ins-minus-201765356.html",
+    "importance": 2,
+    "text": {
+     "tr": "Faiz oranları ve yapay zekâ yatırımlarına ilişkin endişeler New York borsasında sert kayıplara yol açtı.",
+     "de": "Sorgen um Zinsen und hohe KI-Investitionen haben die New Yorker Wall Street tief ins Minus gedrückt."
+    }
+   },
+   {
     "time": "2026-12-10T22:00:00+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
@@ -835,6 +875,26 @@
     "text": {
      "tr": "AB iklim kurumu, kasım ayında küresel ortalama sıcaklığın sanayi devrimi öncesine kıyasla ilk kez 2 dereceyi aştığını açıkladı.",
      "de": "Die EU-Klimaagentur hat mitgeteilt, dass die globale Durchschnittstemperatur im November erstmals zwei Grad über dem vorindustriellen Niveau lag."
+    }
+   },
+   {
+    "time": "2026-12-10T21:56:40+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-nationalbankchef-pyschnyj-reicht-ruecktritt-ein-faz-110683325.html",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna Merkez Bankası Başkanı Andriy Pışnıy görevinden istifa etti.",
+     "de": "Der Chef der ukrainischen Zentralbank, Andrij Pyschnyj, hat seinen Rücktritt eingereicht."
+    }
+   },
+   {
+    "time": "2026-12-10T21:33:07+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+    "importance": 2,
+    "text": {
+     "tr": "\"American Pie\" şarkısıyla tanınan ABD'li folk-rock müzisyeni Don McLean, 81 yaşında yaşamını yitirdi.",
+     "de": "Der US-amerikanische Musiker Don McLean, Schöpfer des Hits „American Pie“, ist mit 81 Jahren gestorben."
     }
    },
    {
@@ -1130,6 +1190,26 @@
     }
    },
    {
+    "time": "2026-12-10T21:40:04+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/politics/websites-of-japan-opposition-party-tax-agency-hit-by-cyberattacks",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da muhalefetteki DPP partisinin ve Ulusal Vergi Dairesinin internet siteleri siber saldırıya uğradı.",
+     "de": "Die Websites der japanischen Oppositionspartei DPP und der Steuerbehörde wurden Ziel von Cyberangriffen."
+    }
+   },
+   {
+    "time": "2026-12-10T21:35:59+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/national/japanese-same-sex-couples-vow-to-fight-for-marriage-equality-as-supreme-court-sets-march-hearings",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Yüksek Mahkemesi, eşcinsel evlilik yasağına karşı açılan davada duruşma tarihini mart ayı olarak belirledi.",
+     "de": "Japans Oberster Gerichtshof setzt für März Anhörungen zur Klage gegen das Verbot der gleichgeschlechtlichen Ehe an."
+    }
+   },
+   {
     "time": "2026-12-10T20:48:56+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261210/k00/00m/030/315000c",
@@ -1232,19 +1312,36 @@
   ]
  },
  "seen": [
+  "https://japantoday.com/category/business/china-passenger-car-exports-soar-nearly-43-in-november-as-total-vehicle-exports-surpass-10-million",
+  "https://japantoday.com/category/crime/ex-member-of-japan%27s-armed-forces-gets-11-years-over-2025-stabbing",
   "https://japantoday.com/category/crime/man-gets-30-years-in-prison-for-robbery-murder-in-yokohama-in-2024",
+  "https://japantoday.com/category/entertainment/don-mclean-who-wrote-the-masterpiece-eulogy-%27american-pie-%27-dies-at-81",
   "https://japantoday.com/category/national/6-year-old-boy-dies-after-apparently-falling-from-8th-floor-of-yokohama-apartment-building",
+  "https://japantoday.com/category/national/japanese-same-sex-couples-vow-to-fight-for-marriage-equality-as-supreme-court-sets-march-hearings",
   "https://japantoday.com/category/national/shibuya-ward-in-tokyo-cancels-new-year%27s-eve-countdown-event",
+  "https://japantoday.com/category/politics/seoul-mayor-visits-tokyo-to-study-nighttime-economy-urban-renewal",
+  "https://japantoday.com/category/politics/websites-of-japan-opposition-party-tax-agency-hit-by-cyberattacks",
+  "https://japantoday.com/category/sports/from-boos-to-a-standing-ovation-cummins%E2%80%99-turnaround-on-day-2-of-the-1st-test-against-new-zealand",
+  "https://japantoday.com/category/sports/jones-given-rugby-world-cup-vote-of-confidence-by-japan",
+  "https://japantoday.com/category/sports/malinin-leads-at-isu-grand-prix-finals-as-japanese-women-shine",
+  "https://japantoday.com/category/sports/new-dawn-for-old-rivals-tyson-fury-and-anthony-joshua-to-finally-square-off",
+  "https://japantoday.com/category/sports/players-reject-mlb%27s-proposal-to-shorten-season-in-first-meeting-since-lockout",
+  "https://japantoday.com/category/sports/the-man-city-financial-scandal-is-now-leading-to-pressure-on-british-prime-minister-andy-burnham",
+  "https://japantoday.com/category/sports/tiktok-and-fifa-extend-content-deal-to-2027-women%27s-world-cup-in-brazil",
+  "https://japantoday.com/category/tech/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year1",
   "https://japantoday.com/category/world/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carney%E2%80%99s-davos-speech",
   "https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says",
+  "https://japantoday.com/category/world/police-suspect-dissident-republicans-behind-letter-bombs-in-england-and-northern-ireland",
   "https://mainichi.jp/articles/20261203/k00/00m/040/178000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/230000c",
   "https://mainichi.jp/articles/20261207/k00/00m/030/242000c",
   "https://mainichi.jp/articles/20261207/k00/00m/040/021000c",
   "https://mainichi.jp/articles/20261208/k00/00m/020/147000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/102000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/040/285000c",
   "https://mainichi.jp/articles/20261209/k00/00m/050/291000c",
   "https://mainichi.jp/articles/20261209/k00/00m/310/204000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/310/258000c",
   "https://mainichi.jp/articles/20261210/k00/00m/010/145000c",
   "https://mainichi.jp/articles/20261210/k00/00m/010/157000c",
   "https://mainichi.jp/articles/20261210/k00/00m/010/201000c",
@@ -1267,6 +1364,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/030/260000c",
   "https://mainichi.jp/articles/20261210/k00/00m/030/315000c",
   "https://mainichi.jp/articles/20261210/k00/00m/030/366000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/040/036000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/113000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/128000c",
@@ -1279,6 +1377,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/040/205000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/207000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/238000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/040/248000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/287000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/290000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/302000c",
@@ -1320,6 +1419,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/310/286000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/300000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/310000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/352000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/354000c",
   "https://news.web.nhk/newsweb/na/nd-20261208de88371",
   "https://news.web.nhk/newsweb/na/nd-20261210de89402",
@@ -1359,7 +1459,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261211de89915",
   "https://news.web.nhk/newsweb/na/nd-20261211de89917",
   "https://news.web.nhk/newsweb/na/nd-20261211de89918",
+  "https://news.web.nhk/newsweb/na/nd-20261211de89920",
   "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+  "https://news.web.nhk/newsweb/na/nd-20261211de89924",
   "https://tr.euronews.com/2026/12/10/5-ab-ulkesinden-harcanmamis-ab-fonlariyla-sanayi-elektrigine-destek-talebi",
   "https://tr.euronews.com/2026/12/10/ab-butce-zirvesi-ertelendi-pedro-sanchezin-talebiyle-ocak-ayina-alindi",
   "https://tr.euronews.com/2026/12/10/ab-dijital-euro-icin-yasal-cercevede-anlasti-kullanim-2029da-hedefleniyor",
@@ -1401,6 +1503,7 @@
   "https://tr.euronews.com/2026/12/10/matt-damonun-blue-access-koalisyonu-92-milyar-avro-100-milyon-kisiye-su",
   "https://tr.euronews.com/2026/12/10/met-office-el-ninoya-ragmen-2027nin-rekor-sicak-yil-olmasi-bekleniyor",
   "https://tr.euronews.com/2026/12/10/moskova-mahkemesinden-rus-gazeteciye-kisisel-verileri-hukuka-aykiri-kullanmaktan-hapis-cez",
+  "https://tr.euronews.com/2026/12/10/napoleonun-marengoda-kullandigi-kilic-paris-muzayedesinde-3155-milyon-euroya-satildi",
   "https://tr.euronews.com/2026/12/10/napoleonun-marengoda-kullandigi-kilic-pariste-muzayedede-3155-milyon-euroya-satildi",
   "https://tr.euronews.com/2026/12/10/napolyonun-marengo-savasi-kilici-pariste-sothebys-muzayedesinde-satisa-cikiyor",
   "https://tr.euronews.com/2026/12/10/nasa-gunes-sisteminin-sinirinda-gizemli-yapilar-kesfetti",
@@ -1411,9 +1514,11 @@
   "https://tr.euronews.com/2026/12/10/pinterestin-2027-seyahat-trendleri-apprenticetrips-ve-detourcore-one-cikiyor",
   "https://tr.euronews.com/2026/12/10/portekizde-11-milyon-kisisel-verinin-satisa-cikarildigi-iddia-edildi",
   "https://tr.euronews.com/2026/12/10/prabowo-balide-danantarayi-anlatti-endonezya-ekonomisinde-kapsamli-reformlar",
+  "https://tr.euronews.com/2026/12/10/prabowo-balide-endonezyanin-reformlarini-anlatti-bin-arkadas-az-bir-dusman-fazla",
   "https://tr.euronews.com/2026/12/10/putinden-akkuyu-aciklamasi-erdogan-hedefler-koydu-gorevler-verdi",
   "https://tr.euronews.com/2026/12/10/rae-kurulusundan-bu-yana-ilk-kadin-direktor-ines-fernandez-ordonez",
   "https://tr.euronews.com/2026/12/10/robert-pattinson-dune-3-ve-james-bondlu-yilina-kendisi-de-saskin",
+  "https://tr.euronews.com/2026/12/10/simeon-barclay-ingiliz-kimligini-anlatan-the-ruin-ile-2026-turner-odulunu-aldi",
   "https://tr.euronews.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-sabit-tuttu-siki-para-politikasi-surecek",
   "https://tr.euronews.com/2026/12/10/time-anthropic-ceosu-dario-amodeiyi-2026da-yilin-kisisi-secti",
   "https://tr.euronews.com/2026/12/10/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim",
@@ -1429,6 +1534,7 @@
   "https://tr.euronews.com/video/2026/12/10/suudi-liderligindeki-koalisyon-yemende-genis-capli-saldirilar-baslatti",
   "https://tr.euronews.com/video/2026/12/10/tianwen-2-sondasi-yakin-dunya-asteroidinden-ornek-topladi-cin-ucuncu-ulke",
   "https://tr.euronews.com/video/2026/12/10/ukraynanin-cernihiv-kentindeki-avm-saldirisinda-bir-kadin-olu-bulundu",
+  "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
   "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
   "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
   "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
@@ -1444,11 +1550,13 @@
   "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
   "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
   "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+  "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
   "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
   "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
   "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
   "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+  "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o",
   "https://www.bbc.com/turkce/articles/c9kgm745nvgvo",
   "https://www.bbc.com/turkce/articles/c9n705vze45lo",
   "https://www.bbc.com/turkce/articles/cjy5xvw41344o",
@@ -1599,6 +1707,7 @@
   "https://www.evrensel.net/haber/6013359/ibb-genel-sekreteri-volkan-demir-adli-kontrolle-serbest-birakildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013362/ahmet-sik-tan-iki-bakana-fon-sorulari-14-17-eylul-arasi-217-milyar-tl-yi-kim-cikardi-kimlere-aktardi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013363/bddk-baskanligindan-istifa-eden-sahap-kavcioglu-nun-ttnet-teki-yonetim-kurulu-uyeligi-de-sona-erdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013364/canakkale-deki-madenlerden-afyon-a-siyanur-hatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013365/putin-den-akkuyu-aciklamasi-erdogan-in-verdigi-talimatlar-yerine-getiriliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013366/smart-solar-ve-volvac-iscileri-bakanlik-onunde-evimize-ekmek-goturmek-istiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013367/putin-den-kaliningrad-ve-nukleer-silah-uyarisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1612,16 +1721,21 @@
   "https://www.evrensel.net/haber/6013375/beylikduzu-nde-cocugu-darbetmisti-oyuncu-reha-beyoglu-yeniden-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013376/aston-villa-teknik-direktor-unai-emery-nin-sozlesmesini-2031-e-kadar-uzatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013377/rio-da-amazon-ormanlarinin-yok-edilmesine-karsi-protesto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013378/tmmob-baskani-ali-ekber-cakar-hosnutsuzlugu-orgutlu-bir-iradeye-donusturmek-icin-12-aralik-ta-tandogan-dayiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013379/kesk-genel-sekreteri-sevgi-yilmaz-butce-hakki-hesap-sorma-hakkidir-12-aralik-ta-tum-direnisler-ankara-ya-akmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013380/levent-gultekin-hakkinda-cumhurbaskanina-hakaret-suclamasiyla-11-ay-20-gun-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013381/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013382/ahmet-turk-kimdir-uc-kez-secilip-uc-kez-gorevden-alinmisti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013383/kanser-hastasi-isci-emeklisinin-yasadiklari-turkiye-nin-anlik-fotografi-gibi-gunduz-biyopsi-icin-sira-bekliyor-gece-atik-topluyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013384/mugla-da-yenidogan-yogun-bakimda-enfeksiyon-4-bebekten-2-si-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013385/ab-nin-2028-2034-butce-gorusmeleri-ocak-ayina-ertelendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013386/diyarbakir-osr-tekstil-de-kadin-isciye-siddet-birtek-sen-den-aciklama?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013387/butlan-kararinin-kesinlesmesi-sonrasi-davaci-lutfu-savas-kemal-kilicdaroglu-nu-ziyaret-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013388/mhp-li-osmaniye-belediye-baskani-halka-fistik-atti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013389/kidem-tazminati-kendiliginden-kalkacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013390/ozgur-ozel-hafiza-dostluklari-da-ihanetleri-de-unutmaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013391/dem-parti-den-kayyim-tepkisi-halkin-iradesi-her-kosulda-korunmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013392/ne-zaman-cocuklarimiza-mahcup-olmadan-yasayacagiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013393/trump-epstein-cumhuriyetcilerin-degil-demokratlarin-sorunu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013394/chp-li-huseyin-yildiz-kalp-krizi-gecirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013395/ahmet-turk-ten-ilk-aciklama-butun-belediyelerde-kayyim-uygulamasi-sona-ersin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1649,9 +1763,15 @@
   "https://www.evrensel.net/haber/6013417/katliamin-birinci-ayinda-habas-patronuna-hediye-mehmet-rustu-basaran-in-ev-hapsi-kaldirildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013418/uefa-konferans-ligi-nde-5-hafta-trabzonspor-jablonec-i-2-0-yendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013419/israil-de-netanyahu-donemi-sona-erdi-eisenkot-hukumeti-guvenoyu-aldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013420/uefa-avrupa-ligi-nde-6-hafta-bayer-leverkusen-besiktas-macinda-ikinci-yari-oynaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013420/uefa-avrupa-ligi-nde-6-hafta-bayer-leverkusen-besiktas-macinda-ilk-yari-oynaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013421/soke-de-egitim-sen-den-12-aralik-tandogan-mitingine-cagri?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013422/salah-sakatlandi-mi-fenerbahce-ye-karsi-oynayacak-mi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013423/new-york-times-iceriklerini-yetkisiz-kullandigi-gerekcesiyle-spacex-in-yapay-zeka-birime-dava-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013424/euroleague-de-16-hafta-istanbul-derbisinde-kazanan-fenerbahce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013425/fivb-kulupler-dunya-sampiyonasi-vakifbank-ve-eczacibasi-set-vermeden-yari-finalde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013426/macron-yapay-zeka-5-savas-cagini-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013427/don-kisot-osman-in-30-yil-once-yarim-kalan-adimlari-yeniden-yollarda-baris-sinirlanamayacak-kadar-buyuk-bir-ozlem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/millionen-austern-vor-sylt-ziehen-ins-winterquartier-platz-wird-knapp-accg-201762060.html",
   "https://www.faz.net/aktuell/besser-leben/essen/sternekoch-vincent-klink-nur-was-sie-gern-essen-tut-ihnen-auch-gut-accg-201636357.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/autoren/raymond-geuss-wird-80-fuer-politik-gilt-kein-reinheitsgebot-accg-201751649.html",
@@ -1666,6 +1786,7 @@
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/rbb-rechnet-2027-mit-ueberschuss-von-rund-34-millionen-euro-accg-201762094.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/zerstoerung-in-sachsen-anhalt-beginnt-afd-will-mit-bsw-den-rundfunkstaatsvertrag-kuendigen-201764043.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/tv-kritik-maischberger-wie-weiter-nach-sachsen-anhalt-accg-201761849.html",
+  "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/american-pie-saenger-don-mclean-gestorben-201765406.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/oper/der-fliegende-hollaender-von-wagner-in-amsterdam-201747185.html",
   "https://www.faz.net/aktuell/finanzen/arag-ueberschreitet-milliarden-marke-in-der-privaten-krankenversicherung-201761869.html",
   "https://www.faz.net/aktuell/finanzen/digitaler-euro-was-das-neue-eu-zahlungsmittel-fuer-verbraucher-bedeutet-201694679.html",
@@ -1709,6 +1830,7 @@
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-dankt-russlands-militaer-fuer-die-konsequente-irrefuehrung-putins-201763223.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-putin-haelt-jahrespressekonferenz-in-moskau-faz-110683325.html",
+  "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-nationalbankchef-pyschnyj-reicht-ruecktritt-ein-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/warum-putin-immer-wieder-ueber-eine-faelschung-zu-burnham-und-macron-spricht-201763531.html",
   "https://www.faz.net/aktuell/reise/vail-ist-beruehmt-und-teuer-und-hat-alpinen-charme-accg-201681706.html",
   "https://www.faz.net/aktuell/rhein-main/f-a-z-leser-helfen-1/probono-wie-jugendliche-aus-tansania-und-deutschland-voneinander-lernen-201701068.html",
@@ -1727,6 +1849,7 @@
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/frankfurt-decathlon-zieht-in-frueheres-karstadthaus-an-der-zeil-201760982.html",
   "https://www.faz.net/aktuell/rhein-main/zwei-verletzte-bei-unfall-in-ruesselsheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/sport/formel-1/formel-1-setzt-ab-2030-wieder-auf-v8-motoren-accg-201763362.html",
+  "https://www.faz.net/aktuell/sport/fussball/bayer-04-leverkusen-besiegt-besiktas-istanbul-in-europa-league-4-0-201210597.html",
   "https://www.faz.net/aktuell/sport/fussball/bvb-trainer-kovac-nennt-inter-foul-an-beier-lebensgefaehrlich-accg-201762107.html",
   "https://www.faz.net/aktuell/sport/fussball/champions-league/kommentar-ueber-bvb-profi-maxi-beier-und-die-pflicht-zum-selbstschutz-201763758.html",
   "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-emery-verlaengert-bei-aston-villa-18134600.html",
@@ -1742,6 +1865,7 @@
   "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/bmw-m3-mit-vier-elektromotoren-850-ps-und-650-km-reichweite-201734969.html",
   "https://www.faz.net/aktuell/wall-street-journal/invasive-art-erstickt-lake-austin-und-kostet-hausbesitzer-tausende-dollar-201762922.html",
   "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/ge-vernova-will-mini-atomkraftwerke-in-europa-bauen-strom-ab-2031-accg-201741044.html",
+  "https://www.faz.net/aktuell/wirtschaft/boerse-sorgen-um-ki-finanzierung-und-zinsen-druecken-wall-street-tief-ins-minus-201765356.html",
   "https://www.faz.net/aktuell/wirtschaft/die-grundsteuer-muss-praktikabel-bleiben-201762455.html",
   "https://www.faz.net/aktuell/wirtschaft/feiertage-2027-warum-das-jahr-besonders-arbeitsreich-wird-accg-201757068.html",
   "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/rueckkaufrecht-gemeinden-duerfen-ungenutztes-bauland-zurueckfordern-accg-201636901.html",
@@ -1774,10 +1898,13 @@
   "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
   "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
   "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+  "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
   "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
   "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
   "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+  "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
   "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+  "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
   "https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
   "https://www.france24.com/en/tv-shows/sports/20261210-champions-league-real-madrid-deliver-a-statement-victory-against-arsenal",
   "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
@@ -1819,11 +1946,13 @@
   "https://www.manager-magazin.de/unternehmen/mobilitaet/was-der-neue-ceo-bei-volvo-dringend-anpacken-muss-a-9e149c9a-659c-46ba-ae03-97f21aecd4f3#ref=rss",
   "https://www.manager-magazin.de/unternehmen/so-bereitet-die-allianz-den-abgang-von-ceo-oliver-baete-vor-a-2634b790-d079-459a-9f2a-f6ed89e47ac8#ref=rss",
   "https://www.spiegel.de/ausland/bruessel-entscheidung-ueber-eu-haushalt-auf-januar-2027-verschoben-a-3425c3cc-224c-4268-808c-f8a0c7152d91#ref=rss",
+  "https://www.spiegel.de/ausland/donald-trump-us-praesident-draengt-auf-lebenslange-haftstrafen-fuer-minderjaehrige-a-e248d581-fc55-4fbc-937c-3b1186a35b95#ref=rss",
   "https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss",
   "https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss",
   "https://www.spiegel.de/ausland/israel-avigdor-lieberman-soll-verteidigungsminister-werden-jair-lapid-aussenminister-a-a5eee1db-965d-4251-8525-6a8961902cde#ref=rss",
   "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss",
   "https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss",
+  "https://www.spiegel.de/ausland/regierungswechsel-in-israel-kein-premier-hat-israel-mehr-geschadet-als-netanyahu-a-5ccfe307-a2bc-46b4-8b21-7e65933acad3#ref=rss",
   "https://www.spiegel.de/ausland/russland-oleg-roldugin-von-der-zeitung-nowaja-gaseta-zu-mehrjaehriger-haft-verurteilt-a-e613dab2-d31b-4a1f-a8fb-e7fe835a1b56#ref=rss",
   "https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss",
   "https://www.spiegel.de/ausland/sachsen-anhalt-und-die-afd-gerade-in-polen-und-frankreich-sitzt-die-angst-tief-a-745e83cd-8cf3-49e4-bb40-132a8b561ab2#ref=rss",
@@ -1864,6 +1993,7 @@
   "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-sperre-fuer-joshua-kimmich-bleibt-bestehen-nach-platzverweis-beim-hamburger-sv-a-f877813f-90f1-4be0-94cd-469b9d62d9a1#ref=rss",
   "https://www.spiegel.de/sport/schach/schach-wm-javokhir-sindarov-gewinnt-die-weltmeisterschaft-a-9f85b490-c906-4d1a-8186-72cdaec73c4c#ref=rss",
+  "https://www.spiegel.de/sport/schach/schach-wm-javokhir-sindarov-will-jetzt-die-schachwelt-dominieren-a-eb4dcd78-e52f-4b24-b135-6e4e40c621f4#ref=rss",
   "https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt-a-efccbe08-1d8f-4872-b4fa-10530af7aace#ref=rss",
   "https://www.spiegel.de/start/sicherheitspersonal-bei-der-db-mitarbeiterin-ueber-gehalt-aufgaben-und-anfoderungen-a-5e718db0-f18c-48c2-8afa-e12eb85e3254#ref=rss",
   "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
@@ -1930,6 +2060,7 @@
   "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
   "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
   "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+  "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
   "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
   "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
   "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
@@ -1937,6 +2068,7 @@
   "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
   "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
   "https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal",
+  "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
   "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
   "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
   "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
@@ -2019,6 +2151,7 @@
   "https://www.welt.de/politik/ausland/video6b1a988b1a5bf36a2c77efb8/wladimir-putin-droht-der-nato-mit-aufruestung-in-kaliningrad-und-atomwaffen-paul-ronzheimer-sieht-propaganda-zur-ablenkung-vom-ukraine-krieg.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-erkennbar-war-herr-siegmund-anderer-meinung-gibt-merz-zu-sachsen-anhalt-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-laenderchefs-beraten-zuerst-ohne-siegmund-gemeinsames-mittagessen-gestrichen-liveticker.html",
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-linken-abgeordneter-beschimpft-siegmund-als-dreckigen-faschisten-schon-wieder-ordnungsruf-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-merz-betont-nach-mpk-verbot-von-tonaufnahmen-siegmunds-finanzminister-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-siegmund-schweigt-bei-erster-mpk-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
@@ -2038,12 +2171,15 @@
   "https://www.welt.de/politik/deutschland/plus6b195da084185c01b82b7c04/aufruestung-fortsetzung-dieses-weges-ist-fuer-die-spd-politisch-selbstzerstoererisch.html",
   "https://www.welt.de/politik/deutschland/plus6b19690f84185c01b82b7e36/erste-afd-regierung-ich-rechne-mit-einem-erheblichen-aufstand-von-schuelern-und-lehrern.html",
   "https://www.welt.de/politik/deutschland/plus6b1a5d191a299695ab240890/ministerpraesidentenkonferenz-die-kleinen-sonderregeln-fuer-das-erste-treffen-des-kanzlers-mit-siegmund.html",
+  "https://www.welt.de/regionales/hamburg/article6b1aab7cd4bc975648bf4653/deutsche-erstauffuehrung-schein-oder-nichtsein-der-teufel-traegt-prada-musical-feiert-premiere.html",
+  "https://www.welt.de/sport/article6b1aec74d4bc975648bf4ff9/drittliga-aufstieg-nur-noch-vier-statt-fuenf-ligen-dfb-meldet-durchbruch-bei-regionalliga-reform.html",
   "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b1a477dfea5b9236a197c22/borussia-dortmund-reife-leistung-kultiger-matchwinner-der-bvb-hat-blut-geleckt.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1a5d0efea5b9236a197dcb/fc-bayern-neue-marktwerte-erster-star-der-bundesliga-knackt-die-200-millionen-marke.html",
   "https://www.welt.de/vermischtes/article6b1a53d7e19d4f2f43ebb585/markus-lanz-die-sachsen-anhaltische-cdu-ist-das-erste-todesopfer-dieser-brandmauer-strategie.html",
   "https://www.welt.de/vermischtes/article6b1a69afa269d01651fa5610/mdr-talkshow-fakt-ist-als-die-politiker-streiten-verliert-ein-zuschauer-die-geduld.html",
   "https://www.welt.de/vermischtes/article6b1a69afa269d01651fa5610/mdr-talkshow-fakt-ist-den-arsch-zusammenkneifen-als-die-politiker-streiten-verliert-ein-zuschauer-die-geduld.html",
   "https://www.welt.de/vermischtes/article6b1ac6d5cb5b5040a94f47ab/hannover-professor-an-hochschule-niedergestochen-polizei-fasst-verdaechtigen-nach-messer-attacke.html",
+  "https://www.welt.de/vermischtes/article6b1b1aebab5ac9bfce4cd328/don-mclean-er-sang-den-welthit-american-pie-us-saenger-ist-tot.html",
   "https://www.welt.de/vermischtes/plus6b1a863f4929ad3f7384c765/wochenbettpsychose-mein-mann-schaemte-sich-fuer-mich-geburt-halluzinationen-polizei.html",
   "https://www.welt.de/wirtschaft/article6b1977c8b0bb399312200a62/deutschlands-abgabenlast-steigt-und-steigt-waehrend-andere-laender-ihre-steuern-senken.html",
   "https://www.welt.de/wirtschaft/article6b1a80b5a269d01651fa59d8/mercedes-beschaeftigte-stimmen-laengerer-arbeitszeit-zu-jetzt-muss-der-vorstand-liefern.html",
