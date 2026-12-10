@@ -1,11 +1,74 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-10T05:23+01:00",
+ "updatedAt": "2026-12-10T06:23+01:00",
  "countries": {
-  "world": [],
-  "tr": [],
-  "jp": [],
+  "world": [
+   {
+    "time": "2026-12-10T04:31:44+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da yaşanan siber saldırılar ve veri ihlallerinden en az 14 şirket etkilendi.",
+     "de": "Mindestens 14 australische Unternehmen sind von einer neuen Welle von Cyberangriffen betroffen."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-10T07:56:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Brezilya'nın Minas Gerais eyaletinde yüksek gerilim hattı kulesinin çökmesi sonucu 6 işçi hayatını kaybetti.",
+     "de": "In Brasilien sind bei einem Einsturz eines Hochspannungsmastens sechs Arbeiter ums Leben gekommen."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-10T13:58:00+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
+    "importance": 2,
+    "text": {
+     "tr": "Asikaga olayında yeniden yargılanarak beraat eden Toshikazu Sugaya 80 yaşında hayatını kaybetti.",
+     "de": "Toshikazu Sugaya, der im Asikaga-Fall freigesprochen wurde, ist im Alter von 80 Jahren gestorben."
+    }
+   }
+  ],
   "de": [
+   {
+    "time": "2026-12-10T05:36:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+    "importance": 3,
+    "text": {
+     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
+     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
+    }
+   },
+   {
+    "time": "2026-12-10T05:33:25+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'nın Bavyera eyaletinde bir okul otobüsünün devrilmesi sonucu 19 çocuk yaralandı.",
+     "de": "Bei einem Schulbusunfall in Bayern wurden 19 Kinder teils schwer verletzt."
+    }
+   },
+   {
+    "time": "2026-12-10T05:33:21+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun yasal çerçevesi üzerinde uzlaşmaya vardı.",
+     "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt."
+    }
+   },
    {
     "time": "2026-12-10T04:21:15+00:00",
     "source": "FAZ Nachrichten",
@@ -21,6 +84,36 @@
  "archive": {
   "de": [
    {
+    "time": "2026-12-10T05:36:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+    "importance": 3,
+    "text": {
+     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
+     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
+    }
+   },
+   {
+    "time": "2026-12-10T05:33:25+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'nın Bavyera eyaletinde bir okul otobüsünün devrilmesi sonucu 19 çocuk yaralandı.",
+     "de": "Bei einem Schulbusunfall in Bayern wurden 19 Kinder teils schwer verletzt."
+    }
+   },
+   {
+    "time": "2026-12-10T05:33:21+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "AB Parlamentosu ve üye ülkeler, dijital euronun yasal çerçevesi üzerinde uzlaşmaya vardı.",
+     "de": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt."
+    }
+   },
+   {
     "time": "2026-12-10T04:21:15+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
@@ -30,11 +123,76 @@
      "de": "Der FBI-Chef reiste überraschend nach Moskau, traf seinen russischen Amtskollegen, und Behörden meldeten Tote und Verletzte bei Angriffen im Süden Russlands."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-10T07:56:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Brezilya'nın Minas Gerais eyaletinde yüksek gerilim hattı kulesinin çökmesi sonucu 6 işçi hayatını kaybetti.",
+     "de": "In Brasilien sind bei einem Einsturz eines Hochspannungsmastens sechs Arbeiter ums Leben gekommen."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-10T04:31:44+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "importance": 2,
+    "text": {
+     "tr": "Avustralya'da yaşanan siber saldırılar ve veri ihlallerinden en az 14 şirket etkilendi.",
+     "de": "Mindestens 14 australische Unternehmen sind von einer neuen Welle von Cyberangriffen betroffen."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-10T13:58:00+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
+    "importance": 2,
+    "text": {
+     "tr": "Asikaga olayında yeniden yargılanarak beraat eden Toshikazu Sugaya 80 yaşında hayatını kaybetti.",
+     "de": "Toshikazu Sugaya, der im Asikaga-Fall freigesprochen wurde, ist im Alter von 80 Jahren gestorben."
+    }
+   }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261203/k00/00m/040/178000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/040/087000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/040/113000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/008000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/109000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/110000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/112000c",
+  "https://news.web.nhk/newsweb/na/nd-20261210de89457",
+  "https://tr.euronews.com/2026/12/10/gayrimenkul-yatirimcilari-icin-avrupa-sehirleri-uzmanlara-gore-one-cikan-adresler",
+  "https://www.evrensel.net/haber/6013267/adana-da-balikcilarin-agina-erkek-cesedi-takildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013268/akp-darica-da-istifalar-pes-pese-yonetimden-ayrilanlarin-sayisi-3-e-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013269/bursa-da-oto-galeriye-silahli-saldiri?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013270/gazze-de-yagis-sonrasi-cadir-kamplari-sular-altinda-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013271/brezilya-da-yuksek-gerilim-hatti-kulesi-coktu-6-isci-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/karriere-hochschule/klassenzimmer/adhs-ist-keine-modediagnose-wie-betroffenen-kindern-der-weg-durch-die-schule-gelingt-accg-201734686.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
-  "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/"
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-hier-erhalten-die-buerger-im-katastrophenfall-hilfe-accg-201759657.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wird-eisenkot-neuer-israelischer-ministerpraesident-faz-fruehdenker-201761501.html",
+  "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/",
+  "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/sdf-officer-death/",
+  "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/",
+  "https://www.spiegel.de/kultur/kennedy-center-was-hinter-donald-trumps-plaenen-fuer-den-dekorierten-tempelbau-steckt-a-9292b0d7-027c-45dd-801f-97b402110d45#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+  "https://www.spiegel.de/start/sicherheitspersonal-bei-der-db-mitarbeiterin-ueber-gehalt-aufgaben-und-anfoderungen-a-5e718db0-f18c-48c2-8afa-e12eb85e3254#ref=rss",
+  "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+  "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
+  "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
+  "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+  "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+  "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
+  "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
  ]
 }
