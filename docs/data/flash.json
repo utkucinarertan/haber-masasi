@@ -1,8 +1,28 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-10T16:23+01:00",
+ "updatedAt": "2026-12-10T17:23+01:00",
  "countries": {
   "tr": [
+   {
+    "time": "2026-12-10T18:37:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013397/trump-erdogan-in-ile-14-aralik-ta-miami-de-gorusecegiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile 14 Aralık'ta Miami'de görüşeceğini açıkladı.",
+     "de": "US-Präsident Donald Trump hat ein Treffen mit Präsident Recep Tayyip Erdoğan am 14. Dezember in Miami angekündigt."
+    }
+   },
+   {
+    "time": "2026-12-10T18:31:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013396/numan-kurtulmus-suriye-ye-gidiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "TBMM Başkanı Numan Kurtulmuş, resmi bir ziyaret kapsamında Suriye'nin başkenti Şam'a gidecek.",
+     "de": "Der türkische Parlamentspräsident Numan Kurtulmuş reist für einen offiziellen Besuch nach Damaskus in Syrien."
+    }
+   },
    {
     "time": "2026-12-10T18:15:00+03:00",
     "source": "Evrensel",
@@ -24,26 +44,6 @@
     }
    },
    {
-    "time": "2026-12-10T16:21:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013376/aston-villa-teknik-direktor-unai-emery-nin-sozlesmesini-2031-e-kadar-uzatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Aston Villa, teknik direktör Unai Emery'nin sözleşmesini 2031 yılına kadar uzattı.",
-     "de": "Aston Villa hat den Vertrag mit Trainer Unai Emery bis zum Jahr 2031 verlängert."
-    }
-   },
-   {
-    "time": "2026-12-10T14:56:33+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/10/dogu-libya-yonetiminden-turk-vatandaslarina-vize-muafiyeti",
-    "importance": 2,
-    "text": {
-     "tr": "Doğu Libya yönetimi, Türk vatandaşlarına yönelik vize muafiyetinin uygulanması için harekete geçti.",
-     "de": "Die Verwaltung im Osten Libyens hat Schritte zur Visumfreiheit für türkische Staatsbürger eingeleitet."
-    }
-   },
-   {
     "time": "2026-12-10T14:02:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013342/merkez-bankasi-faiz-kararini-acikladi-ihtiyac-halinde-para-politikasi-daha-da-sikilastirilabilir-vurgusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -55,6 +55,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-10T15:50:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "importance": 1,
+    "text": {
+     "tr": "JPMorgan, Londra'nın finans merkezi Canary Wharf'ta Thames Nehri kıyısında dev bir cam piramit merkez inşa edecek.",
+     "de": "JPMorgan plant den Bau einer riesigen gläsernen Pyramide als neue Zentrale am Fluss Themse in London."
+    }
+   },
    {
     "time": "2026-12-10T15:14:45+00:00",
     "source": "The Guardian World",
@@ -73,16 +83,6 @@
     "text": {
      "tr": "Rusya Devlet Başkanı Vladimir Putin, yıllık basın toplantısında Ukrayna savaşındaki kararlılığını yineledi.",
      "de": "Russlands Präsident Wladimir Putin hat auf seiner Jahrespressekonferenz am Krieg in der Ukraine festgehalten."
-    }
-   },
-   {
-    "time": "2026-12-10T13:47:09+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-    "importance": 2,
-    "text": {
-     "tr": "ABD'de enflasyon, İran ile yaşanan savaşın enerji fiyatlarını artırmasıyla kasım ayında yıllık yüzde 3,7'ye yükseldi.",
-     "de": "Die Inflation in den USA ist im November infolge steigender Energiepreise auf eine jährliche Rate von 3,7 Prozent gestiegen."
     }
    },
    {
@@ -160,6 +160,36 @@
   ],
   "de": [
    {
+    "time": "2026-12-10T17:11:44+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-runfdunkstaatsvertraege-sachsen-anhalt-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da Saksonya-Anhalt eyalet meclisinde AfD, medya eyalet anlaşmalarının feshedilmesi için önerge sundu.",
+     "de": "Im Landtag von Sachsen-Anhalt hat die AfD einen Antrag zur Kündigung der Medienstaatsverträge eingereicht."
+    }
+   },
+   {
+    "time": "2026-12-10T16:50:03+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya Devlet Başkanı Vladimir Putin, yıllık basın toplantısında Donbass'ın ele geçirilmesinin kaçınılmaz olduğunu söyledi.",
+     "de": "Russlands Präsident Putin erklärte bei seiner Jahrespressekonferenz, die Einnahme des Donbass sei unausweichlich."
+    }
+   },
+   {
+    "time": "2026-12-10T16:24:56+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Sachsen-Anhalt'ın yeni maliye bakanı, bütçe durumunun ciddi olduğunu belirterek zorunlu olmayan tüm harcamalara kısıtlama getirdi.",
+     "de": "Der neue Finanzminister von Sachsen-Anhalt hat wegen einer ernsthaften Haushaltslage eine Haushaltssperre erlassen."
+    }
+   },
+   {
     "time": "2026-12-10T15:35:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43#ref=rss",
@@ -167,36 +197,6 @@
     "text": {
      "tr": "Wirecard davasında savcılık, eski CEO Markus Braun için 13 yıl hapis cezası talep etti.",
      "de": "Im Wirecard-Prozess hat die Staatsanwaltschaft 13 Jahre Haft für den früheren Chef Markus Braun gefordert."
-    }
-   },
-   {
-    "time": "2026-12-10T15:26:52+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Birliği bütçesine ilişkin karar, üye ülkelerin anlaşamaması üzerine ocak ayına ertelendi.",
-     "de": "Die Entscheidung über den europäischen Haushalt ist auf Januar verschoben worden."
-    }
-   },
-   {
-    "time": "2026-12-10T14:54:34+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/wirtschaft/article6b1aac6ed4bc975648bf467b/novelle-des-eeg-bundestag-beschliesst-reform-der-oekostromfoerderung-und-netzpaket.html",
-    "importance": 1,
-    "text": {
-     "tr": "Alman Federal Meclisi, yeşil elektrik teşviklerinin reformunu ve yeni şebeke paketini onayladı.",
-     "de": "Der Bundestag hat eine Reform der Ökostromförderung und ein neues Netzpaket beschlossen."
-    }
-   },
-   {
-    "time": "2026-12-10T14:48:29+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Eski Ulaştırma Bakanı Andreas Scheuer'in Pkw-Maut skandalındaki yalan beyanları nedeniyle 54 bin euro para cezasına çarptırılması talep edildi.",
-     "de": "Wegen mutmaßlicher Falschaussagen zur gescheiterten Pkw-Maut fordert die Staatsanwaltschaft eine Geldstrafe von 54.000 Euro für Ex-Verkehrsminister Scheuer."
     }
    },
    {
@@ -213,6 +213,36 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-10T17:11:44+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-runfdunkstaatsvertraege-sachsen-anhalt-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da Saksonya-Anhalt eyalet meclisinde AfD, medya eyalet anlaşmalarının feshedilmesi için önerge sundu.",
+     "de": "Im Landtag von Sachsen-Anhalt hat die AfD einen Antrag zur Kündigung der Medienstaatsverträge eingereicht."
+    }
+   },
+   {
+    "time": "2026-12-10T16:50:03+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya Devlet Başkanı Vladimir Putin, yıllık basın toplantısında Donbass'ın ele geçirilmesinin kaçınılmaz olduğunu söyledi.",
+     "de": "Russlands Präsident Putin erklärte bei seiner Jahrespressekonferenz, die Einnahme des Donbass sei unausweichlich."
+    }
+   },
+   {
+    "time": "2026-12-10T16:24:56+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Sachsen-Anhalt'ın yeni maliye bakanı, bütçe durumunun ciddi olduğunu belirterek zorunlu olmayan tüm harcamalara kısıtlama getirdi.",
+     "de": "Der neue Finanzminister von Sachsen-Anhalt hat wegen einer ernsthaften Haushaltslage eine Haushaltssperre erlassen."
+    }
+   },
    {
     "time": "2026-12-10T15:35:00+01:00",
     "source": "Der Spiegel",
@@ -506,6 +536,26 @@
   ],
   "tr": [
    {
+    "time": "2026-12-10T18:37:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013397/trump-erdogan-in-ile-14-aralik-ta-miami-de-gorusecegiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile 14 Aralık'ta Miami'de görüşeceğini açıkladı.",
+     "de": "US-Präsident Donald Trump hat ein Treffen mit Präsident Recep Tayyip Erdoğan am 14. Dezember in Miami angekündigt."
+    }
+   },
+   {
+    "time": "2026-12-10T18:31:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013396/numan-kurtulmus-suriye-ye-gidiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "TBMM Başkanı Numan Kurtulmuş, resmi bir ziyaret kapsamında Suriye'nin başkenti Şam'a gidecek.",
+     "de": "Der türkische Parlamentspräsident Numan Kurtulmuş reist für einen offiziellen Besuch nach Damaskus in Syrien."
+    }
+   },
+   {
     "time": "2026-12-10T18:15:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013394/chp-li-huseyin-yildiz-kalp-krizi-gecirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -657,6 +707,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-10T15:50:52+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+    "importance": 1,
+    "text": {
+     "tr": "JPMorgan, Londra'nın finans merkezi Canary Wharf'ta Thames Nehri kıyısında dev bir cam piramit merkez inşa edecek.",
+     "de": "JPMorgan plant den Bau einer riesigen gläsernen Pyramide als neue Zentrale am Fluss Themse in London."
+    }
+   },
    {
     "time": "2026-12-10T15:14:45+00:00",
     "source": "The Guardian World",
@@ -1094,12 +1154,14 @@
   "https://tr.euronews.com/2026/12/10/iddia-turkiye-s-400lerin-satisi-icin-taslak-anlasmayi-tamamladi",
   "https://tr.euronews.com/2026/12/10/ingiltere-gocmenleri-geri-kabul-etmeyen-eritreye-kapsamli-vize-yasagi-getirdi",
   "https://tr.euronews.com/2026/12/10/kanada-basbakani-carney-yapay-zeka-destekli-siber-saldirilara-karsi-kuresel-kurul-cagrisi",
+  "https://tr.euronews.com/2026/12/10/katarin-sinema-hedefleri-doha-film-festivali-surdurulebilir-sinema-ekosistemi-kuruyor",
   "https://tr.euronews.com/2026/12/10/kazakistanin-ekonomik-modeli-degisiyor-yatirim-petrol-ve-gazdan-sanayi-ve-ticarete-kayiyor",
   "https://tr.euronews.com/2026/12/10/kibris-sorunu-guterresin-gorev-suresi-sona-ermeden-new-yorkta-kritik-uclu-gorusme",
   "https://tr.euronews.com/2026/12/10/kolombiya-cumhurbaskaninin-helikopterine-iha-saldirisi-bir-kisi-oldu",
   "https://tr.euronews.com/2026/12/10/manosfer-ve-cevrimici-kadin-dusmanligi-dijital-alanlar-asiri-denetim-olmadan-nasil-korunur",
   "https://tr.euronews.com/2026/12/10/matt-damonun-blue-access-koalisyonu-92-milyar-avro-100-milyon-kisiye-su",
   "https://tr.euronews.com/2026/12/10/met-office-el-ninoya-ragmen-2027nin-rekor-sicak-yil-olmasi-bekleniyor",
+  "https://tr.euronews.com/2026/12/10/napolyonun-marengo-savasi-kilici-pariste-sothebys-muzayedesinde-satisa-cikiyor",
   "https://tr.euronews.com/2026/12/10/nestle-veri-ihlali-incelemesinde-hackerlar-80-milyon-dolar-kripto-fidye-istedi",
   "https://tr.euronews.com/2026/12/10/nicky-hiltonun-54-dolarlik-istakoz-salatasi-hikayesi-sinif-kavgasi-tartismasi",
   "https://tr.euronews.com/2026/12/10/nvidia-ceoluga-donen-huangin-maasini-1-dolara-indirdi-2028e-kadar-prim-yok",
@@ -1113,6 +1175,7 @@
   "https://tr.euronews.com/2026/12/10/tutuklama-talep-edilen-basaran-aksu-devlet-zenginlere-hizmet-eden-bir-mekanizmayi-temsil-e",
   "https://tr.euronews.com/2026/12/10/unhcrden-turkiye-degerlendirmesi-multeci-ogrenciler-icin-egitimde-firsat-esitligi",
   "https://tr.euronews.com/2026/12/10/yogun-sis-avrupada-acil-elektrik-fiyatini-mwh-basina-15-bin-avroya-cikardi",
+  "https://tr.euronews.com/2026/12/10/zlata-ognevich-kievde-hava-saldirilari-arasinda-sanatini-surduruyor",
   "https://tr.euronews.com/video/2026/12/10/gazzede-kis-seli-siginma-kamplarini-vurdu-cilek-tarlalari-yeniden-urun-veriyor",
   "https://tr.euronews.com/video/2026/12/10/hong-kong-insan-robot-kosusu-yarista-ve-sahnede-robot-gosterisi",
   "https://tr.euronews.com/video/2026/12/10/israilde-sagcilar-eisenkotun-arap-destekli-hukumetine-karsi-meydanda",
@@ -1125,6 +1188,7 @@
   "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
   "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
   "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+  "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
   "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
   "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
   "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
@@ -1133,9 +1197,11 @@
   "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
   "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
+  "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
   "https://www.bbc.com/turkce/articles/c9kgm745nvgvo",
   "https://www.bbc.com/turkce/articles/c9n705vze45lo",
   "https://www.bbc.com/turkce/articles/cjy5xvw41344o",
+  "https://www.bbc.com/turkce/articles/cklyw8nqp03qo",
   "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o",
   "https://www.bbc.com/turkce/articles/cmd61pnldv58o",
   "https://www.bbc.com/turkce/articles/cq3dg2z111pzo",
@@ -1295,6 +1361,10 @@
   "https://www.evrensel.net/haber/6013393/trump-epstein-cumhuriyetcilerin-degil-demokratlarin-sorunu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013394/chp-li-huseyin-yildiz-kalp-krizi-gecirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013395/ahmet-turk-ten-ilk-aciklama-butun-belediyelerde-kayyim-uygulamasi-sona-ersin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013396/numan-kurtulmus-suriye-ye-gidiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013397/trump-erdogan-in-ile-14-aralik-ta-miami-de-gorusecegiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013398/chp-li-vekiller-2027-butcesini-elestirdi-kopru-garantileri-ve-hatay-in-ulasim-sorunlari-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013399/viyana-da-it-calisanlarindan-ucret-artisi-protestosu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/millionen-austern-vor-sylt-ziehen-ins-winterquartier-platz-wird-knapp-accg-201762060.html",
   "https://www.faz.net/aktuell/besser-leben/essen/sternekoch-vincent-klink-nur-was-sie-gern-essen-tut-ihnen-auch-gut-accg-201636357.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/autoren/raymond-geuss-wird-80-fuer-politik-gilt-kein-reinheitsgebot-accg-201751649.html",
@@ -1315,6 +1385,7 @@
   "https://www.faz.net/aktuell/finanzen/private-krankenversicherung-wenn-die-praemie-die-rente-auffrisst-accg-201752577.html",
   "https://www.faz.net/aktuell/finanzen/us-staatsanleihen-wie-sicher-sind-sie-wirklich-201752256.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/thomas-markle-in-los-angeles-vor-gericht-accg-201763170.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/verdaechtiger-nach-angriff-auf-hochschul-professor-gefasst-201764659.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/vier-neue-vorwuerfe-gegen-andrew-tate-accg-201762192.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/zwei-maenner-in-muelheim-an-der-ruhr-niedergestochen-201763551.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/timothee-chalamet-schaut-6-liga-meine-mutter-stand-drei-meter-neben-ihm-201759504.html",
@@ -1325,15 +1396,18 @@
   "https://www.faz.net/aktuell/politik/ausland/eu-einigt-sich-auf-neue-regeln-fuer-truppentransporte-in-europa-accg-201762473.html",
   "https://www.faz.net/aktuell/politik/ausland/eu-gipfel-auf-januar-verschoben-weitreichende-folgen-fuer-ukraine-und-haushalt-201763721.html",
   "https://www.faz.net/aktuell/politik/ausland/kolumbien-praesident-de-la-espriella-entgeht-offenbar-drohnenattentat-201763008.html",
+  "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-geht-zuversichtlich-in-vertrauensabstimmung-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/wie-deutsche-soldaten-in-litauen-den-abwehrkampf-ueben-201737885.html",
   "https://www.faz.net/aktuell/politik/inland/afd-und-ulrich-siegmund-wie-die-extreme-rechte-unterhaltsam-wurde-accg-201259751.html",
   "https://www.faz.net/aktuell/politik/inland/die-widerspruchsregelung-ist-der-falsche-weg-es-muss-eine-organspende-bleiben-201759128.html",
+  "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-finanzminister-von-sachsen-anhalt-erlaesst-haushaltssperre-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-kritik-an-merz-nicht-mit-fehlendem-vertrauen-gleichsetzen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-will-auch-ein-zeichen-fuer-frauen-setzen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-die-frau-die-weiss-wie-man-ein-linkes-buendnis-schmiedet-201762305.html",
   "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-waere-als-spd-chefin-zur-polarisierung-bereit-201762637.html",
   "https://www.faz.net/aktuell/politik/inland/nach-aiwangers-tod-wie-stellen-sich-freie-waehler-auf-201731178.html",
   "https://www.faz.net/aktuell/politik/inland/pistorius-plant-150-neue-verbaende-bundeswehr-vor-grossem-umbau-201760182.html",
+  "https://www.faz.net/aktuell/politik/inland/siegmund-schweigt-in-der-runde-der-ministerpraesidenten-201762801.html",
   "https://www.faz.net/aktuell/politik/inland/wer-ist-schwesigs-staatskanzleichef-heiko-geue-201762661.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-mindestens-acht-tote-und-mehr-als-70-verletzte-bei-angriff-auf-suedrussland-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-putin-haelt-jahrespressekonferenz-in-moskau-faz-110683325.html",
@@ -1351,6 +1425,7 @@
   "https://www.faz.net/aktuell/rhein-main/zwei-verletzte-bei-unfall-in-ruesselsheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/sport/formel-1/formel-1-setzt-ab-2030-wieder-auf-v8-motoren-accg-201763362.html",
   "https://www.faz.net/aktuell/sport/fussball/bvb-trainer-kovac-nennt-inter-foul-an-beier-lebensgefaehrlich-accg-201762107.html",
+  "https://www.faz.net/aktuell/sport/fussball/champions-league/kommentar-ueber-bvb-profi-maxi-beier-und-die-pflicht-zum-selbstschutz-201763758.html",
   "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-emery-verlaengert-bei-aston-villa-18134600.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/emilien-jacquelin-vom-biathlon-star-zum-radprofi-mit-schmerzhaftem-auftakt-accg-201759009.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/nba-star-lebron-james-zeigt-bei-youtube-was-er-im-golf-nicht-kann-accg-201759220.html",
@@ -1358,10 +1433,12 @@
   "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/bmw-m3-mit-vier-elektromotoren-850-ps-und-650-km-reichweite-201734969.html",
   "https://www.faz.net/aktuell/wall-street-journal/invasive-art-erstickt-lake-austin-und-kostet-hausbesitzer-tausende-dollar-201762922.html",
   "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/ge-vernova-will-mini-atomkraftwerke-in-europa-bauen-strom-ab-2031-accg-201741044.html",
+  "https://www.faz.net/aktuell/wirtschaft/die-grundsteuer-muss-praktikabel-bleiben-201762455.html",
   "https://www.faz.net/aktuell/wirtschaft/feiertage-2027-warum-das-jahr-besonders-arbeitsreich-wird-accg-201757068.html",
   "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/rueckkaufrecht-gemeinden-duerfen-ungenutztes-bauland-zurueckfordern-accg-201636901.html",
   "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/hamburg-fast-3000-zweckentfremdete-wohnungen-zurueck-auf-den-markt-201763996.html",
   "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/retten-wir-so-den-planeten-201756280.html",
+  "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-werden-pause-im-handelsstreit-mit-china-verlaengern-201764627.html",
   "https://www.faz.net/aktuell/wirtschaft/rudolf-seising-wie-die-kuenstliche-intelligenz-in-deutschland-entstand-accg-201740762.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/rohde-schwarz-steigert-umsatz-auf-3-6-milliarden-euro-accg-201753165.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/stroeer-finanzinvestoren-i-squared-und-infravia-wollen-werbekonzern-fuer-2-5-milliarden-euro-uebernehmen-201760455.html",
@@ -1375,6 +1452,7 @@
   "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/f-a-z-podcast-warum-unterstuetzen-sie-die-afd-herr-mohring-201762707.html",
   "https://www.faz.net/video/fed-hebt-zinsen-im-kampf-gegen-inflation-an-201762771.html",
   "https://www.faz.net/video/kuenftig-sind-alle-buerger-potenzielle-organspender-201762399.html",
+  "https://www.faz.net/video/nobelfriedenspreistraegerin-pillay-bittet-um-hilfe-201764640.html",
   "https://www.faz.net/video/schwesig-kandidiert-fuer-spd-vorsitz-201762519.html",
   "https://www.faz.net/video/social-media-verbot-fuer-jugendliche-in-australien-201762982.html",
   "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
@@ -1429,6 +1507,7 @@
   "https://www.spiegel.de/mobilitaet/bus-bahn/duesseldorf-dortmund-fernzuege-verlieren-vorrang-auf-belasteter-nrw-strecke-a-072bee44-58c4-40d1-95a0-f9035b7ac31f#ref=rss",
   "https://www.spiegel.de/netzwelt/web/chatgpt-und-sein-strom-und-wasserverbrauch-neue-zahlen-von-openai-a-ba5dd876-767a-4da0-8ddc-dbc4efdf6d70#ref=rss",
   "https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock-a-08e33078-9bf6-49fa-9c20-faa5ac9d2436#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/italien-fuenf-maenner-sollen-schueler-einer-akademie-bei-rom-missbraucht-haben-a-5cf796ac-1b0a-4881-a47e-49292e8472c8#ref=rss",
   "https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-sich-zur-anklageerhebung-in-los-angeles-vor-gericht-verantworten-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss",
   "https://www.spiegel.de/panorama/leute/chris-brown-einigt-sich-nach-hundeangriff-mit-ehemaliger-haushaelterin-a-ff388b27-352c-4eec-abfc-40982c489e7a#ref=rss",
   "https://www.spiegel.de/panorama/leute/chris-brown-us-musiker-einigt-sich-nach-hunde-angriff-mit-ehemaliger-haushaelterin-a-ff388b27-352c-4eec-abfc-40982c489e7a#ref=rss",
@@ -1453,6 +1532,8 @@
   "https://www.spiegel.de/wissenschaft/mensch/kuenstliche-intelligenz-und-kurt-goedel-was-ein-finne-dank-claude-in-den-notizen-des-mathematikers-fand-a-fe8d2f8d-c4ea-4341-bca8-97b04feaebda#ref=rss",
   "https://www.spiegel.de/wissenschaft/nasa-us-raumfahrtbehoerde-will-mit-italienischem-partner-wohnmodul-auf-dem-mond-bauen-a-48e38ec4-cb4e-470f-a835-d995355e1096#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
+  "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+  "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
   "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
   "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html",
   "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
@@ -1463,6 +1544,8 @@
   "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html",
+  "https://www.tagesschau.de/inland/innenpolitik/kuendigung-runfdunkstaatsvertraege-sachsen-anhalt-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
   "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
   "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
@@ -1488,6 +1571,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
   "https://www.theguardian.com/books/2026/dec/10/dolly-alderton-rumour-adapting-jane-austen-emma",
   "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
+  "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
   "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
   "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
   "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
@@ -1517,11 +1601,14 @@
   "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
   "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
   "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
+  "https://www.theguardian.com/us-news/2026/dec/10/indivisible-guide-post-trump-era",
   "https://www.theguardian.com/us-news/2026/dec/10/louisiana-church-priest-sexually-coercive-behavior",
   "https://www.theguardian.com/us-news/2026/dec/10/luigi-mangione-new-york-state-charges",
   "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
   "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+  "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
   "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+  "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
   "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
   "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
@@ -1534,8 +1621,10 @@
   "https://www.welt.de/debatte/plus6ad9c72a04a84c3e815fe340/plaene-der-bundesregierung-die-geplanten-social-media-beschraenkungen-fuer-teenager-sind-ein-systembruch.html",
   "https://www.welt.de/debatte/plus6b199f9c62deb9dbf3c80288/naza-die-tragoedie-in-gaza-verdient-einen-besseren-film.html",
   "https://www.welt.de/debatte/plus6b1a74a9a269d01651fa57b7/manuela-schwesig-so-geht-das-mit-der-zerstoerung-der-union.html",
+  "https://www.welt.de/debatte/plus6b1a787aeeb9ac052214db4b/mpk-mit-siegmund-das-system-erkennt-die-wirklichkeit-nur-noch-an-soweit-sie-ihm-passt.html",
   "https://www.welt.de/finanzen/plus6b1936b373041aae5831f71a/bauprojekte-haeme-neid-und-missgunst-sind-in-deutschland-zu-leitenden-motiven-geworden.html",
   "https://www.welt.de/finanzen/plus6b1936b373041aae5831f71a/bauprojekte-umweltrecht-wird-hier-instrumentalisiert-fuer-die-selbstverwirklichung-einzelner-gruppen.html",
+  "https://www.welt.de/finanzen/plus6b1ab1a2d2b3fb4def183de6/vonovias-radikale-kehrtwende-und-das-ende-einer-aera-im-deutschen-wohnungsbau.html",
   "https://www.welt.de/geschichte/article6b182e98b5206dfde8616189/sensationsfund-in-alexandria-die-leiche-alexanders-des-grossen-wurde-entfuehrt-um-ein-imperium-zu-begruenden.html",
   "https://www.welt.de/gesundheit/plus6b167a7233e2a8e9010e0891/demenz-risiko-fuer-alzheimer-senken-das-ist-eine-besonders-ermutigende-erkenntnis.html",
   "https://www.welt.de/iconist/gesellschaft/article6b197dddda32e55e6b5fb3a1/nicky-hilton-darf-die-nanny-hummersalat-bestellen.html",
@@ -1549,7 +1638,9 @@
   "https://www.welt.de/politik/ausland/article6b1a73abfea5b9236a1980fe/putin-beantwortet-klagen-vieler-russen-und-weicht-frage-nach-kriegsende-aus.html",
   "https://www.welt.de/politik/ausland/article6b1a73abfea5b9236a1980fe/putin-will-militaerpraesenz-in-kaliningrad-verstaerken-und-verweist-auf-atomwaffen.html",
   "https://www.welt.de/politik/ausland/article6b1aa2911a5bf36a2c77f153/eu-milliardenhaushalt-fuer-2028-bis-2034-entscheidung-wegen-regierungskrise-in-spanien-auf-januar-verschoben.html",
+  "https://www.welt.de/politik/ausland/article6b1ac2eacb5b5040a94f46d7/putin-plant-laut-selenskyj-neue-armee-mit-40-000-soldaten-in-kaliningrad.html",
   "https://www.welt.de/politik/ausland/plus6b1a5eb8a269d01651fa53e9/havanna-syndrom-einer-der-dunkelsten-momente-cia-soll-studie-manipuliert-haben.html",
+  "https://www.welt.de/politik/ausland/plus6b1a9d36916d214ba02bbb30/fragerunde-an-putin-keine-zeit-dafuer-aufwenden-dieses-gedankenspiel-verbittet-sich-putin.html",
   "https://www.welt.de/politik/ausland/plus6b1a9d36916d214ba02bbb30/fragerunde-an-putin-schon-mit-seiner-ersten-antwort-zeigt-der-kremlchef-dass-er-in-seiner-eigenen-welt-lebt.html",
   "https://www.welt.de/politik/ausland/video6b1a988b1a5bf36a2c77efb8/wladimir-putin-droht-der-nato-mit-aufruestung-in-kaliningrad-und-atomwaffen-paul-ronzheimer-sieht-propaganda-zur-ablenkung-vom-ukraine-krieg.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-laenderchefs-beraten-zuerst-ohne-siegmund-gemeinsames-mittagessen-gestrichen-liveticker.html",
@@ -1572,12 +1663,14 @@
   "https://www.welt.de/vermischtes/article6b1a53d7e19d4f2f43ebb585/markus-lanz-die-sachsen-anhaltische-cdu-ist-das-erste-todesopfer-dieser-brandmauer-strategie.html",
   "https://www.welt.de/vermischtes/article6b1a69afa269d01651fa5610/mdr-talkshow-fakt-ist-als-die-politiker-streiten-verliert-ein-zuschauer-die-geduld.html",
   "https://www.welt.de/vermischtes/article6b1a69afa269d01651fa5610/mdr-talkshow-fakt-ist-den-arsch-zusammenkneifen-als-die-politiker-streiten-verliert-ein-zuschauer-die-geduld.html",
+  "https://www.welt.de/vermischtes/article6b1ac6d5cb5b5040a94f47ab/hannover-professor-an-hochschule-niedergestochen-polizei-fasst-verdaechtigen-nach-messer-attacke.html",
   "https://www.welt.de/vermischtes/plus6b1a863f4929ad3f7384c765/wochenbettpsychose-mein-mann-schaemte-sich-fuer-mich-geburt-halluzinationen-polizei.html",
   "https://www.welt.de/wirtschaft/article6b1977c8b0bb399312200a62/deutschlands-abgabenlast-steigt-und-steigt-waehrend-andere-laender-ihre-steuern-senken.html",
   "https://www.welt.de/wirtschaft/article6b1a80b5a269d01651fa59d8/mercedes-beschaeftigte-stimmen-laengerer-arbeitszeit-zu-jetzt-muss-der-vorstand-liefern.html",
   "https://www.welt.de/wirtschaft/article6b1a8be1638220b07f487657/benzinpreise-teure-rueckreise-aus-dem-weihnachtsurlaub-spritpreisdeckel-wird-erst-ab-6-januar-greifen.html",
   "https://www.welt.de/wirtschaft/article6b1a96f2638220b07f487816/orange-phase-netzbetreiber-in-sueddeutschland-ruft-zum-stromsparen-auf.html",
   "https://www.welt.de/wirtschaft/article6b1aac6ed4bc975648bf467b/novelle-des-eeg-bundestag-beschliesst-reform-der-oekostromfoerderung-und-netzpaket.html",
+  "https://www.welt.de/wirtschaft/article6b1ab035cb5b5040a94f4334/brandenburg-nach-wahl-von-siegmund-schulleiterin-ruft-kinder-zu-schweigeminute-wegen-trauerfalls-auf.html",
   "https://www.welt.de/wirtschaft/plus6b19c54306dc7895683bac11/autohaus-koenig-bekommen-2000-kunden-ihr-geld-nicht-mehr-zurueck-herr-insolvenzverwalter.html",
   "https://www.welt.de/wirtschaft/plus6b1a61fefea5b9236a197eee/beratung-pwc-stellte-dem-staat-jahrelang-ueberhoehte-rechnungen-und-muss-hohe-strafe-zahlen.html",
   "https://www.welt.de/wirtschaft/plus6b1a8be1638220b07f487657/benzinpreise-teure-rueckreise-aus-dem-weihnachtsurlaub-spritpreisdeckel-wird-erst-ab-6-januar-greifen.html"
