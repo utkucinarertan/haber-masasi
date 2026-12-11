@@ -1,7 +1,59 @@
 {
  "since": "2026-12-11T05:15+01:00",
- "updatedAt": "2026-12-11T19:25+01:00",
+ "updatedAt": "2026-12-11T20:25+01:00",
  "countries": {
+  "de": [
+   {
+    "time": "2026-12-11T20:05:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/handball/handball-deutsches-frauen-team-gewinnt-auftakt-in-em-hauptrunde-gegen-polen-a-5a12dd1b-10be-4f91-a6e3-6d60256215a9#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Kadın Hentbol Milli Takımı, Avrupa Şampiyonası ana turu ilk maçında Polonya'yı mağlup etti.",
+     "de": "Die deutsche Frauen-Nationalmannschaft ist mit einem Sieg gegen Polen in die Hauptrunde der Handball-Europameisterschaft gestartet."
+    }
+   },
+   {
+    "time": "2026-12-11T17:58:42+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
+    "importance": 2,
+    "text": {
+     "tr": "Saksonya-Anhalt'ın yeni maliye bakanı, göreve başlar başlamaz eyalette kapsamlı bir bütçe dondurma kararı aldı.",
+     "de": "Sachsen-Anhalts neuer Finanzminister hat direkt nach seinem Amtsantritt eine Haushaltssperre für das Bundesland verhängt."
+    }
+   },
+   {
+    "time": "2026-12-11T17:46:13+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/fussball/dfb-team-mit-loesbaren-aufgaben-bei-auslosung-zur-frauenfussball-wm-2027-201768598.html",
+    "importance": 1,
+    "text": {
+     "tr": "Brezilya'daki 2027 Kadınlar Futbol Dünya Kupası kurasında Almanya, Norveç ve Güney Kore ile eşleşti.",
+     "de": "Bei der Auslosung zur Frauen-Fußball-WM 2027 in Brasilien trifft Deutschland auf Norwegen und Südkorea."
+    }
+   },
+   {
+    "time": "2026-12-11T17:32:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/unternehmen/gueterverkehr-eu-kommission-stoppt-kuerzungsplaene-der-regierung-a-cde39774-b680-4148-987e-9b6b96b31fa9#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Alman hükümeti, Avrupa Komisyonu'nun müdahalesi üzerine demiryolu yük taşımacılığı sübvansiyonlarını kısma planından kısmen geri adım attı.",
+     "de": "Die Bundesregierung rückt nach Druck der EU-Kommission teilweise von ihren geplanten Subventionskürzungen im Güterverkehr ab."
+    }
+   },
+   {
+    "time": "2026-12-11T12:01:06+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/eilmeldung-bundestag-pflegereform-100.html",
+    "importance": 3,
+    "text": {
+     "tr": "Almanya Federal Meclisi, bakım sigortasındaki milyarlık açığı kapatmayı amaçlayan koalisyonun bakım reformunu kabul etti.",
+     "de": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen, um eine Milliardenlücke bei der Pflegeversicherung zu schließen."
+    }
+   }
+  ],
   "jp": [
    {
     "time": "2026-12-12T03:22:40+09:00",
@@ -54,59 +106,69 @@
     }
    }
   ],
-  "de": [
+  "world": [
    {
-    "time": "2026-12-11T17:58:42+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
+    "time": "2026-12-12T00:07:22+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
     "importance": 2,
     "text": {
-     "tr": "Saksonya-Anhalt'ın yeni maliye bakanı, göreve başlar başlamaz eyalette kapsamlı bir bütçe dondurma kararı aldı.",
-     "de": "Sachsen-Anhalts neuer Finanzminister hat direkt nach seinem Amtsantritt eine Haushaltssperre für das Bundesland verhängt."
+     "tr": "İsrail'in yeni Başbakanı Gadi Eisenkot, mecliste yaptığı konuşmada Gazze barış planını eksiksiz şekilde uygulayacaklarını açıkladı.",
+     "de": "Israels neuer Ministerpräsident Gadi Eisenkot hat im Parlament angekündigt, den Friedensplan für den Gazastreifen vollständig umzusetzen."
     }
    },
    {
-    "time": "2026-12-11T17:46:13+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/sport/fussball/dfb-team-mit-loesbaren-aufgaben-bei-auslosung-zur-frauenfussball-wm-2027-201768598.html",
-    "importance": 1,
-    "text": {
-     "tr": "Brezilya'daki 2027 Kadınlar Futbol Dünya Kupası kurasında Almanya, Norveç ve Güney Kore ile eşleşti.",
-     "de": "Bei der Auslosung zur Frauen-Fußball-WM 2027 in Brasilien trifft Deutschland auf Norwegen und Südkorea."
-    }
-   },
-   {
-    "time": "2026-12-11T17:32:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/wirtschaft/unternehmen/gueterverkehr-eu-kommission-stoppt-kuerzungsplaene-der-regierung-a-cde39774-b680-4148-987e-9b6b96b31fa9#ref=rss",
+    "time": "2026-12-11T19:18:33+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cm1dv157lxlro",
     "importance": 2,
     "text": {
-     "tr": "Alman hükümeti, Avrupa Komisyonu'nun müdahalesi üzerine demiryolu yük taşımacılığı sübvansiyonlarını kısma planından kısmen geri adım attı.",
-     "de": "Die Bundesregierung rückt nach Druck der EU-Kommission teilweise von ihren geplanten Subventionskürzungen im Güterverkehr ab."
+     "tr": "Ukrayna'nın başkenti Kiev'deki bombalı araç saldırısında, aralarında bir tuğgeneralin de bulunduğu dört üst düzey asker hayatını kaybetti.",
+     "de": "Bei einer Autobombenexplosion in Kiew sind vier ukrainische Offiziere getötet worden, darunter ein Brigadegeneral."
     }
    },
    {
-    "time": "2026-12-11T17:14:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/spd-lars-klingbeil-tritt-nicht-erneut-als-parteichef-an-a-9ebcf7cb-232f-47fb-9a71-07e5f0ae7f20#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya Başbakan Yardımcısı Lars Klingbeil, SPD genel başkanlığı için yeniden aday olmayacağını açıkladı.",
-     "de": "Vizekanzler Lars Klingbeil hat angekündigt, nicht erneut für den SPD-Parteivorsitz zu kandidieren."
-    }
-   },
-   {
-    "time": "2026-12-11T12:01:06+01:00",
+    "time": "2026-12-11T19:04:42+01:00",
     "source": "tagesschau",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/eilmeldung-bundestag-pflegereform-100.html",
+    "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
     "importance": 3,
     "text": {
-     "tr": "Almanya Federal Meclisi, bakım sigortasındaki milyarlık açığı kapatmayı amaçlayan koalisyonun bakım reformunu kabul etti.",
-     "de": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen, um eine Milliardenlücke bei der Pflegeversicherung zu schließen."
+     "tr": "ABD Başkanı Trump, Rusya Devlet Başkanı Putin'in Ukrayna'da iki geçici ateşkesi kabul ettiğini duyurdu.",
+     "de": "US-Präsident Trump teilte mit, dass Russlands Präsident Putin zwei befristeten Feuerpausen in der Ukraine zugestimmt habe."
+    }
+   },
+   {
+    "time": "2026-12-11T10:04:47+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+    "importance": 3,
+    "text": {
+     "tr": "Eski Orgeneral Gadi Eisenkot, parlamentoda yapılan güven oylamasını kazanarak İsrail'in yeni Başbakanı oldu.",
+     "de": "Der ehemalige General Gadi Eisenkot ist nach einer gewonnenen Vertrauensabstimmung im Parlament der neue Premierminister Israel."
+    }
+   },
+   {
+    "time": "2026-12-11T05:57:13+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/11/ursula-von-der-leyen-ab-komisyonu-baskanligina-yeniden-aday-olmayacak",
+    "importance": 3,
+    "text": {
+     "tr": "Ursula von der Leyen, Avrupa Komisyonu başkanlığı görevine yeniden aday olmayacağını açıkladı.",
+     "de": "Ursula von der Leyen kündigte an, nicht erneut für das Amt der EU-Kommissionspräsidentin zu kandidieren."
     }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-11T22:00:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013562/fetoden-aranan-eski-danistay-genel-sekreteri-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Hakkında 7 yıl 6 ay kesinleşmiş hapis cezası bulunan eski Danıştay Genel Sekreteri Hasan Demir, Antalya'da yakalandı.",
+     "de": "Der wegen Mitgliedschaft in der Gülen-Bewegung verurteilte frühere Generalsekretär des türkischen Staatsrats, Hasan Demir, ist in Antalya gefasst worden."
+    }
+   },
    {
     "time": "2026-12-11T19:24:00+03:00",
     "source": "Evrensel",
@@ -146,73 +208,21 @@
      "tr": "İstanbul Şişli'de kırmızı ışıkta bekleyen motosikletli kurye, Rus bir diplomatın kullandığı aracın çarpması sonucu yaşamını yitirdi.",
      "de": "In Istanbul ist ein Motorradkurier gestorben, nachdem das Fahrzeug eines russischen Diplomaten an einer roten Ampel aufgefahren war."
     }
-   },
-   {
-    "time": "2026-12-11T13:03:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013485/suudi-arabistan-in-sana-daki-petrol-istasyonuna-saldirisinda-8-kisi-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Suudi Arabistan'ın Yemen'in Sana kentindeki bir petrol istasyonuna düzenlediği saldırıda 8 kişi hayatını kaybetti.",
-     "de": "Bei einem Angriff Saudi-Arabiens auf eine Tankstelle im jemenitischen Sanaa sind acht Menschen ums Leben gekommen."
-    }
-   }
-  ],
-  "world": [
-   {
-    "time": "2026-12-12T00:07:22+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail'in yeni Başbakanı Gadi Eisenkot, mecliste yaptığı konuşmada Gazze barış planını eksiksiz şekilde uygulayacaklarını açıkladı.",
-     "de": "Israels neuer Ministerpräsident Gadi Eisenkot hat im Parlament angekündigt, den Friedensplan für den Gazastreifen vollständig umzusetzen."
-    }
-   },
-   {
-    "time": "2026-12-11T19:04:42+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-    "importance": 3,
-    "text": {
-     "tr": "ABD Başkanı Trump, Rusya Devlet Başkanı Putin'in Ukrayna'da iki geçici ateşkesi kabul ettiğini duyurdu.",
-     "de": "US-Präsident Trump teilte mit, dass Russlands Präsident Putin zwei befristeten Feuerpausen in der Ukraine zugestimmt habe."
-    }
-   },
-   {
-    "time": "2026-12-11T17:42:50+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Senatosu, hükümetin kapanmasını önlemek için 19 Mart'a kadar geçerli geçici bütçe tasarısını kabul etti.",
-     "de": "Der US-Senat billigte einen Übergangshaushalt bis zum 19. März, um einen Stillstand der Regierungsgeschäfte abzuwenden."
-    }
-   },
-   {
-    "time": "2026-12-11T10:04:47+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
-    "importance": 3,
-    "text": {
-     "tr": "Eski Orgeneral Gadi Eisenkot, parlamentoda yapılan güven oylamasını kazanarak İsrail'in yeni Başbakanı oldu.",
-     "de": "Der ehemalige General Gadi Eisenkot ist nach einer gewonnenen Vertrauensabstimmung im Parlament der neue Premierminister Israel."
-    }
-   },
-   {
-    "time": "2026-12-11T05:57:13+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/11/ursula-von-der-leyen-ab-komisyonu-baskanligina-yeniden-aday-olmayacak",
-    "importance": 3,
-    "text": {
-     "tr": "Ursula von der Leyen, Avrupa Komisyonu başkanlığı görevine yeniden aday olmayacağını açıkladı.",
-     "de": "Ursula von der Leyen kündigte an, nicht erneut für das Amt der EU-Kommissionspräsidentin zu kandidieren."
-    }
    }
   ]
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-11T20:05:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/handball/handball-deutsches-frauen-team-gewinnt-auftakt-in-em-hauptrunde-gegen-polen-a-5a12dd1b-10be-4f91-a6e3-6d60256215a9#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Kadın Hentbol Milli Takımı, Avrupa Şampiyonası ana turu ilk maçında Polonya'yı mağlup etti.",
+     "de": "Die deutsche Frauen-Nationalmannschaft ist mit einem Sieg gegen Polen in die Hauptrunde der Handball-Europameisterschaft gestartet."
+    }
+   },
    {
     "time": "2026-12-11T17:58:42+00:00",
     "source": "FAZ Nachrichten",
@@ -456,6 +466,16 @@
     }
    },
    {
+    "time": "2026-12-11T19:18:33+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cm1dv157lxlro",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna'nın başkenti Kiev'deki bombalı araç saldırısında, aralarında bir tuğgeneralin de bulunduğu dört üst düzey asker hayatını kaybetti.",
+     "de": "Bei einer Autobombenexplosion in Kiew sind vier ukrainische Offiziere getötet worden, darunter ein Brigadegeneral."
+    }
+   },
+   {
     "time": "2026-12-11T19:04:42+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
@@ -463,6 +483,16 @@
     "text": {
      "tr": "ABD Başkanı Trump, Rusya Devlet Başkanı Putin'in Ukrayna'da iki geçici ateşkesi kabul ettiğini duyurdu.",
      "de": "US-Präsident Trump teilte mit, dass Russlands Präsident Putin zwei befristeten Feuerpausen in der Ukraine zugestimmt habe."
+    }
+   },
+   {
+    "time": "2026-12-11T18:38:19+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere Başbakanlığı, Başbakan Andy Burnham'ın Manchester belediye başkanlığı döneminde Manchester City yetkilileriyle yaptığı 54 görüşmenin kayıtlarını yayımladı.",
+     "de": "Die britische Regierung hat Details zu 54 Treffen von Premierminister Andy Burnham mit Vertretern von Manchester City veröffentlicht."
     }
    },
    {
@@ -970,6 +1000,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-11T22:00:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013562/fetoden-aranan-eski-danistay-genel-sekreteri-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Hakkında 7 yıl 6 ay kesinleşmiş hapis cezası bulunan eski Danıştay Genel Sekreteri Hasan Demir, Antalya'da yakalandı.",
+     "de": "Der wegen Mitgliedschaft in der Gülen-Bewegung verurteilte frühere Generalsekretär des türkischen Staatsrats, Hasan Demir, ist in Antalya gefasst worden."
+    }
+   },
+   {
     "time": "2026-12-11T19:24:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013555/ibb-sorusturmasi-13-kisi-tutuklama-7-kisi-adli-kontrol-talebiyle-hakimlige-sevk-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1322,6 +1362,7 @@
   "https://www.bbc.com/turkce/articles/c6ewvqpw749ro",
   "https://www.bbc.com/turkce/articles/c9kgm7vz3k1mo",
   "https://www.bbc.com/turkce/articles/ck8682x3e1zeo",
+  "https://www.bbc.com/turkce/articles/cm1dv157lxlro",
   "https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o",
   "https://www.bbc.com/turkce/articles/cqn70p1x7jymo",
   "https://www.bbc.com/turkce/articles/cv0l3yykwy0po",
@@ -1338,10 +1379,12 @@
   "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070",
   "https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979",
   "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242",
+  "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878",
   "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191",
   "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963",
   "https://www.dw.com/tr/afd-nin-tehdidi-altında-engelliler-göçmenler-ve-lgbti̇-bireyler/a-80203612",
   "https://www.dw.com/tr/almanya-da-turizm-sektörü-rekora-rağmen-maliyetlerden-şikâyetçi/a-80200881",
+  "https://www.dw.com/tr/almanya-da-türkiye-kökenli-mely-kiyak-a-schiller-vakfı-ndan-onur-ödülü/a-80205096",
   "https://www.dw.com/tr/almanya-dan-eisenkot-a-çağrı-yerleşimci-şiddetini-durdurun/a-80202183",
   "https://www.dw.com/tr/almanya-nın-kendi-imamlarını-eğitme-stratejisi-başarı-sağladı-mı/a-80203131",
   "https://www.dw.com/tr/deniz-yavuzyılmaz-yeni-parti-den-neden-istifa-etti/a-80197041",
@@ -1491,6 +1534,9 @@
   "https://www.evrensel.net/haber/6013557/egitim-sen-torbali-butcenin-tercihi-emekten-degil-sermayeden-yana?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013558/fatih-tekke-den-trabzonspor-itirafi-trabzon-da-sel-olsa-benden-biliyorlar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013559/ahmet-turk-dondu-gozler-esenyurt-ta-28-aralik-a-isaret-edildi-ahmet-ozer-goreve-donecek-mi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013560/perihan-savas-influenza-oldu-hastane-fotografini-paylasti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013561/saglik-calisanini-darbettigi-icin-tutuklanmis-gorevden-alinmisti-akp-li-belediye-baskanina-6-gunde-hem-tahliye-ve-hem-goreve-iade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013562/fetoden-aranan-eski-danistay-genel-sekreteri-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/cafe-de-paris-butter-besser-als-jede-kraeuterbutter-accg-201725832.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/romandebuet-von-katrin-de-vries-die-kleinste-groesste-welt-201151569.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/teffis-erzaehlungsband-alles-ueber-die-liebe-201738342.html",
@@ -1499,6 +1545,7 @@
   "https://www.faz.net/aktuell/feuilleton/debatten/amir-hassan-cheheltan-ueber-das-leben-in-teheran-accg-201753955.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/angeblicher-volkswille-gedenkstaetten-wehren-sich-gegen-die-afd-201741103.html",
   "https://www.faz.net/aktuell/feuilleton/eine-frau-leitet-die-koenigliche-spanische-akademie-201766370.html",
+  "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/homo-faber-biennale-in-venedig-feiert-das-kunsthandwerk-201759805.html",
   "https://www.faz.net/aktuell/feuilleton/kunstmarkt/erfolg-fuer-bob-ross-und-ein-millionenzuschlag-bei-ketterer-in-muenchen-201765201.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/no-good-men-gibt-es-noch-gute-maenner-in-afghanistan-201756743.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/der-oerr-muss-sich-selbst-retten-201767502.html",
@@ -1525,11 +1572,13 @@
   "https://www.faz.net/aktuell/politik/ausland/iran-greift-mehr-schiffe-jenseits-der-strasse-von-hormus-an-201764106.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-kuendigt-kompromisslose-verteidigung-israels-an-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-ruft-zu-demo-gegen-neue-regierung-auf-faz-200583539.html",
+  "https://www.faz.net/aktuell/politik/ausland/milorad-dodik-baut-sohn-igor-in-bosnien-hercegovina-als-nachfolger-auf-201767093.html",
   "https://www.faz.net/aktuell/politik/ausland/tuerkei-setzt-abgesetzten-kurdischen-buergermeister-wieder-ein-201766434.html",
   "https://www.faz.net/aktuell/politik/ausland/vox-pp-koalition-spanische-allianz-mit-le-pen-und-meloni-accg-201766387.html",
   "https://www.faz.net/aktuell/politik/geschichte/putins-populismus-hat-rund-200-jahre-alte-wurzeln-accg-201061749.html",
   "https://www.faz.net/aktuell/politik/inland/bei-der-pflege-geht-es-nicht-nur-um-zahlen-201767163.html",
   "https://www.faz.net/aktuell/politik/inland/koeln-polizei-nimmt-mann-wegen-hinweisen-auf-anschlagsplaene-fest-201768355.html",
+  "https://www.faz.net/aktuell/politik/inland/lars-klingbeil-gibt-spd-vorsitz-ab-sein-pragmatischer-kurs-ist-gescheitert-201768623.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-bundestag-beschliesst-spritpreisdeckel-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-cdu-vorstand-einstimmig-fuer-parteiausschluss-mohrings-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-faz-110093143.html",
@@ -1547,8 +1596,10 @@
   "https://www.faz.net/aktuell/rhein-main/hoher-schaden-nach-kellerbrand-in-maintal-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/ilse-aigner-kommt-zum-vorstellungsgespraech-nach-wiesbaden-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/kultur/ard-plant-warnhinweise-fuer-loriot-satire-auf-kosten-des-humors-201763318.html",
+  "https://www.faz.net/aktuell/rhein-main/kultur/die-erste-kamerafrau-frankreichs-nurith-aviv-in-frankfurt-201767190.html",
   "https://www.faz.net/aktuell/rhein-main/langgoens-drei-verletzte-nach-brand-und-rund-500-000-euro-schaden-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/busunfall-im-vogelsbergkreis-16-kinder-bleiben-unverletzt-accg-201765831.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/cyberangriff-aufs-rathaus-alsbach-haehnlein-warnt-bevoelkerung-201768728.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/darmstadt-geldstrafe-fuer-aktivistin-nach-besetzung-der-mathildenhoehe-accg-201764439.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/fernwaerme-in-offenbach-evo-investiert-200-millionen-euro-in-klimaneutralen-ausbau-accg-201755416.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessentag-in-pfungstadt-ausschuss-deckt-schwere-maengel-bei-kostenkontrolle-auf-accg-201763303.html",
@@ -1560,9 +1611,11 @@
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/boris-rhein-fordert-beteiligung-vom-bund-an-luftsicherheitskosten-accg-201762493.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/warum-leica-chef-andreas-voll-die-smartphone-fotografie-als-chance-betrachtet-accg-201762248.html",
   "https://www.faz.net/aktuell/sport/frauenfussball-wm/fussball-wm-der-frauen-2027-in-brasilien-infos-zur-auslosung-accg-201758155.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/undav-spottet-ueber-matthaeus-nach-kritik-wegen-rolls-royce-201768735.html",
   "https://www.faz.net/aktuell/sport/fussball/dfb-team-mit-loesbaren-aufgaben-bei-auslosung-zur-frauenfussball-wm-2027-201768598.html",
   "https://www.faz.net/aktuell/sport/fussball/igor-matanovic-beim-sport-club-freiburg-in-topform-accg-201765954.html",
   "https://www.faz.net/aktuell/sport/fussball/vor-dem-derby-in-rom-paepstliche-botschaft-faschistische-gruesse-accg-201764562.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-stuermen-bei-wm-zum-sieg-gegen-polen-201768717.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/dschawochir-sindarow-ist-schachweltmeister-wie-sein-grossvater-ihm-den-weg-ebnete-201767065.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/umstrittene-boxerin-imane-khelif-vor-comeback-accg-201765754.html",
   "https://www.faz.net/aktuell/sport/sport-tipps/sport-im-winter-warum-ein-bisschen-winterspeck-ganz-normal-ist-accg-201757454.html",
@@ -1579,6 +1632,7 @@
   "https://www.faz.net/aktuell/wirtschaft/qatars-handels-und-industrieminister-wir-wollen-tausend-deutsche-unternehmen-in-qatar-201758379.html",
   "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
   "https://www.faz.net/aktuell/wirtschaft/schneller-schlau/rente-jetzt-schnappt-die-boomer-falle-zu-201752510.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-sportartikelhersteller-puma-kappt-prognose-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-bezeichnet-fed-zinserhoehung-als-wahnsinnig-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/der-frankfurter-unternehmer-kaan-caman-will-mit-dem-kackmann-toilettenpapier-durchstarten-accg-201695723.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/einigung-bei-mercedes-auf-gehaltsverzicht-die-grosse-bedrohung-heisst-9-9-6-201767138.html",
@@ -1609,6 +1663,7 @@
   "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
   "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
   "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+  "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
   "https://www.france24.com/en/tv-shows/access-asia/20261211-same-sex-marriage-in-france-becomes-legal-in-japan-for-first-time",
   "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
   "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
@@ -1659,6 +1714,7 @@
   "https://www.spiegel.de/ausland/japan-russland-hat-den-reporter-yuki-imai-festgesetzt-a-bb7c26b9-aa79-4c11-bdef-d8f5ed5ce69c#ref=rss",
   "https://www.spiegel.de/ausland/ukraine-krieg-autobombe-in-kyjiw-toetet-offenbar-ukrainischen-general-a-5f8767ef-6c79-4d1a-b47a-711ea87a4a48#ref=rss",
   "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-25-menschen-sterben-bei-angriffen-auf-linienbusse-in-saporischschja-a-4f9bd266-ab7d-45d7-afaf-c1ae0af8975b#ref=rss",
+  "https://www.spiegel.de/ausland/ukraine-wladimir-putin-telefoniert-mit-donald-trump-und-ist-offenbar-zu-waffenruhe-bereit-a-f8a8b507-496b-4394-9340-ddbf91bd4888#ref=rss",
   "https://www.spiegel.de/geschichte/offiziere-im-zweiten-weltkrieg-was-hans-lothar-domroese-mit-dem-spiegel-tool-ueber-seinen-vater-herausfand-a-4fabee3c-dcd2-46f3-ab1f-ed85abfbfee5#ref=rss",
   "https://www.spiegel.de/kultur/anpassungskrise-ist-das-wort-des-jahres-a-bb570bda-64c1-4ee0-a845-09b70c5b81df#ref=rss",
   "https://www.spiegel.de/kultur/der-deutschlandfunk-hat-sein-programm-radikal-umgekrempelt-ist-das-wirklich-so-schlimm-wie-viele-behaupten-a-ba0c4c47-0ce0-4f30-ad27-08efa1e55a41#ref=rss",
@@ -1699,12 +1755,14 @@
   "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc#ref=rss",
   "https://www.spiegel.de/politik/mike-mohring-cdu-vorstand-stimmt-fuer-parteiausschluss-a-992d9dab-2eb8-4c19-a9f0-2b98fdfe9790#ref=rss",
   "https://www.spiegel.de/politik/spd-vorsitz-lars-klingbeil-traegt-andreas-bovenschulte-kandidatur-an-a-ab5474e5-a51a-41cc-bcf0-a71276b669ec#ref=rss",
+  "https://www.spiegel.de/psychologie/umgang-mit-krisen-warum-zwei-nobelpreistraegerinnen-nicht-auf-hoffnung-warten-a-004d810a-751e-41da-b669-449e082b984b#ref=rss",
   "https://www.spiegel.de/sport/boxen/boxen-imane-khelif-vor-comeback-nach-olympia-streit-ueber-ihr-geschlecht-a-5a5fe922-13c0-48d9-8c77-85e0e7b76d89#ref=rss",
   "https://www.spiegel.de/sport/darts-wm-2027-alles-was-sie-zum-turnier-in-london-wissen-muessen-a-0d10e3d6-6839-458e-bdeb-3fd627e013cd#ref=rss",
   "https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-gabriel-clemens-max-hopp-und-co-diese-neun-deutschen-sind-dabei-a-6fbd8a12-1e89-4a1e-84fb-b00248f4de37#ref=rss",
   "https://www.spiegel.de/sport/eishockey/eishockey-wm-bundesregierung-fordert-russland-ausschluss-a-701d0814-c9a9-4d4f-a729-d6d2718a1674#ref=rss",
   "https://www.spiegel.de/sport/florian-lipowitz-deutschlands-bester-radsportler-wird-nicht-bei-der-tour-de-france-dabei-sein-a-04f322c9-ba77-4dab-a899-edd9662230a7#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-wm-2027-dfb-team-trifft-unter-anderem-auf-norwegen-und-suedkorea-a-84f90ee7-7436-440d-8301-6de27f27aae8#ref=rss",
+  "https://www.spiegel.de/sport/handball/handball-deutsches-frauen-team-gewinnt-auftakt-in-em-hauptrunde-gegen-polen-a-5a12dd1b-10be-4f91-a6e3-6d60256215a9#ref=rss",
   "https://www.spiegel.de/sport/leichtathletik/leichtathletik-malaika-mihambo-feiert-ihr-comeback-aber-nicht-im-weitsprung-a-e350a0ca-eb13-4bab-85a7-91672e2c4b0d#ref=rss",
   "https://www.spiegel.de/wirtschaft/boerse-zinsaengste-sorgen-fuer-anhaltende-dax-talfahrt-a-278523d5-b5a1-4c56-8b30-7b0d2730af28#ref=rss",
   "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea#ref=rss",
@@ -1722,10 +1780,12 @@
   "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
   "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html",
   "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
+  "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
   "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
   "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
   "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
   "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
+  "https://www.tagesschau.de/inland/gesellschaft/schwarzfahren-haftstrafe-100.html",
   "https://www.tagesschau.de/inland/gesellschaft/wort-des-jahres-anpassungskrise-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
@@ -1749,6 +1809,7 @@
   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
   "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
   "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html",
+  "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
   "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
@@ -1756,6 +1817,7 @@
   "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
   "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
   "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+  "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
   "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
   "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees",
   "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
@@ -1771,7 +1833,10 @@
   "https://www.theguardian.com/film/2026/dec/11/new-rival-audrey-hepburn-films-dinner-with-audrey-golightly",
   "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
   "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+  "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
   "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+  "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
   "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
   "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
   "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
@@ -1788,8 +1853,10 @@
   "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
   "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
   "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+  "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
   "https://www.theguardian.com/us-news/2026/dec/11/jacky-jie-cai-liang-new-york-unity",
   "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
+  "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
   "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
   "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
   "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
@@ -1817,6 +1884,7 @@
   "https://www.welt.de/kultur/literarischewelt/plus6b0d8e098ded4969bbad5c2a/maennlichkeit-aber-als-er-beim-sport-geweint-hat-war-sie-nicht-mehr-in-ihn-verliebt.html",
   "https://www.welt.de/kultur/literarischewelt/plus6b113eeed08af517bfabb490/55-tipps-fuer-buchgeschenke-die-besten-buecher-des-jahres-2026-ideal-zu-weihnachten.html",
   "https://www.welt.de/politik/article6b1c2391c7eb3296e00ead25/g-20-klar-auf-praesidenten-zugeschnitten-merz-delegation-rechnet-in-miami-mit-america-first-agenda.html",
+  "https://www.welt.de/politik/article6b1c3becc7eb3296e00eafd8/afd-staatssekretaerin-in-siegmunds-regierung-tritt-ihr-amt-nicht-an.html",
   "https://www.welt.de/politik/ausland/article6b1b9273ab5ac9bfce4cd5ec/eisenkot-merz-macron-und-trump-setzen-auf-israels-neuen-regierungschef.html",
   "https://www.welt.de/politik/ausland/article6b1bd25dcb5b5040a94f5beb/ukraine-auto-explodiert-in-kiews-zentrum-vier-menschen-sterben.html",
   "https://www.welt.de/politik/ausland/article6b1bd25dcb5b5040a94f5beb/ukraine-krieg-general-und-zwei-weitere-hochrangige-militaers-bei-autoexplosion-in-kiew-getoetet.html",
@@ -1853,6 +1921,7 @@
   "https://www.welt.de/sport/darts/article6b17f6b131270324766e4902/darts-wm-mehr-deutsche-mehr-fans-so-verfolgen-sie-das-spektakel-ab-heute-live.html",
   "https://www.welt.de/sport/fussball/article6b196699c5abb272d628f28e/nationalmannschaft-google-trends-juergen-klopp-und-die-sehnsucht-vieler-deutscher.html",
   "https://www.welt.de/sport/fussball/article6b1c25a7496b28e5683f2a36/wm-gruppen-ausgelost-deutsche-frauen-treffen-auf-norwegen-und-suedkorea-dritter-gegner-steht-noch-nicht-fest.html",
+  "https://www.welt.de/sport/fussball/bundesliga/article6b1c3028496b28e5683f2b74/13-spieltag-schalke-trainer-muslic-setzt-dzeko-auf-die-bank.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1ba421dada07c247d8129a/fc-bayern-harmonie-oase-geschaffen-didi-hamann-kritisiert-den-klub-heftig.html",
   "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/plus6b1aa9e6d4bc975648bf45d7/max-eberl-in-diesem-moment-ist-es-egal-wie-viel-geld-jamal-musiala-verdient.html",
   "https://www.welt.de/sport/fussball/bundesliga/werder-bremen/article6b1aa4ce638220b07f487b42/werder-bremen-daniel-thioune-fuellkrug-betritt-raeume-und-bringt-sie-zum-leuchten-das-hat-gefehlt.html",
@@ -1870,6 +1939,7 @@
   "https://www.welt.de/wirtschaft/plus6b15925174f0c32b51819cb3/einzelhandel-das-grosse-weihnachts-paradox-der-deutschen-wirtschaft.html",
   "https://www.welt.de/wirtschaft/plus6b17c65152c1d70cd415d411/bis-zu-150-000-euro-in-der-it-verdienen-diese-tabelle-zeigt-wo-es-moeglich-ist.html",
   "https://www.welt.de/wirtschaft/plus6b1a6a31fea5b9236a198011/christoph-werner-an-ihren-taten-werdet-ihr-sie-erkennen-der-rat-des-dm-chefs-im-umgang-mit-der-afd.html",
+  "https://www.welt.de/wirtschaft/plus6b1ad9fa02a74c0ab7848626/projekt-lambda-51-volkswagens-gewagte-wette-auf-die-eigene-zukunft.html",
   "https://www.welt.de/wirtschaft/plus6b1bd410cb5b5040a94f5c63/db-infrago-vollends-ueberfordert-eine-it-panne-stuerzt-die-bahn-endgueltig-ins-chaos.html",
   "https://www.welt.de/wissenschaft/plus6b1803a3a99f76c7278dd24f/wetter-wann-regnet-es-wie-deutsche-forscher-die-vorhersage-revolutionieren.html",
   "https://www.welt.dehttps://www.welt.de/kaufberater/dieser-wein-ist-ein-grauburgunder-der-extraklasse/"
