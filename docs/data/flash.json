@@ -1,8 +1,18 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-11T02:23+01:00",
+ "updatedAt": "2026-12-11T03:23+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-11T03:10:00+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alman Federal Meclisi, havalimanları çevresinde gürültü korumasını artıran ve havayollarını daha sessiz uçaklara teşvik eden düzenlemeyi kabul etti.",
+     "de": "Der Bundestag hat schärfere Lärmschutzvorgaben an Flughäfen beschlossen, um Anwohner besser vor Fluglärm zu schützen."
+    }
+   },
    {
     "time": "2026-12-11T01:18:00+01:00",
     "source": "Der Spiegel",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Gadi Eisenkot, Knesset'teki güven oylamasını kazanarak Binyamin Netanyahu'nun yerine İsrail'in yeni başbakanı oldu.",
      "de": "Gadi Eisenkot ist nach einer erfolgreichen Vertrauensabstimmung in der Knesset neuer israelischer Ministerpräsident und löst Benjamin Netanyahu ab."
-    }
-   },
-   {
-    "time": "2026-12-10T05:36:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
-    "importance": 3,
-    "text": {
-     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
-     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
     }
    }
   ],
@@ -108,6 +108,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-11T11:12:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
+    "importance": 2,
+    "text": {
+     "tr": "Çinli yapay zekâ girişimi DeepSeek'in halka arzında yaklaşık 250 milyar dolarlık piyasa değerlemesini hedeflediği bildirildi.",
+     "de": "Das chinesische KI-Unternehmen DeepSeek strebt Insidern zufolge bei einem Börsengang eine Bewertung von 250 Milliarden Dollar an."
+    }
+   },
+   {
     "time": "2026-12-11T06:23:11+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913",
@@ -115,16 +125,6 @@
     "text": {
      "tr": "Çin yönetimi, gelecek yılın ekonomi politikasında iç talebin artırılmasına ve yapay zekânın istihdama etkisine odaklanacağını bildirdi.",
      "de": "Chinas Führung will im kommenden Jahr die Binnennachfrage stärken und die Auswirkungen von KI auf die Beschäftigung beobachten."
-    }
-   },
-   {
-    "time": "2026-12-11T01:14:34+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
-    "importance": 2,
-    "text": {
-     "tr": "Nvidia CEO'su Jensen Huang, gelişmiş yapay zekâ çiplerinin Çin'e kaçırılmasını önlemek için tedbirler alacağını duyurdu.",
-     "de": "Nvidia-Chef Jensen Huang kündigte neue Sicherheitsvorkehrungen an, um den illegalen Chip-Schmuggel nach China zu verhindern."
     }
    },
    {
@@ -213,6 +213,16 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-11T03:10:00+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Alman Federal Meclisi, havalimanları çevresinde gürültü korumasını artıran ve havayollarını daha sessiz uçaklara teşvik eden düzenlemeyi kabul etti.",
+     "de": "Der Bundestag hat schärfere Lärmschutzvorgaben an Flughäfen beschlossen, um Anwohner besser vor Fluglärm zu schützen."
+    }
+   },
    {
     "time": "2026-12-11T01:18:00+01:00",
     "source": "Der Spiegel",
@@ -602,16 +612,6 @@
      "tr": "Borussia Dortmund, UEFA Şampiyonlar Ligi'nde Inter Mailand'ı 2-1 mağlup etti.",
      "de": "Borussia Dortmund hat in der Champions League Inter Mailand mit 2:1 besiegt."
     }
-   },
-   {
-    "time": "2026-12-10T05:36:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
-    "importance": 3,
-    "text": {
-     "tr": "Manuela Schwesig, SPD genel başkanlığına aday olduğunu açıkladı.",
-     "de": "Manuela Schwesig kündigt ihre Kandidatur für den SPD-Vorsitz an."
-    }
    }
   ],
   "tr": [
@@ -867,6 +867,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-11T11:12:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
+    "importance": 2,
+    "text": {
+     "tr": "Çinli yapay zekâ girişimi DeepSeek'in halka arzında yaklaşık 250 milyar dolarlık piyasa değerlemesini hedeflediği bildirildi.",
+     "de": "Das chinesische KI-Unternehmen DeepSeek strebt Insidern zufolge bei einem Börsengang eine Bewertung von 250 Milliarden Dollar an."
+    }
+   },
    {
     "time": "2026-12-11T06:23:11+09:00",
     "source": "NHK News",
@@ -1481,6 +1491,7 @@
   "https://mainichi.jp/articles/20261207/k00/00m/030/242000c",
   "https://mainichi.jp/articles/20261207/k00/00m/040/021000c",
   "https://mainichi.jp/articles/20261208/k00/00m/020/147000c",
+  "https://mainichi.jp/articles/20261208/k00/00m/020/184000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/102000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/285000c",
   "https://mainichi.jp/articles/20261209/k00/00m/040/322000c",
@@ -1567,9 +1578,11 @@
   "https://mainichi.jp/articles/20261210/k00/00m/310/212000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/216000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/230000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/232000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/239000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/274000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/286000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/299000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/300000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/310000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/352000c",
@@ -1578,8 +1591,13 @@
   "https://mainichi.jp/articles/20261211/k00/00m/010/029000c",
   "https://mainichi.jp/articles/20261211/k00/00m/010/030000c",
   "https://mainichi.jp/articles/20261211/k00/00m/020/026000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/020/048000c",
   "https://mainichi.jp/articles/20261211/k00/00m/030/012000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/030/033000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/030/034000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/030/036000c",
   "https://mainichi.jp/articles/20261211/k00/00m/040/025000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/040/043000c",
   "https://news.web.nhk/newsweb/na/nd-20261208de88371",
   "https://news.web.nhk/newsweb/na/nd-20261210de89402",
   "https://news.web.nhk/newsweb/na/nd-20261210de89415",
@@ -1626,6 +1644,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261211de89944",
   "https://news.web.nhk/newsweb/na/nd-20261211de89948",
   "https://news.web.nhk/newsweb/na/nd-20261211de89953",
+  "https://news.web.nhk/newsweb/na/nd-20261211de89960",
   "https://tr.euronews.com/2026/12/10/5-ab-ulkesinden-harcanmamis-ab-fonlariyla-sanayi-elektrigine-destek-talebi",
   "https://tr.euronews.com/2026/12/10/ab-butce-zirvesi-ertelendi-pedro-sanchezin-talebiyle-ocak-ayina-alindi",
   "https://tr.euronews.com/2026/12/10/ab-dijital-euro-icin-yasal-cercevede-anlasti-kullanim-2029da-hedefleniyor",
@@ -1703,6 +1722,7 @@
   "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
   "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
   "https://www.bbc.co.uk/news/articles/c6y97r848515o",
+  "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
   "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
   "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
   "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
@@ -1714,13 +1734,16 @@
   "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
   "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
   "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+  "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
   "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
   "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
   "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
+  "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
   "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
   "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
   "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o",
+  "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
   "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o",
   "https://www.bbc.com/turkce/articles/c9kgm745nvgvo",
   "https://www.bbc.com/turkce/articles/c9n705vze45lo",
@@ -2003,6 +2026,7 @@
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-behoerden-putin-haelt-jahrespressekonferenz-in-moskau-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-nationalbankchef-pyschnyj-reicht-ruecktritt-ein-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/warum-putin-immer-wieder-ueber-eine-faelschung-zu-burnham-und-macron-spricht-201763531.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-fordert-lebenslange-haft-auch-fuer-kinder-faz-19444916.html",
   "https://www.faz.net/aktuell/reise/vail-ist-beruehmt-und-teuer-und-hat-alpinen-charme-accg-201681706.html",
   "https://www.faz.net/aktuell/rhein-main/f-a-z-leser-helfen-1/probono-wie-jugendliche-aus-tansania-und-deutschland-voneinander-lernen-201701068.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-hier-erhalten-die-buerger-im-katastrophenfall-hilfe-accg-201759657.html",
@@ -2098,11 +2122,15 @@
   "https://www.japantimes.co.jp/business/2026/12/10/companies/australia-corporate-hacker-targets/",
   "https://www.japantimes.co.jp/business/2026/12/10/private-company-trump-minerals/",
   "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+  "https://www.japantimes.co.jp/business/2026/12/11/companies/china-starlink-rival/",
+  "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
   "https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-chip-curbs-smuggling/",
+  "https://www.japantimes.co.jp/business/2026/12/11/companies/takeda-ceo-narcolepsy-drug/",
   "https://www.japantimes.co.jp/business/2026/12/11/markets/trump-china-trade-truce/",
   "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/",
   "https://www.japantimes.co.jp/community/2026/12/10/our-lives/foreign-single-parents-support-systems/",
   "https://www.japantimes.co.jp/culture/2026/12/11/art/echigo-tsumari-art-depopulation-tourism/",
+  "https://www.japantimes.co.jp/life/2026/12/11/language/guilty-pleasure-japanese-language/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/",
@@ -2124,6 +2152,7 @@
   "https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/",
   "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/",
   "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/",
+  "https://www.japantimes.co.jp/news/2026/12/11/world/politics/jensen-huang-poor-judgment/",
   "https://www.japantimes.co.jp/sports/2026/12/10/soccer/fifpro-womens-soccer-gulf/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/was-der-neue-ceo-bei-volvo-dringend-anpacken-muss-a-9e149c9a-659c-46ba-ae03-97f21aecd4f3#ref=rss",
   "https://www.manager-magazin.de/unternehmen/so-bereitet-die-allianz-den-abgang-von-ceo-oliver-baete-vor-a-2634b790-d079-459a-9f2a-f6ed89e47ac8#ref=rss",
@@ -2212,6 +2241,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
   "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
   "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
@@ -2269,6 +2299,7 @@
   "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
   "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
   "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+  "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
   "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
   "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
   "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
