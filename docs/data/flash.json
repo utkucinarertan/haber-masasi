@@ -1,6 +1,6 @@
 {
  "since": "2026-12-10T05:15+01:00",
- "updatedAt": "2026-12-11T00:23+01:00",
+ "updatedAt": "2026-12-11T01:23+01:00",
  "countries": {
   "de": [
    {
@@ -56,6 +56,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-11T09:21:53+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+    "importance": 2,
+    "text": {
+     "tr": "Tokyo borsasında Nikkei endeksi, New York borsasındaki düşüşün ardından seans içinde 2 bin puandan fazla geriledi.",
+     "de": "Der Tokioter Leitindex Nikkei ist nach Kursverlusten an der Wall Street zeitweise um mehr als 2000 Punkte eingebrochen."
+    }
+   },
+   {
     "time": "2026-12-11T07:26:37+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
@@ -94,37 +104,27 @@
      "tr": "Japonya Futbol Federasyonu, eski Avispa Fukuoka teknik direktörü Kim Myung-hee'nin lisansını iptal etti.",
      "de": "Der japanische Fußballverband hat dem ehemaligen Avispa-Fukuoka-Trainer Kim Myung-hee die Lizenz entzogen."
     }
-   },
-   {
-    "time": "2026-12-10T22:03:22+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89861",
-    "importance": 2,
-    "text": {
-     "tr": "Tokyo Electric Power, Nisan ayında yeniden faaliyete geçen Niigata'daki Kashiwazaki-Kariwa Nükleer Santrali 6 numaralı reaktörünün terörle mücadele tesisi inşaat takvimini gözden geçiriyor.",
-     "de": "Tepco prüft eine Überarbeitung des Zeitplans für den Bau von Antiterroreinrichtungen am Atomkraftwerk Kashiwazaki-Kariwa in Niigata."
-    }
    }
   ],
   "world": [
    {
-    "time": "2026-12-11T00:05:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013423/new-york-times-iceriklerini-yetkisiz-kullandigi-gerekcesiyle-spacex-in-yapay-zeka-birime-dava-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "time": "2026-12-11T06:23:11+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913",
     "importance": 1,
     "text": {
-     "tr": "New York Times, haberlerinin yapay zekâ eğitiminde izinsiz kullanıldığı gerekçesiyle SpaceX'e dava açtı.",
-     "de": "Die New York Times verklagt die KI-Sparte von SpaceX wegen mutmaßlich unerlaubter Nutzung journalistischer Texte."
+     "tr": "Çin yönetimi, gelecek yılın ekonomi politikasında iç talebin artırılmasına ve yapay zekânın istihdama etkisine odaklanacağını bildirdi.",
+     "de": "Chinas Führung will im kommenden Jahr die Binnennachfrage stärken und die Auswirkungen von KI auf die Beschäftigung beobachten."
     }
    },
    {
-    "time": "2026-12-10T22:15:25+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+    "time": "2026-12-11T00:31:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/fed-zinsentscheid-trump-wuetet-gegen-fed-chef-warsh-nach-zinserhoehung-a-c35bfcf2-8848-4040-af94-bdd2305407ba#ref=rss",
     "importance": 2,
     "text": {
-     "tr": "Nvidia, yapay zekâ çiplerinin Çin'e aktarılmasını engellemek amacıyla bulut sağlayıcılarına yönelik donanım tedarik modelini değiştireceğini duyurdu.",
-     "de": "Nvidia kündigte eine Reform seiner Lieferkette an, um die unbefugte Weitergabe moderner KI-Technologie nach China zu verhindern."
+     "tr": "ABD Başkanı Trump, faiz artırım kararının ardından kendi atadığı Fed Başkanı Kevin Warsh'a sert tepki gösterdi.",
+     "de": "US-Präsident Donald Trump hat Notenbankchef Kevin Warsh nach einer Zinserhöhung der Federal Reserve scharf kritisiert."
     }
    },
    {
@@ -180,6 +180,16 @@
     }
    },
    {
+    "time": "2026-12-11T00:15:50+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, Irak'ın Türkiye'den S-400 sistemi almayı değerlendirdiğini ve konuyu Cumhurbaşkanı Erdoğan ile görüşeceğini açıkladı.",
+     "de": "US-Präsident Trump erklärte, der Irak erwäge den Kauf türkischer S-400-Luftabwehrsysteme, und kündigte Gespräche mit Präsident Erdoğan an."
+    }
+   },
+   {
     "time": "2026-12-10T22:29:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013415/javokhir-sindarov-dunya-satranc-sampiyonu-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -187,16 +197,6 @@
     "text": {
      "tr": "Özbek büyükusta Javokhir Sindarov, Cenevre'deki Dünya Satranç Şampiyonası'nda şampiyonluk unvanını kazandı.",
      "de": "Der usbekische Großmeister Javokhir Sindarov hat in Genf den Weltmeistertitel im Schach gewonnen."
-    }
-   },
-   {
-    "time": "2026-12-10T21:04:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013411/ahmet-turk-ve-devrim-demir-yarindan-itibaren-mardin-buyuksehir-belediyesi-ndeki-gorevlerine-devam-edecekler?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "İçişleri Bakanlığı tarafından görevine iade edilen Ahmet Türk ve Devrim Demir görevlerine devam edecek.",
-     "de": "Ahmet Türk und Devrim Demir nehmen ihre Ämter im Großstadtbürgermeisteramt Mardin wieder auf."
     }
    },
    {
@@ -636,6 +636,16 @@
     }
    },
    {
+    "time": "2026-12-11T00:15:50+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, Irak'ın Türkiye'den S-400 sistemi almayı değerlendirdiğini ve konuyu Cumhurbaşkanı Erdoğan ile görüşeceğini açıkladı.",
+     "de": "US-Präsident Trump erklärte, der Irak erwäge den Kauf türkischer S-400-Luftabwehrsysteme, und kündigte Gespräche mit Präsident Erdoğan an."
+    }
+   },
+   {
     "time": "2026-12-10T22:29:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013415/javokhir-sindarov-dunya-satranc-sampiyonu-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -848,6 +858,26 @@
   ],
   "world": [
    {
+    "time": "2026-12-11T06:23:11+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89913",
+    "importance": 1,
+    "text": {
+     "tr": "Çin yönetimi, gelecek yılın ekonomi politikasında iç talebin artırılmasına ve yapay zekânın istihdama etkisine odaklanacağını bildirdi.",
+     "de": "Chinas Führung will im kommenden Jahr die Binnennachfrage stärken und die Auswirkungen von KI auf die Beschäftigung beobachten."
+    }
+   },
+   {
+    "time": "2026-12-11T00:31:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/fed-zinsentscheid-trump-wuetet-gegen-fed-chef-warsh-nach-zinserhoehung-a-c35bfcf2-8848-4040-af94-bdd2305407ba#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, faiz artırım kararının ardından kendi atadığı Fed Başkanı Kevin Warsh'a sert tepki gösterdi.",
+     "de": "US-Präsident Donald Trump hat Notenbankchef Kevin Warsh nach einer Zinserhöhung der Federal Reserve scharf kritisiert."
+    }
+   },
+   {
     "time": "2026-12-11T00:05:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013423/new-york-times-iceriklerini-yetkisiz-kullandigi-gerekcesiyle-spacex-in-yapay-zeka-birime-dava-acti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -855,6 +885,16 @@
     "text": {
      "tr": "New York Times, haberlerinin yapay zekâ eğitiminde izinsiz kullanıldığı gerekçesiyle SpaceX'e dava açtı.",
      "de": "Die New York Times verklagt die KI-Sparte von SpaceX wegen mutmaßlich unerlaubter Nutzung journalistischer Texte."
+    }
+   },
+   {
+    "time": "2026-12-10T23:43:53+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Temsilciler Meclisi, Başkan Trump'ı İran ile savaşı sona erdirmeye zorlamayı hedefleyen yetki tasarısını onayladı.",
+     "de": "Das US-Repräsentantenhaus hat eine Resolution verabschiedet, die Präsident Trump zur Beendigung des Kriegs mit dem Iran zwingen soll."
     }
    },
    {
@@ -1160,6 +1200,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-11T09:21:53+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89944",
+    "importance": 2,
+    "text": {
+     "tr": "Tokyo borsasında Nikkei endeksi, New York borsasındaki düşüşün ardından seans içinde 2 bin puandan fazla geriledi.",
+     "de": "Der Tokioter Leitindex Nikkei ist nach Kursverlusten an der Wall Street zeitweise um mehr als 2000 Punkte eingebrochen."
+    }
+   },
+   {
     "time": "2026-12-11T07:26:37+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261211de89910",
@@ -1353,6 +1403,7 @@
   "https://japantoday.com/category/world/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carney%E2%80%99s-davos-speech",
   "https://japantoday.com/category/world/north-korea-launches-an-unidentified-projectile-toward-the-sea-seoul-says",
   "https://japantoday.com/category/world/police-suspect-dissident-republicans-behind-letter-bombs-in-england-and-northern-ireland",
+  "https://japantoday.com/category/world/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan.-10-as-he-prepares-to-meet-xi",
   "https://mainichi.jp/articles/20261203/k00/00m/040/178000c",
   "https://mainichi.jp/articles/20261204/k00/00m/030/230000c",
   "https://mainichi.jp/articles/20261204/k00/00m/200/043000c",
@@ -1361,6 +1412,7 @@
   "https://mainichi.jp/articles/20261208/k00/00m/020/147000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/102000c",
   "https://mainichi.jp/articles/20261208/k00/00m/040/285000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/040/322000c",
   "https://mainichi.jp/articles/20261209/k00/00m/050/291000c",
   "https://mainichi.jp/articles/20261209/k00/00m/310/204000c",
   "https://mainichi.jp/articles/20261209/k00/00m/310/258000c",
@@ -1435,11 +1487,14 @@
   "https://mainichi.jp/articles/20261210/k00/00m/310/110000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/112000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/140000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/146000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/158000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/160000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/163000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/211000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/212000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/216000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/239000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/274000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/286000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/300000c",
@@ -1447,6 +1502,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/310/352000c",
   "https://mainichi.jp/articles/20261210/k00/00m/310/354000c",
   "https://mainichi.jp/articles/20261211/k00/00m/030/012000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/040/025000c",
   "https://news.web.nhk/newsweb/na/nd-20261208de88371",
   "https://news.web.nhk/newsweb/na/nd-20261210de89402",
   "https://news.web.nhk/newsweb/na/nd-20261210de89415",
@@ -1482,6 +1538,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261211de89910",
   "https://news.web.nhk/newsweb/na/nd-20261211de89911",
   "https://news.web.nhk/newsweb/na/nd-20261211de89912",
+  "https://news.web.nhk/newsweb/na/nd-20261211de89913",
   "https://news.web.nhk/newsweb/na/nd-20261211de89914",
   "https://news.web.nhk/newsweb/na/nd-20261211de89915",
   "https://news.web.nhk/newsweb/na/nd-20261211de89917",
@@ -1489,6 +1546,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261211de89920",
   "https://news.web.nhk/newsweb/na/nd-20261211de89921",
   "https://news.web.nhk/newsweb/na/nd-20261211de89924",
+  "https://news.web.nhk/newsweb/na/nd-20261211de89944",
   "https://tr.euronews.com/2026/12/10/5-ab-ulkesinden-harcanmamis-ab-fonlariyla-sanayi-elektrigine-destek-talebi",
   "https://tr.euronews.com/2026/12/10/ab-butce-zirvesi-ertelendi-pedro-sanchezin-talebiyle-ocak-ayina-alindi",
   "https://tr.euronews.com/2026/12/10/ab-dijital-euro-icin-yasal-cercevede-anlasti-kullanim-2029da-hedefleniyor",
@@ -1589,6 +1647,7 @@
   "https://www.bbc.com/turkce/articles/c9n705vze45lo",
   "https://www.bbc.com/turkce/articles/cjy5xvw41344o",
   "https://www.bbc.com/turkce/articles/cklyw8nqp03qo",
+  "https://www.bbc.com/turkce/articles/cm36gy88pgxzo",
   "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o",
   "https://www.bbc.com/turkce/articles/cmd61pnldv58o",
   "https://www.bbc.com/turkce/articles/cmqx51gy4n8no",
@@ -1957,6 +2016,7 @@
   "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
   "https://www.japantimes.co.jp/commentary/2026/12/10/world/china-healthcare-weapon/",
   "https://www.japantimes.co.jp/community/2026/12/10/our-lives/foreign-single-parents-support-systems/",
+  "https://www.japantimes.co.jp/culture/2026/12/11/art/echigo-tsumari-art-depopulation-tourism/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
   "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/",
@@ -2032,6 +2092,7 @@
   "https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt-a-efccbe08-1d8f-4872-b4fa-10530af7aace#ref=rss",
   "https://www.spiegel.de/start/sicherheitspersonal-bei-der-db-mitarbeiterin-ueber-gehalt-aufgaben-und-anfoderungen-a-5e718db0-f18c-48c2-8afa-e12eb85e3254#ref=rss",
   "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
+  "https://www.spiegel.de/wirtschaft/fed-zinsentscheid-trump-wuetet-gegen-fed-chef-warsh-nach-zinserhoehung-a-c35bfcf2-8848-4040-af94-bdd2305407ba#ref=rss",
   "https://www.spiegel.de/wirtschaft/mercedes-sparpaket-abgesegnet-vorstand-verzichtet-auf-teil-der-boni-a-48514610-e00d-4e2f-bc05-c338dca2ac6b#ref=rss",
   "https://www.spiegel.de/wirtschaft/unternehmen/audi-braucht-amerika-aber-braucht-amerika-audi-a-c84597db-430a-40f6-9ad5-aa926fe6efe5#ref=rss",
   "https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1#ref=rss",
@@ -2118,6 +2179,8 @@
   "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
   "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
   "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+  "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+  "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
   "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
   "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
   "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
@@ -2142,6 +2205,7 @@
   "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
   "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
   "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+  "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
   "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
   "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
@@ -2184,6 +2248,7 @@
   "https://www.welt.de/politik/ausland/plus6b1a5eb8a269d01651fa53e9/havanna-syndrom-einer-der-dunkelsten-momente-cia-soll-studie-manipuliert-haben.html",
   "https://www.welt.de/politik/ausland/plus6b1a9d36916d214ba02bbb30/fragerunde-an-putin-keine-zeit-dafuer-aufwenden-dieses-gedankenspiel-verbittet-sich-putin.html",
   "https://www.welt.de/politik/ausland/plus6b1a9d36916d214ba02bbb30/fragerunde-an-putin-schon-mit-seiner-ersten-antwort-zeigt-der-kremlchef-dass-er-in-seiner-eigenen-welt-lebt.html",
+  "https://www.welt.de/politik/ausland/plus6b1b30f8cb5b5040a94f4fba/gadi-eisenkot-israels-neuer-premier-heiler-und-hardliner.html",
   "https://www.welt.de/politik/ausland/video6b1a988b1a5bf36a2c77efb8/wladimir-putin-droht-der-nato-mit-aufruestung-in-kaliningrad-und-atomwaffen-paul-ronzheimer-sieht-propaganda-zur-ablenkung-vom-ukraine-krieg.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-erkennbar-war-herr-siegmund-anderer-meinung-gibt-merz-zu-sachsen-anhalt-erlaesst-haushaltssperre-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-laenderchefs-beraten-zuerst-ohne-siegmund-gemeinsames-mittagessen-gestrichen-liveticker.html",
