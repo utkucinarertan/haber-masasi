@@ -1,8 +1,18 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-12T09:24+01:00",
+ "updatedAt": "2026-12-12T10:24+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-12T17:46:01+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261212/k00/00m/010/119000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Kara Öz Savunma Kuvvetlerinin on yıl içinde dört ordu ve 14 tümene dönüştürülmesi planlanıyor.",
+     "de": "Japans Bodenselbstverteidigungskräfte sollen innerhalb von zehn Jahren in vier Regionalarmeen und 14 Divisionen umstrukturiert werden."
+    }
+   },
    {
     "time": "2026-12-12T15:14:52+09:00",
     "source": "NHK News",
@@ -36,6 +46,36 @@
   ],
   "world": [
    {
+    "time": "2026-12-12T12:05:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013615/zaporijya-da-otobuslere-saldiri-27-kisi-oldu-50-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna'nın Zaporijya kentinde toplu taşıma araçlarına düzenlenen Rus saldırısında 27 kişi öldü, 50 kişi yaralandı.",
+     "de": "Bei einem russischen Angriff auf öffentliche Verkehrsmittel in der ukrainischen Stadt Saporischschja wurden 27 Menschen getötet und 50 verletzt."
+    }
+   },
+   {
+    "time": "2026-12-12T09:13:00+00:00",
+    "source": "DW World",
+    "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334",
+    "importance": 2,
+    "text": {
+     "tr": "Eski Katalonya Başkanı Carles Puigdemont, hakkındaki tutuklama emrinin kaldırılması ve çıkarılan af sonrası İspanya'ya döndü.",
+     "de": "Kataloniens früherer Regionalpräsident Carles Puigdemont ist nach Aufhebung seines Haftbefehls und einer Amnestie nach Spanien zurückgekehrt."
+    }
+   },
+   {
+    "time": "2026-12-12T09:10:30+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/wirtschaft/article6b1d081a1c98e0877d80ee4a/openai-strebt-boersengang-schon-anfang-2027-an.html",
+    "importance": 1,
+    "text": {
+     "tr": "Yapay zeka şirketi OpenAI'ın 2027 yılının başlarında halka arza gitmeyi planladığı öne sürüldü.",
+     "de": "Das US-KI-Unternehmen OpenAI strebt Berichten zufolge bereits für Anfang 2027 einen Börsengang an."
+    }
+   },
+   {
     "time": "2026-12-12T09:08:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013590/kiev-in-merkezinde-arac-patlamasi-ukraynali-tuggeneral-olduruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -43,36 +83,6 @@
     "text": {
      "tr": "Kiev'de düzenlenen bombalı araç saldırısında Ukraynalı Tuğgeneral Serhiy Sirçenko ve üç kişi hayatını kaybetti.",
      "de": "Bei einem Autobombenanschlag im Zentrum von Kiew wurden ein ukrainischer Brigadegeneral und drei weitere Personen getötet."
-    }
-   },
-   {
-    "time": "2026-12-12T08:08:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Trump, Suudi Arabistan ile nükleer anlaşmayı askıya alarak süreci İsrail ile yakınlaşma şartına bağladı.",
-     "de": "US-Präsident Trump setzt das Atomabkommen mit Saudi-Arabien vorerst aus und knüpft es an eine Annäherung an Israel."
-    }
-   },
-   {
-    "time": "2026-12-12T08:02:42+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Birliği, Bulgaristan'ın vetosunu kaldırmasının ardından Rusya'ya yönelik yeni yaptırım paketi üzerinde uzlaştı.",
-     "de": "Die Europäische Union hat sich nach dem Einlenken Bulgariens auf ein neues Sanktionspaket gegen Russland geeinigt."
-    }
-   },
-   {
-    "time": "2026-12-12T07:53:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss",
-    "importance": 1,
-    "text": {
-     "tr": "Birleşik Arap Emirlikleri'nin başkenti Abu Dabi'de mimar Frank Gehry tarafından tasarlanan Guggenheim Müzesi açıldı.",
-     "de": "In Abu Dhabi wurde das vom Architekten Frank Gehry entworfene Guggenheim-Museum offiziell eröffnet."
     }
    },
    {
@@ -216,6 +226,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-12T17:46:01+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261212/k00/00m/010/119000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Kara Öz Savunma Kuvvetlerinin on yıl içinde dört ordu ve 14 tümene dönüştürülmesi planlanıyor.",
+     "de": "Japans Bodenselbstverteidigungskräfte sollen innerhalb von zehn Jahren in vier Regionalarmeen und 14 Divisionen umstrukturiert werden."
+    }
+   },
+   {
     "time": "2026-12-12T15:14:52+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
@@ -247,6 +267,36 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-12T12:05:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013615/zaporijya-da-otobuslere-saldiri-27-kisi-oldu-50-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna'nın Zaporijya kentinde toplu taşıma araçlarına düzenlenen Rus saldırısında 27 kişi öldü, 50 kişi yaralandı.",
+     "de": "Bei einem russischen Angriff auf öffentliche Verkehrsmittel in der ukrainischen Stadt Saporischschja wurden 27 Menschen getötet und 50 verletzt."
+    }
+   },
+   {
+    "time": "2026-12-12T09:13:00+00:00",
+    "source": "DW World",
+    "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334",
+    "importance": 2,
+    "text": {
+     "tr": "Eski Katalonya Başkanı Carles Puigdemont, hakkındaki tutuklama emrinin kaldırılması ve çıkarılan af sonrası İspanya'ya döndü.",
+     "de": "Kataloniens früherer Regionalpräsident Carles Puigdemont ist nach Aufhebung seines Haftbefehls und einer Amnestie nach Spanien zurückgekehrt."
+    }
+   },
+   {
+    "time": "2026-12-12T09:10:30+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/wirtschaft/article6b1d081a1c98e0877d80ee4a/openai-strebt-boersengang-schon-anfang-2027-an.html",
+    "importance": 1,
+    "text": {
+     "tr": "Yapay zeka şirketi OpenAI'ın 2027 yılının başlarında halka arza gitmeyi planladığı öne sürüldü.",
+     "de": "Das US-KI-Unternehmen OpenAI strebt Berichten zufolge bereits für Anfang 2027 einen Börsengang an."
+    }
+   },
    {
     "time": "2026-12-12T09:08:00+03:00",
     "source": "Evrensel",
@@ -394,6 +444,7 @@
   "https://mainichi.jp/articles/20261209/k00/00m/310/001000c",
   "https://mainichi.jp/articles/20261210/k00/00m/030/133000c",
   "https://mainichi.jp/articles/20261211/k00/00m/040/442000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/050/038000c",
   "https://mainichi.jp/articles/20261211/k00/00m/100/125000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/083000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/102000c",
@@ -402,18 +453,23 @@
   "https://mainichi.jp/articles/20261211/k00/00m/310/240000c",
   "https://mainichi.jp/articles/20261211/k00/00m/310/354000c",
   "https://mainichi.jp/articles/20261212/k00/00m/010/100000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/010/118000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/010/119000c",
   "https://mainichi.jp/articles/20261212/k00/00m/030/028000c",
   "https://mainichi.jp/articles/20261212/k00/00m/030/061000c",
   "https://mainichi.jp/articles/20261212/k00/00m/030/073000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/030/123000c",
   "https://mainichi.jp/articles/20261212/k00/00m/040/085000c",
   "https://mainichi.jp/articles/20261212/k00/00m/040/086000c",
   "https://mainichi.jp/articles/20261212/k00/00m/050/079000c",
   "https://mainichi.jp/articles/20261212/k00/00m/050/087000c",
   "https://mainichi.jp/articles/20261212/k00/00m/050/095000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/050/124000c",
   "https://mainichi.jp/articles/20261212/k00/00m/100/088000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/029000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/076000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/089000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/310/109000c",
   "https://news.web.nhk/newsweb/na/nd-20261212de90517",
   "https://news.web.nhk/newsweb/na/nd-20261212de90526",
   "https://news.web.nhk/newsweb/na/nd-20261212de90532",
@@ -421,6 +477,8 @@
   "https://news.web.nhk/newsweb/na/nd-20261212de90581",
   "https://news.web.nhk/newsweb/na/nd-20261212de90607",
   "https://news.web.nhk/newsweb/na/nd-20261212de90612",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90639",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90642",
   "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
   "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
   "https://tr.euronews.com/2026/12/12/fransanin-denizasiri-topraklari-macron-son-ziyaretinde-melenchon-ve-le-pen-oy-pesinde",
@@ -432,19 +490,30 @@
   "https://tr.euronews.com/2026/12/12/roma-klaudyus-su-kemeri-restorasyon-santiyesini-ilk-kez-halka-acti",
   "https://tr.euronews.com/2026/12/12/sirbistanda-fabrikada-patlama-yuzlerce-kisi-yaralandi-kasaba-tahliye-edildi",
   "https://tr.euronews.com/2026/12/12/trump-putin-noel-doneminde-ateskesi-kabul-etti-zelenskiy-destekledi",
+  "https://tr.euronews.com/video/2026/12/12/sirbistandaki-patlayici-fabrikada-buyuk-patlama-goruntuler-duman-ve-hasarli-evleri-gosteri",
   "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+  "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+  "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+  "https://www.bbc.com/turkce/articles/c8dx17ldd279o",
   "https://www.bbc.com/turkce/articles/ckvg2zvqegemo",
   "https://www.bbc.com/turkce/articles/cme3d544015go",
   "https://www.bbc.com/turkce/articles/cmx2rxngxew7o",
   "https://www.bbc.com/turkce/articles/cr5y1zkpzqxwo",
   "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094",
+  "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334",
+  "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830",
+  "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387",
   "https://www.dw.com/tr/alman-ordusu-nasıl-yeniden-yapılandırılıyor/a-80198490",
   "https://www.dw.com/tr/araştırma-müzik-beyin-sağlığına-neden-iyi-geliyor/a-80160643",
   "https://www.dw.com/tr/hatay-voleybol-takımı-her-şeye-rağmen-lider-ama-ligden-çekilebilir/a-80176307",
+  "https://www.dw.com/tr/putin-den-ukrayna-da-yılbaşı-ateşkesine-yeşil-ışık/a-80207272",
+  "https://www.dw.com/tr/sırbistan-da-silah-fabrikasında-patlama-3-ölü-yüzlerce-yaralı/a-80207296",
   "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
   "https://www.euronews.com/2026/12/12/moroccan-tunisian-and-libyan-jewish-heritage-in-israels-new-government",
+  "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
   "https://www.euronews.com/2026/12/12/winter-getaways-in-kazakhstan-five-destinations-to-visit-this-holiday-season",
   "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning",
+  "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
   "https://www.evrensel.net/haber/6013583/eskisehir-de-erdal-eren-anmasi-mucadele-orgutlulukle-buyur?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013584/abd-de-hukumetin-kapanmasi-onlendi-senatodan-gecici-butceye-onay?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013585/abd-basinindan-kuba-iddiasi-trump-yonetimi-askeri-mudahaleyi-degerlendiriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -462,6 +531,7 @@
   "https://www.evrensel.net/haber/6013597/hindistan-da-kimyasal-sizinti-5-isci-yasamini-yitirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013598/fransa-da-ulasim-ve-kamu-hizmetlerinde-grev-filistin-le-dayanisma-eylemleri-de-duzenleniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013599/fenerbahce-trabzonspor-u-agirlayacak-zirve-yarisi-icin-kritik-mac?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013600/sirbistan-da-savunma-sanayi-tesisinde-patlama-1-kisi-oldu-en-az-700-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013600/sirbistan-da-savunma-sanayi-tesisinde-patlama-300-den-fazla-kisi-hastanelere-basvurdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013601/engelli-cocugunun-bakim-masraflarini-karsilamak-icin-corap-satiyor-gelirim-ihtiyaclarini-karsilamaya-yetmiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013602/soma-da-binlerce-isci-issiz-zeytine-gidiyoruz-o-da-on-gun-sonra-bitecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -469,18 +539,31 @@
   "https://www.evrensel.net/haber/6013604/bahis-ve-sike-operasyonu-3-hakem-ve-13-futbolcu-tutuklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013605/istinaf-depremde-yegenlerini-kaybeden-dayi-ve-teyzelerin-tazminatini-kaldirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013606/sgk-den-saglik-hizmetlerinde-yeni-duzenleme-geri-odeme-listeleri-degisti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013608/tutuklu-gazeteci-murat-agirel-kacma-suphesi-var-dendiginde-ayagimda-kelepce-vardi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013610/istanbul-da-kira-fiyatlari-belli-oldu-en-pahali-ilceler-hangisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013611/diyarbakir-da-hangi-insan-haklari-film-festivali-basladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013612/yukari-sehir-kooperatif-evleri-davasi-kaybettigim-esim-ve-dogmamis-bebegim-icin-adalet-istiyorum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013613/tutuklu-sisli-belediye-baskani-sahan-kayyimlarin-hepsi-ayrimsiz-ve-ayni-anda-kaldirilmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013614/okulda-10-14-yas-arasindaki-cocuklara-5-vakit-namaz-takibi-namaz-cizelgesi-istendi-gram-altin-vaat-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013615/zaporijya-da-otobuslere-saldiri-27-kisi-oldu-50-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/tipps-von-zweisternekoch-andreas-krolik-sollte-man-fisch-oder-fleisch-vor-dem-braten-salzen-accg-201625580.html",
   "https://www.faz.net/aktuell/besser-leben/stil/weihnachten-buecher-zu-mode-design-kunst-fotografie-reise-und-abenteuer-schenken-201760338.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/nostalgie-ist-kein-ausweg-fuer-die-gen-z-accg-201741091.html",
+  "https://www.faz.net/aktuell/feuilleton/kunstmarkt/bericht-von-der-kunstmesse-art-antwerp-2026-accg-201765411.html",
   "https://www.faz.net/aktuell/finanzen/bitcoin-passwoerter-co-wie-berechtigt-ist-die-angst-um-unser-geld-accg-201766896.html",
   "https://www.faz.net/aktuell/finanzen/ki-blase-an-der-boerse-ist-die-angst-vor-ki-aktien-uebertrieben-201764622.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/serbien-hunderte-verletzte-nach-explosionen-in-sprengstofffabrik-accg-201769341.html",
+  "https://www.faz.net/aktuell/politik/ausland/tote-und-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
   "https://www.faz.net/aktuell/politik/ausland/viele-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-unfall-oder-anschlag-accg-201769306.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-koalitionspolitiker-unterstuetzen-gruenen-vorstoss-fuer-afd-verbotsverfahren-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/was-im-magdeburger-landtag-hinter-den-kulissen-geschah-accg-201745269.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-abg-chef-junker-verabschiedet-sich-mit-134-neuen-wohnungen-accg-201767224.html",
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-proteste-gegen-wehrpflicht-werden-sie-putins-nuetzliche-idioten-accg-201766444.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/der-streit-um-den-windpark-hohe-wurzel-geht-in-die-letzte-runde-accg-201767103.html",
+  "https://www.faz.net/aktuell/rhein-main/skisaison-in-willingen-erste-pisten-sind-geoeffnet-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/muenchens-olympia-bewerbung-und-die-afd-patriotismusklausel-in-sachsen-anhalt-201765446.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/warum-florian-lipowitz-nicht-bei-der-tour-de-france-startet-accg-201768628.html",
+  "https://www.faz.net/aktuell/sport/wintersport/die-belastung-beim-biathlon-nagt-an-koerper-und-geist-accg-201766855.html",
   "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/volvo-ex-60-im-test-tolles-design-aber-lange-lieferzeiten-accg-201740604.html",
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bahnstrecke-hamburg-berlin-zuege-werden-auf-sanierter-strecke-unpuenktlicher-accg-201769349.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-kommt-kurz-vor-weihnachten-in-den-nasdaq-100-faz-200452404.html",
@@ -489,8 +572,12 @@
   "https://www.faz.net/podcasts/nico-lange/gadi-eisenkot-nach-netanjahu-wohin-steuert-israel-jetzt-201768525.html",
   "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
   "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+  "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+  "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
+  "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
   "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
   "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss",
+  "https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz-a-cbe6e7fa-d52e-4b71-be37-033d748a2dd9#ref=rss",
   "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss",
   "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
   "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
@@ -498,33 +585,46 @@
   "https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss",
   "https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss",
   "https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss",
+  "https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss",
   "https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss",
   "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte-a-72b04f04-656e-4d59-995d-f7b3a8c16fa0#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-afd-verbot-regierungswechsel-in-israel-vormarsch-der-huthis-a-9b063c71-3c2f-46b3-a060-4a1ef287549b#ref=rss",
   "https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss",
   "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss",
+  "https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss",
   "https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle-a-2c57aed2-9501-4120-92f3-2436264c2913#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+  "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
+  "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
   "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
   "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
   "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+  "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+  "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
   "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art",
   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
   "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
   "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+  "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+  "https://www.welt.de/debatte/plus6b1bfc05496b28e5683f2402/ex-premier-warum-wir-netanjahu-noch-vermissen-werden.html",
   "https://www.welt.de/geschichte/article6b165a2b287b6caa5ee66e96/unglueck-im-advent-1986-schlechtes-englisch-fuehrte-zur-katastrophe-bei-schoenefeld.html",
   "https://www.welt.de/kultur/plus6b1aa26c638220b07f487aad/mein-tipp-zu-weihnachten-das-gebrauchtgeschenk.html",
   "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b1c08e668370b80b098207a/der-cheeseburger-den-die-massen-verstehen-fressen-und-von-siegmund-gefressen-werden.html",
   "https://www.welt.de/politik/ausland/article6b1c0a16496b28e5683f25c3/roberta-metsola-charme-machtwille-und-haerte-das-neue-gesicht-der-europaeischen-konservativen.html",
   "https://www.welt.de/politik/ausland/article6b1cedc7c7eb3296e00eb6f0/evakuierung-angeordnet-mehrere-explosionen-an-sprengstofffabrik-in-serbien.html",
   "https://www.welt.de/politik/ausland/plus6b1bf934496b28e5683f2399/mette-frederiksen-weniger-fluechtlinge-neue-probleme-daenemarks-ehrliche-asylbilanz.html",
+  "https://www.welt.de/politik/deutschland/article6b194e47d74bc3c36a961501/kolumne-aufgeblaettert-warum-nichtwaehler-ploetzlich-erwuenscht-sind.html",
+  "https://www.welt.de/politik/deutschland/article6b1d07528f56426ff6a1933f/elif-eralp-berliner-haushaltssituation-schlechter-als-wir-vor-und-waehrend-der-wahl-annehmen-mussten.html",
   "https://www.welt.de/politik/deutschland/plus6b19086db5206dfde8616cd8/afd-gefuehrte-regierung-siegmunds-mann-fuer-innere-sicherheit-und-warum-er-die-cdu-in-noete-stuerzt.html",
+  "https://www.welt.de/politik/deutschland/video6b1c3fc8d8b5a556c436d929/proteste-gegen-die-afd-die-werden-das-nicht-begreifen-und-froehlich-weitermachen-bis-zum-untergang.html",
   "https://www.welt.de/sport/boxen/article6b1cd044c7eb3296e00eb5d3/schwergewicht-wir-kamen-sahen-eroberten-joshua-gewinnt-box-showdown-gegen-fury.html",
   "https://www.welt.de/sport/darts/article6b143ac8979da0a9446ee6f0/darts-wm-bei-sport1-kommentator-ausgeraubt-live-eklats-die-besten-anekdoten-aus-der-tv-aera.html",
+  "https://www.welt.de/vermischtes/kriminalitaet/article6b1d0400c7eb3296e00eb872/usa-siebenjaehrige-missbraucht-und-ermordet-florida-richtet-80-jaehrigen-mit-giftspritze-hin.html",
   "https://www.welt.de/wirtschaft/article6b1cc5dc8324fcf23b741323/eu-steuer-shisha-tabak-steht-vor-massivem-preisanstieg.html",
+  "https://www.welt.de/wirtschaft/article6b1d081a1c98e0877d80ee4a/openai-strebt-boersengang-schon-anfang-2027-an.html",
   "https://www.welt.de/wirtschaft/plus6b1bdea5cb5b5040a94f5dfa/bahncard-flixtrain-sparpreise-das-muessen-bahnfahrer-ab-dem-13-dezember-wissen.html"
  ]
 }
