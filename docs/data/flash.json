@@ -1,8 +1,18 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-12T23:25+01:00",
+ "updatedAt": "2026-12-13T00:26+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-13T07:44:40+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+    "importance": 2,
+    "text": {
+     "tr": "İngiliz basınına göre ABD Başkanı Trump, Ukrayna lideri Zelenskiy'e Putin ile görüşmek üzere Moskova'ya gitmesini önerdi.",
+     "de": "US-Präsident Trump hat den ukrainischen Präsidenten Selenskyj laut Medienberichten zu direkten Verhandlungen mit Putin in Moskau gedrängt."
+    }
+   },
    {
     "time": "2026-12-13T05:07:47+09:00",
     "source": "NHK News",
@@ -14,6 +24,16 @@
     }
    },
    {
+    "time": "2026-12-12T22:40:45+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/darts/article6b1d2f59321dc399f160e7ec/darts-weltmeisterschaft-beau-wie-ist-das-schoen-wm-sensation-im-ally-pally.html",
+    "importance": 1,
+    "text": {
+     "tr": "İngiliz dart oyuncusu Beau Greaves, James Wade'i 3-0 mağlup ederek PDC Dünya Şampiyonası'nda maç kazanan ikinci kadın oldu.",
+     "de": "Beau Greaves hat bei der Darts-WM James Wade mit 3:0 besiegt und als zweite Frau ein Turnierspiel gewonnen."
+    }
+   },
+   {
     "time": "2026-12-12T22:00:12+00:00",
     "source": "Die Welt",
     "url": "https://www.welt.de/politik/article6b1dc326c406446a2f0049d6/vor-dem-g-20-gipfel-die-aera-des-globalismus-ist-vorbei-vance-will-produktion-in-die-usa-zurueckholen.html",
@@ -21,26 +41,6 @@
     "text": {
      "tr": "ABD Başkan Yardımcısı JD Vance, küreselleşme döneminin bittiğini belirterek sanayi üretimini ABD'ye geri getirme çağrısında bulundu.",
      "de": "US-Vizepräsident JD Vance hat das Ende der Globalisierung erklärt und die Rückverlagerung von Industrieproduktion in die USA gefordert."
-    }
-   },
-   {
-    "time": "2026-12-12T21:59:37+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-    "importance": 2,
-    "text": {
-     "tr": "Yemen'deki Husiler, Suudi Arabistan'ın başkenti Riyad, Cidde kenti ve bir petrol boru hattına yeni saldırılar düzenlediğini bildirdi.",
-     "de": "Die jemenitischen Huthi-Rebellen haben nach eigenen Angaben Ziele in Riad, Dschidda sowie eine Ölpipeline in Saudi-Arabien angegriffen."
-    }
-   },
-   {
-    "time": "2026-12-12T21:49:36+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696",
-    "importance": 1,
-    "text": {
-     "tr": "İran, ABD yönetiminin grip salgını ve yakıt krizine karşı sunduğu yardım teklifini hakaret sayarak geri çevirdi.",
-     "de": "Der Iran hat ein US-Hilfsangebot angesichts einer Grippewelle und Treibstoffknappheit als Beleidigung zurückgewiesen."
     }
    },
    {
@@ -478,6 +478,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-13T07:44:40+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+    "importance": 2,
+    "text": {
+     "tr": "İngiliz basınına göre ABD Başkanı Trump, Ukrayna lideri Zelenskiy'e Putin ile görüşmek üzere Moskova'ya gitmesini önerdi.",
+     "de": "US-Präsident Trump hat den ukrainischen Präsidenten Selenskyj laut Medienberichten zu direkten Verhandlungen mit Putin in Moskau gedrängt."
+    }
+   },
+   {
     "time": "2026-12-13T05:07:47+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
@@ -485,6 +495,16 @@
     "text": {
      "tr": "Beyaz Saray, ABD Başkanı Trump ile Çin Devlet Başkanı Şi'nin 15 Aralık'ta Florida'da akşam yemeğinde görüşeceğini duyurdu.",
      "de": "Das Weiße Haus teilte mit, dass US-Präsident Trump und Chinas Staatschef Xi am 15. Dezember bei einem Abendessen zusammentreffen werden."
+    }
+   },
+   {
+    "time": "2026-12-12T22:40:45+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/darts/article6b1d2f59321dc399f160e7ec/darts-weltmeisterschaft-beau-wie-ist-das-schoen-wm-sensation-im-ally-pally.html",
+    "importance": 1,
+    "text": {
+     "tr": "İngiliz dart oyuncusu Beau Greaves, James Wade'i 3-0 mağlup ederek PDC Dünya Şampiyonası'nda maç kazanan ikinci kadın oldu.",
+     "de": "Beau Greaves hat bei der Darts-WM James Wade mit 3:0 besiegt und als zweite Frau ein Turnierspiel gewonnen."
     }
    },
    {
@@ -953,6 +973,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/040/055000c",
   "https://mainichi.jp/articles/20261210/k00/00m/200/058000c",
   "https://mainichi.jp/articles/20261210/k00/00m/200/264000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/310/371000c",
   "https://mainichi.jp/articles/20261211/k00/00m/030/187000c",
   "https://mainichi.jp/articles/20261211/k00/00m/040/207000c",
   "https://mainichi.jp/articles/20261211/k00/00m/040/442000c",
@@ -989,6 +1010,7 @@
   "https://mainichi.jp/articles/20261212/k00/00m/050/179000c",
   "https://mainichi.jp/articles/20261212/k00/00m/050/181000c",
   "https://mainichi.jp/articles/20261212/k00/00m/050/194000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/050/197000c",
   "https://mainichi.jp/articles/20261212/k00/00m/100/088000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/029000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/055000c",
@@ -996,7 +1018,10 @@
   "https://mainichi.jp/articles/20261212/k00/00m/310/089000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/109000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/169000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/030/026000c",
   "https://mainichi.jp/articles/20261213/k00/00m/050/001000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/050/021000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/200/004000c",
   "https://news.web.nhk/newsweb/na/nd-20261212de90517",
   "https://news.web.nhk/newsweb/na/nd-20261212de90526",
   "https://news.web.nhk/newsweb/na/nd-20261212de90532",
@@ -1024,6 +1049,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261213de90733",
   "https://news.web.nhk/newsweb/na/nd-20261213de90735",
   "https://news.web.nhk/newsweb/na/nd-20261213de90741",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90744",
   "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
   "https://tr.euronews.com/2026/12/12/anthony-joshua-tyson-furyyi-yenip-ucuncu-kez-agir-siklet-dunya-sampiyonu-oldu",
   "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
@@ -1312,6 +1338,8 @@
   "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
   "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
   "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
+  "https://www.japantimes.co.jp/life/2026/12/13/food-drink/kiyosumi-shirakawa-dining-restaurants-bars/",
+  "https://www.japantimes.co.jp/life/2026/12/13/food-drink/saizeriya-italian-wines/",
   "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
   "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
   "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
@@ -1328,6 +1356,7 @@
   "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
   "https://www.spiegel.de/ausland/serbien-praesident-aleksandar-cupic-warnt-vor-spekulationen-ueber-die-ursache-von-explosion-in-munitionsfabrik-a-cd2324f1-99aa-45ea-b211-b2d1c5724b6b#ref=rss",
   "https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce#ref=rss",
+  "https://www.spiegel.de/ausland/us-vizepraesident-vance-ruft-in-rede-ende-des-globalismus-aus-und-warnt-vor-einer-revolution-a-a904b05b-6d95-41b7-84a3-1064e79f4fce#ref=rss",
   "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
   "https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast-a-ed720877-cfd8-4327-82d2-331e83509a15#ref=rss",
   "https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss",
@@ -1342,6 +1371,7 @@
   "https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen-a-9b930b3f-6ae3-40b5-9e5d-0bc673b0d909#ref=rss",
   "https://www.spiegel.de/panorama/leute/oliver-wnuk-ich-finde-weihnachten-als-fest-haeufig-enttaeuschend-a-c63a3a1e-163e-4cc8-bc35-0cf71bfa9740#ref=rss",
   "https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss",
+  "https://www.spiegel.de/panorama/leute/susanne-daubner-kann-fliessend-jugendsprache-a-6725b7b1-e97c-4cd8-b844-4e8e7bb45db6#ref=rss",
   "https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss",
   "https://www.spiegel.de/panorama/wetter-schnee-regen-und-glaette-am-dritten-advent-a-61470477-16cc-453b-8fd8-22384436e34a#ref=rss",
   "https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss",
@@ -1352,7 +1382,9 @@
   "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-spitze-des-nrw-landesverbands-will-hubertus-heil-als-parteichef-verhindern-a-82bcaaee-6a3a-48ae-a33f-1cd638c36e01#ref=rss",
   "https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss",
+  "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-gewinnt-als-zweite-frau-ueberhaupt-ein-spiel-bei-der-pdc-weltmeisterschaft-a-abefa0dd-25dd-488e-9a73-95c1af4e643a#ref=rss",
   "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
+  "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-legt-im-streit-um-rolls-royce-nach-a-99aeef5a-5a6d-4eb2-a2a3-216df25c8cb5#ref=rss",
   "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss",
   "https://www.spiegel.de/sport/fussball/formel-1-ab-2028-keine-rennen-mehr-bei-rtl-und-sky-a-fe9a5001-8757-42fe-8299-38acd1c06142#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss",
@@ -1378,17 +1410,20 @@
   "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
   "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
   "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+  "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
   "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
   "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
   "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
   "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
   "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+  "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
   "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
   "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
   "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
@@ -1453,6 +1488,7 @@
   "https://www.welt.de/sport/boxen/article6b1cd044c7eb3296e00eb5d3/schwergewicht-wir-kamen-sahen-eroberten-joshua-gewinnt-box-showdown-gegen-fury.html",
   "https://www.welt.de/sport/darts/article6b143ac8979da0a9446ee6f0/darts-wm-bei-sport1-kommentator-ausgeraubt-live-eklats-die-besten-anekdoten-aus-der-tv-aera.html",
   "https://www.welt.de/sport/darts/article6b1c12fd496b28e5683f26f3/darts-wm-ein-golf-greenkeeper-schmeisst-den-ersten-gesetzten-spieler-aus-dem-turnier.html",
+  "https://www.welt.de/sport/darts/article6b1d2f59321dc399f160e7ec/darts-weltmeisterschaft-beau-wie-ist-das-schoen-wm-sensation-im-ally-pally.html",
   "https://www.welt.de/sport/formel1/article6b1d5abdc406446a2f0041a0/formel-1-rtl-steigt-aus-dem-poker-um-die-tv-rechte-aus.html",
   "https://www.welt.de/sport/fussball/2-bundesliga/article6b1dbd7b8324fcf23b742400/dynamo-dresden-so-lief-das-erste-heimspiel-nach-der-polizei-razzia.html",
   "https://www.welt.de/sport/fussball/bundesliga/article6b1d2c65321dc399f160e7c3/bundesliga-live-bvb-wie-im-rausch-stuttgart-nutzt-ueberzahl-gegen-union.html",
