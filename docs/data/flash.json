@@ -1,6 +1,6 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-12T21:24+01:00",
+ "updatedAt": "2026-12-12T22:24+01:00",
  "countries": {
   "world": [
    {
@@ -24,6 +24,16 @@
     }
    },
    {
+    "time": "2026-12-12T20:46:00+00:00",
+    "source": "DW World",
+    "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219",
+    "importance": 2,
+    "text": {
+     "tr": "Fas'ın, Gazze Şeridi'nde kurulması planlanan uluslararası istikrar gücüne asker göndermeyi planladığı bildirildi.",
+     "de": "Marokko plant Medienberichten zufolge die Entsendung von Truppen in eine internationale Stabilisierungstruppe für den Gazastreifen."
+    }
+   },
+   {
     "time": "2026-12-12T20:17:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce#ref=rss",
@@ -31,16 +41,6 @@
     "text": {
      "tr": "ABD Başkanı Donald Trump'ın G20 zirvesine Zelenskiy yerine Putin'i davet etmesi ve Şi ile görüşme planı tepki çekti.",
      "de": "US-Präsident Donald Trump stößt mit der G20-Einladung an Wladimir Putin statt Wolodymyr Selenskyj auf internationale Kritik."
-    }
-   },
-   {
-    "time": "2026-12-12T20:15:54+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Zelenskiy ile gergin bir telefon görüşmesi yaptığı bildirildi.",
-     "de": "Berichten zufolge führte US-Präsident Trump ein spannungsgeladenes Telefonat mit dem ukrainischen Präsidenten Selenskyj."
     }
    },
    {
@@ -160,6 +160,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-13T05:35:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Meteoroloji Ajansı, İwo Jima'daki yanardağda lav akıntısı görülmesi üzerine bölgedeki gemilere dikkatli olmaları uyarısında bulundu.",
+     "de": "Die japanische Wetterbehörde hat nach dem Nachweis von Lavaströmen bei einem Vulkanausbruch auf Iwojima Schiffe gewarnt."
+    }
+   },
+   {
     "time": "2026-12-13T05:02:27+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
@@ -197,16 +207,6 @@
     "text": {
      "tr": "Artistik buz pateni Grand Prix Finali'nde Mao Shimada altın madalya kazandı, Japon sporcular podyumun ilk üç sırasını kapattı.",
      "de": "Beim Grand-Prix-Finale im Eiskunstlauf gewann Mao Shimada Gold, während japanische Läuferinnen erstmals alle drei Podestplätze belegten."
-    }
-   },
-   {
-    "time": "2026-12-12T18:25:05+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646",
-    "importance": 1,
-    "text": {
-     "tr": "Tokyo'da düzenlenen sempozyumda, Kuzey Kore tarafından kaçırılan Japon vatandaşlarının aileleri yakınlarının derhal kurtarılmasını talep etti.",
-     "de": "Auf einem Symposium in Tokio haben Familien der von Nordkorea entführten Japaner eine rasche Rettung der Opfer gefordert."
     }
    }
   ]
@@ -356,6 +356,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-13T05:35:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya Meteoroloji Ajansı, İwo Jima'daki yanardağda lav akıntısı görülmesi üzerine bölgedeki gemilere dikkatli olmaları uyarısında bulundu.",
+     "de": "Die japanische Wetterbehörde hat nach dem Nachweis von Lavaströmen bei einem Vulkanausbruch auf Iwojima Schiffe gewarnt."
+    }
+   },
+   {
     "time": "2026-12-13T05:02:27+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
@@ -393,6 +403,26 @@
     "text": {
      "tr": "Artistik buz pateni Grand Prix Finali'nde Mao Shimada altın madalya kazandı, Japon sporcular podyumun ilk üç sırasını kapattı.",
      "de": "Beim Grand-Prix-Finale im Eiskunstlauf gewann Mao Shimada Gold, während japanische Läuferinnen erstmals alle drei Podestplätze belegten."
+    }
+   },
+   {
+    "time": "2026-12-12T20:37:51+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/business/nissan-to-invest-1.4-billion-in-3-u.s.-plants-to-produce-hybrids-others",
+    "importance": 2,
+    "text": {
+     "tr": "Japon otomobil üreticisi Nissan, hibrit araç üretimini artırmak amacıyla ABD'deki üç fabrikasına 1,4 milyar dolar yatırım yapacak.",
+     "de": "Der Autobauer Nissan investiert rund 1,4 Milliarden US-Dollar in drei Werke in den USA zum Ausbau der Hybridproduktion."
+    }
+   },
+   {
+    "time": "2026-12-12T20:37:23+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles",
+    "importance": 1,
+    "text": {
+     "tr": "Kuzey Kore, Japonya'nın Hokkaido adasına uzun menzilli füze sistemi konuşlandırmasını kınadı.",
+     "de": "Nordkorea hat die Stationierung eines japanischen Langstrecken-Raketensystems auf Hokkaido verurteilt."
     }
    },
    {
@@ -465,6 +495,16 @@
     "text": {
      "tr": "İran, ABD yönetiminin grip salgını ve yakıt krizine karşı sunduğu yardım teklifini hakaret sayarak geri çevirdi.",
      "de": "Der Iran hat ein US-Hilfsangebot angesichts einer Grippewelle und Treibstoffknappheit als Beleidigung zurückgewiesen."
+    }
+   },
+   {
+    "time": "2026-12-12T20:46:00+00:00",
+    "source": "DW World",
+    "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219",
+    "importance": 2,
+    "text": {
+     "tr": "Fas'ın, Gazze Şeridi'nde kurulması planlanan uluslararası istikrar gücüne asker göndermeyi planladığı bildirildi.",
+     "de": "Marokko plant Medienberichten zufolge die Entsendung von Truppen in eine internationale Stabilisierungstruppe für den Gazastreifen."
     }
    },
    {
@@ -852,18 +892,36 @@
   ]
  },
  "seen": [
+  "https://japantoday.com/category/business/nissan-to-invest-1.4-billion-in-3-u.s.-plants-to-produce-hybrids-others",
   "https://japantoday.com/category/crime/Nagoya-court-orders-gov%27t-to-pay-damages-over-death-of-detained-Sri-Lankan",
   "https://japantoday.com/category/crime/bar-manager-gets-17-years-in-prison-for-killing-woman-hiding-her-body-behind-wall",
+  "https://japantoday.com/category/crime/fukuoka-police-officer-sent-to-prosecutors-for-leaking-information-about-suspects-to-two-acquaintances",
+  "https://japantoday.com/category/entertainment/bts-bruno-mars-and-the-weeknd-had-the-highest-grossing-tours-in-2026-see-the-top-10",
+  "https://japantoday.com/category/entertainment/what-to-stream-%27coyote-vs.-acme-%27-jingle-ball-%27frisco-king%27",
   "https://japantoday.com/category/national/baby-monkey-punch-global-internet-sensation-dies-in-japan",
+  "https://japantoday.com/category/national/tearful-fans-pray-at-a-japanese-zoo-after-punch-the-orphaned-monkey-dies-suddenly",
   "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1",
   "https://japantoday.com/category/politics/japanese-first-party-eyes-gains-in-local-politics-as-diet-seat-cuts-loom",
   "https://japantoday.com/category/politics/update1-japan-food-consumption-tax-cut-bill-voted-down-by-upper-house-panel",
+  "https://japantoday.com/category/politics/update1-n.-korea-denounces-japan%27s-recent-deployment-of-long-range-missiles",
   "https://japantoday.com/category/sports/Joshua-beats-Fury-in-lackluster-bout-to-become-3-time-heavyweight-champion",
+  "https://japantoday.com/category/sports/blundell-hits-a-century-as-new-zealand-takes-a-101-run-lead-in-1st-cricket-test-against-australia",
+  "https://japantoday.com/category/sports/liverpool-stumbles-again-in-premier-league-as-newcastle-brentford-strike-early-in-wins",
+  "https://japantoday.com/category/sports/nick-kyrgios-makes-a-low-key-return-after-cocaine-ban-eyeing-an-australian-open-tennis-wild-card",
+  "https://japantoday.com/category/sports/teen-skater-mao-shimada-dazzles-to-win-grand-prix-final-as-japan-sweeps-podium",
+  "https://japantoday.com/category/world/airlines-say-data-from-over-half-a-million-customers-has-been-compromised",
+  "https://japantoday.com/category/world/blasts-at-serbian-defence-facility-kill-11-injure-more-than-1-600",
+  "https://japantoday.com/category/world/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says",
   "https://japantoday.com/category/world/kyiv-car-bomb-kills-general-25-people-dead-in-%27insane%27-bus-strikes1",
+  "https://japantoday.com/category/world/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack",
+  "https://japantoday.com/category/world/nationwide-protests-take-place-after-far-right-takes-power-in-german-state",
   "https://japantoday.com/category/world/two-dead-as-gunman-opens-fire-at-milwaukee-islamic-center-media-reports-say",
+  "https://mainichi.jp/articles/20261208/k00/00m/310/082000c",
   "https://mainichi.jp/articles/20261209/k00/00m/310/001000c",
   "https://mainichi.jp/articles/20261210/k00/00m/030/133000c",
   "https://mainichi.jp/articles/20261210/k00/00m/200/058000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/030/187000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/040/207000c",
   "https://mainichi.jp/articles/20261211/k00/00m/040/442000c",
   "https://mainichi.jp/articles/20261211/k00/00m/050/038000c",
   "https://mainichi.jp/articles/20261211/k00/00m/100/125000c",
@@ -920,12 +978,15 @@
   "https://news.web.nhk/newsweb/na/nd-20261212de90680",
   "https://news.web.nhk/newsweb/na/nd-20261212de90681",
   "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90689",
   "https://news.web.nhk/newsweb/na/nd-20261212de90696",
   "https://news.web.nhk/newsweb/na/nd-20261212de90698",
   "https://news.web.nhk/newsweb/na/nd-20261212de90702",
   "https://news.web.nhk/newsweb/na/nd-20261212de90714",
   "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90731",
   "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90735",
   "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
   "https://tr.euronews.com/2026/12/12/anthony-joshua-tyson-furyyi-yenip-ucuncu-kez-agir-siklet-dunya-sampiyonu-oldu",
   "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
@@ -976,6 +1037,7 @@
   "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830",
   "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830",
   "https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424",
+  "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219",
   "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203",
   "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387",
   "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125",
@@ -1006,6 +1068,7 @@
   "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
   "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
   "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
+  "https://www.evrensel.net/haber/6013577/avrupa-da-silahlanmanin-tetikcisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013583/eskisehir-de-erdal-eren-anmasi-mucadele-orgutlulukle-buyur?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013584/abd-de-hukumetin-kapanmasi-onlendi-senatodan-gecici-butceye-onay?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013585/abd-basinindan-kuba-iddiasi-trump-yonetimi-askeri-mudahaleyi-degerlendiriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1075,12 +1138,17 @@
   "https://www.evrensel.net/haber/6013650/fransa-da-2027-secimleri-oncesi-israil-lobilerinin-lisnard-a-destegi-tartisiliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013651/belcika-da-hukumet-dustu-butce-gorusmeleri-sonucsuz-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013652/comez-den-fatma-betul-sayan-kaya-aciklamasi-bir-zamanlar-ev-kirasini-odeyemiyordu-o-parayi-nereden-buldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013653/dus-almak-bile-luks-oldu-dogalgaz-faturalari-hane-gelirinin-yuzde-13-une-denk-geliyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013654/karaburun-da-ulasim-sorununa-muhtarlardan-ortak-aciklama?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013655/futbolculardan-stat-eksikliklerine-1-dakikalik-protesto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013656/ekrem-imamoglu-ndan-deniz-yavuzyilmaz-aciklamasi-kim-ailelere-saldiriyorsa-allah-onlari-islah-etsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013657/eskisehir-anadoluspor-baskani-mac-izlerken-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013658/patron-umit-basaran-hakaret-etmisti-kyr-tabu-tekstil-iscilerinin-alacaklari-hl-odenmedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013659/yeni-partili-14-belediye-baskanindan-ortak-aciklama-ozel-in-yanindayiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013661/asgari-ucret-ne-kadar-enflasyona-yol-acar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013663/kimin-gozu-kimin-uzerinde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013664/aclik-oyunlari-nin-sasali-yuzu-kim-neyi-neden-giyer?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013665/50-aclik-oyunlarina-hos-geldiniz-katniss-in-atesi-25-yil-once-mi-yakildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013666/oguz-kaan-salici-chp-genel-baskanligina-aday-olacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013668/icisleri-bakani-mustafa-ciftci-den-kayyim-aciklamasi-8-dem-li-3-chp-li-belediye-var-yeni-iadeler-olabilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013669/bir-zamanlar-her-evde-vardi-simdi-unutuldular-yeni-nesillerin-tanimadigi-5-esya?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1089,6 +1157,7 @@
   "https://www.evrensel.net/haber/6013672/tbmm-de-sandalye-dagilimi-partilerin-guncel-milletvekili-sayilari?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013673/trump-g20-zirvesi-nde-erdogan-ile-gorusecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013674/cagla-tugaltay-cinayeti-sorusturmasinda-2-kisi-tutuklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013675/almanya-da-on-binlerce-kisi-irkciliga-karsi-eylemler-yapti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/dietmar-woidke-ehrt-ehrenamtliche-mit-festlichem-mittagsmahl-in-potsdam-accg-201753142.html",
   "https://www.faz.net/aktuell/besser-leben/essen/tipps-von-zweisternekoch-andreas-krolik-sollte-man-fisch-oder-fleisch-vor-dem-braten-salzen-accg-201625580.html",
   "https://www.faz.net/aktuell/besser-leben/stil/charlotte-junkers-urenkelin-des-flugpioniers-fliegt-selbst-accg-201683352.html",
@@ -1116,6 +1185,7 @@
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-botschafter-ron-prosor-wechselt-von-deutschland-in-die-usa-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/mehr-als-1000-verletzte-und-viele-tote-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
   "https://www.faz.net/aktuell/politik/ausland/milwaukee-angriff-auf-moschee-schuetze-soll-hakenkreuz-getragen-haben-accg-201769779.html",
+  "https://www.faz.net/aktuell/politik/ausland/sarcelles-wie-eine-juedische-gemeinde-in-frankreich-um-ihre-zukunft-fuerchtet-201270513.html",
   "https://www.faz.net/aktuell/politik/ausland/separatistenfuehrer-puigdemont-zurueck-in-spanien-accg-201769455.html",
   "https://www.faz.net/aktuell/politik/ausland/tote-und-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
   "https://www.faz.net/aktuell/politik/ausland/viele-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-unfall-oder-anschlag-accg-201769306.html",
@@ -1141,6 +1211,7 @@
   "https://www.faz.net/aktuell/rhein-main/skisaison-in-willingen-erste-pisten-sind-geoeffnet-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/skateshop-bonkers-in-frankfurt-fuehrt-labels-aus-tokio-und-l-a-accg-201762737.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/1-fc-koeln-gewinnt-4-1-gegen-rb-leipzig-in-fussball-bundesliga-accg-201720308.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-und-eintracht-frankfurt-mit-remis-in-bundesliga-201720319.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-und-eintracht-frankfurt-trennen-sich-remis-201720319.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fussball-bundesliga-borussia-dortmund-siegt-gegen-den-fc-augsburg-accg-201720274.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fussball-schwarze-schalker-serie-endet-mit-sieg-beim-hsv-accg-201769498.html",
@@ -1149,6 +1220,7 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/zweite-fussball-bundesliga-holstein-kiel-demuetigt-hannover-96-accg-201712167.html",
   "https://www.faz.net/aktuell/sport/fussball/christoph-kramer-neuer-roman-wolkenberuehrpunkt-in-der-kritik-accg-201608582.html",
   "https://www.faz.net/aktuell/sport/fussball/yann-aurel-bisseck-von-inter-mailand-in-autounfall-verwickelt-accg-201769870.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/emma-aicher-wird-beim-ski-abfahrtsrennen-in-beaver-creek-siebte-201770492.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/lewis-hamilton-gegen-elon-musk-reich-und-reflektiert-201766613.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/muenchens-olympia-bewerbung-und-die-afd-patriotismusklausel-in-sachsen-anhalt-201765446.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/nba-team-memphis-grizzlies-spielt-dank-thomas-iisalo-extra-scharf-201760859.html",
@@ -1183,6 +1255,7 @@
   "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
   "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
   "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+  "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
   "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
   "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers",
   "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
@@ -1200,6 +1273,7 @@
   "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
   "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
   "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
+  "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
   "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss",
   "https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss",
   "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss",
@@ -1344,6 +1418,7 @@
   "https://www.welt.de/vermischtes/article6b1d1c321c98e0877d80efc7/baden-wuerttemberg-bereits-17-hausverbote-ausgesprochen-schule-benoetigt-hoeheren-zaun-wegen-aggressiver-eltern.html",
   "https://www.welt.de/vermischtes/article6b1d5955c7eb3296e00ebea4/dortmund-drohende-abschiebung-der-drame-brueder-200-demonstranten-fordern-bleiberecht.html",
   "https://www.welt.de/vermischtes/article6b1d6f94fac9e9a9dd41e4ea/in-flughafennaehe-zwei-tote-bei-absturz-eines-leichtflugzeugs-in-suedbaden.html",
+  "https://www.welt.de/vermischtes/article6b1dae598324fcf23b74231d/schauspieler-und-regisseur-die-kohle-haette-ich-jetzt-gerne-til-schweiger-verlor-acht-millionen-euro-mit-restaurant.html",
   "https://www.welt.de/vermischtes/kriminalitaet/article6b1d0400c7eb3296e00eb872/usa-siebenjaehrige-missbraucht-und-ermordet-florida-richtet-80-jaehrigen-mit-giftspritze-hin.html",
   "https://www.welt.de/vermischtes/plus6b1be81e496b28e5683f213b/beziehung-ihr-mann-starrt-nur-aufs-handy-sie-beschwert-sich-nicht-mehr-sie-ist-es-gewohnt.html",
   "https://www.welt.de/videos/video6b1d12c91c98e0877d80ef23/protest-aesthetik-debatte-luisa-neubauer-ueber-afd-demonstrationen.html",
