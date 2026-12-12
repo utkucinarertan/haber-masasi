@@ -1,8 +1,18 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-12T20:24+01:00",
+ "updatedAt": "2026-12-12T21:24+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-13T05:07:47+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+    "importance": 2,
+    "text": {
+     "tr": "Beyaz Saray, ABD Başkanı Trump ile Çin Devlet Başkanı Şi'nin 15 Aralık'ta Florida'da akşam yemeğinde görüşeceğini duyurdu.",
+     "de": "Das Weiße Haus teilte mit, dass US-Präsident Trump und Chinas Staatschef Xi am 15. Dezember bei einem Abendessen zusammentreffen werden."
+    }
+   },
    {
     "time": "2026-12-12T21:49:36+09:00",
     "source": "NHK News",
@@ -24,23 +34,13 @@
     }
    },
    {
-    "time": "2026-12-12T16:29:55+00:00",
+    "time": "2026-12-12T20:15:54+00:00",
     "source": "The Guardian World",
-    "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
     "importance": 2,
     "text": {
-     "tr": "Birleşik Krallık Atom Enerjisi Kurumu, tespit edilen bir siber saldırının ardından faaliyetlerini geçici olarak durdurdu.",
-     "de": "Die britische Atomenergiebehörde hat nach einem Cyberangriff den Betrieb mehrerer Einrichtungen vorübergehend ausgesetzt."
-    }
-   },
-   {
-    "time": "2026-12-12T15:40:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013640/yemen-de-cezaevine-hava-saldirisi-55-kisi-oldu-27-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Yemen'in Saada kentinde bir cezaevine düzenlenen hava saldırısında en az 55 kişi hayatını kaybetti, 27 kişi yaralandı.",
-     "de": "Bei einem Luftangriff auf ein Gefängnis im jemenitischen Saada sind mindestens 55 Menschen getötet und 27 verletzt worden."
+     "tr": "ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Zelenskiy ile gergin bir telefon görüşmesi yaptığı bildirildi.",
+     "de": "Berichten zufolge führte US-Präsident Trump ein spannungsgeladenes Telefonat mit dem ukrainischen Präsidenten Selenskyj."
     }
    },
    {
@@ -55,6 +55,16 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-12T20:40:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Bundesliga'da Borussia Mönchengladbach ile Eintracht Frankfurt 2-2 berabere kalırken Gladbach ligin son sırasında kaldı.",
+     "de": "In der Fußball-Bundesliga trennten sich Borussia Mönchengladbach und Eintracht Frankfurt 2:2, womit Gladbach Tabellenletzter bleibt."
+    }
+   },
    {
     "time": "2026-12-12T20:04:00+01:00",
     "source": "Der Spiegel",
@@ -94,19 +104,19 @@
      "tr": "Almanya genelinde yaklaşık 40 kentte toplanan on binlerce kişi, aşırı sağcı AfD partisine karşı gösteri düzenledi.",
      "de": "In rund 40 deutschen Städten haben Zehntausende Menschen gegen die rechtsextreme AfD demonstriert."
     }
-   },
-   {
-    "time": "2026-12-12T13:03:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya'da SPD Başkanlık Kurulu, Manuela Schwesig'i oy birliğiyle parti genel başkanlığına aday gösterdi.",
-     "de": "Das SPD-Präsidium hat Manuela Schwesig einstimmig als Parteivorsitzende nominiert."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-12T22:26:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013673/trump-g20-zirvesi-nde-erdogan-ile-gorusecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Beyaz Saray, ABD Başkanı Donald Trump'ın G20 Zirvesi'nde Cumhurbaşkanı Recep Tayyip Erdoğan ile ikili görüşme yapacağını açıkladı.",
+     "de": "Das Weiße Haus kündigte an, dass US-Präsident Trump beim G20-Gipfel zu einem bilateralen Gespräch mit Präsident Erdoğan zusammenkommen wird."
+    }
+   },
    {
     "time": "2026-12-12T21:46:00+03:00",
     "source": "Evrensel",
@@ -146,19 +156,29 @@
      "tr": "MHP Genel Başkanı Devlet Bahçeli, CHP lideri Özgür Özel'in dokunulmazlığının kaldırılması için hazırlanan fezlekeye karşı çıktı.",
      "de": "MHP-Chef Devlet Bahçeli hat sich gegen den Antrag auf Aufhebung der Immunität von CHP-Chef Özgür Özel ausgesprochen."
     }
-   },
-   {
-    "time": "2026-12-12T17:01:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013648/erdogan-trump-gorusmesi-oncesi-s-400-iddiasi-endonezya-ya-satilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Türkiye'nin, Rusya'dan satın aldığı S-400 hava savunma sistemlerini Endonezya'ya satmak üzere anlaştığı iddia edildi.",
-     "de": "Berichten zufolge soll die Türkei den Weiterverkauf ihrer russischen S-400-Flugabwehrsysteme an Indonesien vereinbart haben."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-13T05:02:27+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Başbakanı Sanae Takaiçi, G20 Zirvesi marjında AB Komisyonu Başkanı Ursula von der Leyen ile elektrikli araç teşviklerini görüşecek.",
+     "de": "Japans Premierministerin Sanae Takaichi wird am Rande des G20-Gipfels mit EU-Kommissionspräsidentin von der Leyen über Elektroauto-Subventionen beraten."
+    }
+   },
+   {
+    "time": "2026-12-13T04:54:30+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+    "importance": 1,
+    "text": {
+     "tr": "Japon hükümeti, küçük ve orta ölçekli işletmeler için ücret artışını teşvik eden vergi indirimini kriterleri sıkılaştırarak uzatmayı planlıyor.",
+     "de": "Die japanische Regierung plant, Steueranreize für Gehaltserhöhungen in mittelständischen Unternehmen unter strengeren Auflagen zu verlängern."
+    }
+   },
    {
     "time": "2026-12-12T22:22:02+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -188,31 +208,21 @@
      "tr": "Tokyo'da düzenlenen sempozyumda, Kuzey Kore tarafından kaçırılan Japon vatandaşlarının aileleri yakınlarının derhal kurtarılmasını talep etti.",
      "de": "Auf einem Symposium in Tokio haben Familien der von Nordkorea entführten Japaner eine rasche Rettung der Opfer gefordert."
     }
-   },
-   {
-    "time": "2026-12-12T17:46:01+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261212/k00/00m/010/119000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Kara Öz Savunma Kuvvetlerinin on yıl içinde dört ordu ve 14 tümene dönüştürülmesi planlanıyor.",
-     "de": "Japans Bodenselbstverteidigungskräfte sollen innerhalb von zehn Jahren in vier Regionalarmeen und 14 Divisionen umstrukturiert werden."
-    }
-   },
-   {
-    "time": "2026-12-12T15:14:52+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
-    "importance": 1,
-    "text": {
-     "tr": "ABD Savunma Bakanlığı, Japonya Başbakanı Takaiçi'nin açıkladığı beş yıllık savunma harcamaları planına ilişkin açıklama yaptı.",
-     "de": "Das US-Verteidigungsministerium kommentierte die von Japans Premierministerin Takaichi angekündigten Fünfjahres-Verteidigungsausgaben."
-    }
    }
   ]
  },
  "archive": {
   "tr": [
+   {
+    "time": "2026-12-12T22:26:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013673/trump-g20-zirvesi-nde-erdogan-ile-gorusecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Beyaz Saray, ABD Başkanı Donald Trump'ın G20 Zirvesi'nde Cumhurbaşkanı Recep Tayyip Erdoğan ile ikili görüşme yapacağını açıkladı.",
+     "de": "Das Weiße Haus kündigte an, dass US-Präsident Trump beim G20-Gipfel zu einem bilateralen Gespräch mit Präsident Erdoğan zusammenkommen wird."
+    }
+   },
    {
     "time": "2026-12-12T21:46:00+03:00",
     "source": "Evrensel",
@@ -346,6 +356,26 @@
   ],
   "jp": [
    {
+    "time": "2026-12-13T05:02:27+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Başbakanı Sanae Takaiçi, G20 Zirvesi marjında AB Komisyonu Başkanı Ursula von der Leyen ile elektrikli araç teşviklerini görüşecek.",
+     "de": "Japans Premierministerin Sanae Takaichi wird am Rande des G20-Gipfels mit EU-Kommissionspräsidentin von der Leyen über Elektroauto-Subventionen beraten."
+    }
+   },
+   {
+    "time": "2026-12-13T04:54:30+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+    "importance": 1,
+    "text": {
+     "tr": "Japon hükümeti, küçük ve orta ölçekli işletmeler için ücret artışını teşvik eden vergi indirimini kriterleri sıkılaştırarak uzatmayı planlıyor.",
+     "de": "Die japanische Regierung plant, Steueranreize für Gehaltserhöhungen in mittelständischen Unternehmen unter strengeren Auflagen zu verlängern."
+    }
+   },
+   {
     "time": "2026-12-12T22:22:02+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261212/k00/00m/030/186000c",
@@ -418,6 +448,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-13T05:07:47+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+    "importance": 2,
+    "text": {
+     "tr": "Beyaz Saray, ABD Başkanı Trump ile Çin Devlet Başkanı Şi'nin 15 Aralık'ta Florida'da akşam yemeğinde görüşeceğini duyurdu.",
+     "de": "Das Weiße Haus teilte mit, dass US-Präsident Trump und Chinas Staatschef Xi am 15. Dezember bei einem Abendessen zusammentreffen werden."
+    }
+   },
+   {
     "time": "2026-12-12T21:49:36+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696",
@@ -435,6 +475,16 @@
     "text": {
      "tr": "ABD Başkanı Donald Trump'ın G20 zirvesine Zelenskiy yerine Putin'i davet etmesi ve Şi ile görüşme planı tepki çekti.",
      "de": "US-Präsident Donald Trump stößt mit der G20-Einladung an Wladimir Putin statt Wolodymyr Selenskyj auf internationale Kritik."
+    }
+   },
+   {
+    "time": "2026-12-12T20:15:54+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump'ın Ukrayna Devlet Başkanı Zelenskiy ile gergin bir telefon görüşmesi yaptığı bildirildi.",
+     "de": "Berichten zufolge führte US-Präsident Trump ein spannungsgeladenes Telefonat mit dem ukrainischen Präsidenten Selenskyj."
     }
    },
    {
@@ -690,6 +740,16 @@
   ],
   "de": [
    {
+    "time": "2026-12-12T20:40:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
+    "importance": 1,
+    "text": {
+     "tr": "Bundesliga'da Borussia Mönchengladbach ile Eintracht Frankfurt 2-2 berabere kalırken Gladbach ligin son sırasında kaldı.",
+     "de": "In der Fußball-Bundesliga trennten sich Borussia Mönchengladbach und Eintracht Frankfurt 2:2, womit Gladbach Tabellenletzter bleibt."
+    }
+   },
+   {
     "time": "2026-12-12T20:04:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/ron-prosor-israels-botschafter-in-deutschland-wird-in-die-usa-befoerdert-a-c17cf057-b6d2-45c5-a55c-2ab6a613ab88#ref=rss",
@@ -859,9 +919,13 @@
   "https://news.web.nhk/newsweb/na/nd-20261212de90673",
   "https://news.web.nhk/newsweb/na/nd-20261212de90680",
   "https://news.web.nhk/newsweb/na/nd-20261212de90681",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90688",
   "https://news.web.nhk/newsweb/na/nd-20261212de90696",
   "https://news.web.nhk/newsweb/na/nd-20261212de90698",
   "https://news.web.nhk/newsweb/na/nd-20261212de90702",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90714",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90733",
   "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
   "https://tr.euronews.com/2026/12/12/anthony-joshua-tyson-furyyi-yenip-ucuncu-kez-agir-siklet-dunya-sampiyonu-oldu",
   "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
@@ -882,6 +946,7 @@
   "https://tr.euronews.com/video/2026/12/12/puigdemont-katalan-parlamentosuna-dondu-ayakta-alkislandi",
   "https://tr.euronews.com/video/2026/12/12/roma-ve-berlinde-binlerce-kisi-sokakta-meloni-hukumeti-ve-almanyanin-asiri-sagi-protesto-e",
   "https://tr.euronews.com/video/2026/12/12/sirbistandaki-patlayici-fabrikada-buyuk-patlama-goruntuler-duman-ve-hasarli-evleri-gosteri",
+  "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
   "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
   "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
   "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
@@ -1021,6 +1086,9 @@
   "https://www.evrensel.net/haber/6013669/bir-zamanlar-her-evde-vardi-simdi-unutuldular-yeni-nesillerin-tanimadigi-5-esya?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013670/eyupspor-galatasaray-0-4?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013671/maliye-bakani-simsek-muhalefetin-fon-elestirilerine-yanit-verdi-yaptirim-yetkisi-bakanlikta-degil-spk-de?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013672/tbmm-de-sandalye-dagilimi-partilerin-guncel-milletvekili-sayilari?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013673/trump-g20-zirvesi-nde-erdogan-ile-gorusecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013674/cagla-tugaltay-cinayeti-sorusturmasinda-2-kisi-tutuklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/dietmar-woidke-ehrt-ehrenamtliche-mit-festlichem-mittagsmahl-in-potsdam-accg-201753142.html",
   "https://www.faz.net/aktuell/besser-leben/essen/tipps-von-zweisternekoch-andreas-krolik-sollte-man-fisch-oder-fleisch-vor-dem-braten-salzen-accg-201625580.html",
   "https://www.faz.net/aktuell/besser-leben/stil/charlotte-junkers-urenkelin-des-flugpioniers-fliegt-selbst-accg-201683352.html",
@@ -1067,11 +1135,13 @@
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-gen-z-proteste-werden-kleiner-aber-der-hass-auf-merz-waechst-201770101.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-gesichter/nox-wasserhaeuschen-wie-aus-einem-frankfurter-kiosk-ein-zweites-wohnzimmer-wurde-accg-201715883.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-proteste-gegen-wehrpflicht-werden-sie-putins-nuetzliche-idioten-accg-201766444.html",
+  "https://www.faz.net/aktuell/rhein-main/kultur/rap-projekt-in-frankfurt-wenn-jugendliche-ihren-schmerz-in-musik-verwandeln-accg-201752025.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/der-streit-um-den-windpark-hohe-wurzel-geht-in-die-letzte-runde-accg-201767103.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/windpark-hohe-wurzel-warum-das-projekt-im-taunus-kaum-noch-chancen-hat-accg-201767030.html",
   "https://www.faz.net/aktuell/rhein-main/skisaison-in-willingen-erste-pisten-sind-geoeffnet-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/skateshop-bonkers-in-frankfurt-fuehrt-labels-aus-tokio-und-l-a-accg-201762737.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/1-fc-koeln-gewinnt-4-1-gegen-rb-leipzig-in-fussball-bundesliga-accg-201720308.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-und-eintracht-frankfurt-trennen-sich-remis-201720319.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fussball-bundesliga-borussia-dortmund-siegt-gegen-den-fc-augsburg-accg-201720274.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fussball-schwarze-schalker-serie-endet-mit-sieg-beim-hsv-accg-201769498.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/sv-elversberg-gewinnt-4-1-im-aussenseiter-duell-der-fussball-bundesliga-accg-201720312.html",
@@ -1121,6 +1191,8 @@
   "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
   "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
   "https://www.france24.com/en/tv-shows/sports/20261212-women-s-world-cup-draw-sets-up-curtain-raiser-between-brazil-and-new-zealand",
+  "https://www.france24.com/en/tv-shows/spotlight/20261212-accident-or-sabotage-serbia-s-factory-disaster",
+  "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
   "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
   "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
   "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
@@ -1145,10 +1217,12 @@
   "https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss",
   "https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss",
   "https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende-a-d1ff6518-72a4-4d2b-8051-7662b7fbadb1#ref=rss",
+  "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
   "https://www.spiegel.de/panorama/berlin-daher-stammen-die-knallgeraeusche-a-6cc62c28-8b8a-4f92-8b13-a7b2da95d684#ref=rss",
   "https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss",
   "https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss",
   "https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen-a-9b930b3f-6ae3-40b5-9e5d-0bc673b0d909#ref=rss",
+  "https://www.spiegel.de/panorama/leute/oliver-wnuk-ich-finde-weihnachten-als-fest-haeufig-enttaeuschend-a-c63a3a1e-163e-4cc8-bc35-0cf71bfa9740#ref=rss",
   "https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss",
   "https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss",
   "https://www.spiegel.de/panorama/wetter-schnee-regen-und-glaette-am-dritten-advent-a-61470477-16cc-453b-8fd8-22384436e34a#ref=rss",
@@ -1160,6 +1234,7 @@
   "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-spitze-des-nrw-landesverbands-will-hubertus-heil-als-parteichef-verhindern-a-82bcaaee-6a3a-48ae-a33f-1cd638c36e01#ref=rss",
   "https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss",
+  "https://www.spiegel.de/sport/fussball/bundesliga-wael-mohya-trifft-sensationell-gladbach-bleibt-nach-remis-gegen-frankfurt-tabellenletzter-a-b6536412-d8f3-4df1-b684-706e5f0a683b#ref=rss",
   "https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss",
   "https://www.spiegel.de/sport/fussball/formel-1-ab-2028-keine-rennen-mehr-bei-rtl-und-sky-a-fe9a5001-8757-42fe-8299-38acd1c06142#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss",
@@ -1213,6 +1288,7 @@
   "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
   "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
   "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
+  "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
   "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
   "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
   "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
