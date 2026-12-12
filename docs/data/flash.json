@@ -1,7 +1,61 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-12T06:23+01:00",
+ "updatedAt": "2026-12-12T07:23+01:00",
  "countries": {
+  "jp": [
+   {
+    "time": "2026-12-12T15:14:52+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+    "importance": 1,
+    "text": {
+     "tr": "ABD Savunma Bakanlığı, Japonya Başbakanı Takaiçi'nin açıkladığı beş yıllık savunma harcamaları planına ilişkin açıklama yaptı.",
+     "de": "Das US-Verteidigungsministerium kommentierte die von Japans Premierministerin Takaichi angekündigten Fünfjahres-Verteidigungsausgaben."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-12T09:08:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013590/kiev-in-merkezinde-arac-patlamasi-ukraynali-tuggeneral-olduruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Kiev'de düzenlenen bombalı araç saldırısında Ukraynalı Tuğgeneral Serhiy Sirçenko ve üç kişi hayatını kaybetti.",
+     "de": "Bei einem Autobombenanschlag im Zentrum von Kiew wurden ein ukrainischer Brigadegeneral und drei weitere Personen getötet."
+    }
+   },
+   {
+    "time": "2026-12-12T07:15:38+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/trump-putin-noel-doneminde-ateskesi-kabul-etti-zelenskiy-destekledi",
+    "importance": 3,
+    "text": {
+     "tr": "Donald Trump, Vladimir Putin ve Volodimir Zelenskiy'nin Noel ile yeni yıl döneminde geçici ateşkesi desteklediğini duyurdu.",
+     "de": "Donald Trump teilte mit, Wladimir Putin und Wolodymyr Selenskyj hätten einer temporären Waffenruhe über die Feiertage zugestimmt."
+    }
+   },
+   {
+    "time": "2026-12-12T07:06:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'nin Küba yönetimine Türkiye'ye sürgüne gitmeleri ya da askeri harekatla karşılaşacakları yönünde baskı yaptığı bildirildi.",
+     "de": "Medienberichten zufolge drohen die USA Kuba mit einer Militäroperation, falls die Führung nicht ins Exil in die Türkei geht."
+    }
+   },
+   {
+    "time": "2026-12-12T04:53:39+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/boxen/article6b1cd044c7eb3296e00eb5d3/schwergewicht-wir-kamen-sahen-eroberten-joshua-gewinnt-box-showdown-gegen-fury.html",
+    "importance": 1,
+    "text": {
+     "tr": "Britanyalı boksör Anthony Joshua, uzun süredir beklenen ağır sıklet karşılaşmasında Tyson Fury'yi mağlup etti.",
+     "de": "Der britische Boxer Anthony Joshua hat den Schwergewichtskampf gegen seinen Rivalen Tyson Fury für sich entschieden."
+    }
+   }
+  ],
   "tr": [
    {
     "time": "2026-12-12T07:30:00+03:00",
@@ -14,9 +68,17 @@
     }
    }
   ],
-  "jp": [],
-  "world": [],
   "de": [
+   {
+    "time": "2026-12-12T06:14:00+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-koalitionspolitiker-unterstuetzen-gruenen-vorstoss-fuer-afd-verbotsverfahren-faz-110093143.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da hükümet ortaklarından milletvekilleri, AfD'ye yönelik kapatma davası açılması için hazırlanan grup önergesine destek verdi.",
+     "de": "Mehrere Bundestagsabgeordnete der Koalition unterstützen einen parteiübergreifenden Antrag für ein Verbotsverfahren gegen die AfD."
+    }
+   },
    {
     "time": "2026-12-12T04:22:15+00:00",
     "source": "Die Welt",
@@ -52,9 +114,71 @@
     }
    }
   ],
-  "jp": [],
-  "world": [],
+  "jp": [
+   {
+    "time": "2026-12-12T15:14:52+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+    "importance": 1,
+    "text": {
+     "tr": "ABD Savunma Bakanlığı, Japonya Başbakanı Takaiçi'nin açıkladığı beş yıllık savunma harcamaları planına ilişkin açıklama yaptı.",
+     "de": "Das US-Verteidigungsministerium kommentierte die von Japans Premierministerin Takaichi angekündigten Fünfjahres-Verteidigungsausgaben."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-12T09:08:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013590/kiev-in-merkezinde-arac-patlamasi-ukraynali-tuggeneral-olduruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Kiev'de düzenlenen bombalı araç saldırısında Ukraynalı Tuğgeneral Serhiy Sirçenko ve üç kişi hayatını kaybetti.",
+     "de": "Bei einem Autobombenanschlag im Zentrum von Kiew wurden ein ukrainischer Brigadegeneral und drei weitere Personen getötet."
+    }
+   },
+   {
+    "time": "2026-12-12T07:15:38+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/12/trump-putin-noel-doneminde-ateskesi-kabul-etti-zelenskiy-destekledi",
+    "importance": 3,
+    "text": {
+     "tr": "Donald Trump, Vladimir Putin ve Volodimir Zelenskiy'nin Noel ile yeni yıl döneminde geçici ateşkesi desteklediğini duyurdu.",
+     "de": "Donald Trump teilte mit, Wladimir Putin und Wolodymyr Selenskyj hätten einer temporären Waffenruhe über die Feiertage zugestimmt."
+    }
+   },
+   {
+    "time": "2026-12-12T07:06:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'nin Küba yönetimine Türkiye'ye sürgüne gitmeleri ya da askeri harekatla karşılaşacakları yönünde baskı yaptığı bildirildi.",
+     "de": "Medienberichten zufolge drohen die USA Kuba mit einer Militäroperation, falls die Führung nicht ins Exil in die Türkei geht."
+    }
+   },
+   {
+    "time": "2026-12-12T04:53:39+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/boxen/article6b1cd044c7eb3296e00eb5d3/schwergewicht-wir-kamen-sahen-eroberten-joshua-gewinnt-box-showdown-gegen-fury.html",
+    "importance": 1,
+    "text": {
+     "tr": "Britanyalı boksör Anthony Joshua, uzun süredir beklenen ağır sıklet karşılaşmasında Tyson Fury'yi mağlup etti.",
+     "de": "Der britische Boxer Anthony Joshua hat den Schwergewichtskampf gegen seinen Rivalen Tyson Fury für sich entschieden."
+    }
+   }
+  ],
   "de": [
+   {
+    "time": "2026-12-12T06:14:00+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-koalitionspolitiker-unterstuetzen-gruenen-vorstoss-fuer-afd-verbotsverfahren-faz-110093143.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da hükümet ortaklarından milletvekilleri, AfD'ye yönelik kapatma davası açılması için hazırlanan grup önergesine destek verdi.",
+     "de": "Mehrere Bundestagsabgeordnete der Koalition unterstützen einen parteiübergreifenden Antrag für ein Verbotsverfahren gegen die AfD."
+    }
+   },
    {
     "time": "2026-12-12T04:22:15+00:00",
     "source": "Die Welt",
@@ -78,20 +202,52 @@
   ]
  },
  "seen": [
+  "https://japantoday.com/category/sports/Joshua-beats-Fury-in-lackluster-bout-to-become-3-time-heavyweight-champion",
+  "https://japantoday.com/category/world/kyiv-car-bomb-kills-general-25-people-dead-in-%27insane%27-bus-strikes1",
   "https://mainichi.jp/articles/20261209/k00/00m/310/001000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/030/133000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/200/083000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/402000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/404000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/310/240000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/030/028000c",
   "https://mainichi.jp/articles/20261212/k00/00m/030/061000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/030/073000c",
   "https://mainichi.jp/articles/20261212/k00/00m/310/029000c",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90532",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90551",
+  "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+  "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
+  "https://tr.euronews.com/2026/12/12/kazakistanda-kis-tatili-shymbulaktan-chundzha-kaplicalarina-bes-rota",
+  "https://tr.euronews.com/2026/12/12/laurene-powell-jobstan-iklim-eylemine-3-milyar-avro-arastirmacilara-gore-hala-yetersiz",
+  "https://tr.euronews.com/2026/12/12/trump-putin-noel-doneminde-ateskesi-kabul-etti-zelenskiy-destekledi",
+  "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+  "https://www.euronews.com/2026/12/12/winter-getaways-in-kazakhstan-five-destinations-to-visit-this-holiday-season",
+  "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning",
   "https://www.evrensel.net/haber/6013583/eskisehir-de-erdal-eren-anmasi-mucadele-orgutlulukle-buyur?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013584/abd-de-hukumetin-kapanmasi-onlendi-senatodan-gecici-butceye-onay?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013585/abd-basinindan-kuba-iddiasi-trump-yonetimi-askeri-mudahaleyi-degerlendiriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013586/uskudar-da-kiz-ogrenci-yurdunda-yangin-ogrenciler-tahliye-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013587/ses-eskisehir-subesi-asgari-ucret-asgari-yasam-dayatmasi-olamaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013588/kuba-dan-abd-ye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013589/akp-ye-gececegi-iddia-edilen-manisa-buyuksehir-belediye-baskani-dutlulu-su-anda-partiden-istifa-niyetim-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013590/kiev-in-merkezinde-arac-patlamasi-ukraynali-tuggeneral-olduruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-koalitionspolitiker-unterstuetzen-gruenen-vorstoss-fuer-afd-verbotsverfahren-faz-110093143.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-zahlungsdienstleister-daten-von-575-000-ryanair-kunden-gestohlen-accg-201769226.html",
   "https://www.faz.net/podcasts/nico-lange/gadi-eisenkot-nach-netanjahu-wohin-steuert-israel-jetzt-201768525.html",
   "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
+  "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss",
   "https://www.spiegel.de/ausland/wolodymyr-selenskyj-laedt-donald-trump-nach-waffenruhe-verkuendung-in-die-ukraine-ein-a-ee678ee6-9841-4213-a4d2-b63cfc9e3bbf#ref=rss",
+  "https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte-a-72b04f04-656e-4d59-995d-f7b3a8c16fa0#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-afd-verbot-regierungswechsel-in-israel-vormarsch-der-huthis-a-9b063c71-3c2f-46b3-a060-4a1ef287549b#ref=rss",
+  "https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle-a-2c57aed2-9501-4120-92f3-2436264c2913#ref=rss",
+  "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+  "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art",
   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+  "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+  "https://www.welt.de/sport/boxen/article6b1cd044c7eb3296e00eb5d3/schwergewicht-wir-kamen-sahen-eroberten-joshua-gewinnt-box-showdown-gegen-fury.html",
   "https://www.welt.de/wirtschaft/article6b1cc5dc8324fcf23b741323/eu-steuer-shisha-tabak-steht-vor-massivem-preisanstieg.html"
  ]
 }
