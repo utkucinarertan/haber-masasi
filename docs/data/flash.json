@@ -1,8 +1,18 @@
 {
  "since": "2026-12-13T05:15+01:00",
- "updatedAt": "2026-12-13T19:15+01:00",
+ "updatedAt": "2026-12-13T20:15+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-14T03:37:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+    "importance": 1,
+    "text": {
+     "tr": "Bangkok'taki Çao Phraya Nehri'nde bir yolcu feribotunun iskeleye çarpması sonucu beşi Japon 24 kişi yaralandı.",
+     "de": "Beim Zusammenstoß einer Passagierfähre mit einem Anleger auf dem Chao-Phraya-Fluss in Bangkok wurden 24 Menschen verletzt."
+    }
+   },
    {
     "time": "2026-12-13T22:04:44+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -11,6 +21,16 @@
     "text": {
      "tr": "İsrail ordusunun Gazze Şeridi'ne düzenlediği hava saldırılarında en az 15 kişi hayatını kaybetti.",
      "de": "Bei israelischen Luftangriffen im Gazastreifen sind mindestens 15 Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-13T19:31:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Hindistan'da bir yer altı kömür madeninde meydana gelen patlamada en az bir kişi öldü, 60 işçi mahsur kaldı.",
+     "de": "Bei einer Explosion in einem indischen Kohlebergwerk ist mindestens ein Arbeiter gestorben, rund 60 weitere werden vermisst."
     }
    },
    {
@@ -31,26 +51,6 @@
     "text": {
      "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Donald Trump ile görüşmesinin ardından Rusya ile yılbaşı ateşkesini kabul etti.",
      "de": "Nach einem Gespräch mit Donald Trump stimmte der ukrainische Präsident Wolodymyr Selenskyj einer Waffenruhe zum Jahreswechsel zu."
-    }
-   },
-   {
-    "time": "2026-12-13T15:52:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/panorama/wien-sieben-personen-verletzt-polizei-erschiesst-mutmasslichen-angreifer-a-28c2ab6d-93ce-4f6f-b38b-559925fbbbc8#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Viyana'da çok sayıda kişiye saldırarak yedi kişiyi yaralayan 22 yaşındaki şüpheli, polis tarafından vurularak öldürüldü.",
-     "de": "In Wien hat die Polizei einen 22-jährigen Angreifer erschossen, nachdem dieser mehrere Personen attackiert und sieben Menschen verletzt hatte."
-    }
-   },
-   {
-    "time": "2026-12-13T15:41:47+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Donald Trump, Ukrayna Devlet Başkanı Volodimir Zelenskiy'nin Miami'deki G20 Zirvesi'ne davet edilmeyeceğini açıkladı.",
-     "de": "US-Präsident Donald Trump gab bekannt, dass der ukrainische Präsident Wolodymyr Selenskyj nicht zum G20-Gipfel in Miami eingeladen wird."
     }
    }
   ],
@@ -108,6 +108,26 @@
   ],
   "de": [
    {
+    "time": "2026-12-13T19:33:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Bundesliga'da FC Bayern Münih, deplasmanda TSG Hoffenheim'a 3-1 mağlup olarak ligdeki ilk yenilgisini aldı.",
+     "de": "Der FC Bayern München hat mit einer 1:3-Niederlage bei der TSG Hoffenheim seine erste Saisonpleite in der Bundesliga kassiert."
+    }
+   },
+   {
+    "time": "2026-12-13T18:54:28+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-bestehen-em-stresstest-gegen-frankreich-201772511.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Kadın Hentbol Milli Takımı, Avrupa Şampiyonası'nda Fransa'yı yenerek yarı finale yükselme yolunda büyük avantaj elde etti.",
+     "de": "Deutschlands Handballerinnen haben Frankreich bei der Europameisterschaft besiegt und stehen dicht vor dem Einzug ins Halbfinale."
+    }
+   },
+   {
     "time": "2026-12-13T18:30:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss",
@@ -136,29 +156,39 @@
      "tr": "Olimpiyat şampiyonu Victoria Carl, 18 aylık doping cezasının ardından katıldığı Dünya Kupası yarışında zafere ulaştı.",
      "de": "Olympiasiegerin Victoria Carl hat nach Ablauf ihrer 18-monatigen Dopingsperre überraschend ein Skilanglauf-Weltcuprennen gewonnen."
     }
-   },
-   {
-    "time": "2026-12-13T14:30:01+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1ea73d474072c725050de9/technische-bauteile-entfernt-mutmassliche-sabotage-ueberschattet-eroeffnung-von-bahnstrecke-in-die-niederlande.html",
-    "importance": 1,
-    "text": {
-     "tr": "Almanya ile Hollanda arasındaki yeniden açılan tren hattı, teknik uzmanlıkla gerçekleştirilen şüpheli bir sabotaj eylemiyle hasar gördü.",
-     "de": "Eine mutmaßliche Sabotage hat die reaktivierte Bahnstrecke zwischen Neuenhaus und den Niederlanden kurz vor der Eröffnung beschädigt."
-    }
-   },
-   {
-    "time": "2026-12-13T14:19:14+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Şansölye, G20 Zirvesi'ne katılmak üzere Miami'ye hareket ederken gündemde Ukrayna savaşının yer alıp almayacağı tartışılıyor.",
-     "de": "Der Kanzler reist zum G20-Gipfel nach Miami, während über die offizielle Berücksichtigung des Ukraine-Krieges auf der Agenda diskutiert wird."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-13T21:50:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013759/seyit-aslan-yeniden-emek-partisi-genel-baskani-secildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Emek Partisi'nin Ankara'da düzenlenen 11. Olağan Kongresi'nde Seyit Aslan yeniden genel başkan seçildi.",
+     "de": "Auf dem 11. Parteitag der türkischen Arbeiterpartei EMEP in Ankara wurde Seyit Aslan erneut zum Vorsitzenden gewählt."
+    }
+   },
+   {
+    "time": "2026-12-13T21:16:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013756/oguz-kaan-salici-chp-genel-baskanligina-adayligini-aciklayacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "CHP'li Oğuz Kaan Salıcı, parti genel başkanlığına aday olacağını duyurdu.",
+     "de": "Der CHP-Politiker Oğuz Kaan Salıcı hat seine Kandidatur für den Parteivorsitz der größten türkischen Oppositionspartei angekündigt."
+    }
+   },
+   {
+    "time": "2026-12-13T19:17:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013745/fenerbahce-trabzonspor-derbisinde-ikinci-yari-firtinasi-skor-3-1?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Süper Lig derbisinde Fenerbahçe, sahasında Trabzonspor'u 3-1 mağlup etti.",
+     "de": "Im Süper-Lig-Derby hat Fenerbahçe Istanbul den Rivalen Trabzonspor im eigenen Stadion mit 3:1 geschlagen."
+    }
+   },
    {
     "time": "2026-12-13T18:57:00+03:00",
     "source": "Evrensel",
@@ -178,41 +208,41 @@
      "tr": "Yeni Parti Genel Başkan Yardımcısı Yankı Bağcıoğlu, Karadeniz'de Türk sahipli iki kargo gemisine İHA saldırısı düzenlendiğini bildirdi.",
      "de": "Der türkische Oppositionspolitiker Yankı Bağcıoğlu meldete Drohnenangriffe auf zwei Schiffe in türkischem Besitz im Schwarzen Meer."
     }
-   },
-   {
-    "time": "2026-12-13T18:15:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013740/bahceli-nin-ardindan-feti-yildiz-dan-kayyim-cikisi-11-belediyeye-isaret-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "MHP Genel Başkan Yardımcısı Feti Yıldız, kayyım atanan 11 belediyenin başkanlarının görevlerine iade edilmesi çağrısında bulundu.",
-     "de": "MHP-Vizechef Feti Yıldız forderte die Wiedereinsetzung der abgesetzten Bürgermeister in elf unter Zwangsverwaltung stehenden Gemeinden."
-    }
-   },
-   {
-    "time": "2026-12-13T17:15:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013737/iyip-li-vekil-butce-gorusmelerinde-kalp-spazmi-gecirdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 1,
-    "text": {
-     "tr": "İYİ Parti Milletvekili Selçuk Türkoğlu, TBMM'deki bütçe görüşmelerinde yaptığı konuşmanın ardından kalp spazmı geçirerek hastaneye kaldırıldı.",
-     "de": "Der türkische Abgeordnete Selçuk Türkoğlu hat nach einer Parlamentsrede zur Haushaltsdebatte einen Herzanfall erlitten und wurde ins Krankenhaus eingeliefert."
-    }
-   },
-   {
-    "time": "2026-12-13T14:15:37+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/13/g20de-trump-erdogan-gorusmesi-turkiye-ile-abd-arasinda-hangi-konular-ele-alinacak",
-    "importance": 2,
-    "text": {
-     "tr": "Cumhurbaşkanı Erdoğan ile ABD Başkanı Trump, Miami'deki G20 Liderler Zirvesi kapsamında S-400 ve F-35 konularını görüşecek.",
-     "de": "Präsident Erdoğan und US-Präsident Trump werden am Rande des G20-Gipfels in Miami über die S-400 und das F-35-Programm beraten."
-    }
    }
   ]
  },
  "archive": {
   "tr": [
+   {
+    "time": "2026-12-13T21:50:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013759/seyit-aslan-yeniden-emek-partisi-genel-baskani-secildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Emek Partisi'nin Ankara'da düzenlenen 11. Olağan Kongresi'nde Seyit Aslan yeniden genel başkan seçildi.",
+     "de": "Auf dem 11. Parteitag der türkischen Arbeiterpartei EMEP in Ankara wurde Seyit Aslan erneut zum Vorsitzenden gewählt."
+    }
+   },
+   {
+    "time": "2026-12-13T21:16:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013756/oguz-kaan-salici-chp-genel-baskanligina-adayligini-aciklayacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "CHP'li Oğuz Kaan Salıcı, parti genel başkanlığına aday olacağını duyurdu.",
+     "de": "Der CHP-Politiker Oğuz Kaan Salıcı hat seine Kandidatur für den Parteivorsitz der größten türkischen Oppositionspartei angekündigt."
+    }
+   },
+   {
+    "time": "2026-12-13T19:17:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013745/fenerbahce-trabzonspor-derbisinde-ikinci-yari-firtinasi-skor-3-1?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Süper Lig derbisinde Fenerbahçe, sahasında Trabzonspor'u 3-1 mağlup etti.",
+     "de": "Im Süper-Lig-Derby hat Fenerbahçe Istanbul den Rivalen Trabzonspor im eigenen Stadion mit 3:1 geschlagen."
+    }
+   },
    {
     "time": "2026-12-13T18:57:00+03:00",
     "source": "Evrensel",
@@ -336,6 +366,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-14T03:37:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+    "importance": 1,
+    "text": {
+     "tr": "Bangkok'taki Çao Phraya Nehri'nde bir yolcu feribotunun iskeleye çarpması sonucu beşi Japon 24 kişi yaralandı.",
+     "de": "Beim Zusammenstoß einer Passagierfähre mit einem Anleger auf dem Chao-Phraya-Fluss in Bangkok wurden 24 Menschen verletzt."
+    }
+   },
+   {
     "time": "2026-12-13T22:04:44+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261213/k00/00m/030/093000c",
@@ -343,6 +383,16 @@
     "text": {
      "tr": "İsrail ordusunun Gazze Şeridi'ne düzenlediği hava saldırılarında en az 15 kişi hayatını kaybetti.",
      "de": "Bei israelischen Luftangriffen im Gazastreifen sind mindestens 15 Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-13T19:31:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Hindistan'da bir yer altı kömür madeninde meydana gelen patlamada en az bir kişi öldü, 60 işçi mahsur kaldı.",
+     "de": "Bei einer Explosion in einem indischen Kohlebergwerk ist mindestens ein Arbeiter gestorben, rund 60 weitere werden vermisst."
     }
    },
    {
@@ -670,6 +720,26 @@
   ],
   "de": [
    {
+    "time": "2026-12-13T19:33:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Bundesliga'da FC Bayern Münih, deplasmanda TSG Hoffenheim'a 3-1 mağlup olarak ligdeki ilk yenilgisini aldı.",
+     "de": "Der FC Bayern München hat mit einer 1:3-Niederlage bei der TSG Hoffenheim seine erste Saisonpleite in der Bundesliga kassiert."
+    }
+   },
+   {
+    "time": "2026-12-13T18:54:28+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-bestehen-em-stresstest-gegen-frankreich-201772511.html",
+    "importance": 1,
+    "text": {
+     "tr": "Almanya Kadın Hentbol Milli Takımı, Avrupa Şampiyonası'nda Fransa'yı yenerek yarı finale yükselme yolunda büyük avantaj elde etti.",
+     "de": "Deutschlands Handballerinnen haben Frankreich bei der Europameisterschaft besiegt und stehen dicht vor dem Einzug ins Halbfinale."
+    }
+   },
+   {
     "time": "2026-12-13T18:30:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss",
@@ -891,6 +961,8 @@
   "https://news.web.nhk/newsweb/na/nd-20261213de90915",
   "https://news.web.nhk/newsweb/na/nd-20261213de90928",
   "https://news.web.nhk/newsweb/na/nd-20261213de90955",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91000",
   "https://news.web.nhk/newsweb/na/nd-20261214de91007",
   "https://tr.euronews.com/2026/12/13/almanyada-flixbus-kazasi-bir-kisi-oldu-cok-sayida-yarali-var",
   "https://tr.euronews.com/2026/12/13/altin-fiyatlarinda-2027-beklentisi-yeni-yukselis-mi-dusus-mu",
@@ -1039,18 +1111,24 @@
   "https://www.evrensel.net/haber/6013743/eski-akp-li-vekilden-neslihan-mumcu-tepkisi-ne-zaman-is-insani-olmus?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013744/ocalan-dan-yck-kurd-kongresine-mesaj-silah-birakmakta-samimiyiz-yeni-catisma-zeminleri-istemiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013745/fenerbahce-den-trabzonspor-a-yanit-skriniar-kadikoy-de-sahneye-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013745/fenerbahce-trabzonspor-derbisinde-ikinci-yari-firtinasi-skor-3-1?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013745/kadikoy-de-gol-yagmuru-fenerbahce-trabzonspor-karsisinda-one-gecti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013746/ozgur-ozel-den-erdal-eren-icin-anma-mesaji?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013751/emekli-buyukelci-mustafa-osman-turan-dan-imamoglu-nun-diplomasi-aciklamasi-surecte-yer-almadim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013752/mabel-matiz-den-enis-arikan-a-mikrofon-krizi-yaniti-konu-sen-degilsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013753/fenerbahce-de-kante-korkuttu-taraftarlar-ayakta-alkisladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013754/egitim-sen-sivas-subesi-13-olagan-genel-kurulu-nu-gerceklestirdi-sinirlandirilmis-sendikaciligi-reddediyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013756/oguz-kaan-salici-chp-genel-baskanligina-adayligini-aciklayacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013757/sosyal-medyada-gundem-olmustu-trt-den-kabakcigin-hayati-aciklamasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013758/fenerbahce-trabzonspor-macinin-ardindan-andre-onana-dan-hakem-aciklamasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013759/seyit-aslan-yeniden-emek-partisi-genel-baskani-secildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/liebe/betrug-in-der-beziehung-woran-man-untreue-partner-erkennt-accg-201734125.html",
   "https://www.faz.net/aktuell/besser-leben/stil/joerg-woltmann-kpm-chef-ueber-100-krawatten-und-seinen-halbbruder-accg-201725731.html",
   "https://www.faz.net/aktuell/besser-leben/stil/mode-fuer-die-festliche-dinnerparty-201710603.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/autoren/was-in-sachsen-anhalt-nun-passieren-koennte-abbas-khiders-remigration-accg-201760029.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/frankfurter-anthologie/ein-gedicht-von-wallace-stevens-in-der-frankfurter-anthologie-201731360.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/joyce-experte-fritz-senn-gestorben-201772037.html",
+  "https://www.faz.net/aktuell/feuilleton/buecher/literatur/nachruf-auf-joyce-experten-fritz-senn-von-ulrich-blumenbach-201772444.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/katholische-kirche-warum-wir-einen-neuen-linkskatholizismus-brauchen-accg-201765450.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/polendenkmal-in-berlin-eine-glaeserne-saeule-des-schmerzes-accg-201771034.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/millionen-spende-ermoeglicht-bau-von-salzburger-festspielzentrum-accg-201767975.html",
@@ -1072,9 +1150,11 @@
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24-bei-hagenow-accg-201770968.html",
   "https://www.faz.net/aktuell/politik/ausland/bart-de-wever-tritt-zurueck-ein-wohlkalkulierter-schritt-in-belgien-201771385.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israels-neuer-aussenminister-will-diplomatische-isolation-ueberwinden-faz-200583539.html",
+  "https://www.faz.net/aktuell/politik/ausland/nach-bari-was-steht-es-um-serbiens-verhaeltnis-zu-russland-201771331.html",
   "https://www.faz.net/aktuell/politik/ausland/nicaraguas-staatschef-ortega-ins-krankenhaus-eingeliefert-accg-201770743.html",
   "https://www.faz.net/aktuell/politik/ausland/putin-der-geruehrte-kriegsherr-201766567.html",
   "https://www.faz.net/aktuell/politik/ausland/santiago-abascal-beschwoert-auf-dem-atreju-festival-die-achse-madrid-rom-paris-accg-201771175.html",
+  "https://www.faz.net/aktuell/politik/ausland/serbien-die-studentenbewegung-muss-rasch-handeln-201771420.html",
   "https://www.faz.net/aktuell/politik/ausland/vertragsstaaten-vereinbaren-kontrollen-von-biowaffen-verbot-accg-201770772.html",
   "https://www.faz.net/aktuell/politik/die-plaene-der-afd-die-karikatur-von-einem-machtwechsel-201771439.html",
   "https://www.faz.net/aktuell/politik/inland/ahmed-abed-wie-linksextreme-ein-haus-der-ddr-buergerrechtsbewegung-nutzen-201768418.html",
@@ -1094,6 +1174,7 @@
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/boris-rhein-hofft-auf-zweite-amtszeit-als-ministerpraesident-von-hessen-accg-201771190.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/fahrplanwechsel-in-hessen-langsamer-nach-berlin-und-koeln-haeufiger-nach-giessen-accg-201771088.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/geniestreiche-aus-mainz-neues-buch-im-f-a-z-verlag-accg-201729467.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/kreis-bergstrasse-nun-sind-alle-buergermeister-wieder-maenner-201766067.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neues-kochbuch-so-kocht-man-mit-butter-accg-201680372.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/vulkanausbrueche-besser-vorhersagen-forscher-der-uni-mainz-entwickeln-neue-methode-201751803.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiederentdeckung-der-butter-warum-spitzenkoeche-sie-lieben-accg-201680372.html",
@@ -1102,11 +1183,13 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/1-fc-union-berlin-jess-thorup-aergert-derrick-koehns-gelb-rote-karte-accg-201771003.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-in-bundesliga-krise-2-2-gegen-eintracht-frankfurt-201770972.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fabien-reese-trifft-fuer-vfl-wolfsburg-in-fuerth-nach-zehn-sekunden-201712176.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-verliert-1-3-bei-der-tsg-hoffenheim-in-der-bundesliga-201720352.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/sc-freiburg-gewinnt-4-1-beim-fsv-mainz-05-in-der-fussball-bundesliga-201720348.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/wael-mohya-gladbachs-hoffnungstraeger-in-bundesliga-abstiegskampf-accg-201771025.html",
   "https://www.faz.net/aktuell/sport/fussball/fc-bayern-muss-im-dfb-pokal-viertelfinale-zum-fc-augsburg-201772350.html",
   "https://www.faz.net/aktuell/sport/fussball/thomas-mueller-steht-mit-vancouver-whitecaps-abermals-im-mls-finale-accg-201770839.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-gabriel-clemens-erreicht-zweite-runde-accg-201770831.html",
+  "https://www.faz.net/aktuell/sport/mehr-sport/deutsche-handball-frauen-bestehen-em-stresstest-gegen-frankreich-201772511.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/donald-trump-us-gericht-blockiert-plaene-fuer-golfplatz-umbau-in-washington-accg-201770926.html",
   "https://www.faz.net/aktuell/sport/rhein-main-sport/mainz-05/1-fsv-mainz-05-so-brachte-urs-fischer-den-fsv-wieder-auf-kurs-accg-201767720.html",
   "https://www.faz.net/aktuell/sport/wintersport/lou-jeanmonnot-gewinnt-biathlon-massenstart-in-le-grand-bornand-201771635.html",
@@ -1170,6 +1253,7 @@
   "https://www.spiegel.de/ausland/die-show-muss-moeglichst-schnell-weitergehen-a-c8d6c940-bbc5-4243-9606-ffd9e5e9065b#ref=rss",
   "https://www.spiegel.de/ausland/feuerwehrleute-verhindern-uebergreifen-der-flammen-auf-weitere-gebaeude-a-4691d8cd-d778-436a-b734-d14bf006b00e#ref=rss",
   "https://www.spiegel.de/ausland/ganges-vertrag-ausgelaufen-wasserkonflikt-zwischen-bangladesch-und-indien-droht-a-83ac8a2b-a049-417c-8b1b-b107c768e05b#ref=rss",
+  "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
   "https://www.spiegel.de/ausland/israel-proteste-gegen-gadi-eisenkots-minderheitsregierung-in-tel-aviv-a-2d0a17ed-30d8-435c-bf1d-1d165846ad91#ref=rss",
   "https://www.spiegel.de/ausland/karlsruhe-seit-40-jahren-bringt-er-als-weihnachtsmann-kinder-zum-staunen-nur-gute-nachrichten-a-fb5cf6cb-b1b5-4161-9942-a94b104b7575#ref=rss",
   "https://www.spiegel.de/ausland/manche-g20-delegationen-uebernachten-nicht-in-trumps-golfclub-friedrich-merz-schon-a-78868994-c24c-42be-b24e-54f9c64bc110#ref=rss",
@@ -1186,6 +1270,7 @@
   "https://www.spiegel.de/kultur/literatur/elke-heidenreich-flucht-nun-doch-ueber-das-altern-a-483d42f4-5cb5-427d-a1ed-0d8bb4a6d0bb#ref=rss",
   "https://www.spiegel.de/kultur/maxim-biller-ueber-schwarze-samstage-ich-habe-immer-mit-dem-naechsten-pogrom-gerechnet-a-8d6c99ee-0a2a-4354-8d3a-5288babbfc5d#ref=rss",
   "https://www.spiegel.de/kultur/musik/anxiety-gotye-verklagt-doechii-wegen-sample-von-somebody-that-i-used-to-know-a-97e0368c-df72-4747-b6e2-7fcc9f19cdb5#ref=rss",
+  "https://www.spiegel.de/kultur/tv/lee-majors-er-war-der-colt-fuer-alle-faelle-us-schauspieler-mit-87-jahren-gestorben-a-bb5050fa-9c28-46af-99a7-6cef89ef684f#ref=rss",
   "https://www.spiegel.de/kultur/tv/tatort-heute-aus-dortmund-heilung-mit-joerg-hartmann-a-28effcdf-08d7-4cb9-8068-1871c06fe485#ref=rss",
   "https://www.spiegel.de/netzwelt/games/weihnachten-zehn-gesellschaftsspiele-fuer-die-feiertage-a-609fb995-5c91-46ee-b15a-dde1cc60e1dd#ref=rss",
   "https://www.spiegel.de/netzwelt/web/beast-games-aerger-um-den-dreh-im-kolosseum-in-rom-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
@@ -1202,6 +1287,7 @@
   "https://www.spiegel.de/politik/deutschland/afd-proteste-jetzt-muessen-alle-auf-die-strasse-auch-die-cdu-a-e02000f5-b52c-4c71-be74-5783bc90c6c2#ref=rss",
   "https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2#ref=rss",
   "https://www.spiegel.de/politik/deutschland/soziologe-steffen-mau-jetzt-zeigen-sich-die-grenzen-unserer-liberalen-demokratie-a-1d719164-c99a-4fc6-82c9-adc8b089fa74#ref=rss",
+  "https://www.spiegel.de/sport/fussball/bundesliga-fc-bayern-muenchen-kassiert-gegen-die-tsg-hoffenheim-erste-saisonniederlage-a-a3b255cf-6102-4e8b-9f3a-2cd1615322a4#ref=rss",
   "https://www.spiegel.de/sport/fussball/dfb-pokal-viertelfinale-fc-bayern-muenchen-gegen-fc-augsburg-eintracht-frankfurt-gegen-sc-freiburg-a-a5790826-af6f-48fb-99a8-0cdc5223eebe#ref=rss",
   "https://www.spiegel.de/sport/fussball/mls-thomas-mueller-bekommt-die-zweite-chance-auf-den-titel-a-1d33cb40-326d-4df7-ae50-ded865f6cee0#ref=rss",
   "https://www.spiegel.de/sport/fussball/serie-a-derby-zwischen-lazio-und-as-rom-wird-von-mussolini-choeren-und-antisemitismus-ueberschattet-a-a75a1b82-ee8d-4ff7-95c7-d4a404a51665#ref=rss",
@@ -1221,6 +1307,7 @@
   "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
   "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
   "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
+  "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
   "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
   "https://www.tagesschau.de/ausland/schnee-unfaelle-100.html",
   "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
@@ -1234,6 +1321,7 @@
   "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
   "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
   "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+  "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
   "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
   "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
@@ -1252,6 +1340,7 @@
   "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
   "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
   "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+  "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california",
   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
   "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
   "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
@@ -1277,6 +1366,7 @@
   "https://www.welt.de/politik/ausland/article6b19c9c61a299695ab2402f3/syrien-muessen-alles-mit-unseren-eigenen-haenden-aufbauen-zwei-jahre-nach-assad-waechst-die-ernuechterung.html",
   "https://www.welt.de/politik/ausland/article6b1e6979f3313e1952cca3ac/regierungswechsel-in-israel-netanjahu-anhaenger-legen-stundenlang-autobahn-lahm-ex-minister-von-wasserwerferstrahl-getroffen.html",
   "https://www.welt.de/politik/ausland/article6b1e6f91d86eb1fbaaa18b76/teurer-strom-im-nachbarland-jahrzehntelange-verfehlte-energiepolitik-schweden-kritisiert-akw-abriss-in-deutschland.html",
+  "https://www.welt.de/politik/ausland/article6b1ee82bd86eb1fbaaa19692/katastrophales-missmanagement-israels-neue-regierung-kuendigt-abkehr-von-netanjahus-aussenpolitik-an.html",
   "https://www.welt.de/politik/ausland/plus6afc62eecdc4b5009f0a8f4a/usa-hier-lieben-die-amerikaner-deutschland-nur-leider-das-von-frueher.html",
   "https://www.welt.de/politik/ausland/plus6b0fe2bb2b2d12c57f5d3d5a/israelischer-psychiater-ueber-trauma-das-fehlende-internationale-mitgefuehl-hat-den-rechtsruck-in-israel-verstaerkt.html",
   "https://www.welt.de/politik/ausland/plus6b0fe2bb2b2d12c57f5d3d5a/israelischer-psychiater-ueber-trauma-eine-ganze-bevoelkerungsgruppe-als-problem-zu-begreifen-ist-unterkomplex.html",
@@ -1300,6 +1390,7 @@
   "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/bundesliga-live-bayern-immer-schwaecher-doch-hoffenheim-macht-den-sack-nicht-zu.html",
   "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/bundesliga-live-fc-bayern-in-hoffenheim-unter-druck.html",
   "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/bundesliga-live-zweiter-elfmeter-gegen-die-bayern-diesmal-wehrt-ulreich-ab.html",
+  "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/fc-bayern-verliert-in-hoffenheim-so-darf-man-sich-nicht-vorfuehren-lassen.html",
   "https://www.welt.de/sport/fussball/article6b1ec730d86eb1fbaaa19418/fc-bayern-muss-im-dfb-pokalviertelfinale-nach-augsburg.html",
   "https://www.welt.de/sport/fussball/bundesliga/article6b1e4dcdd86eb1fbaaa18865/sv-elversberg-aufsteiger-mit-bilanz-wie-fc-bayern-glueckwunsch-zum-kontakt-nach-europa.html",
   "https://www.welt.de/sport/fussball/bundesliga/vfb-stuttgart/article6b1eb592d86eb1fbaaa1923e/vfb-stuttgart-in-verdammt-schlechtem-zustand-fredi-bobic-geht-vfb-kapitaen-deniz-undav-an.html",
