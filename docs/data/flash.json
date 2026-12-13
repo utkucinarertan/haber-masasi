@@ -1,59 +1,7 @@
 {
  "since": "2026-12-13T05:15+01:00",
- "updatedAt": "2026-12-13T20:15+01:00",
+ "updatedAt": "2026-12-13T21:15+01:00",
  "countries": {
-  "world": [
-   {
-    "time": "2026-12-14T03:37:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
-    "importance": 1,
-    "text": {
-     "tr": "Bangkok'taki Çao Phraya Nehri'nde bir yolcu feribotunun iskeleye çarpması sonucu beşi Japon 24 kişi yaralandı.",
-     "de": "Beim Zusammenstoß einer Passagierfähre mit einem Anleger auf dem Chao-Phraya-Fluss in Bangkok wurden 24 Menschen verletzt."
-    }
-   },
-   {
-    "time": "2026-12-13T22:04:44+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261213/k00/00m/030/093000c",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail ordusunun Gazze Şeridi'ne düzenlediği hava saldırılarında en az 15 kişi hayatını kaybetti.",
-     "de": "Bei israelischen Luftangriffen im Gazastreifen sind mindestens 15 Menschen ums Leben gekommen."
-    }
-   },
-   {
-    "time": "2026-12-13T19:31:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Hindistan'da bir yer altı kömür madeninde meydana gelen patlamada en az bir kişi öldü, 60 işçi mahsur kaldı.",
-     "de": "Bei einer Explosion in einem indischen Kohlebergwerk ist mindestens ein Arbeiter gestorben, rund 60 weitere werden vermisst."
-    }
-   },
-   {
-    "time": "2026-12-13T18:00:10+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-    "importance": 2,
-    "text": {
-     "tr": "Birleşik Krallık, 2035'e kadar yüzde 3,5'lik NATO hedefine ulaşmak için savunma harcamalarının kapsamını yeniden tanımlamayı görüşüyor.",
-     "de": "Großbritannien erwägt laut Minister John Healey eine Neudefinition der Verteidigungsausgaben, um das 3,5-Prozent-Ziel der NATO bis 2035 zu erreichen."
-    }
-   },
-   {
-    "time": "2026-12-13T17:58:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013738/trump-tan-gorusme-sonrasi-putin-anlasmaya-daha-istekli-aciklamasi-zelenskiy-yilbasi-ateskesini-kabul-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 3,
-    "text": {
-     "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Donald Trump ile görüşmesinin ardından Rusya ile yılbaşı ateşkesini kabul etti.",
-     "de": "Nach einem Gespräch mit Donald Trump stimmte der ukrainische Präsident Wolodymyr Selenskyj einer Waffenruhe zum Jahreswechsel zu."
-    }
-   }
-  ],
   "jp": [
    {
     "time": "2026-12-13T22:38:04+09:00",
@@ -207,6 +155,58 @@
     "text": {
      "tr": "Yeni Parti Genel Başkan Yardımcısı Yankı Bağcıoğlu, Karadeniz'de Türk sahipli iki kargo gemisine İHA saldırısı düzenlendiğini bildirdi.",
      "de": "Der türkische Oppositionspolitiker Yankı Bağcıoğlu meldete Drohnenangriffe auf zwei Schiffe in türkischem Besitz im Schwarzen Meer."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-14T03:37:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+    "importance": 1,
+    "text": {
+     "tr": "Bangkok'taki Çao Phraya Nehri'nde bir yolcu feribotunun iskeleye çarpması sonucu beşi Japon 24 kişi yaralandı.",
+     "de": "Beim Zusammenstoß einer Passagierfähre mit einem Anleger auf dem Chao-Phraya-Fluss in Bangkok wurden 24 Menschen verletzt."
+    }
+   },
+   {
+    "time": "2026-12-13T22:04:44+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261213/k00/00m/030/093000c",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail ordusunun Gazze Şeridi'ne düzenlediği hava saldırılarında en az 15 kişi hayatını kaybetti.",
+     "de": "Bei israelischen Luftangriffen im Gazastreifen sind mindestens 15 Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-13T20:00:12+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+    "importance": 2,
+    "text": {
+     "tr": "Birleşik Krallık Başbakanı Andy Burnham, G20 Zirvesi'ne video konferansla katılacak Rusya Devlet Başkanı Vladimir Putin ile doğrudan yüzleşeceğini açıkladı.",
+     "de": "Der britische Premierminister Andy Burnham kündigte an, Russlands Präsident Wladimir Putin bei dessen G20-Videoschalte direkt zur Rede zu stellen."
+    }
+   },
+   {
+    "time": "2026-12-13T19:31:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Hindistan'da bir yer altı kömür madeninde meydana gelen patlamada en az bir kişi öldü, 60 işçi mahsur kaldı.",
+     "de": "Bei einer Explosion in einem indischen Kohlebergwerk ist mindestens ein Arbeiter gestorben, rund 60 weitere werden vermisst."
+    }
+   },
+   {
+    "time": "2026-12-13T17:58:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013738/trump-tan-gorusme-sonrasi-putin-anlasmaya-daha-istekli-aciklamasi-zelenskiy-yilbasi-ateskesini-kabul-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 3,
+    "text": {
+     "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Donald Trump ile görüşmesinin ardından Rusya ile yılbaşı ateşkesini kabul etti.",
+     "de": "Nach einem Gespräch mit Donald Trump stimmte der ukrainische Präsident Wolodymyr Selenskyj einer Waffenruhe zum Jahreswechsel zu."
     }
    }
   ]
@@ -386,6 +386,16 @@
     }
    },
    {
+    "time": "2026-12-13T20:00:12+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+    "importance": 2,
+    "text": {
+     "tr": "Birleşik Krallık Başbakanı Andy Burnham, G20 Zirvesi'ne video konferansla katılacak Rusya Devlet Başkanı Vladimir Putin ile doğrudan yüzleşeceğini açıkladı.",
+     "de": "Der britische Premierminister Andy Burnham kündigte an, Russlands Präsident Wladimir Putin bei dessen G20-Videoschalte direkt zur Rede zu stellen."
+    }
+   },
+   {
     "time": "2026-12-13T19:31:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/indien-explosion-in-kohlegrube-dutzende-vermisste-a-89455c5f-4b06-49c4-9fc1-5290c004c23b#ref=rss",
@@ -413,6 +423,16 @@
     "text": {
      "tr": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Donald Trump ile görüşmesinin ardından Rusya ile yılbaşı ateşkesini kabul etti.",
      "de": "Nach einem Gespräch mit Donald Trump stimmte der ukrainische Präsident Wolodymyr Selenskyj einer Waffenruhe zum Jahreswechsel zu."
+    }
+   },
+   {
+    "time": "2026-12-13T17:07:49+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence",
+    "importance": 2,
+    "text": {
+     "tr": "Cannes Belediye Başkanı David Lisnard, Lyon'da düzenlediği mitingle Fransa'da 2027 cumhurbaşkanlığı seçimleri için adaylık kampanyasını resmen başlattı.",
+     "de": "Der Bürgermeister von Cannes, David Lisnard, hat in Lyon mit einer Kundgebung seine Kampagne für die französische Präsidentschaftswahl 2027 gestartet."
     }
    },
    {
@@ -1000,6 +1020,7 @@
   "https://tr.euronews.com/video/2026/12/13/sirbistandaki-baric-patlamasi-13-olu-bin-sekiz-yuz-yarali-tesisten-hala-duman",
   "https://tr.euronews.com/video/2026/12/13/sirbistandaki-fabrika-patlamasi-gonullu-veterinerler-kurtarilan-kopeklere-bakim-yapiyor",
   "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+  "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
   "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
   "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
   "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
@@ -1007,6 +1028,7 @@
   "https://www.bbc.com/turkce/articles/c65y15jg8n0xo",
   "https://www.bbc.com/turkce/articles/c8dx17ldd279o",
   "https://www.bbc.com/turkce/articles/c9vg2zv3nzg5o",
+  "https://www.bbc.com/turkce/articles/c9x2ezgyp077o",
   "https://www.bbc.com/turkce/articles/ck5y1l2qpl0vo",
   "https://www.bbc.com/turkce/articles/cq7725ymx24vo",
   "https://www.bbc.com/turkce/articles/cqn70p1x7jymo",
@@ -1029,6 +1051,7 @@
   "https://www.dw.com/tr/tel-aviv-de-gerginlik-netanyahu-çağırdı-sokaklar-karıştı/a-80211510",
   "https://www.dw.com/tr/trump-ın-golf-kulübünde-g20-zirvesi-masadaki-konular-neler/a-80212521",
   "https://www.dw.com/tr/çin-in-yükselişi-küresel-ekonomiyi-nasıl-değiştirdi/a-80202171",
+  "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
   "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
   "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
   "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
@@ -1122,6 +1145,9 @@
   "https://www.evrensel.net/haber/6013757/sosyal-medyada-gundem-olmustu-trt-den-kabakcigin-hayati-aciklamasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013758/fenerbahce-trabzonspor-macinin-ardindan-andre-onana-dan-hakem-aciklamasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013759/seyit-aslan-yeniden-emek-partisi-genel-baskani-secildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013760/sultangazi-de-6-mahalleyi-kapsayan-imar-planina-tepki-barinma-hakkimiz-guvence-altina-alinsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013761/fenerbahceli-futbolculardan-trabzonspor-maci-sonrasi-aciklamalar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013763/samsun-valiligi-duyurdu-4-ilcede-okullar-tatil-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/liebe/betrug-in-der-beziehung-woran-man-untreue-partner-erkennt-accg-201734125.html",
   "https://www.faz.net/aktuell/besser-leben/stil/joerg-woltmann-kpm-chef-ueber-100-krawatten-und-seinen-halbbruder-accg-201725731.html",
   "https://www.faz.net/aktuell/besser-leben/stil/mode-fuer-die-festliche-dinnerparty-201710603.html",
@@ -1184,6 +1210,7 @@
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-moenchengladbach-in-bundesliga-krise-2-2-gegen-eintracht-frankfurt-201770972.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fabien-reese-trifft-fuer-vfl-wolfsburg-in-fuerth-nach-zehn-sekunden-201712176.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-verliert-1-3-bei-der-tsg-hoffenheim-in-der-bundesliga-201720352.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/michael-gregoritsch-ist-der-vorzeige-oesterreicher-der-fussball-bundesliga-201771196.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/sc-freiburg-gewinnt-4-1-beim-fsv-mainz-05-in-der-fussball-bundesliga-201720348.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/wael-mohya-gladbachs-hoffnungstraeger-in-bundesliga-abstiegskampf-accg-201771025.html",
   "https://www.faz.net/aktuell/sport/fussball/fc-bayern-muss-im-dfb-pokal-viertelfinale-zum-fc-augsburg-201772350.html",
@@ -1210,6 +1237,7 @@
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/steve-jobs-sandra-hueller-andrej-sacharow-fuenf-koepfe-auf-die-sie-diese-woche-achten-sollten-accg-201744705.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/thalia-rossmann-dm-warum-ploetzlich-alle-alles-verkaufen-accg-201715628.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-wirbt-um-elon-musk-als-investor-fuer-sachsen-anhalt-201771646.html",
   "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/muetterrente-warum-frauen-deshalb-weniger-arbeiten-201759541.html",
   "https://www.faz.net/aktuell/wissen/leben-gene/darts-wm-wie-man-von-dartspielern-ueber-konzentration-lernen-kann-accg-201723845.html",
   "https://www.faz.net/aktuell/wissen/leben-gene/meeresbiologin-antje-boetius-ueber-die-folgen-von-el-nino-201762648.html",
@@ -1217,6 +1245,7 @@
   "https://www.faz.net/podcasts/wirtschaftspodcast/afd-regiert-in-sachsen-anhalt-was-bedeutet-das-fuer-die-wirtschaft-201766253.html",
   "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
   "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+  "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence",
   "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
   "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
   "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
@@ -1225,15 +1254,19 @@
   "https://www.france24.com/en/israel-to-probe-october-7-failures",
   "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
   "https://www.france24.com/en/japan-s-royal-succession-debate",
+  "https://www.france24.com/en/lisnard-slams-france-s-high-taxes-and-blasts-bureaucratic-madness",
   "https://www.france24.com/en/live-news/20261213-new-israel-fm-reaches-out-to-world-vows-to-address-palestinian-suffering",
   "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
   "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
   "https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry",
+  "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign",
   "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
   "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
   "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports",
   "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
   "https://www.france24.com/en/tv-shows/sports/20261213-paris-saint-germain-claim-derby-spoils-to-go-eleven-points-clear-in-ligue-1",
+  "https://www.france24.com/en/tv-shows/spotlight/20261213-a-leg-acy-digging-up-william-the-conqueror",
+  "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
   "https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027",
   "https://www.japantimes.co.jp/business/2026/12/13/economy/women-japan-economy-struggle/",
   "https://www.japantimes.co.jp/business/2026/12/13/tech/ai-bust-threat-xi-china-us/",
@@ -1274,7 +1307,9 @@
   "https://www.spiegel.de/kultur/tv/tatort-heute-aus-dortmund-heilung-mit-joerg-hartmann-a-28effcdf-08d7-4cb9-8068-1871c06fe485#ref=rss",
   "https://www.spiegel.de/netzwelt/games/weihnachten-zehn-gesellschaftsspiele-fuer-die-feiertage-a-609fb995-5c91-46ee-b15a-dde1cc60e1dd#ref=rss",
   "https://www.spiegel.de/netzwelt/web/beast-games-aerger-um-den-dreh-im-kolosseum-in-rom-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
+  "https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss",
   "https://www.spiegel.de/panorama/cebit-1990-eine-maschine-die-stolz-auf-mich-ist-a-e31ec77d-f2f2-4081-a1d2-6c163d4bfbb3#ref=rss",
+  "https://www.spiegel.de/panorama/gesellschaft/a24-bei-schwerin-zwei-tote-und-27-verletzte-bei-flixbus-unfall-a-a19bc0b5-f20c-4391-88f4-d0f7d26eecbb#ref=rss",
   "https://www.spiegel.de/panorama/gesellschaft/afd-und-inklusion-was-die-plaene-der-partei-fuer-menschen-mit-downsyndrom-bedeuten-a-5d410435-4e92-4d1b-8022-2a9e517e09ab#ref=rss",
   "https://www.spiegel.de/panorama/indien-behoerden-fangen-entlaufenen-tiger-ein-a-3db8aefa-60a3-4098-b859-7692de52659e#ref=rss",
   "https://www.spiegel.de/panorama/indien-behoerden-fangen-entlaufenen-tiger-t37-ein-mit-elefanten-a-3db8aefa-60a3-4098-b859-7692de52659e#ref=rss",
@@ -1292,10 +1327,12 @@
   "https://www.spiegel.de/sport/fussball/mls-thomas-mueller-bekommt-die-zweite-chance-auf-den-titel-a-1d33cb40-326d-4df7-ae50-ded865f6cee0#ref=rss",
   "https://www.spiegel.de/sport/fussball/serie-a-derby-zwischen-lazio-und-as-rom-wird-von-mussolini-choeren-und-antisemitismus-ueberschattet-a-a75a1b82-ee8d-4ff7-95c7-d4a404a51665#ref=rss",
   "https://www.spiegel.de/sport/fussball/union-berlin-schneedienst-gesucht-bundesligist-bittet-um-hilfe-a-990501fb-45d4-4fd4-84bb-5be506a228fc#ref=rss",
+  "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutsche-handballerinnen-schlagen-frankreich-a-d204bd30-7a6e-455f-9518-6385053ba3f0#ref=rss",
   "https://www.spiegel.de/sport/schwangerschaft-und-spitzensport-wie-sportlerinnen-die-geburt-an-ihre-sportart-anpassen-a-c42fa699-75da-43e3-90c8-fd80138b62a3#ref=rss",
   "https://www.spiegel.de/sport/wintersport/lindsey-vonn-wegen-hautkrebs-am-augenlid-operiert-a-42967854-a796-474a-b66d-72bac7c8b4a8#ref=rss",
   "https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-feiert-ersten-weltcupsieg-nach-dopingsperre-a-57612748-e410-492a-a58e-9c98f4c5db57#ref=rss",
   "https://www.spiegel.de/wirtschaft/ki-quiz-wie-lustig-ist-eine-auf-harald-schmidt-trainierte-kuenstliche-intelligenz-a-5c00ae6f-f7bc-4a27-8d19-19534c5c2e10#ref=rss",
+  "https://www.spiegel.de/wissenschaft/botschaften-im-bauch-a-28f0710f-080e-4e84-83f2-06552e766287#ref=rss",
   "https://www.spiegel.de/wissenschaft/mensch/aegypten-forscher-entdecken-grabkammer-in-pyramide-suedlich-von-kairo-a-0f6d6c7a-4726-4baa-a1ab-afa59ea37f47#ref=rss",
   "https://www.spiegel.de/wissenschaft/mensch/sachsen-anhalt-afd-koennte-unliebsame-faecher-aushungern-gefahr-fuer-forschung-a-9c5d430d-7880-4dcc-b69b-549f82ccf8e1#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
@@ -1341,8 +1378,10 @@
   "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
   "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
   "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california",
+  "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
   "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+  "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
   "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
   "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
   "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
@@ -1393,8 +1432,10 @@
   "https://www.welt.de/sport/fussball/article6b1ea93e8324fcf23b743010/fc-bayern-verliert-in-hoffenheim-so-darf-man-sich-nicht-vorfuehren-lassen.html",
   "https://www.welt.de/sport/fussball/article6b1ec730d86eb1fbaaa19418/fc-bayern-muss-im-dfb-pokalviertelfinale-nach-augsburg.html",
   "https://www.welt.de/sport/fussball/bundesliga/article6b1e4dcdd86eb1fbaaa18865/sv-elversberg-aufsteiger-mit-bilanz-wie-fc-bayern-glueckwunsch-zum-kontakt-nach-europa.html",
+  "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b1ef309d86eb1fbaaa19732/fc-bayern-in-der-krise-was-mir-fehlt-ist-das-offensichtliche-auch-mal-zu-sagen.html",
   "https://www.welt.de/sport/fussball/bundesliga/vfb-stuttgart/article6b1eb592d86eb1fbaaa1923e/vfb-stuttgart-in-verdammt-schlechtem-zustand-fredi-bobic-geht-vfb-kapitaen-deniz-undav-an.html",
   "https://www.welt.de/sport/handball/article6b1d37188324fcf23b74194d/handball-kretzschmar-tochter-dann-spielst-du-in-deutschland-und-es-kommen-800-leute.html",
+  "https://www.welt.de/sport/handball/article6b1eeabbd86eb1fbaaa196c0/handball-tristesse-auf-den-raengen-party-auf-dem-feld-deutschland-feiert-naechsten-coup.html",
   "https://www.welt.de/sport/wintersport/article6b1ea3ea474072c725050da9/snowboard-das-ist-wahnsinn-sagt-martin-noerl-mit-zittriger-stimme-und-traenen-in-den-augen.html",
   "https://www.welt.de/sport/wintersport/article6b1eb2578324fcf23b7430ef/langlauf-18-monate-gesperrt-jetzt-ganz-oben-victoria-carl-gelingt-die-sensation.html",
   "https://www.welt.de/sport/wintersport/article6b1ed32ff3313e1952ccae12/lindsey-vonn-erneut-operiert-krebszellen-entdeckt.html",
