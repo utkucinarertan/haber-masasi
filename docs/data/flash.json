@@ -1,6 +1,6 @@
 {
  "since": "2026-12-12T05:15+01:00",
- "updatedAt": "2026-12-13T01:27+01:00",
+ "updatedAt": "2026-12-13T02:28+01:00",
  "countries": {
   "world": [
    {
@@ -24,6 +24,16 @@
     }
    },
    {
+    "time": "2026-12-13T01:47:44+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail'de yeni Başbakan Eisenkot'un göreve başlamasının ardından Tel Aviv'deki gösterilerde destekçiler ve karşıtlar arasında çatışmalar çıktı.",
+     "de": "Nach dem Amtsantritt des neuen israelischen Ministerpräsidenten Eisenkot ist es bei Protesten in Tel Aviv zu gewaltsamen Zusammenstößen gekommen."
+    }
+   },
+   {
     "time": "2026-12-13T00:13:23+00:00",
     "source": "BBC News World",
     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
@@ -31,16 +41,6 @@
     "text": {
      "tr": "ABD'de öldürülen aşçı Liang Jie Cai için 84 kentte düzenlenen 100'den fazla gösteride adalet ve güvenlik talep edildi.",
      "de": "In den USA haben Menschen in mindestens 84 Städten bei über 100 Kundgebungen Gerechtigkeit für den getöteten Koch Liang Jie Cai gefordert."
-    }
-   },
-   {
-    "time": "2026-12-12T22:40:45+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/sport/darts/article6b1d2f59321dc399f160e7ec/darts-weltmeisterschaft-beau-wie-ist-das-schoen-wm-sensation-im-ally-pally.html",
-    "importance": 1,
-    "text": {
-     "tr": "İngiliz dart oyuncusu Beau Greaves, James Wade'i 3-0 mağlup ederek PDC Dünya Şampiyonası'nda maç kazanan ikinci kadın oldu.",
-     "de": "Beau Greaves hat bei der Darts-WM James Wade mit 3:0 besiegt und als zweite Frau ein Turnierspiel gewonnen."
     }
    },
    {
@@ -495,6 +495,16 @@
     "text": {
      "tr": "Beyaz Saray, ABD Başkanı Trump ile Çin Devlet Başkanı Şi'nin 15 Aralık'ta Florida'da akşam yemeğinde görüşeceğini duyurdu.",
      "de": "Das Weiße Haus teilte mit, dass US-Präsident Trump und Chinas Staatschef Xi am 15. Dezember bei einem Abendessen zusammentreffen werden."
+    }
+   },
+   {
+    "time": "2026-12-13T01:47:44+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "İsrail'de yeni Başbakan Eisenkot'un göreve başlamasının ardından Tel Aviv'deki gösterilerde destekçiler ve karşıtlar arasında çatışmalar çıktı.",
+     "de": "Nach dem Amtsantritt des neuen israelischen Ministerpräsidenten Eisenkot ist es bei Protesten in Tel Aviv zu gewaltsamen Zusammenstößen gekommen."
     }
    },
    {
@@ -982,6 +992,7 @@
   "https://mainichi.jp/articles/20261210/k00/00m/010/166000c",
   "https://mainichi.jp/articles/20261210/k00/00m/030/133000c",
   "https://mainichi.jp/articles/20261210/k00/00m/040/055000c",
+  "https://mainichi.jp/articles/20261210/k00/00m/100/078000c",
   "https://mainichi.jp/articles/20261210/k00/00m/100/144000c",
   "https://mainichi.jp/articles/20261210/k00/00m/200/058000c",
   "https://mainichi.jp/articles/20261210/k00/00m/200/264000c",
@@ -996,6 +1007,7 @@
   "https://mainichi.jp/articles/20261211/k00/00m/200/402000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/404000c",
   "https://mainichi.jp/articles/20261211/k00/00m/310/115000c",
+  "https://mainichi.jp/articles/20261211/k00/00m/310/154000c",
   "https://mainichi.jp/articles/20261211/k00/00m/310/240000c",
   "https://mainichi.jp/articles/20261211/k00/00m/310/354000c",
   "https://mainichi.jp/articles/20261211/k00/00m/310/419000c",
@@ -1034,9 +1046,11 @@
   "https://mainichi.jp/articles/20261212/k00/00m/310/169000c",
   "https://mainichi.jp/articles/20261213/k00/00m/030/026000c",
   "https://mainichi.jp/articles/20261213/k00/00m/030/027000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/030/030000c",
   "https://mainichi.jp/articles/20261213/k00/00m/050/001000c",
   "https://mainichi.jp/articles/20261213/k00/00m/050/021000c",
   "https://mainichi.jp/articles/20261213/k00/00m/200/004000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/310/029000c",
   "https://news.web.nhk/newsweb/na/nd-20261212de90517",
   "https://news.web.nhk/newsweb/na/nd-20261212de90526",
   "https://news.web.nhk/newsweb/na/nd-20261212de90532",
@@ -1065,6 +1079,8 @@
   "https://news.web.nhk/newsweb/na/nd-20261213de90735",
   "https://news.web.nhk/newsweb/na/nd-20261213de90741",
   "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90751",
+  "https://news.web.nhk/newsweb/na/nd-20261213de90761",
   "https://tr.euronews.com/2026/12/12/abden-rusyaya-yeni-yaptirim-paketi-sporcular-askerler-ve-bankalar-hedefte",
   "https://tr.euronews.com/2026/12/12/anthony-joshua-tyson-furyyi-yenip-ucuncu-kez-agir-siklet-dunya-sampiyonu-oldu",
   "https://tr.euronews.com/2026/12/12/avrupali-gencler-neden-kendi-isini-kurmak-istiyor",
@@ -1092,6 +1108,7 @@
   "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
   "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
   "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+  "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
   "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
   "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
   "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
@@ -1362,6 +1379,7 @@
   "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
   "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/",
   "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/shimada-wins-grand-prix-final/",
+  "https://www.japantimes.co.jp/sports/2026/12/13/soccer/kozo-tashima-fifa-future/",
   "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss",
   "https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss",
   "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss",
@@ -1413,6 +1431,7 @@
   "https://www.spiegel.de/wirtschaft/unternehmen/vw-bittet-bandarbeiter-ueberstunden-abzubummeln-weil-der-konzern-sie-sonst-fuers-nichtstun-bezahlen-muss-a-5b888842-f490-4473-a529-4652d11ae2c0#ref=rss",
   "https://www.spiegel.de/wissenschaft/weihnachtsgeschenke-buchtipps-aus-dem-wissenressort-a-41d69bf7-9bf8-4c93-8213-8b73e3eac119#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+  "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
   "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
   "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
   "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
@@ -1521,6 +1540,7 @@
   "https://www.welt.de/vermischtes/article6b1d5955c7eb3296e00ebea4/dortmund-drohende-abschiebung-der-drame-brueder-200-demonstranten-fordern-bleiberecht.html",
   "https://www.welt.de/vermischtes/article6b1d6f94fac9e9a9dd41e4ea/in-flughafennaehe-zwei-tote-bei-absturz-eines-leichtflugzeugs-in-suedbaden.html",
   "https://www.welt.de/vermischtes/article6b1dae598324fcf23b74231d/schauspieler-und-regisseur-die-kohle-haette-ich-jetzt-gerne-til-schweiger-verlor-acht-millionen-euro-mit-restaurant.html",
+  "https://www.welt.de/vermischtes/article6b1de5fcd86eb1fbaaa1851f/new-york-zwoelf-millionen-fuer-familie-des-getoeteten-kochs-gesammelt.html",
   "https://www.welt.de/vermischtes/kriminalitaet/article6b1d0400c7eb3296e00eb872/usa-siebenjaehrige-missbraucht-und-ermordet-florida-richtet-80-jaehrigen-mit-giftspritze-hin.html",
   "https://www.welt.de/vermischtes/plus6b1be81e496b28e5683f213b/beziehung-ihr-mann-starrt-nur-aufs-handy-sie-beschwert-sich-nicht-mehr-sie-ist-es-gewohnt.html",
   "https://www.welt.de/videos/video6b1d12c91c98e0877d80ef23/protest-aesthetik-debatte-luisa-neubauer-ueber-afd-demonstrationen.html",
