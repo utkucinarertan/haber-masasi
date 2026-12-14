@@ -1,9 +1,40 @@
 {
  "since": "2026-12-14T05:15+01:00",
- "updatedAt": "2026-12-14T05:24+01:00",
+ "updatedAt": "2026-12-14T06:24+01:00",
  "countries": {
-  "tr": [],
+  "tr": [
+   {
+    "time": "2026-12-14T07:57:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013772/cin-de-58-buyuklugunde-deprem-39-olu-66-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 3,
+    "text": {
+     "tr": "Çin'in Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde 39 kişi hayatını kaybetti, 66 kişi yaralandı.",
+     "de": "Bei einem Erdbeben der Stärke 5,8 in der chinesischen Provinz Gansu sind mindestens 39 Menschen ums Leben gekommen."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-12-14T06:19:15+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+    "importance": 2,
+    "text": {
+     "tr": "Gazze genelinde İsrail saldırılarında aralarında bir çocuğun da bulunduğu en az yedi Filistinli hayatını kaybetti.",
+     "de": "Bei israelischen Angriffen im Gazastreifen wurden nach Angaben des Zivilschutzes mindestens sieben Palästinenser getötet."
+    }
+   },
+   {
+    "time": "2026-12-14T05:00:25+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+    "importance": 2,
+    "text": {
+     "tr": "Yemen'deki bir gözaltı merkezine düzenlenen ve en az 57 kişinin öldüğü Suudi hava saldırısında İngiltere yapımı mühimmat kullanıldı.",
+     "de": "Bei einem tödlichen saudi-arabischen Luftangriff auf ein Lager in Jemen wurde offenbar in Großbritannien hergestellte Munition eingesetzt."
+    }
+   },
    {
     "time": "2026-12-14T04:19:49+00:00",
     "source": "The Guardian World",
@@ -15,8 +46,39 @@
     }
    }
   ],
-  "jp": [],
+  "jp": [
+   {
+    "time": "2026-12-14T14:22:20+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya'da gıda maddelerindeki tüketim vergisi indirimini öngören yasa tasarısı Senato Genel Kurulu'nda kabul edilerek yasalaştı.",
+     "de": "Das Gesetz zur Senkung der Mehrwertsteuer auf Lebensmittel wurde im japanischen Oberhaus verabschiedet und ist nun in Kraft."
+    }
+   },
+   {
+    "time": "2026-12-14T14:18:38+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'de casusluk suçlamasıyla tutuklu bulunan büyük bir ilaç şirketinin Japon çalışanısı, 3,5 yıllık hapis cezasını tamamlayarak ülkesine döndü.",
+     "de": "Ein in China wegen Spionagevorwürfen inhaftierter japanischer Pharmaangestellter ist nach Verbüßung seiner Haftstrafe nach Japan zurückgekehrt."
+    }
+   }
+  ],
   "de": [
+   {
+    "time": "2026-12-14T05:21:18+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da on bir sağlık sigortası şirketi, hükümetin tasarruf paketinin ardından yeni yılda katkı payı oranlarını düşürecek.",
+     "de": "Elf deutsche Krankenkassen senken zum Jahreswechsel infolge des Sparpakets der Bundesregierung ihre Beitragssätze."
+    }
+   },
    {
     "time": "2026-12-14T04:18:55+00:00",
     "source": "Die Welt",
@@ -32,6 +94,16 @@
  "archive": {
   "de": [
    {
+    "time": "2026-12-14T05:21:18+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya'da on bir sağlık sigortası şirketi, hükümetin tasarruf paketinin ardından yeni yılda katkı payı oranlarını düşürecek.",
+     "de": "Elf deutsche Krankenkassen senken zum Jahreswechsel infolge des Sparpakets der Bundesregierung ihre Beitragssätze."
+    }
+   },
+   {
     "time": "2026-12-14T04:18:55+00:00",
     "source": "Die Welt",
     "url": "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/miami-was-beim-g-20-gipfel-fuer-die-ukraine-auf-dem-spiel-steht.html",
@@ -44,6 +116,26 @@
   ],
   "world": [
    {
+    "time": "2026-12-14T06:19:15+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+    "importance": 2,
+    "text": {
+     "tr": "Gazze genelinde İsrail saldırılarında aralarında bir çocuğun da bulunduğu en az yedi Filistinli hayatını kaybetti.",
+     "de": "Bei israelischen Angriffen im Gazastreifen wurden nach Angaben des Zivilschutzes mindestens sieben Palästinenser getötet."
+    }
+   },
+   {
+    "time": "2026-12-14T05:00:25+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+    "importance": 2,
+    "text": {
+     "tr": "Yemen'deki bir gözaltı merkezine düzenlenen ve en az 57 kişinin öldüğü Suudi hava saldırısında İngiltere yapımı mühimmat kullanıldı.",
+     "de": "Bei einem tödlichen saudi-arabischen Luftangriff auf ein Lager in Jemen wurde offenbar in Großbritannien hergestellte Munition eingesetzt."
+    }
+   },
+   {
     "time": "2026-12-14T04:19:49+00:00",
     "source": "The Guardian World",
     "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
@@ -53,11 +145,94 @@
      "de": "In Sydney wird mit Gedenkveranstaltungen der Opfer des Terroranschlags von Bondi vor einem Jahr gedacht."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-14T07:57:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013772/cin-de-58-buyuklugunde-deprem-39-olu-66-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 3,
+    "text": {
+     "tr": "Çin'in Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde 39 kişi hayatını kaybetti, 66 kişi yaralandı.",
+     "de": "Bei einem Erdbeben der Stärke 5,8 in der chinesischen Provinz Gansu sind mindestens 39 Menschen ums Leben gekommen."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-14T14:22:20+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya'da gıda maddelerindeki tüketim vergisi indirimini öngören yasa tasarısı Senato Genel Kurulu'nda kabul edilerek yasalaştı.",
+     "de": "Das Gesetz zur Senkung der Mehrwertsteuer auf Lebensmittel wurde im japanischen Oberhaus verabschiedet und ist nun in Kraft."
+    }
+   },
+   {
+    "time": "2026-12-14T14:18:38+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'de casusluk suçlamasıyla tutuklu bulunan büyük bir ilaç şirketinin Japon çalışanısı, 3,5 yıllık hapis cezasını tamamlayarak ülkesine döndü.",
+     "de": "Ein in China wegen Spionagevorwürfen inhaftierter japanischer Pharmaangestellter ist nach Verbüßung seiner Haftstrafe nach Japan zurückgekehrt."
+    }
+   }
   ]
  },
  "seen": [
+  "https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp",
+  "https://mainichi.jp/articles/20261212/k00/00m/040/036000c",
+  "https://mainichi.jp/articles/20261212/k00/00m/310/082000c",
+  "https://mainichi.jp/articles/20261213/k00/00m/020/036000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/010/065000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/020/016000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/020/053000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/040/044000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/040/075000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/050/070000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/310/042000c",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91070",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91081",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91206",
   "https://news.web.nhk/newsweb/na/nd-20261214de91212",
+  "https://tr.euronews.com/2026/12/14/abd-bankalari-kredi-karti-faizi-tavanina-karsi-washington-kisitlamayi-hazirliyor",
+  "https://tr.euronews.com/2026/12/14/madridde-cervantes-sergisi-don-kisot-dunyasi-sanal-gerceklikle-canlandi",
+  "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+  "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+  "https://www.evrensel.net/haber/6013767/doviz-kurlari-yeni-haftaya-yukselisle-basladi-dolar-5122-avro-5530-lirayi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013768/petrol-piyasasinda-iki-farkli-yon-brent-dustu-wti-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013769/istanbul-barajlarinda-son-durum-belli-oldu-doluluk-yuzde-77-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013770/altin-fiyatlarinda-dikkat-ceken-degisim-gram-altin-geriledi-ceyrek-altin-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013771/akaryakit-fiyatlari-belli-oldu-benzin-76-tl-yi-motorin-87-tl-yi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013772/cin-de-58-buyuklugunde-deprem-39-olu-66-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
+  "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
+  "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-trump-hofft-auf-respektvolle-behandlung-putins-bei-g20-gipfel-i-faz-110683325.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-schlaegt-ivanka-als-un-botschafterin-vor-i-faz-19444916.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-wird-schwesigs-partner-fuer-die-wahl-zum-spd-parteivorsitz-faz-fruehdenker-201772633.html",
+  "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+  "https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/",
+  "https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/",
+  "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss",
+  "https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht-a-22a91377-9ec1-4f56-a9bc-a504a5d47530#ref=rss",
+  "https://www.spiegel.de/kultur/arnold-schwarzenegger-in-geklaute-weihnachten-ist-der-film-wirklich-so-schlecht-a-c17fc567-dfd8-4a49-9b97-906a4fc8ddcd#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-g20-gipfel-in-miami-spd-streitet-ueber-schwesigs-co-vorsitzenden-lagarde-stellt-neue-euro-scheine-vor-a-e02e5f0a-dbf4-4fb6-b7c7-a0439ace84fd#ref=rss",
+  "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+  "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
   "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-  "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/miami-was-beim-g-20-gipfel-fuer-die-ukraine-auf-dem-spiel-steht.html"
+  "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
+  "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+  "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+  "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+  "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+  "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/g20-ohne-putin-und-selenskyj-der-gipfel-von-miami-kommt-zu-einem-heiklen-moment-in-der-ukraine-diplomatie.html",
+  "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/miami-was-beim-g-20-gipfel-fuer-die-ukraine-auf-dem-spiel-steht.html",
+  "https://www.welt.de/politik/deutschland/article6b1f689e8324fcf23b743a2e/umfrage-fast-zwei-drittel-der-deutschen-befuerworten-gemeinsame-eustreitkraefte.html",
+  "https://www.welt.de/vermischtes/article6b1f5ff18b14dffe6f15251e/caren-miosga-klamauk-und-firlefanz-steinbruecks-heftige-kritik-an-den-reaktionen-auf-die-siegmund-wahl.html"
  ]
 }
