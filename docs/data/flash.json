@@ -1,8 +1,18 @@
 {
  "since": "2026-12-14T05:15+01:00",
- "updatedAt": "2026-12-14T20:24+01:00",
+ "updatedAt": "2026-12-14T21:24+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-15T05:16:06+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91557",
+    "importance": 2,
+    "text": {
+     "tr": "Uluslararası ortak operasyon kapsamında, AKIRA fidye yazılımı grubuna sunucu sağlayan kilit bir şüpheli Romanya'da yakalandı.",
+     "de": "Im Rahmen einer internationalen Operation wurde in Rumänien eine Schlüsselperson festgenommen, die Server für die Ransomware-Gruppe AKIRA bereitstellte."
+    }
+   },
    {
     "time": "2026-12-15T03:01:46+09:00",
     "source": "NHK News",
@@ -34,16 +44,6 @@
     }
    },
    {
-    "time": "2026-12-14T19:56:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91487",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'da savunma bütçesi için kurumlar vergisi muafiyetlerinin revizyonundan ek kaynak sağlanması planlanıyor.",
-     "de": "Japan plant zur Deckung der steigenden Verteidigungsausgaben eine Reform bestimmter steuerlicher Sondermaßnahmen für Unternehmen."
-    }
-   },
-   {
     "time": "2026-12-14T14:22:20+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
@@ -56,6 +56,36 @@
   ],
   "tr": [
    {
+    "time": "2026-12-14T22:52:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013918/erdogan-g20-de-konustu-turkiyesiz-bir-avrupa-ekonomisi-kitanin-rekabet-gucunu-azaltir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Miami'deki G20 Zirvesi'nde konuşan Cumhurbaşkanı Erdoğan, Türkiye'nin dışlandığı bir Avrupa ekonomisinin zayıflayacağını söyledi.",
+     "de": "Präsident Erdoğan erklärte auf dem G20-Gipfel in Miami, dass eine europäische Wirtschaft ohne Türkei an Wettbewerbskraft verliere."
+    }
+   },
+   {
+    "time": "2026-12-14T20:58:21+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/iranda-yuzde-91-enflasyon-gida-yuzde-114-tahranlilar-bogusuyor",
+    "importance": 2,
+    "text": {
+     "tr": "İran'da yıllık enflasyon yüzde 91'e ulaşırken, gıda fiyatlarındaki artış yüzde 114'ü buldu.",
+     "de": "Die Inflation in Iran ist auf 91 Prozent gestiegen, wobei die Lebensmittelpreise um 114 Prozent zulegten."
+    }
+   },
+   {
+    "time": "2026-12-14T20:27:45+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/abdde-siber-saldiri-dalgasi-nasa-dahil-80-kurum-hedef-alindi",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de yaşanan büyük siber saldırı dalgasında NASA dahil 80 kurum hedef alındı.",
+     "de": "Bei einer Cyberattackenwelle in den USA wurden 80 Institutionen einschließlich der NASA ins Visier genommen."
+    }
+   },
+   {
     "time": "2026-12-14T16:42:36+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
@@ -63,36 +93,6 @@
     "text": {
      "tr": "Türkiye'de yüz binlerce tasarruf sahibini mağdur eden büyük fon skandalının ardından İstanbul'da protestolar düzenlendi.",
      "de": "Nach einem schweren Fondsskandal in der Türkei, von dem Hunderttausende Anleger betroffen sind, kam es in Istanbul zu Protesten."
-    }
-   },
-   {
-    "time": "2026-12-14T15:52:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013870/findikli-belediye-baskani-cervatoglu-na-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Fındıklı Belediye Başkanı Ercüment Çervatoğlu, Çağlayan Vadisi'ndeki maden arama faaliyetlerine karşı çıktığı gerekçesiyle hapis cezasına çarptırıldı.",
-     "de": "Der Bürgermeister der türkischen Stadt Fındıklı, Ercüment Çervatoğlu, wurde wegen Protesten gegen Bergbauarbeiten zu einer Haftstrafe verurteilt."
-    }
-   },
-   {
-    "time": "2026-12-14T15:06:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013859/endonezya-dan-s-400-iddialarina-yalanlama-satin-alma-planimiz-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Endonezya, Türkiye'nin envanterindeki Rus yapımı S-400 hava savunma sistemlerini satın alacağı yönündeki iddiaları yalanladı.",
-     "de": "Indonesien hat Berichte zurückgewiesen, wonach das Land russische S-400-Luftabwehrsysteme von der Türkei erwerben wolle."
-    }
-   },
-   {
-    "time": "2026-12-14T10:21:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013795/tekstil-patronu-abdullah-kigili-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Kiğılı giyim markasının kurucusu ve eski TFF Başkanı Abdullah Kiğılı 83 yaşında hayatını kaybetti.",
-     "de": "Abdullah Kiğılı, Gründer der Modemarke Kiğılı und früherer Präsident des türkischen Fußballverbands, ist mit 83 Jahren gestorben."
     }
    },
    {
@@ -108,6 +108,36 @@
   ],
   "world": [
    {
+    "time": "2026-12-14T20:14:38+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+    "importance": 2,
+    "text": {
+     "tr": "Fas, İsrail'e ilk büyükelçi olarak Zineb Bentahila'yı atadı.",
+     "de": "Marokko hat Zineb Bentahila als erste Botschafterin jemals in Israel ernannt."
+    }
+   },
+   {
+    "time": "2026-12-14T19:55:41+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
+    "importance": 1,
+    "text": {
+     "tr": "Fransa'da Cannes Belediye Başkanı David Lisnard, cumhurbaşkanlığı yarışında hızla yükseliyor.",
+     "de": "Cannes-Bürgermeister David Lisnard verzeichnet bei den französischen Präsidentschaftswahlen einen starken Zuspruch."
+    }
+   },
+   {
+    "time": "2026-12-14T19:46:47+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere askeri yetkilileri, NATO ve ülkeyi olası bir Rus saldırısına karşı korumak için yeni savaş planları hazırladı.",
+     "de": "Das britische Militär hat neue Kriegspläne zur Verteidigung des Landes und der NATO vor einem russischen Angriff entwickelt."
+    }
+   },
+   {
     "time": "2026-12-14T18:44:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss",
@@ -115,36 +145,6 @@
     "text": {
      "tr": "Almanya Şansölyesi Merz, G20 Zirvesi'ne video konferansla katılan Rusya Devlet Başkanı Putin'i müzakere isteksizliği nedeniyle eleştirdi.",
      "de": "Bundeskanzler Friedrich Merz hat Kremlchef Wladimir Putin beim G20-Gipfel wegen mangelnder Verhandlungsbereitschaft im Ukraine-Krieg scharf kritisiert."
-    }
-   },
-   {
-    "time": "2026-12-14T18:19:38+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/14/avrupa-merkez-bankasi-yeni-euro-banknotlarini-tanitti-rivers-and-birds-serisi",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Merkez Bankası, yeni euro banknot serisi için 'nehirler ve kuşlar' temalı tasarımı seçtiğini duyurdu.",
-     "de": "Die Europäische Zentralbank hat den Entwurf „Flüsse und Vögel“ für die neue Euro-Banknotenserie ausgewählt."
-    }
-   },
-   {
-    "time": "2026-12-14T17:00:56+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-    "importance": 1,
-    "text": {
-     "tr": "İngiltere Başbakanı Burnham, Miami'deki G20 Zirvesi'nde küresel yapay zeka güvenliği standartları için Çin lideri Şi ile görüştü.",
-     "de": "Der britische Premierminister Burnham traf beim G20-Gipfel Chinas Staatschef Xi, um für weltweite KI-Sicherheitsstandards zu werben."
-    }
-   },
-   {
-    "time": "2026-12-14T16:39:27+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/france/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts",
-    "importance": 2,
-    "text": {
-     "tr": "Fransa medya denetleme kurumu Arcom, nefret kışkırtıcılığı nedeniyle haber kanalı CNews'a 650 bin avroluk rekor para cezası kesti.",
-     "de": "Die französische Medienaufsicht Arcom hat gegen den Nachrichtensender CNews Rekordstrafen von insgesamt 650.000 Euro wegen Volksverhetzung verhängt."
     }
    },
    {
@@ -160,43 +160,43 @@
   ],
   "de": [
    {
-    "time": "2026-12-14T18:30:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss",
+    "time": "2026-12-14T21:17:57+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Amazon'un yerli lideri ve çevre aktivisti Raoni Metuktire 94 yaşında hayatını kaybetti.",
+     "de": "Der brasilianische Indigenen-Anführer und Umweltschützer Raoni Metuktire ist im Alter von 94 Jahren gestorben."
+    }
+   },
+   {
+    "time": "2026-12-14T20:43:00+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Soykırım Anıt Merkezi Yad Vashem, İsrail dışındaki ilk eğitim merkezini Münih'te kuracak.",
+     "de": "Die Holocaust-Gedenkstätte Yad Vashem wird in München ihr erstes Bildungszentrum außerhalb Israels errichten."
+    }
+   },
+   {
+    "time": "2026-12-14T19:36:36+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-mainova-nimmt-neues-gaskraftwerk-in-betrieb-201773492.html",
     "importance": 1,
     "text": {
-     "tr": "Berlin'de kimliği belirsiz kişilerce Sosyal Demokrat Parti'nin bürolarına saldırılar düzenlendi, devlet güvenlik birimleri soruşturma başlattı.",
-     "de": "Unbekannte Täter haben mehrere Büros der Berliner SPD attackiert; der polizeiliche Staatsschutz hat die Ermittlungen aufgenommen."
+     "tr": "Frankfurt'ta kömür santralinin yerini alacak yeni bir doğalgaz santrali resmen faaliyete geçti.",
+     "de": "Ein neues Gaskraftwerk in Frankfurt ist offiziell in Betrieb genommen worden, um das bisherige Kohlekraftwerk zu ersetzen."
     }
    },
    {
-    "time": "2026-12-14T17:30:02+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/deutschland/article6b2016770a225cf940a817d1/bundeskanzler-regierungserklaerung-von-merz-faellt-aus-gruene-nennen-kanzler-ratlos-und-sprachlos.html",
-    "importance": 2,
-    "text": {
-     "tr": "Şansölye Merz'in Federal Meclis'teki hükümet açıklaması Avrupa düzeyindeki gelişmeler gerekçe gösterilerek iptal edildi.",
-     "de": "Bundeskanzler Friedrich Merz hat seine geplante Regierungserklärung im Bundestag mit Verweis auf aktuelle europäische Entwicklungen abgesagt."
-    }
-   },
-   {
-    "time": "2026-12-14T16:53:01+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Rusya Devlet Başkanı Putin, Ukrayna savaşında yılbaşının yanı sıra Batı'nın Noel'i döneminde de geçici ateşkesler uygulanacağını duyurdu.",
-     "de": "Präsident Putin hat im Krieg gegen die Ukraine drei Feuerpausen angekündigt, darunter eine über das westliche Weihnachten."
-    }
-   },
-   {
-    "time": "2026-12-14T16:12:30+00:00",
+    "time": "2026-12-14T19:28:42+00:00",
     "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
+    "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
     "importance": 2,
     "text": {
-     "tr": "Yunanistan'da muhalefetin dinlenmesi skandalı nedeniyle Başbakan Mitsotakis erken seçim baskısı altında kalırken, borsa da geriledi.",
-     "de": "Wegen eines Abhörskandals gerät Griechenlands Ministerpräsident Mitsotakis unter Druck, während die Athener Börse nachgibt."
+     "tr": "Merkur Özel Bankası, mevduat sigorta fonundan sağlanan 175 milyon avroluk finansal destekle kurtarıldı.",
+     "de": "Die Merkur Privatbank muss mit 175 Millionen Euro aus dem Einlagensicherungsfonds gestützt werden."
     }
    },
    {
@@ -213,6 +213,56 @@
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-14T21:17:57+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Amazon'un yerli lideri ve çevre aktivisti Raoni Metuktire 94 yaşında hayatını kaybetti.",
+     "de": "Der brasilianische Indigenen-Anführer und Umweltschützer Raoni Metuktire ist im Alter von 94 Jahren gestorben."
+    }
+   },
+   {
+    "time": "2026-12-14T20:43:00+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Soykırım Anıt Merkezi Yad Vashem, İsrail dışındaki ilk eğitim merkezini Münih'te kuracak.",
+     "de": "Die Holocaust-Gedenkstätte Yad Vashem wird in München ihr erstes Bildungszentrum außerhalb Israels errichten."
+    }
+   },
+   {
+    "time": "2026-12-14T19:36:36+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-mainova-nimmt-neues-gaskraftwerk-in-betrieb-201773492.html",
+    "importance": 1,
+    "text": {
+     "tr": "Frankfurt'ta kömür santralinin yerini alacak yeni bir doğalgaz santrali resmen faaliyete geçti.",
+     "de": "Ein neues Gaskraftwerk in Frankfurt ist offiziell in Betrieb genommen worden, um das bisherige Kohlekraftwerk zu ersetzen."
+    }
+   },
+   {
+    "time": "2026-12-14T19:28:42+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
+    "importance": 2,
+    "text": {
+     "tr": "Merkur Özel Bankası, mevduat sigorta fonundan sağlanan 175 milyon avroluk finansal destekle kurtarıldı.",
+     "de": "Die Merkur Privatbank muss mit 175 Millionen Euro aus dem Einlagensicherungsfonds gestützt werden."
+    }
+   },
+   {
+    "time": "2026-12-14T19:20:40+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b203c380a225cf940a81a54/afd-verfassungsschutz-legt-neue-belege-fuer-einstufung-als-gesichert-rechtsextremistisch-vor.html",
+    "importance": 2,
+    "text": {
+     "tr": "Anayasa Koruma Teşkilatı, aşırı sağcı AfD partisinin kesin aşırı sağcı olarak sınıflandırılması için yeni kanıtlar sundu.",
+     "de": "Das Bundesamt für Verfassungsschutz hat neue Belege zur Verteidigung der AfD-Einstufung als gesichert rechtsextremistisch vorgelegt."
+    }
+   },
    {
     "time": "2026-12-14T18:30:00+01:00",
     "source": "Der Spiegel",
@@ -425,6 +475,36 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-14T20:14:38+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+    "importance": 2,
+    "text": {
+     "tr": "Fas, İsrail'e ilk büyükelçi olarak Zineb Bentahila'yı atadı.",
+     "de": "Marokko hat Zineb Bentahila als erste Botschafterin jemals in Israel ernannt."
+    }
+   },
+   {
+    "time": "2026-12-14T19:55:41+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
+    "importance": 1,
+    "text": {
+     "tr": "Fransa'da Cannes Belediye Başkanı David Lisnard, cumhurbaşkanlığı yarışında hızla yükseliyor.",
+     "de": "Cannes-Bürgermeister David Lisnard verzeichnet bei den französischen Präsidentschaftswahlen einen starken Zuspruch."
+    }
+   },
+   {
+    "time": "2026-12-14T19:46:47+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere askeri yetkilileri, NATO ve ülkeyi olası bir Rus saldırısına karşı korumak için yeni savaş planları hazırladı.",
+     "de": "Das britische Militär hat neue Kriegspläne zur Verteidigung des Landes und der NATO vor einem russischen Angriff entwickelt."
+    }
+   },
    {
     "time": "2026-12-14T18:44:00+01:00",
     "source": "Der Spiegel",
@@ -718,6 +798,36 @@
   ],
   "tr": [
    {
+    "time": "2026-12-14T22:52:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013918/erdogan-g20-de-konustu-turkiyesiz-bir-avrupa-ekonomisi-kitanin-rekabet-gucunu-azaltir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Miami'deki G20 Zirvesi'nde konuşan Cumhurbaşkanı Erdoğan, Türkiye'nin dışlandığı bir Avrupa ekonomisinin zayıflayacağını söyledi.",
+     "de": "Präsident Erdoğan erklärte auf dem G20-Gipfel in Miami, dass eine europäische Wirtschaft ohne Türkei an Wettbewerbskraft verliere."
+    }
+   },
+   {
+    "time": "2026-12-14T20:58:21+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/iranda-yuzde-91-enflasyon-gida-yuzde-114-tahranlilar-bogusuyor",
+    "importance": 2,
+    "text": {
+     "tr": "İran'da yıllık enflasyon yüzde 91'e ulaşırken, gıda fiyatlarındaki artış yüzde 114'ü buldu.",
+     "de": "Die Inflation in Iran ist auf 91 Prozent gestiegen, wobei die Lebensmittelpreise um 114 Prozent zulegten."
+    }
+   },
+   {
+    "time": "2026-12-14T20:27:45+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/abdde-siber-saldiri-dalgasi-nasa-dahil-80-kurum-hedef-alindi",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de yaşanan büyük siber saldırı dalgasında NASA dahil 80 kurum hedef alındı.",
+     "de": "Bei einer Cyberattackenwelle in den USA wurden 80 Institutionen einschließlich der NASA ins Visier genommen."
+    }
+   },
+   {
     "time": "2026-12-14T16:42:36+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
@@ -849,6 +959,16 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-15T05:16:06+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91557",
+    "importance": 2,
+    "text": {
+     "tr": "Uluslararası ortak operasyon kapsamında, AKIRA fidye yazılımı grubuna sunucu sağlayan kilit bir şüpheli Romanya'da yakalandı.",
+     "de": "Im Rahmen einer internationalen Operation wurde in Rumänien eine Schlüsselperson festgenommen, die Server für die Ransomware-Gruppe AKIRA bereitstellte."
+    }
+   },
    {
     "time": "2026-12-15T03:01:46+09:00",
     "source": "NHK News",
@@ -1012,6 +1132,7 @@
   "https://japantoday.com/category/world/israel%27s-new-foreign-minister-says-relations-with-the-palestinians-not-a-%27zero-sum-game%271",
   "https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp",
   "https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14",
+  "https://mainichi.jp/articles/20261211/k00/00m/020/001000c",
   "https://mainichi.jp/articles/20261211/k00/00m/030/206000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/435000c",
   "https://mainichi.jp/articles/20261212/k00/00m/040/036000c",
@@ -1027,6 +1148,7 @@
   "https://mainichi.jp/articles/20261214/k00/00m/010/218000c",
   "https://mainichi.jp/articles/20261214/k00/00m/010/219000c",
   "https://mainichi.jp/articles/20261214/k00/00m/010/227000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/010/249000c",
   "https://mainichi.jp/articles/20261214/k00/00m/010/250000c",
   "https://mainichi.jp/articles/20261214/k00/00m/010/253000c",
   "https://mainichi.jp/articles/20261214/k00/00m/010/260000c",
@@ -1102,15 +1224,19 @@
   "https://news.web.nhk/newsweb/na/nd-20261214de91487",
   "https://news.web.nhk/newsweb/na/nd-20261214de91489",
   "https://news.web.nhk/newsweb/na/nd-20261214de91500",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91502",
   "https://news.web.nhk/newsweb/na/nd-20261214de91509",
+  "https://news.web.nhk/newsweb/na/nd-20261214de91517",
   "https://news.web.nhk/newsweb/na/nd-20261215de91553",
   "https://news.web.nhk/newsweb/na/nd-20261215de91554",
+  "https://news.web.nhk/newsweb/na/nd-20261215de91557",
   "https://tr.euronews.com/2026/12/14/2026-world-travel-awards-maldivler-portekiz-ve-atina-en-buyuk-odulleri-aldi",
   "https://tr.euronews.com/2026/12/14/2027-travel-value-index-ingiltereden-en-hesapli-seyahat-destinasyonlari",
   "https://tr.euronews.com/2026/12/14/24-doha-forumu-liderler-ulkeler-arasi-guveni-yeniden-insa-etmenin-yollarini-ariyor",
   "https://tr.euronews.com/2026/12/14/ab-fransanin-15-yas-altina-sosyal-medya-yasagina-onay-verdi",
   "https://tr.euronews.com/2026/12/14/abd-bankalari-kredi-karti-faizi-tavanina-karsi-washington-kisitlamayi-hazirliyor",
   "https://tr.euronews.com/2026/12/14/abd-suudi-arabistan-nukleer-anlasmasi-israil-sarti-belirsizlik-yaratiyor",
+  "https://tr.euronews.com/2026/12/14/abdde-siber-saldiri-dalgasi-nasa-dahil-80-kurum-hedef-alindi",
   "https://tr.euronews.com/2026/12/14/amsterdam-paris-hatti-eurostara-rakip-govolta-tek-yonu-19-avroya-sunuyor",
   "https://tr.euronews.com/2026/12/14/antarktikanin-ross-ve-filchner-ronne-buz-sahanliklari-geri-donussuz-deniz-seviyesi-riski",
   "https://tr.euronews.com/2026/12/14/anthropic-openai-ve-xai-legislatureiqya-gore-parlamentolarda-en-cok-anilan-yapay-zeka-sirk",
@@ -1130,6 +1256,7 @@
   "https://tr.euronews.com/2026/12/14/eiffel-kulesi-kadin-personelin-uzaklastirilmasi-skandalinin-ardindan-yeni-genel-mudur-atan",
   "https://tr.euronews.com/2026/12/14/ekvador-el-nino-kaynakli-seller-nedeniyle-90-gunluk-olaganustu-hal-ilan-etti",
   "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok",
+  "https://tr.euronews.com/2026/12/14/erdogan-g20de-konustu-turkiyesiz-bir-avrupa-ekonomisi-kitanin-gucunu-azaltir",
   "https://tr.euronews.com/2026/12/14/euro-buyuk-para-birimleri-karsisinda-geriledi-borc-sorunlari-abye-yayiliyor",
   "https://tr.euronews.com/2026/12/14/euro-dolar-ve-yen-karsisinda-dusuyor-abdeki-borc-sikintilari-baskiyi-artiriyor",
   "https://tr.euronews.com/2026/12/14/eurostarin-amsterdam-paris-tekelini-govolta-kirdi-19-avroya-tren",
@@ -1138,6 +1265,7 @@
   "https://tr.euronews.com/2026/12/14/guney-kore-devlet-baskani-lee-trump-ve-kim-yeniden-gorusme-ihtiyaci-hissediyor",
   "https://tr.euronews.com/2026/12/14/hbo-max-yapay-zekayla-uretilen-uc-turk-filminin-yayin-haklarini-satin-aldi",
   "https://tr.euronews.com/2026/12/14/ingiltere-enerji-sektorune-yonelik-siber-saldiridan-rusyayi-sorumlu-tuttu",
+  "https://tr.euronews.com/2026/12/14/iranda-yuzde-91-enflasyon-gida-yuzde-114-tahranlilar-bogusuyor",
   "https://tr.euronews.com/2026/12/14/ispanyada-tip-tarihinde-bir-ilk-bebege-cift-akciger-nakli-yapildi",
   "https://tr.euronews.com/2026/12/14/israilin-gazze-saldirilarinda-1i-cocuk-en-az-7-filistinli-olduruldu",
   "https://tr.euronews.com/2026/12/14/israilin-yeni-hukumeti-netanyahu-doneminde-reddedilen-7-ekim-sorusturmasina-onay-verdi",
@@ -1194,6 +1322,7 @@
   "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
   "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
   "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+  "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro",
   "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
   "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
   "https://www.bbc.com/turkce/articles/ck24ej8drdplo",
@@ -1246,6 +1375,7 @@
   "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
   "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
   "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
+  "https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20",
   "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
   "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
   "https://www.euronews.com/2026/12/14/uzbekistan-seeks-closer-us-ties-and-eyes-new-routes-to-europe-ahead-of-g20",
@@ -1391,14 +1521,20 @@
   "https://www.evrensel.net/haber/6013906/osmaniye-de-tup-uretim-tesisinde-patlama-4-isci-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013907/g20-liderler-zirvesi-trump-acilis-oturumunda-konustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013908/putin-g20-zirvesi-nde-konustu-dunya-bir-yol-ayriminda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013908/putin-g20-zirvesi-nde-liderlere-seslendi-dunya-bir-yol-ayriminda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013909/cin-devlet-baskani-si-cinping-den-g20-ulkelerine-ticarette-korumaciliktan-kacinma-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013910/israil-de-eisenkot-hukumeti-7-ekim-devlet-sorusturma-komisyonu-kurdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013911/kulturpark-platformu-basmane-arazisinde-hukuksuz-adimlardan-geri-donulmeli?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013912/hatay-da-kadinlardan-afganistanli-ve-suriyeli-kadinlarla-dayanisma-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013913/besiktas-gaziantep-fk-yi-deplasmanda-3-1-maglup-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013915/vesuvius-ta-19-isci-isten-cikarildi-direnis-suruyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013917/besiktas-ta-hyeon-gyu-oh-son-iki-lig-macinda-dort-gol-atti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013918/erdogan-g20-de-konustu-turkiyesiz-bir-avrupa-ekonomisi-kitanin-rekabet-gucunu-azaltir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013919/mohamed-salah-sakatliginin-tedavisi-icin-ingiltere-ye-gidiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/unser-weinexperte-verraet-seine-zehn-weine-des-jahres-201763152.html",
   "https://www.faz.net/aktuell/besser-leben/stil/sebastian-stroebel-wird-50-der-bergretter-ueber-rollen-berge-und-seinen-namen-201762760.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/grigori-rasputin-wie-ein-wandermoench-das-zarenreich-erschuetterte-accg-201280772.html",
+  "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/kodak-amerikas-schoenste-heile-welt-bilder-im-xxl-format-201698255.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/rasputin-als-ein-wandermoench-zum-maechtigsten-einfluesterer-russlands-wurde-accg-201280772.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/friedrichs-nebelmeer-gemaelde-ist-es-wirklich-von-ihm-accg-201773516.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/le-pens-mittelmeerunion-kojeves-lateinisches-imperium-201772424.html",
@@ -1414,11 +1550,14 @@
   "https://www.faz.net/aktuell/finanzen/ezb-praesidentin-christine-lagarde-praesentiert-neue-banknoten-voegel-zieren-kuenftig-neue-euro-geldscheine-201775712.html",
   "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
   "https://www.faz.net/aktuell/finanzen/ipo-bilanz-2026-da-muss-mehr-gehen-als-ein-knappes-dutzend-201774561.html",
+  "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
+  "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-stuetzung-klumpenrisiko-bautraegergeschaeft-wird-zum-verhaengnis-201774360.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/welches-organ-ein-eigenes-buch-verdient-haette-accg-201339878.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mordanschlag-in-duesseldorf-zwoelf-jahre-haft-im-bandenkrieg-201774682.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/anna-maria-ferchichi-familienkrach-kurz-vor-weihnachten-accg-201773597.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/gibraltar-regierungschef-tanzt-in-ruhestand-accg-201773791.html",
+  "https://www.faz.net/aktuell/gesellschaft/menschen/raoni-metuktire-brasilianischer-indigenen-anfuehrer-und-umweltaktivist-gestorben-201775952.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/dwd-warnt-weiter-vor-glaette-accg-201773314.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/mehrere-verletzte-bei-unfall-mit-reisebus-auf-a24-bei-hagenow-accg-201770968.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/mindestens-61-tote-bei-erdbeben-im-nordwesten-chinas-accg-201772754.html",
@@ -1448,6 +1587,7 @@
   "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-schlaegt-ivanka-als-un-botschafterin-vor-i-faz-19444916.html",
   "https://www.faz.net/aktuell/reise/bei-den-rentieren-am-polarkreis-die-wahrheit-ueber-rudolph-201733631.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/fehlinvestition-oder-zukunft-frankfurt-nimmt-neues-gaskraftwerk-in-betrieb-accg-201753966.html",
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-mainova-nimmt-neues-gaskraftwerk-in-betrieb-201773492.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-weiter-verbotszone-fuer-feuerwerk-an-silvester-aus-201773617.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-uni-reform-zurueckgezogen-schlappe-fuer-den-praesidenten-201770834.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-zoo-bekommt-fernwaermeanschluss-baustellen-bis-mindestens-2029-accg-201767321.html",
@@ -1478,6 +1618,7 @@
   "https://www.faz.net/aktuell/sport/mehr-sport/handball-em-den-spielplan-finden-die-dhb-frauen-absolut-asozial-accg-201773213.html",
   "https://www.faz.net/aktuell/sport/sportpolitik/eu-sanktionen-gegen-russland-markus-soeder-ueber-muenchens-olympia-chance-201775698.html",
   "https://www.faz.net/aktuell/sport/wintersport/ehc-red-bull-muenchen-auf-del-rekordkurs-was-macht-oliver-david-anders-accg-201774363.html",
+  "https://www.faz.net/aktuell/sport/wintersport/frankreichs-biathlon-boom-wie-le-grand-bornand-zur-talentschmiede-wurde-201771037.html",
   "https://www.faz.net/aktuell/technik-motor/oben-wird-s-stuermisch-erste-fahrt-mit-dem-dacia-striker-201734571.html",
   "https://www.faz.net/aktuell/technik-motor/technik/suedamerika-jetzt-im-miniatur-wunderland-in-hamburg-accg-201754743.html",
   "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/die-teuersten-fahrten-der-republik-wie-das-gesundheitssystem-milliarden-sparen-koennte-accg-201755818.html",
@@ -1503,6 +1644,7 @@
   "https://www.faz.net/video/dutzende-tote-bei-erdbeben-201773501.html",
   "https://www.faz.net/video/merz-bittet-xi-seinen-einfluss-auf-moskau-geltend-zu-machen-201773760.html",
   "https://www.faz.net/video/serbien-verschaerft-sicherheitsvorkehrungen-fuer-ruestungsfirmen-201773418.html",
+  "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
   "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
   "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
   "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
@@ -1517,6 +1659,7 @@
   "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
   "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
   "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+  "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
   "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
   "https://www.france24.com/en/tv-shows/arts24/20261214-wamen-and-c%C3%A9line-dessberg-on-their-multicultural-musical-identities",
   "https://www.france24.com/en/tv-shows/business/20261214-ai-and-quantum-computing-is-the-encryption-protecting-our-digital-lives-under-threat",
@@ -1524,6 +1667,7 @@
   "https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm",
   "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
   "https://www.france24.com/en/tv-shows/sports/20261214-ligue-1-marseille-defeat-lyon-and-solidify-their-second-place-standing",
+  "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
   "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
   "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
   "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
@@ -1630,6 +1774,7 @@
   "https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss",
   "https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss",
   "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+  "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
   "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
   "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
   "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
@@ -1650,6 +1795,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
   "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+  "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
   "https://www.tagesschau.de/inland/regional/berlin/berlin-hackerangriff-senatskanzlei-100.html",
   "https://www.tagesschau.de/inland/regional/berlin/rigaer94-in-berlin-raeumung-100.html",
   "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
@@ -1684,8 +1830,10 @@
   "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
   "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
   "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
+  "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
   "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
   "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
+  "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
   "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
   "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
   "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
@@ -1743,6 +1891,7 @@
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-putin-nennt-neue-forderung-fuer-ende-des-ukraine-kriegs-merz-er-hoert-nicht-zu-liveticker.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-putin-verurteilt-westliche-sanktionen-trump-fordert-ende-des-laecherlichen-ukraine-kriegs-liveticker.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-russland-kuendigt-waffenruhe-an-merz-will-ein-thema-sehr-klar-ansprechen-liveticker.html",
+  "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-wenn-ich-darf-merz-wendet-sich-direkt-an-russlands-aussenminister-lawrow-liveticker.html",
   "https://www.welt.de/politik/ausland/plus6b1758a45f60270cb3822394/frankreich-david-lisnard-der-radikale-der-aus-dem-nichts-kam.html",
   "https://www.welt.de/politik/ausland/plus6b19226701f97a0f173cc8f0/russlands-neuer-kurs-wie-putin-die-konfrontation-mit-der-nato-in-die-arktis-traegt.html",
   "https://www.welt.de/politik/ausland/plus6b195b9fc5abb272d628f0a7/gegen-russlands-killer-drohnen-drohnen-dome-ueber-kiew-so-funktioniert-die-neue-abwehrkuppel.html",
@@ -1765,6 +1914,8 @@
   "https://www.welt.de/politik/deutschland/article6b1ffc400a225cf940a814ac/berlin-absolut-inakzeptabel-angriffe-auf-spd-bueros-vor-raeumung-von-besetztem-haus.html",
   "https://www.welt.de/politik/deutschland/article6b2002273ac23b09761a4c46/spd-frauen-fordern-weibliche-doppelspitze-mit-manuela-schwesig.html",
   "https://www.welt.de/politik/deutschland/article6b2016770a225cf940a817d1/bundeskanzler-regierungserklaerung-von-merz-faellt-aus-gruene-nennen-kanzler-ratlos-und-sprachlos.html",
+  "https://www.welt.de/politik/deutschland/article6b203742f68742fe093ef339/wehrdienst-inklusive-griff-an-die-eier-pistorius-wirbt-fuer-musterungszentren-der-bundeswehr.html",
+  "https://www.welt.de/politik/deutschland/article6b203c380a225cf940a81a54/afd-verfassungsschutz-legt-neue-belege-fuer-einstufung-als-gesichert-rechtsextremistisch-vor.html",
   "https://www.welt.de/politik/deutschland/plus6b12d6e95dd56e60f2c8d5b1/staatliche-foerderungen-wie-steuergeld-an-polizei-gegner-klima-klaeger-und-linke-denkfabriken-fliesst.html",
   "https://www.welt.de/politik/deutschland/plus6b1bb807dada07c247d81477/erfolgreiche-klage-wenn-die-deutsche-umwelthilfe-die-einzige-gruen-gefuehrte-regierung-beim-klimaschutz-vorfuehrt.html",
   "https://www.welt.de/politik/deutschland/plus6b1fa2af8324fcf23b743d64/siegmunds-wichtigster-mann-als-der-heutige-staatskanzlei-chef-vom-widerstand-gegen-dieses-verbrecherische-system-schrieb.html",
