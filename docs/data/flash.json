@@ -1,8 +1,18 @@
 {
  "since": "2026-12-14T05:15+01:00",
- "updatedAt": "2026-12-14T15:24+01:00",
+ "updatedAt": "2026-12-14T16:24+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-14T23:46:09+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261214/k00/00m/040/275000c",
+    "importance": 1,
+    "text": {
+     "tr": "Uluslararası bir operasyon kapsamında, fidye yazılımı gruplarına müzakere sunucusu sağlayan bir hizmet yöneticisi gözaltına alındı.",
+     "de": "Im Rahmen internationaler Ermittlungen ist der Betreiber von Verhandlungsservern für Ransomware-Gruppen festgenommen worden."
+    }
+   },
    {
     "time": "2026-12-14T20:01:00+09:00",
     "source": "The Japan Times",
@@ -31,16 +41,6 @@
     "text": {
      "tr": "Japonya Savunma Bakanlığı, gayriresmî eğitim sırasında hayatını kaybeden kara kuvvetleri mensubu için özel soruşturma başlattı.",
      "de": "Japans Verteidigungsministerium hat eine Sonderuntersuchung zum Tod eines Soldaten während eines inoffiziellen Trainings eingeleitet."
-    }
-   },
-   {
-    "time": "2026-12-14T19:00:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
-    "importance": 2,
-    "text": {
-     "tr": "NHK anketine göre Japonya'da Takaiçi hükümetine halk desteği iki puan gerileyerek yüzde 51'e düştü.",
-     "de": "Laut einer NHK-Umfrage sank die Zustimmung zur Regierung von Japans Premierministerin Takaichi um zwei Prozentpunkte auf 51 Prozent."
     }
    },
    {
@@ -108,6 +108,16 @@
   ],
   "de": [
    {
+    "time": "2026-12-14T15:58:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Saksonya-Anhalt'ta BSW, kamu yayıncılığı devlet sözleşmelerinin feshedilmesi için AfD'nin sunduğu önergeye destek vereceğini açıkladı.",
+     "de": "In Sachsen-Anhalt hat das BSW angekündigt, den AfD-Antrag zur Kündigung der Rundfunkstaatsverträge zu unterstützen."
+    }
+   },
+   {
     "time": "2026-12-14T13:43:22+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html",
@@ -138,16 +148,6 @@
     }
    },
    {
-    "time": "2026-12-14T11:24:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "AfD'li Maximilian Krah'ın Çin adına casusluk yapmaktan hüküm giyen eski çalışanının hapis cezası kesinleşti.",
-     "de": "Die mehrjährige Haftstrafe gegen den früheren Mitarbeiter des AfD-Politikers Maximilian Krah wegen Spionage für China ist rechtskräftig."
-    }
-   },
-   {
     "time": "2026-12-14T07:01:47+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
@@ -159,6 +159,26 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-14T15:12:51+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya ordusu, Ukrayna'da Noel ve Yılbaşı tatilleri boyunca üç ayrı geçici ateşkes uygulayacağını duyurdu.",
+     "de": "Russlands Streitkräfte haben angekündigt, über die Weihnachts- und Neujahrsfeiertage in der Ukraine drei Waffenruhen einzuhalten."
+    }
+   },
+   {
+    "time": "2026-12-14T14:34:54+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+    "importance": 2,
+    "text": {
+     "tr": "Kolombiya'nın güneybatısındaki Padilla bölgesinde silahlı kişilerin düzenlediği saldırıda en az 13 kişi hayatını kaybetti.",
+     "de": "Bei einem Angriff bewaffneter Täter im Südwesten Kolumbiens sind nach Behördenangaben mindestens 13 Menschen getötet worden."
+    }
+   },
    {
     "time": "2026-12-14T14:28:00+03:00",
     "source": "Evrensel",
@@ -188,31 +208,21 @@
      "tr": "Kolombiya'da ordu birliklerine düzenlenen insansız hava aracı saldırılarında altı asker yaşamını yitirdi, dokuz asker yaralandı.",
      "de": "Bei Drohnenangriffen auf Regierungstruppen in Kolumbien sind nach Angaben der Armee mindestens sechs Soldaten getötet und neun verletzt worden."
     }
-   },
-   {
-    "time": "2026-12-14T12:36:44+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Birliği, gıda perakendecilerinin soğutma sistemlerine düzenlenen siber saldırılar sebebiyle İran merkezli bir siber birime yaptırım uyguladı.",
-     "de": "Die Europäische Union hat Sanktionen gegen eine iranische Cyber-Einheit wegen Angriffen auf Kühlanlagen europäischer Supermärkte beschlossen."
-    }
-   },
-   {
-    "time": "2026-12-14T11:36:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/sport/formel1/formel-1-ferrari-teamchef-frederic-vasseur-tritt-zurueck-a-a9516c52-d911-41ae-a348-545cae7ddf35#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Formula 1 takımı Ferrari, takım patronu Frédéric Vasseur ile yollarını ayırdığını duyurdu.",
-     "de": "Der Formel-1-Rennstall Ferrari hat die Trennung von Teamchef Frédéric Vasseur bekannt gegeben."
-    }
    }
   ]
  },
  "archive": {
   "de": [
+   {
+    "time": "2026-12-14T15:58:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Saksonya-Anhalt'ta BSW, kamu yayıncılığı devlet sözleşmelerinin feshedilmesi için AfD'nin sunduğu önergeye destek vereceğini açıkladı.",
+     "de": "In Sachsen-Anhalt hat das BSW angekündigt, den AfD-Antrag zur Kündigung der Rundfunkstaatsverträge zu unterstützen."
+    }
+   },
    {
     "time": "2026-12-14T13:43:22+01:00",
     "source": "tagesschau",
@@ -365,6 +375,26 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-14T15:12:51+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya ordusu, Ukrayna'da Noel ve Yılbaşı tatilleri boyunca üç ayrı geçici ateşkes uygulayacağını duyurdu.",
+     "de": "Russlands Streitkräfte haben angekündigt, über die Weihnachts- und Neujahrsfeiertage in der Ukraine drei Waffenruhen einzuhalten."
+    }
+   },
+   {
+    "time": "2026-12-14T14:34:54+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+    "importance": 2,
+    "text": {
+     "tr": "Kolombiya'nın güneybatısındaki Padilla bölgesinde silahlı kişilerin düzenlediği saldırıda en az 13 kişi hayatını kaybetti.",
+     "de": "Bei einem Angriff bewaffneter Täter im Südwesten Kolumbiens sind nach Behördenangaben mindestens 13 Menschen getötet worden."
+    }
+   },
    {
     "time": "2026-12-14T14:28:00+03:00",
     "source": "Evrensel",
@@ -700,6 +730,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-14T23:46:09+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261214/k00/00m/040/275000c",
+    "importance": 1,
+    "text": {
+     "tr": "Uluslararası bir operasyon kapsamında, fidye yazılımı gruplarına müzakere sunucusu sağlayan bir hizmet yöneticisi gözaltına alındı.",
+     "de": "Im Rahmen internationaler Ermittlungen ist der Betreiber von Verhandlungsservern für Ransomware-Gruppen festgenommen worden."
+    }
+   },
+   {
     "time": "2026-12-14T20:01:00+09:00",
     "source": "The Japan Times",
     "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/nonnuclear-principles-exception-unlikely/",
@@ -886,6 +926,7 @@
   "https://mainichi.jp/articles/20261214/k00/00m/040/242000c",
   "https://mainichi.jp/articles/20261214/k00/00m/040/258000c",
   "https://mainichi.jp/articles/20261214/k00/00m/040/265000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/040/275000c",
   "https://mainichi.jp/articles/20261214/k00/00m/050/070000c",
   "https://mainichi.jp/articles/20261214/k00/00m/050/139000c",
   "https://mainichi.jp/articles/20261214/k00/00m/050/197000c",
@@ -926,6 +967,7 @@
   "https://tr.euronews.com/2026/12/14/avro-dolar-sterlin-ve-yen-karsisinda-dususte-abde-borc-sorunlari-yayiliyor",
   "https://tr.euronews.com/2026/12/14/avrupa-borsalari-hafif-yukseliste-petrol-dort-ayin-diplerinden-toparlandi",
   "https://tr.euronews.com/2026/12/14/avrupanin-en-etkileyici-tren-rotalari-2027-tatilleri-icin-rehber",
+  "https://tr.euronews.com/2026/12/14/bmnin-global-limelight-odulu-david-bowie-80-dogum-gununde-onurlandirilacak",
   "https://tr.euronews.com/2026/12/14/bp-kuzey-denizi-isini-serica-energyye-satisi-icin-anlasti-334-milyar-euroya-kadar",
   "https://tr.euronews.com/2026/12/14/bp-kuzey-denizi-isini-serica-energyye-satisi-icin-anlasti-deger-334-milyar-avroya-kadar",
   "https://tr.euronews.com/2026/12/14/chp-istanbul-milletvekili-oguz-kaan-salici-genel-baskanliga-adayligini-aciklayacak",
@@ -935,6 +977,7 @@
   "https://tr.euronews.com/2026/12/14/ekvador-el-nino-kaynakli-seller-nedeniyle-90-gunluk-olaganustu-hal-ilan-etti",
   "https://tr.euronews.com/2026/12/14/euro-buyuk-para-birimleri-karsisinda-geriledi-borc-sorunlari-abye-yayiliyor",
   "https://tr.euronews.com/2026/12/14/euro-dolar-ve-yen-karsisinda-dusuyor-abdeki-borc-sikintilari-baskiyi-artiriyor",
+  "https://tr.euronews.com/2026/12/14/eyye-gore-kuresel-halka-arz-sayisi-dustu-toplanan-para-ikiye-katlandi",
   "https://tr.euronews.com/2026/12/14/glenborrodale-kalesi-sahil-malikanesi-satista-47-milyon-avro-iki-ozel-ada-ve-kayikhane",
   "https://tr.euronews.com/2026/12/14/guney-kore-devlet-baskani-lee-trump-ve-kim-yeniden-gorusme-ihtiyaci-hissediyor",
   "https://tr.euronews.com/2026/12/14/ingiltere-enerji-sektorune-yonelik-siber-saldiridan-rusyayi-sorumlu-tuttu",
@@ -951,6 +994,7 @@
   "https://tr.euronews.com/2026/12/14/meta-uygulamalarinda-kuresel-erisim-sorunu-instagram-whatsapp-facebook-coktu",
   "https://tr.euronews.com/2026/12/14/nirvananin-adsiz-kahramani-tracy-marander-kanserle-mucadele-sonrasi-61-yasinda-oldu",
   "https://tr.euronews.com/2026/12/14/openainin-gpt-63-astra-modeli-guvenlik-vurgusu-yapay-zekada-yavaslama-cagrilari",
+  "https://tr.euronews.com/2026/12/14/paris-toplu-tasimada-karton-metro-bileti-donemi-bitti",
   "https://tr.euronews.com/2026/12/14/polonyada-sira-disi-kurtarma-operasyonu-bos-dairelerin-balkonlarinda-bulunan-160-yarasa-ku",
   "https://tr.euronews.com/2026/12/14/portekizde-kasimda-elektrigin-769u-yenilenebilir-kaynaklardan",
   "https://tr.euronews.com/2026/12/14/rheinmetall-alman-ordusu-hazir-durumdaki-10-skyranger-hava-savunma-sistemini-reddetti",
@@ -962,6 +1006,7 @@
   "https://tr.euronews.com/2026/12/14/suriyeden-ingiltereye-uzanan-yolculuk-ilk-kadin-multeci-pilot-maya-ghazal",
   "https://tr.euronews.com/2026/12/14/trump-kizi-ivankayi-bm-buyukelciligi-icin-dusundu-ivanka-teklifi-reddetti",
   "https://tr.euronews.com/2026/12/14/turkiyenin-de-aralarinda-bulundugu-8-ulkeden-ortak-aciklama-israil-gazzedeki-ateskese-uyma",
+  "https://tr.euronews.com/2026/12/14/yaramaz-kopeklerin-daha-uzun-yasadigi-tespit-edildi",
   "https://tr.euronews.com/video/2026/12/14/cinin-gansu-eyaletinde-olumcul-deprem-binalar-siddetle-sallandi",
   "https://tr.euronews.com/video/2026/12/14/cinin-gansu-eyaletindeki-deprem-gansuda-37-ningxiada-iki-olu",
   "https://tr.euronews.com/video/2026/12/14/danimarkada-aziz-lucia-gunu-isikli-kano-gecidi-ve-korolarla-kutlandi",
@@ -983,6 +1028,7 @@
   "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
   "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
   "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+  "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
   "https://www.bbc.com/turkce/articles/ck62p4enn755o",
   "https://www.bbc.com/turkce/articles/ckp804zl813lo",
   "https://www.bbc.com/turkce/articles/cmx27zyjx5n7o",
@@ -998,12 +1044,16 @@
   "https://www.dw.com/de/nach-grubenunglück-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414",
   "https://www.dw.com/de/news-kompakt-us-präsident-donald-trump-lädt-zu-g20-treffen/a-80214881",
   "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903",
+  "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044",
   "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147",
+  "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269",
   "https://www.dw.com/tr/almanya-da-yoksulluk-büyüyor-18-milyon-kişi-risk-altında/a-80217621",
   "https://www.dw.com/tr/artan-küresel-gerilimler-karşısında-g20-çözüm-üretebilir-mi/a-80200800",
+  "https://www.dw.com/tr/fon-krizi-hükümetin-rakamları-mağdurların-kayıpları/a-80221142",
   "https://www.dw.com/tr/gözler-erdoğan-trump-görüşmesinde-s-400-düğümü-nasıl-çözülecek/a-80218122",
   "https://www.dw.com/tr/i̇srail-de-yeni-hükümet-7-ekim-dosyasını-açıyor/a-80212862",
   "https://www.dw.com/tr/i̇srail-yeni-hükümet-7-ekim-dosyasını-açtı-komisyon-kuruldu/a-80212862",
+  "https://www.dw.com/tr/i̇talya-da-hakim-kararları-yapay-zekaya-yazdırmaktan-yargılanıyor/a-80221133",
   "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246",
   "https://www.dw.com/tr/trump-ın-golf-kulübünde-g20-zirvesi-bilmeniz-gereken-her-şey/a-80212521",
   "https://www.dw.com/tr/volkswagen-e-hindistan-da-vergi-kaçırma-suçlaması/a-80219938",
@@ -1142,20 +1192,30 @@
   "https://www.evrensel.net/haber/6013884/gazze-de-son-24-saatte-israil-saldirilarinda-10-filistinli-hayatini-kaybetti-22-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013885/hizbullah-talepler-gormezden-gelinirse-eylemler-genisleyecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013887/kimlik-kartlari-icin-sure-uyarisi-ne-nasil-zaman-yenilenmeli?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013888/ab-den-rusya-ya-22-nci-yaptirim-paketi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013888/ab-rusya-ya-yonelik-22-yaptirim-paketinde-uzlasma-sagladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013889/beylikduzu-belediye-baskani-calik-in-avukati-tahliye-iddialarini-yalanladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013890/hatimogullari-ve-bakirhan-yarin-ahmet-turk-u-belediyede-ziyaret-edecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013891/cetin-uygur-a-ithaf-edilen-maden-ve-emek-karikatur-yarismasi-nin-odul-toreni-ve-sergi-acilisi-15-aralik-ta-yapilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013892/spot-dogal-gaz-piyasasinda-referans-fiyat-26-bin-880-lira?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013893/spot-elektrik-piyasasinda-yarin-fiyat-4-bin-500-liraya-kadar-cikacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013894/giresun-da-dere-yataginda-bir-erkege-ait-cansiz-beden-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013895/smart-solar-ve-volvac-iscileri-bakanlik-onunde-bekleyiste-sendikal-haklarimizi-istiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013896/marmara-universitesi-ring-araci-kaza-yapti-bindigimiz-ringde-canimiz-tehlikede?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/unser-weinexperte-verraet-seine-zehn-weine-des-jahres-201763152.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/grigori-rasputin-wie-ein-wandermoench-das-zarenreich-erschuetterte-accg-201280772.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/rasputin-als-ein-wandermoench-zum-maechtigsten-einfluesterer-russlands-wurde-accg-201280772.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/friedrichs-nebelmeer-gemaelde-ist-es-wirklich-von-ihm-accg-201773516.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/muslimische-influencerin-nur-el-huda-chehade-wird-bedroht-accg-201692945.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/diese-weihnachtsklassiker-laufen-im-radio-in-dauerschleife-accg-201773105.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/so-sieht-der-afd-plan-zu-oerr-aus-waehler-werden-sich-wundern-201771618.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/neue-cds-zu-advent-und-weihnachten-accg-201759626.html",
+  "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/ulrich-matthes-als-single-man-nach-isherwood-accg-201770409.html",
   "https://www.faz.net/aktuell/finanzen/das-quartalsergebnis-von-oracle-macht-ki-anleger-zu-recht-nervoes-accg-201773579.html",
   "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/welches-organ-ein-eigenes-buch-verdient-haette-accg-201339878.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mordanschlag-in-duesseldorf-zwoelf-jahre-haft-im-bandenkrieg-201774682.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/anna-maria-ferchichi-familienkrach-kurz-vor-weihnachten-accg-201773597.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/gibraltar-regierungschef-tanzt-in-ruhestand-accg-201773791.html",
   "https://www.faz.net/aktuell/gesellschaft/ungluecke/dwd-warnt-weiter-vor-glaette-accg-201773314.html",
@@ -1165,7 +1225,9 @@
   "https://www.faz.net/aktuell/politik/ausland/australien-gedenkt-der-opfer-des-attentats-am-bondi-beach-accg-201763542.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-beschliesst-nach-angriffen-auf-kuehlanlagen-sanktionen-gegen-iran-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israels-regierung-beschliesst-untersuchungsausschuss-zum-7-oktober-faz-200583539.html",
+  "https://www.faz.net/aktuell/politik/ausland/serbische-fabrik-gab-es-probleme-bei-sprengstofflagerung-201774172.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-soeder-afd-verbotsverfahren-spaltet-die-union-faz-110093143.html",
+  "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-soeder-bsw-will-mit-afd-fuer-kuendigung-der-medienstaatsvertraege-stimmen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-arbeitnehmerfluegel-fuer-heil-als-ko-parteichef-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-merz-bittet-xi-einfluss-in-moskau-zu-nehmen-faz-110683325.html",
@@ -1187,6 +1249,7 @@
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/corona-soforthilfe-in-hessen-tausende-klagen-gegen-rueckforderungen-accg-201731408.html",
   "https://www.faz.net/aktuell/rhein-main/zahl-der-weissstoerche-in-hessen-steigt-weiter-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/sport/formel-1/aston-martin-kontroverser-sponsorendeal-in-der-formel-1-beendet-accg-201773504.html",
+  "https://www.faz.net/aktuell/sport/formel-1/formel-1-rivalitaet-der-ferrari-piloten-sorgt-fuer-fred-vasseurs-aus-201774617.html",
   "https://www.faz.net/aktuell/sport/formel-1/formel-1-team-ferrari-trennt-sich-von-teamchef-vasseur-accg-201773815.html",
   "https://www.faz.net/aktuell/sport/fussball/appell-an-den-fussball-lassen-wir-die-rechtsradikalen-alleine-spielen-accg-201770918.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-muenchen-verliert-bei-tsg-hoffenheim-krise-in-bundesliga-accg-201773695.html",
@@ -1203,12 +1266,14 @@
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html",
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gta-6-mehr-krankschreibungen-bei-jungen-maennern-zum-spielstart-accg-201773275.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/bitkom-studie-fast-fuenf-jahre-fuer-ein-neues-rechenzentrum-accg-201774158.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-land-erwaegt-radweg-nach-sylt-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-merkur-bank-in-muenchen-wird-gestuetzt-faz-200452404.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/christian-klein-streicht-erneut-10-000-stellen-macht-ki-sap-ueberfluessig-accg-201765289.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/zahlreiche-stoerungen-bei-instagram-und-whatsapp-gemeldet-accg-201773104.html",
   "https://www.faz.net/aktuell/wissen/leben-gene/mikroplastik-in-der-tiefsee-unterwasserstroeme-transportieren-tonnen-plastik-accg-201774116.html",
   "https://www.faz.net/aktuell/wissen/weltraum/interstellare-raumfahrt-wie-weit-sind-wir-wirklich-von-reisen-zu-den-naechsten-sternen-entfernt-accg-201745619.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-wird-schwesigs-partner-fuer-die-wahl-zum-spd-parteivorsitz-faz-fruehdenker-201772633.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/f-a-z-podcast-kanzlerkandidat-siegmund-warum-weidel-jetzt-laecheln-uebt-201775106.html",
   "https://www.faz.net/premium/einspruch/exklusiv/ki-chatbots-im-deutschen-bundestag-accg-201774288.html",
   "https://www.faz.net/video/aussenminister-schliesst-palaestinenserstaat-auf-jahre-aus-201773396.html",
   "https://www.faz.net/video/dutzende-arbeiter-in-kohlebergwerk-eingeschlossen-201774056.html",
@@ -1218,24 +1283,32 @@
   "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
   "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
   "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+  "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
   "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
   "https://www.france24.com/en/europe/20261214-with-eu-inc-europe-wants-to-make-life-easier-for-businesses",
   "https://www.france24.com/en/france/20261214-french-pm-faces-raft-of-new-no-confidence-votes-as-he-desperately-tries-to-force-through-budget",
   "https://www.france24.com/en/france/20261214-french-pm-survives-dual-no-confidence-votes-over-proposed-budget-plan",
   "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
   "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+  "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
   "https://www.france24.com/en/tv-shows/business/20261214-ai-and-quantum-computing-is-the-encryption-protecting-our-digital-lives-under-threat",
   "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
   "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
   "https://www.france24.com/en/tv-shows/sports/20261214-ligue-1-marseille-defeat-lyon-and-solidify-their-second-place-standing",
+  "https://www.france24.com/en/video/20261214-australia-remembers-bondi-shooting-vows-to-curb-antisemitism",
   "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
   "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
   "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
   "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
   "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
+  "https://www.france24.com/en/video/20261214-rising-french-right-wing-hopeful-rallies-15-000-supporters-at-lyon-rally",
   "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+  "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions",
   "https://www.france24.com/en/video/20261214-thousands-dress-as-santa-claus-for-charity-runs-around-the-world",
   "https://www.france24.com/en/video/20261214-trump-gathers-world-leaders-in-florida-for-g20-summit-zelensky-not-invited",
+  "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+  "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
+  "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
   "https://www.japantimes.co.jp/business/2026/12/14/companies/barrick-mining-pakistan-security-hostage/",
   "https://www.japantimes.co.jp/business/2026/12/14/companies/japan-trading-firms-tepco-deal-interest/",
   "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
@@ -1243,6 +1316,7 @@
   "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
   "https://www.japantimes.co.jp/commentary/2026/12/14/japan/japans-ai-robots/",
   "https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/",
+  "https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/",
   "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
   "https://www.japantimes.co.jp/news/2026/12/14/japan/crime-legal/luffy-ringleader-ruling/",
   "https://www.japantimes.co.jp/news/2026/12/14/japan/fukushima-cat-euthanasia-drop/",
@@ -1268,6 +1342,7 @@
   "https://www.spiegel.de/ausland/grossbritannien-wirft-russland-cyberangriff-auf-energiesektor-vor-a-6051365a-0cc3-44ca-9f32-491550624c09#ref=rss",
   "https://www.spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc#ref=rss",
   "https://www.spiegel.de/ausland/kuba-vs-usa-warum-marco-rubios-weg-ins-weisse-haus-ueber-havanna-fuehren-koennte-a-0ec93d98-de67-4bf0-aacf-9327b716951b#ref=rss",
+  "https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72#ref=rss",
   "https://www.spiegel.de/ausland/ukraine-friedrich-merz-will-bei-g20-schalte-von-putin-ende-der-kampfhandlungen-fordern-a-c7887bf8-9ecd-4f98-b414-7b1a43c242c5#ref=rss",
   "https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss",
   "https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss",
@@ -1277,10 +1352,15 @@
   "https://www.spiegel.de/kultur/boris-rhein-geht-gegen-gendern-im-hessischen-rundfunk-vor-a-4ae6419f-50bf-4dcc-a291-bf2b2c4cd025#ref=rss",
   "https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte-a-ec01282f-ac4f-47b4-ba83-f3d489e4d662#ref=rss",
   "https://www.spiegel.de/kultur/musik/james-blunt-ueberraschungsauftritt-auf-berliner-weihnachtsmarkt-a-043eb848-bc92-41c9-8022-49d5f8592e27#ref=rss",
+  "https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss",
+  "https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss",
   "https://www.spiegel.de/kultur/tv/tatort-wie-gefiel-ihnen-der-dortmund-krimi-a-d9bc0ea8-4e7a-4a38-9761-5dd5315c41e3#ref=rss",
   "https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53#ref=rss",
   "https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss",
   "https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss",
+  "https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss",
   "https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9#ref=rss",
   "https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss",
   "https://www.spiegel.de/panorama/kalifornien-wie-ein-haus-an-609-ballons-in-den-himmel-schwebte-a-88c99db7-90fe-4877-bd29-10a14912614e#ref=rss",
@@ -1313,6 +1393,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+  "https://www.tagesschau.de/inland/regional/berlin/berlin-hackerangriff-senatskanzlei-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html",
   "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
   "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
@@ -1328,6 +1409,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
   "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+  "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
   "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
   "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
   "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
@@ -1340,18 +1422,24 @@
   "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
   "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
   "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+  "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
   "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
   "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
   "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
   "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+  "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales",
   "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
   "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
   "https://www.theguardian.com/us-news/2026/dec/14/journey-drummer-deen-castronovo-dies",
+  "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
   "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+  "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe",
   "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
   "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+  "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
   "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
   "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+  "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
   "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
   "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
   "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
@@ -1364,6 +1452,7 @@
   "https://www.welt.de/debatte/plus6b1a418a06dc7895683baf2b/fluechtlinge-in-deutschland-die-heimkehr-der-syrer-ist-ueberfaellig.html",
   "https://www.welt.de/debatte/plus6b1ad00202a74c0ab784853a/assistierter-suizid-die-angst-vor-dem-werther-effekt-in-den-pflegeheimen.html",
   "https://www.welt.de/debatte/plus6b1bfde78324fcf23b740579/geschlechtsidentitaet-wenn-eltern-ihr-kind-an-eine-trans-community-verlieren.html",
+  "https://www.welt.de/debatte/plus6b1fc6a33ac23b09761a4278/israels-neuer-premier-gadi-der-profi.html",
   "https://www.welt.de/debatte/plus6b1fd75a3ac23b09761a4527/social-media-revolution-die-provokative-frische-der-familie-siegmund.html",
   "https://www.welt.de/finanzen/plus6b1c26828324fcf23b740b99/untergang-oder-jahrhundertchance-die-neue-rechnung-hinter-der-bitcoin-wette.html",
   "https://www.welt.de/finanzen/plus6b1f9f108324fcf23b743d1a/die-neue-30-prozent-schwelle-warum-vermietern-jetzt-aerger-droht.html",
@@ -1377,6 +1466,7 @@
   "https://www.welt.de/politik/ausland/article6b1fb3bff68742fe093ee189/yair-lapid-man-sagt-die-wahrheit-israels-aussenminister-veroeffentlicht-3-regeln-fuer-neuen-politischen-kurs.html",
   "https://www.welt.de/politik/ausland/article6b1fb909f68742fe093ee231/israel-setzt-untersuchungskommission-zum-hamas-massaker-vom-7-oktober-ein.html",
   "https://www.welt.de/politik/ausland/article6b1fcc060a225cf940a80d2c/bruessel-eu-kommission-ueberwies-pensionen-an-tote-mitarbeiter-geld-immer-noch-nicht-komplett-zurueckgeholt.html",
+  "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-merz-wird-von-us-protokollchefin-begruesst-europaeer-wollen-putin-zur-rede-stellen-liveticker.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-russland-kuendigt-waffenruhe-an-merz-will-ein-thema-sehr-klar-ansprechen-liveticker.html",
   "https://www.welt.de/politik/ausland/plus6b19226701f97a0f173cc8f0/russlands-neuer-kurs-wie-putin-die-konfrontation-mit-der-nato-in-die-arktis-traegt.html",
   "https://www.welt.de/politik/ausland/plus6b195b9fc5abb272d628f0a7/gegen-russlands-killer-drohnen-drohnen-dome-ueber-kiew-so-funktioniert-die-neue-abwehrkuppel.html",
@@ -1384,6 +1474,7 @@
   "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/g20-ohne-putin-und-selenskyj-der-gipfel-von-miami-kommt-zu-einem-heiklen-moment-in-der-ukraine-diplomatie.html",
   "https://www.welt.de/politik/ausland/plus6b1de0f48324fcf23b742550/miami-was-beim-g-20-gipfel-fuer-die-ukraine-auf-dem-spiel-steht.html",
   "https://www.welt.de/politik/ausland/plus6b1fc7860a225cf940a80c97/ukraine-schmutzkampagnen-beschattung-drohungen-ukrainische-korruptionsjaeger-schlagen-alarm.html",
+  "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-bsw-will-afd-antrag-zur-kuendigung-der-rundfunkvertraege-zustimmen-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-dass-dieses-afdkernthema-so-dilettantisch-vorbereitet-wurde-da-muss-man-sich-fast-sorgen-machen-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/wir-reden-nicht-wir-handeln-siegmund-zieht-erste-bilanz-seiner-regierungsarbeit-und-berichtet-von-gespraech-mit-theo-mueller-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b1f689e8324fcf23b743a2e/umfrage-fast-zwei-drittel-der-deutschen-befuerworten-gemeinsame-eustreitkraefte.html",
@@ -1393,7 +1484,9 @@
   "https://www.welt.de/politik/deutschland/article6b1fbdeef68742fe093ee2e9/sicherheitslage-berlin-verbietet-drei-gefaehrdern-zugang-zu-weihnachtsmaerkten.html",
   "https://www.welt.de/politik/deutschland/article6b1fbdeef68742fe093ee2e9/sicherheitslage-berlin-verbietet-drei-mutmasslichen-islamisten-zugang-zu-weihnachtsmaerkten.html",
   "https://www.welt.de/politik/deutschland/article6b1fe74df2ae1d5916e091c1/business-jets-mit-schlafzimmer-fuer-595-millionen-euro-bundesregierung-will-sechs-neue-regierungsflieger-kaufen.html",
+  "https://www.welt.de/politik/deutschland/article6b1ffc400a225cf940a814ac/berlin-absolut-inakzeptabel-angriffe-auf-spd-bueros-vor-raeumung-von-besetztem-haus.html",
   "https://www.welt.de/politik/deutschland/plus6b12d6e95dd56e60f2c8d5b1/staatliche-foerderungen-wie-steuergeld-an-polizei-gegner-klima-klaeger-und-linke-denkfabriken-fliesst.html",
+  "https://www.welt.de/politik/deutschland/plus6b1fa2af8324fcf23b743d64/siegmunds-wichtigster-mann-als-der-heutige-staatskanzlei-chef-vom-widerstand-gegen-dieses-verbrecherische-system-schrieb.html",
   "https://www.welt.de/politik/deutschland/video6b1fa4f9f68742fe093ee024/umgang-mit-der-afd-hoert-auf-mit-diesem-polit-klamauk-mit-irgendwelchen-demonstrationen.html",
   "https://www.welt.de/politik/video6b1f8bb58b14dffe6f1526cb/roderich-kiesewetter-cdu-und-dass-frau-schwesig-nicht-weiterhin-ihre-verbindung-nach-moskau-spielen-laesst.html",
   "https://www.welt.de/politik/video6b1fd2560a225cf940a80e34/afd-umgang-wer-ein-afd-verbotsverfahren-hinterfragt-wird-sofort-in-die-ecke-der-rechtsextremisten-gestellt.html",
@@ -1408,6 +1501,7 @@
   "https://www.welt.de/vermischtes/article6b1fb3dcf2ae1d5916e0892b/harald-schmidt-besonders-das-comedy-prekariat-beim-zdf-sei-durch-ki-bedroht.html",
   "https://www.welt.de/vermischtes/article6b1fb825f68742fe093ee20b/deen-castronovo-journey-schlagzeuger-stirbt-kurz-nach-band-ausstieg.html",
   "https://www.welt.de/wirtschaft/article6b1f9f858b14dffe6f152866/sachsen-keiner-bekommt-von-mir-nur-einen-cent-firmenchef-feuert-alle-mitarbeiter-und-droht-mit-gewalt.html",
-  "https://www.welt.de/wirtschaft/plus6b1fcbd03ac23b09761a437b/konjunktur-der-teure-scheinaufschwung-der-deutschen-wirtschaft.html"
+  "https://www.welt.de/wirtschaft/plus6b1fcbd03ac23b09761a437b/konjunktur-der-teure-scheinaufschwung-der-deutschen-wirtschaft.html",
+  "https://www.welt.de/wissenschaft/article6b1fabf3f68742fe093ee0b6/aegypten-forscher-team-loest-200-jahre-alten-irrtum-um-grabkammer-von-pharao-sahure-auf.html"
  ]
 }
