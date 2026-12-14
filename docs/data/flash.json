@@ -1,6 +1,6 @@
 {
  "since": "2026-12-14T05:15+01:00",
- "updatedAt": "2026-12-14T17:24+01:00",
+ "updatedAt": "2026-12-14T18:24+01:00",
  "countries": {
   "jp": [
    {
@@ -56,6 +56,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-14T16:42:36+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye'de yüz binlerce tasarruf sahibini mağdur eden büyük fon skandalının ardından İstanbul'da protestolar düzenlendi.",
+     "de": "Nach einem schweren Fondsskandal in der Türkei, von dem Hunderttausende Anleger betroffen sind, kam es in Istanbul zu Protesten."
+    }
+   },
+   {
     "time": "2026-12-14T15:52:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013870/findikli-belediye-baskani-cervatoglu-na-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -86,16 +96,6 @@
     }
    },
    {
-    "time": "2026-12-14T10:10:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013793/erdogan-s-400-iddialarinin-ardindan-endonezya-cumhurbaskani-ile-gorustu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Cumhurbaşkanı Erdoğan, S-400 iddialarının gölgesinde G20 Zirvesi marjında Endonezya Cumhurbaşkanı Subianto ile görüştü.",
-     "de": "Präsident Erdoğan traf am Rande des G20-Gipfels den indonesischen Präsidenten Subianto nach Spekulationen über S-400-Raketen."
-    }
-   },
-   {
     "time": "2026-12-14T07:57:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013772/cin-de-58-buyuklugunde-deprem-39-olu-66-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -103,6 +103,58 @@
     "text": {
      "tr": "Çin'in Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde 39 kişi hayatını kaybetti, 66 kişi yaralandı.",
      "de": "Bei einem Erdbeben der Stärke 5,8 in der chinesischen Provinz Gansu sind mindestens 39 Menschen ums Leben gekommen."
+    }
+   }
+  ],
+  "world": [
+   {
+    "time": "2026-12-14T18:19:38+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/avrupa-merkez-bankasi-yeni-euro-banknotlarini-tanitti-rivers-and-birds-serisi",
+    "importance": 2,
+    "text": {
+     "tr": "Avrupa Merkez Bankası, yeni euro banknot serisi için 'nehirler ve kuşlar' temalı tasarımı seçtiğini duyurdu.",
+     "de": "Die Europäische Zentralbank hat den Entwurf „Flüsse und Vögel“ für die neue Euro-Banknotenserie ausgewählt."
+    }
+   },
+   {
+    "time": "2026-12-14T17:00:56+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "importance": 1,
+    "text": {
+     "tr": "İngiltere Başbakanı Burnham, Miami'deki G20 Zirvesi'nde küresel yapay zeka güvenliği standartları için Çin lideri Şi ile görüştü.",
+     "de": "Der britische Premierminister Burnham traf beim G20-Gipfel Chinas Staatschef Xi, um für weltweite KI-Sicherheitsstandards zu werben."
+    }
+   },
+   {
+    "time": "2026-12-14T16:37:59+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa'da Yeşiller Partisi, 2027 cumhurbaşkanlığı seçiminde solcu lider Jean-Luc Mélenchon'u destekleyeceğini açıkladı.",
+     "de": "Die französischen Grünen haben beschlossen, den Linkspolitiker Jean-Luc Mélenchon bei der Präsidentschaftswahl 2027 zu unterstützen."
+    }
+   },
+   {
+    "time": "2026-12-14T16:15:30+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
+    "importance": 3,
+    "text": {
+     "tr": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen depremde en az 61 kişi hayatını kaybetti.",
+     "de": "Ein Erdbeben in Chinas nordwestlicher Provinz Gansu hat mindestens 61 Menschen das Leben gekostet."
+    }
+   },
+   {
+    "time": "2026-12-14T15:12:51+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya ordusu, Ukrayna'da Noel ve Yılbaşı tatilleri boyunca üç ayrı geçici ateşkes uygulayacağını duyurdu.",
+     "de": "Russlands Streitkräfte haben angekündigt, über die Weihnachts- und Neujahrsfeiertage in der Ukraine drei Waffenruhen einzuhalten."
     }
    }
   ],
@@ -155,58 +207,6 @@
     "text": {
      "tr": "Çin'in kuzeybatısında meydana gelen depremde en az 60 kişi yaşamını yitirdi, arama kurtarma çalışmaları kar ve heyelanlar nedeniyle zorlukla ilerliyor.",
      "de": "Bei einem Erdbeben im Nordwesten Chinas starben mehr als 60 Menschen, wobei Schnee und Erdrutsche die Rettungsarbeiten erschweren."
-    }
-   }
-  ],
-  "world": [
-   {
-    "time": "2026-12-14T16:15:30+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
-    "importance": 3,
-    "text": {
-     "tr": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen depremde en az 61 kişi hayatını kaybetti.",
-     "de": "Ein Erdbeben in Chinas nordwestlicher Provinz Gansu hat mindestens 61 Menschen das Leben gekostet."
-    }
-   },
-   {
-    "time": "2026-12-14T15:12:51+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
-    "importance": 2,
-    "text": {
-     "tr": "Rusya ordusu, Ukrayna'da Noel ve Yılbaşı tatilleri boyunca üç ayrı geçici ateşkes uygulayacağını duyurdu.",
-     "de": "Russlands Streitkräfte haben angekündigt, über die Weihnachts- und Neujahrsfeiertage in der Ukraine drei Waffenruhen einzuhalten."
-    }
-   },
-   {
-    "time": "2026-12-14T14:34:54+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-    "importance": 2,
-    "text": {
-     "tr": "Kolombiya'nın güneybatısındaki Padilla bölgesinde silahlı kişilerin düzenlediği saldırıda en az 13 kişi hayatını kaybetti.",
-     "de": "Bei einem Angriff bewaffneter Täter im Südwesten Kolumbiens sind nach Behördenangaben mindestens 13 Menschen getötet worden."
-    }
-   },
-   {
-    "time": "2026-12-14T14:28:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6013856/g20-zirvesinde-cin-ab-bulusmasi-rekabet-avrupa-nin-cinsizlesmesine-yol-acmamali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Çin Devlet Başkanı Şi Cinping, AB liderlerine ticareti geliştirme ve Çin'i dışlamama çağrısında bulundu.",
-     "de": "Chinas Staatschef Xi Jinping rief EU-Spitzen beim G20-Gipfel zu engerer Handelskooperation und gegen eine Abkopplung Chinas auf."
-    }
-   },
-   {
-    "time": "2026-12-14T12:45:07+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
-    "importance": 2,
-    "text": {
-     "tr": "ABD ile Suudi Arabistan arasındaki nükleer anlaşma görüşmeleri, Washington'ın İsrail ile normalleşme şartı nedeniyle tıkandı.",
-     "de": "Die Verhandlungen über das Atomabkommen zwischen den USA und Saudi-Arabien stocken an Washingtons Forderung nach einer Anerkennung Israels."
     }
    }
   ]
@@ -405,6 +405,36 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-14T18:19:38+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/14/avrupa-merkez-bankasi-yeni-euro-banknotlarini-tanitti-rivers-and-birds-serisi",
+    "importance": 2,
+    "text": {
+     "tr": "Avrupa Merkez Bankası, yeni euro banknot serisi için 'nehirler ve kuşlar' temalı tasarımı seçtiğini duyurdu.",
+     "de": "Die Europäische Zentralbank hat den Entwurf „Flüsse und Vögel“ für die neue Euro-Banknotenserie ausgewählt."
+    }
+   },
+   {
+    "time": "2026-12-14T17:00:56+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "importance": 1,
+    "text": {
+     "tr": "İngiltere Başbakanı Burnham, Miami'deki G20 Zirvesi'nde küresel yapay zeka güvenliği standartları için Çin lideri Şi ile görüştü.",
+     "de": "Der britische Premierminister Burnham traf beim G20-Gipfel Chinas Staatschef Xi, um für weltweite KI-Sicherheitsstandards zu werben."
+    }
+   },
+   {
+    "time": "2026-12-14T16:37:59+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa'da Yeşiller Partisi, 2027 cumhurbaşkanlığı seçiminde solcu lider Jean-Luc Mélenchon'u destekleyeceğini açıkladı.",
+     "de": "Die französischen Grünen haben beschlossen, den Linkspolitiker Jean-Luc Mélenchon bei der Präsidentschaftswahl 2027 zu unterstützen."
+    }
+   },
    {
     "time": "2026-12-14T16:15:30+00:00",
     "source": "France 24",
@@ -648,6 +678,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-14T16:42:36+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye'de yüz binlerce tasarruf sahibini mağdur eden büyük fon skandalının ardından İstanbul'da protestolar düzenlendi.",
+     "de": "Nach einem schweren Fondsskandal in der Türkei, von dem Hunderttausende Anleger betroffen sind, kam es in Istanbul zu Protesten."
+    }
+   },
+   {
     "time": "2026-12-14T15:52:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6013870/findikli-belediye-baskani-cervatoglu-na-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -817,6 +857,16 @@
     "text": {
      "tr": "NHK anketine göre Japonya'da Takaiçi hükümetine halk desteği iki puan gerileyerek yüzde 51'e düştü.",
      "de": "Laut einer NHK-Umfrage sank die Zustimmung zur Regierung von Japans Premierministerin Takaichi um zwei Prozentpunkte auf 51 Prozent."
+    }
+   },
+   {
+    "time": "2026-12-14T17:17:00+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya'da çalkantılı olaylar ve sert hava koşullarının ardından yılın kanjisi 'fırtına' anlamına gelen 'Araşi' seçildi.",
+     "de": "In Japan wurde nach einem turbulenten Jahr das Schriftzeichen „Arashi“ für Sturm zum Wort des Jahres gewählt."
     }
    },
    {
@@ -1004,8 +1054,10 @@
   "https://tr.euronews.com/2026/12/14/abd-bankalari-kredi-karti-faizi-tavanina-karsi-washington-kisitlamayi-hazirliyor",
   "https://tr.euronews.com/2026/12/14/abd-suudi-arabistan-nukleer-anlasmasi-israil-sarti-belirsizlik-yaratiyor",
   "https://tr.euronews.com/2026/12/14/antarktikanin-ross-ve-filchner-ronne-buz-sahanliklari-geri-donussuz-deniz-seviyesi-riski",
+  "https://tr.euronews.com/2026/12/14/anthropic-openai-ve-xai-legislatureiqya-gore-parlamentolarda-en-cok-anilan-yapay-zeka-sirk",
   "https://tr.euronews.com/2026/12/14/avro-dolar-sterlin-ve-yen-karsisinda-dususte-abde-borc-sorunlari-yayiliyor",
   "https://tr.euronews.com/2026/12/14/avrupa-borsalari-hafif-yukseliste-petrol-dort-ayin-diplerinden-toparlandi",
+  "https://tr.euronews.com/2026/12/14/avrupa-merkez-bankasi-yeni-euro-banknotlarini-tanitti-rivers-and-birds-serisi",
   "https://tr.euronews.com/2026/12/14/avrupanin-en-etkileyici-tren-rotalari-2027-tatilleri-icin-rehber",
   "https://tr.euronews.com/2026/12/14/bmnin-global-limelight-odulu-david-bowie-80-dogum-gununde-onurlandirilacak",
   "https://tr.euronews.com/2026/12/14/bp-kuzey-denizi-isini-serica-energyye-satisi-icin-anlasti-334-milyar-euroya-kadar",
@@ -1016,6 +1068,7 @@
   "https://tr.euronews.com/2026/12/14/dunesday-frisco-king-ve-edm-ski-festivali-avrupada-bu-haftanin-one-cikanlari",
   "https://tr.euronews.com/2026/12/14/eiffel-kulesi-kadin-personelin-uzaklastirilmasi-skandalinin-ardindan-yeni-genel-mudur-atan",
   "https://tr.euronews.com/2026/12/14/ekvador-el-nino-kaynakli-seller-nedeniyle-90-gunluk-olaganustu-hal-ilan-etti",
+  "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok",
   "https://tr.euronews.com/2026/12/14/euro-buyuk-para-birimleri-karsisinda-geriledi-borc-sorunlari-abye-yayiliyor",
   "https://tr.euronews.com/2026/12/14/euro-dolar-ve-yen-karsisinda-dusuyor-abdeki-borc-sikintilari-baskiyi-artiriyor",
   "https://tr.euronews.com/2026/12/14/eurostarin-amsterdam-paris-tekelini-govolta-kirdi-19-avroya-tren",
@@ -1054,6 +1107,7 @@
   "https://tr.euronews.com/video/2026/12/14/cinin-gansu-eyaletinde-olumcul-deprem-binalar-siddetle-sallandi",
   "https://tr.euronews.com/video/2026/12/14/cinin-gansu-eyaletindeki-deprem-gansuda-37-ningxiada-iki-olu",
   "https://tr.euronews.com/video/2026/12/14/danimarkada-aziz-lucia-gunu-isikli-kano-gecidi-ve-korolarla-kutlandi",
+  "https://tr.euronews.com/video/2026/12/14/ingilterede-ikea-croydon-magazasinda-sira-disi-kapali-maraton-evsizlere-yardim",
   "https://tr.euronews.com/video/2026/12/14/kazakistanda-bagimsizligin-35-yili-astanada-at-festivali-duzenlendi",
   "https://tr.euronews.com/video/2026/12/14/miami-g20-zirvesi-oxfam-eylemcileri-karikaturlu-gosteriyle-liderleri-protesto-etti",
   "https://tr.euronews.com/video/2026/12/14/miamide-20-bin-oyuncak-ayi-rusyanin-kacirdigi-iddia-edilen-ukraynali-cocuklari-simgeliyor",
@@ -1064,6 +1118,7 @@
   "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
   "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
   "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+  "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
   "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
   "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
   "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
@@ -1071,6 +1126,7 @@
   "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o",
   "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
   "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+  "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
   "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
   "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
   "https://www.bbc.com/turkce/articles/ck24ej8drdplo",
@@ -1089,6 +1145,7 @@
   "https://www.dw.com/de/nach-grubenunglück-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414",
   "https://www.dw.com/de/news-kompakt-us-präsident-donald-trump-lädt-zu-g20-treffen/a-80214881",
   "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903",
+  "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147",
   "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044",
   "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147",
   "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269",
@@ -1111,6 +1168,7 @@
   "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
   "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
   "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+  "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
   "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
   "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
   "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
@@ -1119,9 +1177,11 @@
   "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
   "https://www.euronews.com/video/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day",
   "https://www.euronews.com/video/2026/12/14/kazakhstan-marks-35-years-of-independence-with-horse-festival-and-quidditch-show",
+  "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-evening",
   "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday",
   "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning",
   "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+  "https://www.euronews.com/video/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity",
   "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
   "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
   "https://www.evrensel.net/haber/6013767/doviz-kurlari-yeni-haftaya-yukselisle-basladi-dolar-5122-avro-5530-lirayi-asti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1251,6 +1311,9 @@
   "https://www.evrensel.net/haber/6013899/tas-yapi-nin-sahibi-emrullah-turanli-para-istedi-iddiasina-fatih-altayli-dan-sert-yanit-alcak-bir-iftira?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013900/manchester-city-nin-temyiz-durusmalari-basliyor-207-puan-silme-cezasi-ihtimali-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6013901/yeni-parti-den-yedek-parti-aciklamasi-secim-icin-alinmasi-gereken-onlemleri-aliyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013902/dem-parti-milletvekillerinden-cemevlerinin-mulkiyet-sorununa-tarim-ve-cevre-politikalarina-iliskin-elestiriler?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013905/temsa-da-uretim-ve-kar-artarken-genc-isciler-kapi-onune-konuyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013906/osmaniye-de-tup-uretim-tesisinde-patlama-4-isci-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/besser-leben/essen/unser-weinexperte-verraet-seine-zehn-weine-des-jahres-201763152.html",
   "https://www.faz.net/aktuell/besser-leben/stil/sebastian-stroebel-wird-50-der-bergretter-ueber-rollen-berge-und-seinen-namen-201762760.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/grigori-rasputin-wie-ein-wandermoench-das-zarenreich-erschuetterte-accg-201280772.html",
@@ -1261,7 +1324,9 @@
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/so-sieht-der-afd-plan-zu-oerr-aus-waehler-werden-sich-wundern-201771618.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/neue-cds-zu-advent-und-weihnachten-accg-201759626.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/ulrich-matthes-als-single-man-nach-isherwood-accg-201770409.html",
+  "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/was-sieht-man-spekakulaeres-im-japanischen-theater-201762576.html",
   "https://www.faz.net/aktuell/finanzen/das-quartalsergebnis-von-oracle-macht-ki-anleger-zu-recht-nervoes-accg-201773579.html",
+  "https://www.faz.net/aktuell/finanzen/ezb-praesidentin-christine-lagarde-praesentiert-neue-banknoten-voegel-zieren-kuenftig-neue-euro-geldscheine-201775712.html",
   "https://www.faz.net/aktuell/finanzen/fruehstartrente-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/elf-krankenkassen-senken-zum-jahreswechsel-ihre-beitragssaetze-accg-201772736.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/welches-organ-ein-eigenes-buch-verdient-haette-accg-201339878.html",
@@ -1277,11 +1342,14 @@
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-beschliesst-nach-angriffen-auf-kuehlanlagen-sanktionen-gegen-iran-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israels-regierung-beschliesst-untersuchungsausschuss-zum-7-oktober-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/serbische-fabrik-gab-es-probleme-bei-sprengstofflagerung-201774172.html",
+  "https://www.faz.net/aktuell/politik/ausland/tuerkischer-fondsskandal-450-000-anleger-betroffen-akp-unter-druck-201773524.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-soeder-afd-verbotsverfahren-spaltet-die-union-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-soeder-bsw-will-mit-afd-fuer-kuendigung-der-medienstaatsvertraege-stimmen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-spd-arbeitnehmerfluegel-fuer-heil-als-ko-parteichef-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/radtke-cdu-hat-kontakt-zu-den-wohlfahrtsverbaenden-vernachlaessigt-201775551.html",
   "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html",
+  "https://www.faz.net/aktuell/politik/ukraine/kann-der-neue-us-kongress-der-ukraine-helfen-201762395.html",
+  "https://www.faz.net/aktuell/politik/ukraine/kommentar-zu-eu-sanktionen-ein-gebot-der-selbstachtung-201774969.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-merz-bittet-xi-einfluss-in-moskau-zu-nehmen-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-mannschaften-von-allen-wettbewerben-in-eu-ausgeschlossen-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-kuendigt-waffenruhe-ueber-weihnachten-an-faz-110683325.html",
@@ -1296,10 +1364,12 @@
   "https://www.faz.net/aktuell/rhein-main/mann-in-wiesbaden-mit-schusswaffe-ueberfallen-und-bargeld-geraubt-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/bistum-mainz-katholische-kirche-muss-aufs-geld-achten-201773404.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/darmstadt-plant-haushalt-mit-fast-50-millionen-euro-defizit-accg-201767539.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/deutsche-bahn-gibt-gruenes-licht-fuer-darmstadts-rheinstrassenbruecke-201774328.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/deutsche-bahn-schliesst-sanierung-der-rechten-rheinstrecke-puenktlich-ab-201774616.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/limburg-aus-krippe-gestohlene-jesusfigur-ist-wieder-da-accg-201774706.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rechte-rheinstrecke-zugverkehr-stabil-angelaufen-201774437.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wiesbaden-kein-stadtmuseum-im-kaufhaus-stiftung-sucht-weiter-accg-201766684.html",
+  "https://www.faz.net/aktuell/rhein-main/spangenberg-moershausen-toter-bei-unfall-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/wirtschaft/corona-soforthilfe-in-hessen-tausende-klagen-gegen-rueckforderungen-accg-201731408.html",
   "https://www.faz.net/aktuell/rhein-main/zahl-der-weissstoerche-in-hessen-steigt-weiter-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/sport/formel-1/aston-martin-kontroverser-sponsorendeal-in-der-formel-1-beendet-accg-201773504.html",
@@ -1312,6 +1382,7 @@
   "https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-alfred-gislason-nominiert-deutschland-kader-accg-201774525.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/gary-anderson-bei-darts-wm-2026-in-london-kritik-an-tv-experten-accg-201774327.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/handball-em-den-spielplan-finden-die-dhb-frauen-absolut-asozial-accg-201773213.html",
+  "https://www.faz.net/aktuell/sport/sportpolitik/eu-sanktionen-gegen-russland-markus-soeder-ueber-muenchens-olympia-chance-201775698.html",
   "https://www.faz.net/aktuell/sport/wintersport/ehc-red-bull-muenchen-auf-del-rekordkurs-was-macht-oliver-david-anders-accg-201774363.html",
   "https://www.faz.net/aktuell/technik-motor/oben-wird-s-stuermisch-erste-fahrt-mit-dem-dacia-striker-201734571.html",
   "https://www.faz.net/aktuell/technik-motor/technik/suedamerika-jetzt-im-miniatur-wunderland-in-hamburg-accg-201754743.html",
@@ -1359,6 +1430,7 @@
   "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
   "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
   "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+  "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
   "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
   "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
   "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
@@ -1398,7 +1470,9 @@
   "https://www.manager-magazin.de/unternehmen/mobilitaet/autohaus-gotthard-koenig-byd-laesst-kunden-des-insolventen-haendlers-haengen-a-d8ddc568-fc9b-492f-a5b4-c0cf56b0a77c#ref=rss",
   "https://www.manager-magazin.de/unternehmen/tech/helsing-unterlagen-offenbaren-geringe-umsaetze-und-hohe-verluste-a-79f92818-218a-449a-abba-2dd243bb07b9#ref=rss",
   "https://www.spiegel.de/ausland/alice-weidel-polens-aussenminister-greift-afd-chefin-scharf-an-a-f8bf654b-1276-48aa-aa1b-25694e672668#ref=rss",
+  "https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte-a-716a171d-36d8-4789-a139-8672c4cb5293#ref=rss",
   "https://www.spiegel.de/ausland/ceuta-was-aus-den-80-000-gefluechteten-wurde-a-18521556-74e0-49b7-bf92-458dd81b1580#ref=rss",
+  "https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss",
   "https://www.spiegel.de/ausland/eu-sanktionen-gegen-russland-aussenminister-wollen-teilnahme-im-sport-beschraenken-a-8f5e7535-a71d-4aab-bed8-94bdd2fde4c3#ref=rss",
   "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss",
   "https://www.spiegel.de/ausland/grossbritannien-wirft-russland-cyberangriff-auf-energiesektor-vor-a-6051365a-0cc3-44ca-9f32-491550624c09#ref=rss",
@@ -1431,8 +1505,10 @@
   "https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter-a-ada259e0-be4b-4864-a086-9d90b04582a5#ref=rss",
   "https://www.spiegel.de/panorama/kalifornien-wie-ein-haus-an-609-ballons-in-den-himmel-schwebte-a-88c99db7-90fe-4877-bd29-10a14912614e#ref=rss",
   "https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss",
+  "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss",
   "https://www.spiegel.de/politik/deutschland/berlin-kai-wegner-gibt-fehler-im-umgang-mit-stromausfall-zu-a-7df2ac93-5a5e-49cf-9085-f737234b11e0#ref=rss",
   "https://www.spiegel.de/politik/deutschland/bundesregierung-will-sechs-neue-vip-jets-kaufen-a-dee6e439-c4a7-4e29-bb4c-0b7bf7f409a1#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-g20-gipfel-in-miami-spd-streitet-ueber-schwesigs-co-vorsitzenden-lagarde-stellt-neue-euro-scheine-vor-a-e02e5f0a-dbf4-4fb6-b7c7-a0439ace84fd#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-frauen-wuenschen-sich-erstmals-weibliche-doppelspitze-fuer-die-partei-a-c82ccc6c-46c8-43a8-b0ba-448965278808#ref=rss",
   "https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz-a-cf448063-3fbb-46df-ada8-f66737bd37e4#ref=rss",
@@ -1446,6 +1522,7 @@
   "https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss",
   "https://www.spiegel.de/wissenschaft/mensch/erkaeltung-erhoeht-heizungsluft-das-risiko-krank-zu-werden-a-d287b5bf-27d3-4305-af1c-5eb474b8ba99#ref=rss",
   "https://www.spiegel.de/wissenschaft/nachhaltiger-fisch-elf-empfehlenswerte-arten-fuer-weihnachten-a-511943d8-1732-4128-9c63-4c7ff3d9bce8#ref=rss",
+  "https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss",
   "https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss",
   "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
   "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
@@ -1460,6 +1537,7 @@
   "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
   "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-kulturpolitik-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
   "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
@@ -1509,6 +1587,7 @@
   "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe",
   "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
   "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+  "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
   "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
   "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
   "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
@@ -1544,7 +1623,9 @@
   "https://www.welt.de/politik/ausland/article6b1fcc060a225cf940a80d2c/bruessel-eu-kommission-ueberwies-pensionen-an-tote-mitarbeiter-geld-immer-noch-nicht-komplett-zurueckgeholt.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-lawrow-fehlt-bei-familienfoto-europaeer-wollen-putin-zur-rede-stellen-liveticker.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-merz-wird-von-us-protokollchefin-begruesst-europaeer-wollen-putin-zur-rede-stellen-liveticker.html",
+  "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-putin-verurteilt-westliche-sanktionen-trump-fordert-ende-des-laecherlichen-ukraine-kriegs-liveticker.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-russland-kuendigt-waffenruhe-an-merz-will-ein-thema-sehr-klar-ansprechen-liveticker.html",
+  "https://www.welt.de/politik/ausland/plus6b1758a45f60270cb3822394/frankreich-david-lisnard-der-radikale-der-aus-dem-nichts-kam.html",
   "https://www.welt.de/politik/ausland/plus6b19226701f97a0f173cc8f0/russlands-neuer-kurs-wie-putin-die-konfrontation-mit-der-nato-in-die-arktis-traegt.html",
   "https://www.welt.de/politik/ausland/plus6b195b9fc5abb272d628f0a7/gegen-russlands-killer-drohnen-drohnen-dome-ueber-kiew-so-funktioniert-die-neue-abwehrkuppel.html",
   "https://www.welt.de/politik/ausland/plus6b195b9fc5abb272d628f0a7/kuppel-gegen-angriffe-wie-sich-kiew-gegen-russlands-killer-drohnen-schuetzen-will.html",
@@ -1582,6 +1663,8 @@
   "https://www.welt.de/vermischtes/article6b1fb3dcf2ae1d5916e0892b/harald-schmidt-besonders-das-comedy-prekariat-beim-zdf-sei-durch-ki-bedroht.html",
   "https://www.welt.de/vermischtes/article6b1fb825f68742fe093ee20b/deen-castronovo-journey-schlagzeuger-stirbt-kurz-nach-band-ausstieg.html",
   "https://www.welt.de/wirtschaft/article6b1f9f858b14dffe6f152866/sachsen-keiner-bekommt-von-mir-nur-einen-cent-firmenchef-feuert-alle-mitarbeiter-und-droht-mit-gewalt.html",
+  "https://www.welt.de/wirtschaft/article6b201cb7f68742fe093ef184/neue-euro-scheine-voegel-zieren-kuenftig-geldscheine-so-sehen-die-banknoten-aus.html",
+  "https://www.welt.de/wirtschaft/plus6b1ac769cb5b5040a94f47d3/billigflieger-auf-dem-rueckzug-deutschland-entkoppelt-sich-von-europa.html",
   "https://www.welt.de/wirtschaft/plus6b1fcbd03ac23b09761a437b/konjunktur-der-teure-scheinaufschwung-der-deutschen-wirtschaft.html",
   "https://www.welt.de/wissenschaft/article6b1fabf3f68742fe093ee0b6/aegypten-forscher-team-loest-200-jahre-alten-irrtum-um-grabkammer-von-pharao-sahure-auf.html"
  ]
