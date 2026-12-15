@@ -1,8 +1,28 @@
 {
  "since": "2026-12-14T05:15+01:00",
- "updatedAt": "2026-12-15T01:24+01:00",
+ "updatedAt": "2026-12-15T02:24+01:00",
  "countries": {
   "jp": [
+   {
+    "time": "2026-12-15T10:14:25+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Tarım Bakanlığı, Afrika domuz vebası nedeniyle durdurulan İtalyan jambonu ithalatının 2027'de yeniden başlayacağını açıkladı.",
+     "de": "Das japanische Landwirtschaftsministerium hat angekündigt, dass die Importe von italienischem Rohschinken 2027 wieder aufgenommen werden sollen."
+    }
+   },
+   {
+    "time": "2026-12-15T10:07:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/15/tennis/rybakina-wta-top-player/",
+    "importance": 1,
+    "text": {
+     "tr": "Kazak tenisçi Elena Rybakina, dört turnuva zaferiyle Kadınlar Tenis Birliği tarafından yılın oyuncusu seçildi.",
+     "de": "Die kasachische Tennisspielerin Elena Rybakina wurde nach vier Turniersiegen zur WTA-Spielerin des Jahres ernannt."
+    }
+   },
    {
     "time": "2026-12-15T08:31:46+09:00",
     "source": "NHK News",
@@ -21,26 +41,6 @@
     "text": {
      "tr": "Japonya Başbakanı Takaiçi ile AB Komisyonu Başkanı von der Leyen, elektrikli araçlara yönelik teşvikler konusunda müzakere başlatmayı kararlaştırdı.",
      "de": "Japans Premierministerin Takaichi und EU-Kommissionspräsidentin von der Leyen vereinbarten Verhandlungen über europäische Subventionen für Elektrofahrzeuge."
-    }
-   },
-   {
-    "time": "2026-12-15T05:16:06+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91557",
-    "importance": 2,
-    "text": {
-     "tr": "Uluslararası ortak operasyon kapsamında, AKIRA fidye yazılımı grubuna sunucu sağlayan kilit bir şüpheli Romanya'da yakalandı.",
-     "de": "Im Rahmen einer internationalen Operation wurde in Rumänien eine Schlüsselperson festgenommen, die Server für die Ransomware-Gruppe AKIRA bereitstellte."
-    }
-   },
-   {
-    "time": "2026-12-15T03:01:46+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya Başbakanı Takaiçi, G20 Zirvesi'nde kurallara dayalı serbest ve adil uluslararası ekonomik düzenin önemini vurguladı.",
-     "de": "Japans Premierministerin Takaichi hat beim G20-Gipfel eine freie, regelbasierte internationale Wirtschaftsordnung und Stabilität im Nahen Osten angemahnt."
     }
    },
    {
@@ -128,23 +128,23 @@
     }
    },
    {
-    "time": "2026-12-14T23:54:23+00:00",
+    "time": "2026-12-15T00:55:58+00:00",
     "source": "France 24",
-    "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
+    "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
     "importance": 2,
     "text": {
-     "tr": "ABD'li bir federal yargıç, zaman aşımı süresinin dolması nedeniyle eski FBI Direktörü James Comey hakkında açılan ceza davasını düştü.",
-     "de": "Ein US-Bundesrichter hat das Strafverfahren gegen den früheren FBI-Chef James Comey wegen Ablauf der Frist abgewiesen."
+     "tr": "Avrupalı liderler Miami'deki G20 zirvesinde Rusya Devlet Başkanı Putin ile Ukrayna savaşı nedeniyle yüzleşti.",
+     "de": "Europäische Staats- und Regierungschefs haben Putin beim G20-Gipfel in Miami wegen des Ukraine-Kriegs zur Rede gestellt."
     }
    },
    {
-    "time": "2026-12-14T22:54:23+00:00",
+    "time": "2026-12-15T00:39:41+00:00",
     "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
     "importance": 1,
     "text": {
-     "tr": "Fas Kralı 6. Muhammed, İsrail ile ilişkileri güçlendirmek amacıyla Zineb Bentahila'yı ülkenin ilk büyükelçisi olarak atadı.",
-     "de": "Marokkos König Mohammed VI. ernannte Zineb Bentahila zur ersten Botschafterin des Landes in Israel, um die Beziehungen zu vertiefen."
+     "tr": "Avustralya'nın Yeni Güney Galler eyaletindeki tartışmalı Bowdens gümüş madeni projesi sağlık riskleri nedeniyle reddedildi.",
+     "de": "Das umstrittene Silberbergbauprojekt Bowdens in New South Wales wurde von der Planungskommission wegen Gesundheitsrisiken abgelehnt."
     }
    },
    {
@@ -536,6 +536,46 @@
     }
    },
    {
+    "time": "2026-12-15T00:55:58+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+    "importance": 2,
+    "text": {
+     "tr": "Avrupalı liderler Miami'deki G20 zirvesinde Rusya Devlet Başkanı Putin ile Ukrayna savaşı nedeniyle yüzleşti.",
+     "de": "Europäische Staats- und Regierungschefs haben Putin beim G20-Gipfel in Miami wegen des Ukraine-Kriegs zur Rede gestellt."
+    }
+   },
+   {
+    "time": "2026-12-15T00:39:41+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+    "importance": 1,
+    "text": {
+     "tr": "Avustralya'nın Yeni Güney Galler eyaletindeki tartışmalı Bowdens gümüş madeni projesi sağlık riskleri nedeniyle reddedildi.",
+     "de": "Das umstrittene Silberbergbauprojekt Bowdens in New South Wales wurde von der Planungskommission wegen Gesundheitsrisiken abgelehnt."
+    }
+   },
+   {
+    "time": "2026-12-15T00:34:43+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+    "importance": 1,
+    "text": {
+     "tr": "Milyarder Warren Buffett, vasiyetinde aile üyelerinin yanı sıra uzun süreli çalışanlarına da milyonlarca dolar bıraktı.",
+     "de": "Milliardär Warren Buffett hat in seinem Testament neben Familienmitgliedern auch Millionen für langjährige Mitarbeiter vorgesehen."
+    }
+   },
+   {
+    "time": "2026-12-15T00:30:51+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+    "importance": 2,
+    "text": {
+     "tr": "Kuzey Kore, ABD, Güney Kore ve Japonya arasındaki askeri iş birliği nedeniyle nükleer savunma stratejisini yenileyeceğini açıkladı.",
+     "de": "Nordkorea hat angekündigt, seine nukleare Verteidigungsstrategie als Reaktion auf die Militärkooperation zwischen den USA, Südkorea und Japan zu überarbeiten."
+    }
+   },
+   {
     "time": "2026-12-14T23:54:23+00:00",
     "source": "France 24",
     "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
@@ -874,26 +914,6 @@
      "tr": "Somali'nin ulusal hava yolu şirketi 35 yıllık aranın ardından yeniden uçuşlara başladı.",
      "de": "Somalias nationale Fluggesellschaft hat nach 35 Jahren ihren regulären Flugbetrieb wieder aufgenommen."
     }
-   },
-   {
-    "time": "2026-12-14T05:00:25+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-    "importance": 2,
-    "text": {
-     "tr": "Yemen'deki bir gözaltı merkezine düzenlenen ve en az 57 kişinin öldüğü Suudi hava saldırısında İngiltere yapımı mühimmat kullanıldı.",
-     "de": "Bei einem tödlichen saudi-arabischen Luftangriff auf ein Lager in Jemen wurde offenbar in Großbritannien hergestellte Munition eingesetzt."
-    }
-   },
-   {
-    "time": "2026-12-14T04:19:49+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-    "importance": 2,
-    "text": {
-     "tr": "Sidney'de, geçen yıl düzenlenen Bondi terör saldırısında hayatını kaybedenler anma törenleriyle hatırlanıyor.",
-     "de": "In Sydney wird mit Gedenkveranstaltungen der Opfer des Terroranschlags von Bondi vor einem Jahr gedacht."
-    }
    }
   ],
   "tr": [
@@ -1109,6 +1129,26 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-15T10:14:25+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Tarım Bakanlığı, Afrika domuz vebası nedeniyle durdurulan İtalyan jambonu ithalatının 2027'de yeniden başlayacağını açıkladı.",
+     "de": "Das japanische Landwirtschaftsministerium hat angekündigt, dass die Importe von italienischem Rohschinken 2027 wieder aufgenommen werden sollen."
+    }
+   },
+   {
+    "time": "2026-12-15T10:07:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/15/tennis/rybakina-wta-top-player/",
+    "importance": 1,
+    "text": {
+     "tr": "Kazak tenisçi Elena Rybakina, dört turnuva zaferiyle Kadınlar Tenis Birliği tarafından yılın oyuncusu seçildi.",
+     "de": "Die kasachische Tennisspielerin Elena Rybakina wurde nach vier Turniersiegen zur WTA-Spielerin des Jahres ernannt."
+    }
+   },
    {
     "time": "2026-12-15T08:31:46+09:00",
     "source": "NHK News",
@@ -1339,6 +1379,10 @@
   "https://japantoday.com/category/world/israel%27s-new-foreign-minister-says-relations-with-the-palestinians-not-a-%27zero-sum-game%271",
   "https://japantoday.com/category/world/judge-blocks-trump%E2%80%99s-dc-golf-course-redo-in-latest-setback-for-the-president%E2%80%99s-washington-revamp",
   "https://japantoday.com/category/world/strong-earthquake-hits-china%27s-gansu-province-killing-at-least-14",
+  "https://mainichi.jp/articles/20261209/k00/00m/010/235000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/010/252000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/010/256000c",
+  "https://mainichi.jp/articles/20261209/k00/00m/010/261000c",
   "https://mainichi.jp/articles/20261211/k00/00m/020/001000c",
   "https://mainichi.jp/articles/20261211/k00/00m/030/206000c",
   "https://mainichi.jp/articles/20261211/k00/00m/200/435000c",
@@ -1418,6 +1462,7 @@
   "https://mainichi.jp/articles/20261214/k00/00m/200/274000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/024000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/028000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/310/038000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/042000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/045000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/051000c",
@@ -1426,11 +1471,14 @@
   "https://mainichi.jp/articles/20261214/k00/00m/310/187000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/225000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/270000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/310/273000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/278000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/279000c",
+  "https://mainichi.jp/articles/20261214/k00/00m/310/289000c",
   "https://mainichi.jp/articles/20261214/k00/00m/310/291000c",
   "https://mainichi.jp/articles/20261215/k00/00m/010/020000c",
   "https://mainichi.jp/articles/20261215/k00/00m/010/025000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/010/045000c",
   "https://mainichi.jp/articles/20261215/k00/00m/020/022000c",
   "https://mainichi.jp/articles/20261215/k00/00m/020/023000c",
   "https://mainichi.jp/articles/20261215/k00/00m/030/003000c",
@@ -1443,6 +1491,7 @@
   "https://mainichi.jp/articles/20261215/k00/00m/030/015000c",
   "https://mainichi.jp/articles/20261215/k00/00m/030/019000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/001000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/040/028000c",
   "https://news.web.nhk/newsweb/na/nd-20261213de90971",
   "https://news.web.nhk/newsweb/na/nd-20261214de91070",
   "https://news.web.nhk/newsweb/na/nd-20261214de91071",
@@ -1474,6 +1523,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261215de91569",
   "https://news.web.nhk/newsweb/na/nd-20261215de91576",
   "https://news.web.nhk/newsweb/na/nd-20261215de91578",
+  "https://news.web.nhk/newsweb/na/nd-20261215de91595",
   "https://tr.euronews.com/2026/12/14/2026-world-travel-awards-maldivler-portekiz-ve-atina-en-buyuk-odulleri-aldi",
   "https://tr.euronews.com/2026/12/14/2027-travel-value-index-ingiltereden-en-hesapli-seyahat-destinasyonlari",
   "https://tr.euronews.com/2026/12/14/24-doha-forumu-liderler-ulkeler-arasi-guveni-yeniden-insa-etmenin-yollarini-ariyor",
@@ -1551,22 +1601,27 @@
   "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
   "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
   "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+  "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo",
   "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
   "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
   "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
   "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
   "https://www.bbc.co.uk/news/articles/cm702ly4n49eo",
   "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+  "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo",
   "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
   "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+  "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
   "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
   "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o",
   "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+  "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
   "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
   "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
   "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
   "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
   "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro",
+  "https://www.bbc.co.uk/news/videos/c9143dddyrlno",
   "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
   "https://www.bbc.co.uk/news/videos/cw8084m18ry3o",
   "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
@@ -1920,7 +1975,9 @@
   "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
   "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
   "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
+  "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
   "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+  "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
   "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
   "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
   "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
@@ -1965,6 +2022,7 @@
   "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
   "https://www.japantimes.co.jp/business/2026/12/14/oasis-sues-nidec-former-executives/",
   "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
+  "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/",
   "https://www.japantimes.co.jp/commentary/2026/12/14/japan/japans-ai-robots/",
   "https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/",
   "https://www.japantimes.co.jp/commentary/2026/12/14/world/free-shipping-claimed-biggest-victims/",
@@ -1983,11 +2041,15 @@
   "https://www.japantimes.co.jp/news/2026/12/14/japan/society/aichi-festival-floats/",
   "https://www.japantimes.co.jp/news/2026/12/14/japan/society/global-city-rankings-mori-foundation/",
   "https://www.japantimes.co.jp/news/2026/12/14/japan/society/osaka-pastor-ashes-arson-suspect/",
+  "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/koizumi-sdf-special-defense-inspection/",
+  "https://www.japantimes.co.jp/news/2026/12/15/world/politics/eisenkot-oct-7-probe-netanyahu/",
   "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-leaders-ai-trump-rebrand/",
+  "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
   "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/aston-martin-drone-mak/",
   "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/eagles-players-back-sirianni/",
   "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/japan-figure-skating-future/",
   "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/vonn-surgery-eyelid-cancer-cells/",
+  "https://www.japantimes.co.jp/sports/2026/12/15/tennis/rybakina-wta-top-player/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/autohaus-gotthard-koenig-byd-laesst-kunden-des-insolventen-haendlers-haengen-a-d8ddc568-fc9b-492f-a5b4-c0cf56b0a77c#ref=rss",
   "https://www.manager-magazin.de/unternehmen/tech/helsing-unterlagen-offenbaren-geringe-umsaetze-und-hohe-verluste-a-79f92818-218a-449a-abba-2dd243bb07b9#ref=rss",
   "https://www.spiegel.de/ausland/alice-weidel-polens-aussenminister-greift-afd-chefin-scharf-an-a-f8bf654b-1276-48aa-aa1b-25694e672668#ref=rss",
@@ -2013,6 +2075,7 @@
   "https://www.spiegel.de/kultur/boris-rhein-geht-gegen-gendern-im-hessischen-rundfunk-vor-a-4ae6419f-50bf-4dcc-a291-bf2b2c4cd025#ref=rss",
   "https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte-a-ec01282f-ac4f-47b4-ba83-f3d489e4d662#ref=rss",
   "https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss",
+  "https://www.spiegel.de/kultur/kino/herr-der-ringe-die-jagd-nach-gollum-erster-trailer-zeigt-gandalf-und-frodo-in-mittelerde-a-0310bae2-250b-4850-9091-6f476db5f35e#ref=rss",
   "https://www.spiegel.de/kultur/musik/james-blunt-ueberraschungsauftritt-auf-berliner-weihnachtsmarkt-a-043eb848-bc92-41c9-8022-49d5f8592e27#ref=rss",
   "https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss",
   "https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss",
@@ -2057,6 +2120,7 @@
   "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
   "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
   "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+  "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
   "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
   "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
   "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
@@ -2094,6 +2158,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
   "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
   "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
@@ -2105,6 +2170,7 @@
   "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
   "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
   "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+  "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
   "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
   "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
   "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
@@ -2141,6 +2207,7 @@
   "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
   "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
   "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
+  "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
   "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
   "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
   "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
