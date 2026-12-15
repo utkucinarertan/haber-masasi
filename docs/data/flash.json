@@ -1,8 +1,18 @@
 {
  "since": "2026-12-15T05:15+01:00",
- "updatedAt": "2026-12-15T05:27+01:00",
+ "updatedAt": "2026-12-15T06:28+01:00",
  "countries": {
   "de": [
+   {
+    "time": "2026-12-15T04:26:41+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html",
+    "importance": 2,
+    "text": {
+     "tr": "Berlin polisi, sol grupların sembolü Rigaer Caddesi 94 numaradaki işgal altındaki binada kısmi tahliye operasyonu başlattı.",
+     "de": "Die Berliner Polizei bereitet die Teilräumung des von Linksextremen besetzten Gebäudekomplexes in der Rigaer Straße vor."
+    }
+   },
    {
     "time": "2026-12-15T04:16:06+00:00",
     "source": "FAZ Nachrichten",
@@ -14,9 +24,61 @@
     }
    }
   ],
-  "jp": [],
-  "tr": [],
+  "jp": [
+   {
+    "time": "2026-12-15T14:20:08+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261215/k00/00m/020/112000c",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Parlamentosu, 1989'da yürürlüğe giren tüketim vergisinde ülke tarihindeki ilk indirimi öngören yasayı onayladı.",
+     "de": "Japans Parlament hat die erste Senkung der seit 1989 geltenden Verbrauchssteuer beschlossen."
+    }
+   },
+   {
+    "time": "2026-12-15T14:20:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya, ABD ve Avrupa makamları Akira fidye yazılımı çetesine yönelik ortak operasyonla 3 milyon dolarlık kripto paraya el koydu.",
+     "de": "Ermittler aus Japan, den USA und Europa haben bei einem Schlag gegen die Akira-Ransomware-Gruppe drei Millionen Dollar beschlagnahmt."
+    }
+   },
+   {
+    "time": "2026-12-15T13:48:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91764",
+    "importance": 2,
+    "text": {
+     "tr": "Japon hükümeti, güvenlik belgeleri kapsamında nükleer denizaltı tedarikinin değerlendirilip karara bağlanacağını açıkladı.",
+     "de": "Die japanische Regierung will im Rahmen der neuen Sicherheitsdokumente über die Anschaffung von Atom-U-Booten entscheiden."
+    }
+   }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-15T07:49:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013940/asgari-ucret-tespit-komisyonu-bugun-ikinci-kez-toplaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Asgari Ücret Tespit Komisyonu, 2027 yılı asgari ücretini belirleme çalışmaları kapsamında ikinci toplantısını gerçekleştirdi.",
+     "de": "Die türkische Mindestlohnkommission ist zu ihrer zweiten Verhandlungsrunde über das Gehaltsniveau für 2027 zusammengetreten."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-12-15T06:00:39+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'in kuzeybatısındaki deprem sonrası evsiz kalan binlerce kişi sıfırın altındaki dondurucu havada çadırlarda yaşam mücadelesi veriyor.",
+     "de": "Nach dem schweren Erdbeben im Nordwesten Chinas sind Tausende Überlebende bei Minustemperaturen auf Nothilfe angewiesen."
+    }
+   },
    {
     "time": "2026-12-15T05:26:12+01:00",
     "source": "Euronews",
@@ -42,6 +104,16 @@
  "archive": {
   "de": [
    {
+    "time": "2026-12-15T04:26:41+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html",
+    "importance": 2,
+    "text": {
+     "tr": "Berlin polisi, sol grupların sembolü Rigaer Caddesi 94 numaradaki işgal altındaki binada kısmi tahliye operasyonu başlattı.",
+     "de": "Die Berliner Polizei bereitet die Teilräumung des von Linksextremen besetzten Gebäudekomplexes in der Rigaer Straße vor."
+    }
+   },
+   {
     "time": "2026-12-15T04:16:06+00:00",
     "source": "FAZ Nachrichten",
     "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/tierversuche-in-deutschland-bfr-meldet-rueckgang-um-acht-prozent-accg-201776300.html",
@@ -53,6 +125,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-15T06:00:39+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+    "importance": 2,
+    "text": {
+     "tr": "Çin'in kuzeybatısındaki deprem sonrası evsiz kalan binlerce kişi sıfırın altındaki dondurucu havada çadırlarda yaşam mücadelesi veriyor.",
+     "de": "Nach dem schweren Erdbeben im Nordwesten Chinas sind Tausende Überlebende bei Minustemperaturen auf Nothilfe angewiesen."
+    }
+   },
    {
     "time": "2026-12-15T05:26:12+01:00",
     "source": "Euronews",
@@ -73,13 +155,87 @@
      "de": "US-Präsident Trump erklärte beim G20-Gipfel zur Beendigung des Ukraine-Krieges, es gehöre immer die Anstrengung beider Seiten dazu."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-15T07:49:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6013940/asgari-ucret-tespit-komisyonu-bugun-ikinci-kez-toplaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Asgari Ücret Tespit Komisyonu, 2027 yılı asgari ücretini belirleme çalışmaları kapsamında ikinci toplantısını gerçekleştirdi.",
+     "de": "Die türkische Mindestlohnkommission ist zu ihrer zweiten Verhandlungsrunde über das Gehaltsniveau für 2027 zusammengetreten."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-15T14:20:08+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261215/k00/00m/020/112000c",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Parlamentosu, 1989'da yürürlüğe giren tüketim vergisinde ülke tarihindeki ilk indirimi öngören yasayı onayladı.",
+     "de": "Japans Parlament hat die erste Senkung der seit 1989 geltenden Verbrauchssteuer beschlossen."
+    }
+   },
+   {
+    "time": "2026-12-15T14:20:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/",
+    "importance": 1,
+    "text": {
+     "tr": "Japonya, ABD ve Avrupa makamları Akira fidye yazılımı çetesine yönelik ortak operasyonla 3 milyon dolarlık kripto paraya el koydu.",
+     "de": "Ermittler aus Japan, den USA und Europa haben bei einem Schlag gegen die Akira-Ransomware-Gruppe drei Millionen Dollar beschlagnahmt."
+    }
+   },
+   {
+    "time": "2026-12-15T13:48:23+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91764",
+    "importance": 2,
+    "text": {
+     "tr": "Japon hükümeti, güvenlik belgeleri kapsamında nükleer denizaltı tedarikinin değerlendirilip karara bağlanacağını açıkladı.",
+     "de": "Die japanische Regierung will im Rahmen der neuen Sicherheitsdokumente über die Anschaffung von Atom-U-Booten entscheiden."
+    }
+   }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261215/k00/00m/020/112000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/040/102000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/040/111000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/040/118000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/310/035000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/310/100000c",
+  "https://news.web.nhk/newsweb/na/nd-20261215de91678",
   "https://news.web.nhk/newsweb/na/nd-20261215de91758",
+  "https://news.web.nhk/newsweb/na/nd-20261215de91764",
+  "https://tr.euronews.com/2026/12/15/avrupada-gida-harcamalari-isvicre-en-cok-turkiye-en-az-harciyor",
+  "https://tr.euronews.com/2026/12/15/putin-ukrayna-isgalini-inkar-etti-g20de-avrupali-liderlerden-sert-tepki",
   "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
   "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+  "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+  "https://www.evrensel.net/haber/6013938/istanbul-barajlarinda-son-durum-aciklandi-son-7-gunde-dikkat-ceken-artis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013939/altin-fiyatlari-gune-dususle-basladi-gram-ve-ceyrekte-yeni-rakamlar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6013940/asgari-ucret-tespit-komisyonu-bugun-ikinci-kez-toplaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/neue-stalin-serie-in-russland-201760391.html",
+  "https://www.faz.net/aktuell/gesellschaft/gesundheit/hilft-me-cfs-patienten-ein-30-sekunden-training-ein-sportmediziner-klaert-auf-accg-201156520.html",
+  "https://www.faz.net/aktuell/gesellschaft/ungluecke/erdbeben-in-china-tausende-kaempfen-bei-minusgraden-ums-ueberleben-accg-201776412.html",
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/anastasia-davari-hat-sich-pluenderern-in-frankfurt-entgegengestellt-accg-201772430.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/boeller-und-raketen-wo-in-hessen-feuerwerk-an-silvester-verboten-ist-accg-201773588.html",
+  "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/hildegard-mueller-kritisiert-eu-plaene-zum-verbrenner-aus-accg-201771724.html",
   "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/tierversuche-in-deutschland-bfr-meldet-rueckgang-um-acht-prozent-accg-201776300.html",
-  "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/was-steht-in-siegmunds-100-tage-programm-faz-fruehdenker-201775978.html",
+  "https://www.japantimes.co.jp/business/2026/12/15/economy/japan-business-visit-china-march/",
+  "https://www.japantimes.co.jp/news/2026/12/15/japan/crime-legal/akira-hacker-group-crackdown/",
+  "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/",
+  "https://www.japantimes.co.jp/sports/2026/12/15/soccer/don-garber-mls-legacy/",
+  "https://www.spiegel.de/kultur/hessen-kann-boris-rhein-dem-hr-das-gendersternchen-verbieten-a-e4b51b22-6e10-4b46-9037-81484a48d92f#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-bei-g20-landtagsitzung-in-sachsen-anhalt-raeumung-rigaer-strasse-94-in-berlin-a-1000833c-c4a4-4749-9ba8-d49e5dff91d9#ref=rss",
+  "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+  "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+  "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+  "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html"
  ]
 }
