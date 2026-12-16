@@ -1,6 +1,6 @@
 {
  "since": "2026-12-16T05:15+01:00",
- "updatedAt": "2026-12-16T07:34+01:00",
+ "updatedAt": "2026-12-16T08:34+01:00",
  "countries": {
   "jp": [
    {
@@ -56,6 +56,26 @@
   ],
   "world": [
    {
+    "time": "2026-12-16T07:36:17+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+    "importance": 2,
+    "text": {
+     "tr": "Hindistan'ın doğusundaki bir madende meydana gelen patlamada hayatını kaybedenlerin sayısı 18'e yükseldi.",
+     "de": "Die Zahl der Todesopfer nach einer Minenexplosion im Osten Indiens ist auf 18 gestiegen."
+    }
+   },
+   {
+    "time": "2026-12-16T07:03:28+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de kasım ayında enflasyon, yakıt ve enerji fiyatlarındaki baskılara rağmen yüzde 3,6 seviyesinde sabit kaldı.",
+     "de": "Die britische Inflation ist im November trotz des Drucks durch Energiepreise stabil bei 3,6 Prozent geblieben."
+    }
+   },
+   {
     "time": "2026-12-16T05:54:19+01:00",
     "source": "Euronews",
     "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
@@ -84,29 +104,19 @@
      "tr": "Küba yönetimi, Vatikan ile varılan anlaşma kapsamında 709 mahkumu affedeceğini duyurdu.",
      "de": "Kuba hat nach einer Vereinbarung mit dem Vatikan die Begnadigung von 709 Gefangenen angekündigt."
     }
-   },
-   {
-    "time": "2026-12-16T04:21:05+00:00",
-    "source": "Japan Today",
-    "url": "https://japantoday.com/category/world/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine",
-    "importance": 2,
-    "text": {
-     "tr": "Ukrayna ve Rusya, yürütülen esir takasının ilk aşamasında karşılıklı 500'er savaş esirini serbest bıraktı.",
-     "de": "Russland und die Ukraine haben im Rahmen eines Austauschs jeweils 500 Kriegsgefangene freigelassen."
-    }
-   },
-   {
-    "time": "2026-12-16T04:20:45+00:00",
-    "source": "Japan Today",
-    "url": "https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20",
-    "importance": 2,
-    "text": {
-     "tr": "Florida'daki G20 zirvesinde dünya liderleri, ABD Başkanı Trump ile yaşanan görüş ayrılıklarının gölgesinde bir araya geldi.",
-     "de": "Beim G20-Gipfel in Florida vertieften führende Handelspartner ihre Beziehungen trotz Differenzen mit US-Präsident Trump."
-    }
    }
   ],
   "de": [
+   {
+    "time": "2026-12-16T08:28:26+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+    "importance": 3,
+    "text": {
+     "tr": "Ukrayna'nın başkenti Kiev'e düzenlenen son Rus füze saldırılarında en az yedi kişi hayatını kaybetti.",
+     "de": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden."
+    }
+   },
    {
     "time": "2026-12-16T07:10:00+01:00",
     "source": "Der Spiegel",
@@ -140,6 +150,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-16T09:32:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014107/trump-ve-si-cinping-g20-kapsaminda-gorustu-cip-ticareti-ve-tayvan-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump ile Çin Devlet Başkanı Şi Cinping, Florida'daki G20 Zirvesi'nde çip ticareti ve Tayvan'ı görüştü.",
+     "de": "US-Präsident Donald Trump und Chinas Staatschef Xi Jinping haben sich beim G20-Gipfel in Florida über Chiptandel und Taiwan beraten."
+    }
+   },
+   {
     "time": "2026-12-16T09:16:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6014103/yilbasi-oncesi-sahte-alkollu-icki-operasyonu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -160,6 +180,16 @@
     }
    },
    {
+    "time": "2026-12-16T07:07:08+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cx5y1njedq0jo",
+    "importance": 2,
+    "text": {
+     "tr": "Adalet Bakanı Akın Gürlek, fon soruşturmaları kapsamında 679 şüphelinin bulunduğunu ve 140 kişinin tutuklu olduğunu açıkladı.",
+     "de": "Justizminister Akin Gürlek hat erklärt, dass es im Rahmen von Fondsermittlungen 679 Verdächtige und 140 Inhaftierte gibt."
+    }
+   },
+   {
     "time": "2026-12-16T06:17:33+01:00",
     "source": "Euronews Türkçe",
     "url": "https://tr.euronews.com/2026/12/16/trumpin-avrasyadaki-ulasim-projesi-genisliyor-turkiye-de-bildiriyi-imzaladi",
@@ -173,6 +203,26 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-16T07:36:17+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+    "importance": 2,
+    "text": {
+     "tr": "Hindistan'ın doğusundaki bir madende meydana gelen patlamada hayatını kaybedenlerin sayısı 18'e yükseldi.",
+     "de": "Die Zahl der Todesopfer nach einer Minenexplosion im Osten Indiens ist auf 18 gestiegen."
+    }
+   },
+   {
+    "time": "2026-12-16T07:03:28+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de kasım ayında enflasyon, yakıt ve enerji fiyatlarındaki baskılara rağmen yüzde 3,6 seviyesinde sabit kaldı.",
+     "de": "Die britische Inflation ist im November trotz des Drucks durch Energiepreise stabil bei 3,6 Prozent geblieben."
+    }
+   },
    {
     "time": "2026-12-16T05:54:19+01:00",
     "source": "Euronews",
@@ -274,9 +324,39 @@
      "tr": "Japonya'da mahkeme, haftalık dergi Shukan Shincho'daki ayrımcı köşe yazısı nedeniyle gazetecilere tazminat cezası verdi.",
      "de": "Ein japanisches Gericht verurteilte Journalisten wegen einer diskriminierenden Kolumne im Magazin Shukan Shincho zu Schadenersatz."
     }
+   },
+   {
+    "time": "2026-12-16T07:00:59+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da artan enerji maliyetleri nedeniyle kasım ayında ithalat yükselirken dış ticaret açığı 1,22 trilyon yene ulaştı.",
+     "de": "Japans Importe sind im November wegen steigender Energiekosten gestiegen, womit sich das Handelsbilanzdefizit ausgeweitet hat."
+    }
+   },
+   {
+    "time": "2026-12-16T07:00:18+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/politics/update2-takaichi-meets-trump-on-g20-fringes-explains-japan%27s-security-policy",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Başbakanı Sanae Takaichi, Miami'deki G20 Zirvesi'nde ABD Başkanı Donald Trump ile görüşerek güvenlik politikalarını anlattı.",
+     "de": "Die japanische Premierministerin Sanae Takaichi ist am Rande des G20-Gipfels in Miami mit US-Präsident Donald Trump zusammengekommen."
+    }
    }
   ],
   "de": [
+   {
+    "time": "2026-12-16T08:28:26+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+    "importance": 3,
+    "text": {
+     "tr": "Ukrayna'nın başkenti Kiev'e düzenlenen son Rus füze saldırılarında en az yedi kişi hayatını kaybetti.",
+     "de": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden."
+    }
+   },
    {
     "time": "2026-12-16T07:10:00+01:00",
     "source": "Der Spiegel",
@@ -310,6 +390,16 @@
   ],
   "tr": [
    {
+    "time": "2026-12-16T09:32:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014107/trump-ve-si-cinping-g20-kapsaminda-gorustu-cip-ticareti-ve-tayvan-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump ile Çin Devlet Başkanı Şi Cinping, Florida'daki G20 Zirvesi'nde çip ticareti ve Tayvan'ı görüştü.",
+     "de": "US-Präsident Donald Trump und Chinas Staatschef Xi Jinping haben sich beim G20-Gipfel in Florida über Chiptandel und Taiwan beraten."
+    }
+   },
+   {
     "time": "2026-12-16T09:16:00+03:00",
     "source": "Evrensel",
     "url": "https://www.evrensel.net/haber/6014103/yilbasi-oncesi-sahte-alkollu-icki-operasyonu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -330,6 +420,16 @@
     }
    },
    {
+    "time": "2026-12-16T07:07:08+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cx5y1njedq0jo",
+    "importance": 2,
+    "text": {
+     "tr": "Adalet Bakanı Akın Gürlek, fon soruşturmaları kapsamında 679 şüphelinin bulunduğunu ve 140 kişinin tutuklu olduğunu açıkladı.",
+     "de": "Justizminister Akin Gürlek hat erklärt, dass es im Rahmen von Fondsermittlungen 679 Verdächtige und 140 Inhaftierte gibt."
+    }
+   },
+   {
     "time": "2026-12-16T06:17:33+01:00",
     "source": "Euronews Türkçe",
     "url": "https://tr.euronews.com/2026/12/16/trumpin-avrasyadaki-ulasim-projesi-genisliyor-turkiye-de-bildiriyi-imzaladi",
@@ -342,18 +442,29 @@
   ]
  },
  "seen": [
+  "https://japantoday.com/category/business/japan%27s-imports-soar-as-energy-costs-rise-resulting-in-a-bigger-trade-deficit",
+  "https://japantoday.com/category/crime/80-year-old-man-receives-suspended-sentence-for-killing-100-year-old-mother",
+  "https://japantoday.com/category/national/Bodies-of-man-teenage-girl-found-in-apartment-bathroom-in-apparent-joint-suicide",
+  "https://japantoday.com/category/politics/update1-japan-china-leaders-speak-briefly-at-g20-summit-venue",
+  "https://japantoday.com/category/politics/update2-takaichi-meets-trump-on-g20-fringes-explains-japan%27s-security-policy",
   "https://japantoday.com/category/spotlight/why-are-there-so-few-trash-cans-in-japan-explains-7",
+  "https://japantoday.com/category/world/exclusive-zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war",
   "https://japantoday.com/category/world/false-testimony-fabricated-records-us-judges-call-out-ice-for-pattern-of-deception",
   "https://japantoday.com/category/world/russia%27s-lavrov-tells-g20-that-kyiv-heads-a-%27nazi-regime%27",
   "https://japantoday.com/category/world/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine",
   "https://japantoday.com/category/world/trump-administration-cites-national-security-in-asking-an-appeals-court-to-lift-blocks-on-arch",
+  "https://japantoday.com/category/world/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns",
   "https://japantoday.com/category/world/world-leaders-chart-own-course-expose-rifts-with-trump-at-g20",
+  "https://mainichi.jp/articles/20261215/k00/00m/020/120000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/020/212000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/244000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/282000c",
   "https://mainichi.jp/articles/20261216/k00/00m/010/040000c",
   "https://mainichi.jp/articles/20261216/k00/00m/010/106000c",
   "https://mainichi.jp/articles/20261216/k00/00m/030/116000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/030/134000c",
   "https://mainichi.jp/articles/20261216/k00/00m/050/111000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/100/145000c",
   "https://mainichi.jp/articles/20261216/k00/00m/310/079000c",
   "https://mainichi.jp/articles/20261216/k00/00m/310/081000c",
   "https://mainichi.jp/articles/20261216/k00/00m/310/085000c",
@@ -362,12 +473,23 @@
   "https://mainichi.jp/articles/20261216/k00/00m/310/115000c",
   "https://mainichi.jp/articles/20261216/k00/00m/310/124000c",
   "https://mainichi.jp/articles/20261216/k00/00m/310/125000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/310/135000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/310/147000c",
   "https://news.web.nhk/newsweb/na/nd-20261216de92232",
   "https://news.web.nhk/newsweb/na/nd-20261216de92349",
   "https://news.web.nhk/newsweb/na/nd-20261216de92378",
   "https://news.web.nhk/newsweb/na/nd-20261216de92382",
+  "https://news.web.nhk/newsweb/na/nd-20261216de92395",
+  "https://news.web.nhk/newsweb/na/nd-20261216de92439",
+  "https://news.web.nhk/newsweb/na/nd-20261216de92441",
+  "https://news.web.nhk/newsweb/na/nd-20261216de92448",
+  "https://tr.euronews.com/2026/12/16/abd-arjantin-ile-20-milyar-dolarlik-swap-anlasmasini-uzattigini-acikladi",
+  "https://tr.euronews.com/2026/12/16/abdde-hemsire-alex-prettiyi-vuran-sinir-devriyesi-gorevlisine-cinayet-suclamasi",
+  "https://tr.euronews.com/2026/12/16/abde-kiralar-bes-yilda-yuzde-15-artti-artislara-kim-hangi-kuralla-karar-veriyor",
+  "https://tr.euronews.com/2026/12/16/agnonedeki-grande-ndocciata-2026-20-binden-fazla-kisi-katildi",
   "https://tr.euronews.com/2026/12/16/avrupa-ilac-ajansi-bazi-asilarin-prospektusleri-2027den-itibaren-cevrimici-erisime-acilaca",
   "https://tr.euronews.com/2026/12/16/avrupanin-noel-peynirleri-iklim-degisikligi-fiyatlari-ve-kurallari-zorluyor",
+  "https://tr.euronews.com/2026/12/16/gaultmillau-turkiye-2027-odulleri-aciklandi-yilin-restorani-teruar-urla",
   "https://tr.euronews.com/2026/12/16/londrada-2027de-acilacak-yeni-oteller-ve-yeniden-acilislar",
   "https://tr.euronews.com/2026/12/16/noel-herkese-mutlu-degil-ispanyada-her-bes-yetiskinden-biri-istenmeyen-yalnizlik-yasiyor",
   "https://tr.euronews.com/2026/12/16/rusyada-mirascisi-cikmayan-kisilerin-banka-hesaplarindaki-para-butceye-aktarilacak",
@@ -375,12 +497,19 @@
   "https://tr.euronews.com/2026/12/16/trump-cin-ile-yapay-zekada-guvenlik-kurallarini-gorusmeye-acik-asiri-duzenlemeye-karsi",
   "https://tr.euronews.com/2026/12/16/trump-putin-ve-zelenskiy-bir-araya-gelip-savasi-bitirmeli",
   "https://tr.euronews.com/2026/12/16/trumpin-avrasyadaki-ulasim-projesi-genisliyor-turkiye-de-bildiriyi-imzaladi",
+  "https://tr.euronews.com/video/2026/12/16/rusyanin-son-kiev-saldirisi-otobus-duragi-vuruldu-yirmiye-kadar-kisi-yarali",
   "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
   "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+  "https://www.bbc.com/turkce/articles/c8g4670gevkko",
+  "https://www.bbc.com/turkce/articles/cx5y1njedq0jo",
+  "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650",
   "https://www.dw.com/tr/almanya-evsiz-ab-vatandaşlarını-sınır-dışı-mı-edecek/a-80221300",
+  "https://www.dw.com/tr/kreşte-bakılan-rakun-4-aylık-bebeği-öldürdü/a-80235758",
+  "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
   "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
   "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
   "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-morning",
+  "https://www.euronews.com/video/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv",
   "https://www.evrensel.net/haber/6014095/istanbul-da-uc-barajda-doluluk-yuzde-85-i-gecti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014096/istanbul-trafiginde-son-durum-hangi-noktalarda-yogunluk-artiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014097/akaryakit-fiyatlarinda-gunun-tablosu-belli-oldu-benzin-motorin-ve-lpg-ne-kadar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -391,29 +520,54 @@
   "https://www.evrensel.net/haber/6014102/tedavi-icin-ingiltere-ye-gitti-trabzonspor-da-salah-in-kaciracagi-maclar-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014103/yilbasi-oncesi-sahte-alkollu-icki-operasyonu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014104/doviz-kurlarinda-son-durum-dolar-5123-lirayi-asti-avro-ve-sterlin-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014105/demokratlardan-trump-in-kripto-sirketine-sorusturma-ve-banka-izninin-durdurulmasi-talebi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014106/agri-da-altin-madeni-faaliyetleri-basladi-arsenik-miktari-sinirin-12-13-katina-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014107/trump-ve-si-cinping-g20-kapsaminda-gorustu-cip-ticareti-ve-tayvan-gundemde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014108/uefa-konferans-ligi-6-hafta-maci-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014109/ekrem-imamoglu-sureci-degerlendirdi-barisin-gerektirdigi-demokrasi-ile-sarayin-rejimi-celisiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014110/petrol-fiyatlari-yeniden-yukseliste-brent-84-dolara-yaklasti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014111/arter-de-yilin-son-uzun-cumartesi-si-baba-zula-ile-muzik-ve-sinema?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014112/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-oyunculari-erdem-guney-ve-adnan-erdogan-gozaltinda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014113/fenerbahce-4-futbolcuyla-yollarini-ayiracak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014114/nene-icin-karar-verildi-fenerbahce-de-iki-isim-daha-yolcu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014115/dersim-de-isimlerin-teshir-edilmesiyle-ilgili-5-gozalti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014116/muhsin-ertugrul-okumalari-nda-bu-kez-bana-felsefe-yap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014117/12-yilda-3-kez-yorgun-mermiyle-vuruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/die-10-wichtigsten-sachbuecher-des-jahres-2026-accg-201764141.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/afd-verbot-warum-die-einwaende-gegen-ein-verbotsverfahren-nicht-standhalten-accg-201776915.html",
   "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/abba-musiker-benny-andersson-wird-80-jahre-alt-accg-201728077.html",
+  "https://www.faz.net/aktuell/finanzen/aktienmarkt-in-den-niederlanden-viel-licht-und-ein-schatten-an-der-boerse-amsterdam-accg-201771444.html",
   "https://www.faz.net/aktuell/finanzen/weniger-gehalt-mehr-sinn-drei-menschen-erzaehlen-vom-berufsneustart-accg-201754887.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/dank-impfung-nur-noch-halb-so-viel-gebaermutterhalskrebs-accg-201779897.html",
   "https://www.faz.net/aktuell/gesellschaft/menschen/sportmoderatorin-esther-sedlaczek-ueber-postnatale-depression-accg-201779969.html",
+  "https://www.faz.net/aktuell/politik/ausland/papst-leo-xiv-beruft-sieben-neue-kardinaele-accg-201774118.html",
+  "https://www.faz.net/aktuell/politik/ausland/terror-in-pakistan-elf-tote-nach-attacke-auf-marinestuetzpunkt-in-balochistan-accg-201780011.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-trump-spricht-selenskyj-friedenswillen-ab-und-fordert-neuwahlen-faz-110683325.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/neue-zuege-fuer-s-bahn-linien-im-westen-und-norden-von-frankfurt-accg-201777598.html",
   "https://www.faz.net/aktuell/rhein-main/kultur/die-verachtung-der-buergerlichen-mitte-oeffnet-extremisten-tuer-und-tor-accg-201774726.html",
+  "https://www.faz.net/aktuell/rhein-main/regenwolken-halten-sich-hartnaeckig-ueber-hessen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessisches-gericht-entscheidet-corona-infektion-kann-arbeitsunfall-sein-accg-201780183.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rheinland-pfalz-land-uebernimmt-gema-gebuehren-fuer-vereine-accg-201775625.html",
+  "https://www.faz.net/aktuell/sport/fussball/barca-bus-vor-pokalspiel-in-saragossa-mit-steinen-beworfen-accg-201780096.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/bunte-stickerwelt-der-fussballfans-berliner-ausstellung-kurvenkleber-accg-201769790.html",
   "https://www.faz.net/aktuell/wirtschaft/afd-in-sachsen-anhalt-warum-ihre-wirtschaftspolitik-nicht-isoliert-bewertet-werden-darf-201766797.html",
   "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/barmeniagothaer-plant-mit-mehr-ki-und-weniger-personal-accg-201777702.html",
   "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/unfruchtbarkeit-bei-maennern-neue-studien-zeigen-zusammenhang-mit-lebenserwartung-accg-201756209.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wer-wird-die-spd-an-schwesigs-seite-fuehren-faz-fruehdenker-201779465.html",
   "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
+  "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
   "https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space",
+  "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
   "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/",
   "https://www.japantimes.co.jp/business/2026/12/16/economy/boj-dec-meeting-preview/",
+  "https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/",
   "https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/",
   "https://www.japantimes.co.jp/culture/2026/12/16/tv-streaming/midnight-diner-season-six/",
   "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
   "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/science-health/bangladesh-russia-nuclear-worker-deaths/",
   "https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/",
+  "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/",
   "https://www.japantimes.co.jp/news/2026/12/16/japan/society/tofu-making-hokkaido-tourists/",
   "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
   "https://www.japantimes.co.jp/sports/2026/12/16/rikuryu-marriage/",
@@ -422,24 +576,42 @@
   "https://www.spiegel.de/gesundheit/gebaermutterhalskrebs-dank-impfung-nur-noch-halb-so-viel-faelle-a-cb82ad2a-3320-4cb2-986c-0423e03c17d9#ref=rss",
   "https://www.spiegel.de/kultur/das-ist-kein-echter-banksy-nur-ein-mit-dem-bild-einer-ratte-bespruehtes-stueck-pappe-a-d3200ea7-0a46-4540-8a15-cba0da92a15d#ref=rss",
   "https://www.spiegel.de/kultur/literatur/oh-danke-ein-buch-wie-schafft-man-es-mit-dem-langweiligsten-geschenk-der-welt-echte-begeisterung-auszuloesen-a-27ac7994-87e9-4a06-bdcc-c8200d86c56f#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/bundeswehr-generalinspekteur-carsten-breuer-fuerchtet-weitere-eskalationen-durch-russland-a-af9d9412-5d63-4457-8fed-aca1242583de#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-eu-freihandelsabkommen-mit-indien-spd-sucht-nach-doppelspitze-bundeswehr-soll-fruehwarnsatelliten-bekommen-a-be41c798-6b18-4d1a-909b-40fd6c214b7c#ref=rss",
+  "https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss",
+  "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+  "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
   "https://www.tagesschau.de/inland/spd-vorsitz-146.html",
   "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
+  "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
   "https://www.tagesschau.de/podcast-11km-apotheker-krebsmedikamente-skandal-100.html",
+  "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+  "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
   "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+  "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+  "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+  "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
   "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
   "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast",
+  "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+  "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
+  "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
   "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
   "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
   "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+  "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
   "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
   "https://www.welt.de/finanzen/plus6b20545bf68742fe093ef4a6/so-sichern-sie-die-million-trade-republic-liefert-die-antwort-auf-die-wichtigste-rentenfrage.html",
   "https://www.welt.de/geschichte/article6b11758cda8687562b84fe11/1980er-das-war-die-kult-dekade-der-generation-x-ein-abc-der-achtziger.html",
+  "https://www.welt.de/gesundheit/article6b222ce6f68742fe093f135a/esther-sedlaczek-ich-war-so-ueberlastet-alles-schien-mir-zu-entgleiten-ard-moderatorin-spricht-ueber-depression.html",
   "https://www.welt.de/iconist/trends/article6b1fde6ff2ae1d5916e09051/reiche-kinder-wir-wuenschen-uns-alle-das-cartier-armband-sagt-die-11-jaehrige-es-kostet-6700-euro.html",
   "https://www.welt.de/kultur/plus6b20ff1df68742fe093efcc4/resilienz-in-krisen-heute-sitzen-die-miesepeter-ueberall-hat-man-den-eindruck.html",
   "https://www.welt.de/kultur/plus6b2134730a225cf940a82a98/politik-ist-der-letzte-blockbuster-waehrend-uns-die-kulturindustrie-mit-pampe-abfuettert-hat-sich-die-politik-in-ein-gesamtkunstwerk-verwandelt.html",
   "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-dieser-vorwurf-hat-von-allen-nur-kopfschuetteln-geerntet-merz-reagiert-auf-lawrows-nazi-vorwuerfe-liveticker.html",
   "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/es-wird-jetzt-ein-bisschen-ruppiger-sagt-der-minister-ueber-union-und-spd-liveticker.html",
+  "https://www.welt.de/politik/deutschland/article6b223165f68742fe093f13aa/thueringen-mitarbeiter-sprachen-von-klima-der-angst-minister-gesteht-fehler-ein-und-bittet-um-verzeihung.html",
+  "https://www.welt.de/reise/article6b212956f68742fe093f02a5/neue-eu-handgepaeckregeln-quetschen-sie-doch-ihren-kram-unter-den-vordersitz.html",
   "https://www.welt.de/wirtschaft/plus6b20e3a921942aee3d5346dd/nutzen-statt-abregeln-das-allheilmittel-der-energiewende-entpuppt-sich-als-homoeopathische-scheinloesung.html"
  ]
 }
