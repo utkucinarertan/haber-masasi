@@ -1,8 +1,18 @@
 {
  "since": "2026-12-15T05:15+01:00",
- "updatedAt": "2026-12-16T00:02+01:00",
+ "updatedAt": "2026-12-16T01:02+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-15T23:03:14+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Gıda ve İlaç Dairesi, kanser tespiti için kan alımına dayanan ilk tarama testini onayladı.",
+     "de": "Die US-Arzneimittelbehörde FDA hat den ersten Krebs-Früherkennungstest mittels Blutentnahme zugelassen."
+    }
+   },
    {
     "time": "2026-12-15T21:26:39+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -21,16 +31,6 @@
     "text": {
      "tr": "Ukrayna Devlet Başkanı Zelenskiy, Rusya'nın savaşı sona erdirmesi halinde görevinden ayrılabileceğini açıkladı.",
      "de": "Der ukrainische Präsident Selenskyj erklärte sich bereit, sein Amt niederzulegen, falls Russland den Krieg beendet."
-    }
-   },
-   {
-    "time": "2026-12-15T21:14:47+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
-    "importance": 1,
-    "text": {
-     "tr": "Londra metrosunda Noel öncesi yapılması planlanan dört günlük makinist grevi, son dakika görüşmelerinin ardından iptal edildi.",
-     "de": "Der vor Weihnachten geplante viertägige Streik der Londoner U-Bahn-Fahrer wurde nach Last-Minute-Verhandlungen abgesagt."
     }
    },
    {
@@ -55,6 +55,16 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-16T08:09:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+    "importance": 2,
+    "text": {
+     "tr": "Başbakan Sanae Takaichi, ABD'deki temasları sırasında yeni ulusal güvenlik stratejisini yakında açıklayacağını Trump'a bildirdi.",
+     "de": "Premierministerin Takaichi hat US-Präsident Trump bei ihrem Treffen über die bevorstehende Bekanntgabe der neuen nationalen Sicherheitsstrategie informiert."
+    }
+   },
    {
     "time": "2026-12-16T07:34:44+09:00",
     "source": "NHK News",
@@ -83,16 +93,6 @@
     "text": {
      "tr": "Rusya ve Ukrayna, ABD Başkanı Trump'ın arabuluculuğundaki anlaşma kapsamında 500'er kişiden oluşan yeni bir esir takası gerçekleştirdi.",
      "de": "Russland und die Ukraine haben im Rahmen einer Einigung jeweils 500 Kriegsgefangene ausgetauscht."
-    }
-   },
-   {
-    "time": "2026-12-16T05:39:17+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92177",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya'nın Matsumoto kentinde askeri bir etkinlikte hayatını kaybeden 25 yaşındaki askerin yanı sıra başka bir katılımcının vücudunda da darp izleri tespit edildi.",
-     "de": "Nach dem Tod eines japanischen Soldaten in Matsumoto wurden auch am Körper eines weiteren Teilnehmers schwere Verletzungen festgestellt."
     }
    },
    {
@@ -160,6 +160,16 @@
   ],
   "de": [
    {
+    "time": "2026-12-16T00:59:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Ocak ayında Minneapolis'te hemşire Alex Pretti'nin ölümüne yol açan ICE memuru cinayet suçlamasıyla hakim karşısına çıktı.",
+     "de": "Der Hauptverantwortliche für den tödlichen ICE-Einsatz gegen Alex Pretti im Januar steht in Minneapolis vor Gericht."
+    }
+   },
+   {
     "time": "2026-12-15T23:27:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/sport/handball/handball-em-dhb-frauen-schaffen-ersten-em-halbfinaleinzug-seit-2008-a-f202ed85-06a5-4499-89b6-f95329100120#ref=rss",
@@ -170,6 +180,16 @@
     }
    },
    {
+    "time": "2026-12-15T23:06:43+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b21c324f68742fe093f105d/ukraine-krieg-in-der-ganzen-stadt-sind-explosionen-zu-hoeren-sieben-tote-bei-raketenangriffen-auf-kiew.html",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna'nın başkenti Kıyiv'e düzenlenen Rus füze saldırılarında yedi kişi hayatını kaybetti.",
+     "de": "Bei russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind sieben Menschen ums Leben gekommen."
+    }
+   },
+   {
     "time": "2026-12-15T21:57:21+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
@@ -177,26 +197,6 @@
     "text": {
      "tr": "Miami'deki G20 zirvesinin ikinci gününde yapay zeka ve güvenli enerji kaynakları konuları öne çıktı.",
      "de": "Im Zentrum des zweiten Tages beim G20-Gipfel in Miami standen Künstliche Intelligenz und sichere Energiequellen."
-    }
-   },
-   {
-    "time": "2026-12-15T21:24:44+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/aktuell/sport/mehr-sport/handball-frauen-deutschland-wie-im-rausch-gegen-kroatien-201779475.html",
-    "importance": 1,
-    "text": {
-     "tr": "Almanya kadın hentbol takımı, Hırvatistan'ı mağlup ederek 2008'den bu yana ilk kez Avrupa Şampiyonası'nda yarı finale yükseldi.",
-     "de": "Die deutschen Handballerinnen stehen nach einem Sieg gegen Kroatien erstmals seit 2008 wieder im EM-Halbfinale."
-    }
-   },
-   {
-    "time": "2026-12-15T21:14:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/kolumbien-regierung-bricht-beziehungen-zu-kuba-und-nicaragua-ab-a-e78593f7-b30b-492d-a88d-026ba17c26d8#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "Kolombiya Hükümeti, Küba ve Nikaragua ile diplomatik ilişkilerini derhal kestiklerini açıkladı.",
-     "de": "Die kolumbianische Regierung hat die diplomatischen Beziehungen zu Kuba und Nicaragua mit sofortiger Wirkung abgebrochen."
     }
    },
    {
@@ -214,6 +214,16 @@
  "archive": {
   "de": [
    {
+    "time": "2026-12-16T00:59:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Ocak ayında Minneapolis'te hemşire Alex Pretti'nin ölümüne yol açan ICE memuru cinayet suçlamasıyla hakim karşısına çıktı.",
+     "de": "Der Hauptverantwortliche für den tödlichen ICE-Einsatz gegen Alex Pretti im Januar steht in Minneapolis vor Gericht."
+    }
+   },
+   {
     "time": "2026-12-15T23:27:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/sport/handball/handball-em-dhb-frauen-schaffen-ersten-em-halbfinaleinzug-seit-2008-a-f202ed85-06a5-4499-89b6-f95329100120#ref=rss",
@@ -221,6 +231,16 @@
     "text": {
      "tr": "Almanya kadın hentbol takımı, Hırvatistan'ı yenerek 2008'den bu yana ilk kez Avrupa Şampiyonası'nda yarı finale yükseldi.",
      "de": "Die deutschen Handballerinnen haben Kroatien besiegt und sind zum ersten Mal seit 2008 in ein EM-Halbfinale eingezogen."
+    }
+   },
+   {
+    "time": "2026-12-15T23:06:43+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/ausland/article6b21c324f68742fe093f105d/ukraine-krieg-in-der-ganzen-stadt-sind-explosionen-zu-hoeren-sieben-tote-bei-raketenangriffen-auf-kiew.html",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna'nın başkenti Kıyiv'e düzenlenen Rus füze saldırılarında yedi kişi hayatını kaybetti.",
+     "de": "Bei russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind sieben Menschen ums Leben gekommen."
     }
    },
    {
@@ -525,6 +545,16 @@
    }
   ],
   "world": [
+   {
+    "time": "2026-12-15T23:03:14+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Gıda ve İlaç Dairesi, kanser tespiti için kan alımına dayanan ilk tarama testini onayladı.",
+     "de": "Die US-Arzneimittelbehörde FDA hat den ersten Krebs-Früherkennungstest mittels Blutentnahme zugelassen."
+    }
+   },
    {
     "time": "2026-12-15T21:26:39+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -1130,6 +1160,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-16T08:09:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+    "importance": 2,
+    "text": {
+     "tr": "Başbakan Sanae Takaichi, ABD'deki temasları sırasında yeni ulusal güvenlik stratejisini yakında açıklayacağını Trump'a bildirdi.",
+     "de": "Premierministerin Takaichi hat US-Präsident Trump bei ihrem Treffen über die bevorstehende Bekanntgabe der neuen nationalen Sicherheitsstrategie informiert."
+    }
+   },
+   {
     "time": "2026-12-16T07:34:44+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
@@ -1454,6 +1494,7 @@
   "https://mainichi.jp/articles/20261215/k00/00m/200/266000c",
   "https://mainichi.jp/articles/20261215/k00/00m/310/035000c",
   "https://mainichi.jp/articles/20261215/k00/00m/310/036000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/310/059000c",
   "https://mainichi.jp/articles/20261215/k00/00m/310/089000c",
   "https://mainichi.jp/articles/20261215/k00/00m/310/091000c",
   "https://mainichi.jp/articles/20261215/k00/00m/310/100000c",
@@ -1493,6 +1534,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261216de92193",
   "https://news.web.nhk/newsweb/na/nd-20261216de92200",
   "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+  "https://news.web.nhk/newsweb/na/nd-20261216de92208",
   "https://tr.euronews.com/2026/12/15/ab-israilli-girisimlerin-horizon-europe-programindan-cikarilmasi-planini-yeniden-degerlend",
   "https://tr.euronews.com/2026/12/15/abd-hindistan-ticaret-anlasmasi-g20de-en-az-500-milyar-dolar",
   "https://tr.euronews.com/2026/12/15/almanyada-afdli-eyalet-baskanindan-toplu-sinir-disi-plani-geri-gonderme-birimi-kuruyor",
@@ -1585,6 +1627,7 @@
   "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o",
   "https://www.bbc.com/turkce/articles/c62e89w8xwz2o",
   "https://www.bbc.com/turkce/articles/c62e89x37g4wo",
+  "https://www.bbc.com/turkce/articles/c65y1npk8vl0o",
   "https://www.bbc.com/turkce/articles/c6y4j37vwrwyo",
   "https://www.bbc.com/turkce/articles/ck868zq480pno",
   "https://www.bbc.com/turkce/articles/ck987z38p2gpo",
@@ -1803,6 +1846,7 @@
   "https://www.evrensel.net/haber/6014088/beyrut-ta-protestolarin-15-gunu-eylemler-hukumet-sarayi-cevresine-tasindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014089/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014090/akaryakitta-indirim-beklenirken-otv-zammi-geldi-guncel-benzin-ve-motorin-fiyatlari-ne-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014091/erdogan-in-g20-ozeti-trump-la-hasret-giderdi-bir-f-35-sozu-daha-aldi-avrupali-liderlere-sitem-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/akrobatik-fuer-grundschueler-wie-kinder-ueber-sich-hinauswachsen-201716920.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/vierbaendige-werkausgabe-von-hilde-spiel-accg-201749768.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/wilhelm-herzogs-buch-menschen-denen-ich-begegnete-accg-201772270.html",
@@ -1924,6 +1968,7 @@
   "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
   "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
   "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+  "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
   "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
   "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
   "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
@@ -1955,6 +2000,7 @@
   "https://www.japantimes.co.jp/news/2026/12/15/japan/society/furusato-nzei-websites-fees-cut/",
   "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
   "https://www.japantimes.co.jp/news/2026/12/15/world/politics/xi-trump-g20-photo-burnham/",
+  "https://www.japantimes.co.jp/news/2026/12/16/japan/politics/takaichi-trump-g20-us-japan/",
   "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/eu-sanctions-olympics-russia/",
   "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/jaguars-steelers-home-rout/",
   "https://www.japantimes.co.jp/sports/2026/12/15/soccer/don-garber-mls-legacy/",
@@ -1962,6 +2008,7 @@
   "https://www.spiegel.de/ausland/fabian-picardo-regierungschef-von-gibraltar-scheidet-aus-dem-amt-und-wackelt-mit-dem-allerwertesten-a-6338ed45-3846-427b-b0e2-4bab381a8df4#ref=rss",
   "https://www.spiegel.de/ausland/historikerin-anne-applebaum-die-afd-ist-eine-stimme-russlands-a-15c28aef-c35d-40e7-872e-322430d5fd92#ref=rss",
   "https://www.spiegel.de/ausland/kolumbien-regierung-bricht-beziehungen-zu-kuba-und-nicaragua-ab-a-e78593f7-b30b-492d-a88d-026ba17c26d8#ref=rss",
+  "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5#ref=rss",
   "https://www.spiegel.de/ausland/ukraine-friedrich-merz-fordert-sergej-lawrow-zur-beendigung-des-kriegs-auf-a-ce2363ab-d99d-4f1f-830d-a054016106ba#ref=rss",
   "https://www.spiegel.de/ausland/ukraine-uno-wirft-russland-ausloeschung-ukrainischer-identitaet-vor-a-b9fe6b99-1693-4886-a6e4-8b2e5c147101#ref=rss",
   "https://www.spiegel.de/ausland/venezuela-uebergangspraesidentin-delcy-rodriguez-begnadigt-ueber-1000-gefangene-a-4932ff2a-b38f-456b-87db-1990b1a84bde#ref=rss",
@@ -2093,6 +2140,7 @@
   "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
   "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
   "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
+  "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
   "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california",
   "https://www.theguardian.com/us-news/2026/dec/15/california-avalanche-nine-deaths-lawsuit",
   "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
@@ -2146,6 +2194,8 @@
   "https://www.welt.de/politik/ausland/article6b20eb84f68742fe093efab7/serbien-explosion-in-sprengstoffwerk-prva-iskra-militaerexperte-reisner-haelt-sabotage-fuer-moeglich.html",
   "https://www.welt.de/politik/ausland/article6b2187730a225cf940a8340e/usa-und-grossbritannien-eher-angry-bird-als-lame-duck-geleakte-depesche-ueber-trump-bringt-briten-in-bedraengnis.html",
   "https://www.welt.de/politik/ausland/article6b219fbc0a225cf940a8354d/g-20-gipfel-es-ist-diplomatie-usaussenministerium-reagiert-auf-fotos-mit-lawrow.html",
+  "https://www.welt.de/politik/ausland/article6b21c085f68742fe093f1042/g-20-treffen-in-miami-hat-trump-merz-als-desaster-bezeichnet-szene-sorgte-fuer-diskussionen.html",
+  "https://www.welt.de/politik/ausland/article6b21c324f68742fe093f105d/ukraine-krieg-in-der-ganzen-stadt-sind-explosionen-zu-hoeren-sieben-tote-bei-raketenangriffen-auf-kiew.html",
   "https://www.welt.de/politik/ausland/plus6adfb86e7846c6ec50e70af4/moskaus-wiederaufbauplaene-die-unbekannte-zweite-front-ohne-die-der-ukraine-krieg-nicht-zu-verstehen-ist.html",
   "https://www.welt.de/politik/ausland/plus6b0c185639d357ec27be2b6c/ukraine-krieg-teile-von-putins-machtzirkel-werden-immer-unzufriedener.html",
   "https://www.welt.de/politik/ausland/plus6b1fe6f70a225cf940a810d6/hamas-wie-ein-mann-aus-berlin-das-europa-netzwerk-der-terrororganisation-gesteuert-haben-soll.html",
@@ -2178,6 +2228,7 @@
   "https://www.welt.de/politik/deutschland/plus6b20159ff68742fe093ef0cd/luxurioese-unterkunft-millionen-fuer-oezdemirs-15-zimmer-dienstwohnvilla.html",
   "https://www.welt.de/politik/deutschland/plus6b206c29f68742fe093ef594/afd-regierung-in-sachsen-anhalt-illegal-ist-mein-lieblingswort-vom-neonazi-aufmarsch-ins-justizminister-amt.html",
   "https://www.welt.de/politik/deutschland/plus6b213adb21942aee3d53523b/und-das-mitten-in-berlin-versklavt-und-zu-straftaten-gezwungen.html",
+  "https://www.welt.de/politik/deutschland/plus6b215d2f0a225cf940a83063/merz-gegen-lawrow-der-ungewoehnliche-schlagabtausch-beim-g-20-gipfel.html",
   "https://www.welt.de/sport/darts/article6b19230dd7da750affba9090/darts-wm-kevin-doets-ueber-den-tod-seines-vater-neun-tage-nach-der-diagnose-war-er-tot.html",
   "https://www.welt.de/sport/darts/article6b19230dd7da750affba9090/kevin-doets-neun-tage-nach-der-diagnose-war-mein-vater-tot-es-ist-immer-noch-hart.html",
   "https://www.welt.de/sport/darts/article6b20625af68742fe093ef552/drama-bei-darts-wm-zehn-vergebene-matchdarts-und-eine-schier-unglaubliche-aufholjagd.html",
