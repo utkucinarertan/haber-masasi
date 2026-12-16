@@ -1,5 +1,5 @@
 {
- "reviewedAt": "2026-12-10T00:36+01:00",
+ "reviewedAt": "2026-12-16T20:02+01:00",
  "countries": [
   {
    "code": "de",
@@ -7,12 +7,20 @@
    "removed": [],
    "avoid": [
     {
-     "domain": "rt.com",
-     "reason": "Rus devlet kontrolünde ve Avrupa'da yayin yasaklari ile manipülasyon gecmisi bulunmaktadir."
+     "domain": "deutsch.rt.com",
+     "reason": "Rusya devleti kontrolündeki RT ağının Almanca kolu; dezenformasyon ve AB yaptırımları nedeniyle bağımsız kabul edilmez."
     },
     {
-     "domain": "sputniknews.com",
-     "reason": "Rusya devletine bagli propaganda agidir, bagimsiz degildir."
+     "domain": "trtdeutsch.com",
+     "reason": "Türkiye devleti kontrolündeki TRT'nin Almanca yayın organıdır; editoryal bağımsızlığı yoktur ve başka ülkenin devlet medyasını Almanya için kullanmama kuralını ihlal eder."
+    },
+    {
+     "domain": "compact-online.de",
+     "reason": "Aşırı sağcı propaganda yapan ve Anayasa Koruma Teşkilatı tarafından aşırılıkçı sınıflandırılmış, editoryal bağımsızlığı olmayan yayın."
+    },
+    {
+     "domain": "epochtimes.de",
+     "reason": "Komplo teorileri ve siyasi taraflılığı kanıtlanmış, editoryal güvenilirlikten uzak yayın organı."
     }
    ]
   },
@@ -22,36 +30,36 @@
    "removed": [],
    "avoid": [
     {
-     "domain": "trt.net.tr",
-     "reason": "Devletin dogrudan kontrolunde olan resmi yayin organi."
-    },
-    {
      "domain": "aa.com.tr",
-     "reason": "Devlet kontrolundeki resmi ajans."
-    },
-    {
-     "domain": "sabah.com.tr",
-     "reason": "Hukumet yanlisi medya grubuna ait."
-    },
-    {
-     "domain": "yenisafak.com",
-     "reason": "Hukumet siyasetini dogrudan destekleyen iktidar yanlisi medya."
-    },
-    {
-     "domain": "aksam.com.tr",
-     "reason": "Hukumet yanlisi Turkmedya grubunun parcasi."
-    },
-    {
-     "domain": "milliyet.com.tr",
-     "reason": "Demiroren medya grubu bunyesinde iktidar yanlisi cizgiye sahip."
-    },
-    {
-     "domain": "hurriyet.com.tr",
-     "reason": "Demiroren medya grubu bunyesinde iktidar yanlisi cizgiye sahip."
+     "reason": "Doğrudan hükümet kontrolünde faaliyet gösteren resmi devlet haber ajansıdır."
     },
     {
      "domain": "trthaber.com",
-     "reason": "Devlet radyo ve televizyon kurumunun haber portali."
+     "reason": "Editoryal özerkliği bulunmayan ve hükümet kontrolünde yayın yapan kamu yayıncısıdır."
+    },
+    {
+     "domain": "sabah.com.tr",
+     "reason": "İktidar yanlısı Turkuvaz Medya Grubu bünyesinde olup hükümet sözcüsü konumundadır."
+    },
+    {
+     "domain": "hurriyet.com.tr",
+     "reason": "Demirören Medya Grubu devralması sonrasında editoryal bağımsızlığını yitirmiştir."
+    },
+    {
+     "domain": "milliyet.com.tr",
+     "reason": "Demirören Medya Grubu kontrolünde hükümet çizgisine bağlı yayın yapmaktadır."
+    },
+    {
+     "domain": "yenisafak.com",
+     "reason": "Albayrak Grubu bünyesinde açıkça iktidar güdümlü yayın yapan medya organıdır."
+    },
+    {
+     "domain": "ahaber.com.tr",
+     "reason": "Turkuvaz Medya Grubu bünyesinde doğrudan hükümet propagandası yapan televizyon kanalıdır."
+    },
+    {
+     "domain": "aksam.com.tr",
+     "reason": "TürkMedya Grubu bünyesinde iktidar yanlısı yayın politikası izlemektedir."
     }
    ]
   },
@@ -61,16 +69,28 @@
    "removed": [],
    "avoid": [
     {
-     "domain": "sputniknews.com",
-     "reason": "Rus devlet kontrolunde propaganda yayini yapan ajans."
+     "domain": "rt.com",
+     "reason": "Rusya devletine doğrudan bağlı ve editoryal bağımsızlığı bulunmayan bir propaganda organıdır."
     },
     {
-     "domain": "rt.com",
-     "reason": "Rusya devletine bagli, editoryal bagimsizligi olmayan yayin kurulusu."
+     "domain": "sputniknews.com",
+     "reason": "Rusya devlet ajansı Rossiya Segodnya tarafından kontrol edilen güdümlü bir medya kuruluşudur."
+    },
+    {
+     "domain": "cgtn.com",
+     "reason": "Çin Komünist Partisi ve Çin devlet televizyon ağına bağlı resmi propaganda kanalıdır."
     },
     {
      "domain": "globaltimes.cn",
-     "reason": "Cin devletinin resmi politikalari dogrultusunda yayin yapan organ."
+     "reason": "Çin Komünist Partisi'nin resmi yayın organı Halkın Günlüğü bünyesinde faaliyet gösteren devlet kontrolündeki yayın organıdır."
+    },
+    {
+     "domain": "tass.com",
+     "reason": "Rusya devlet haber ajansıdır; editoryal bağımsızlığı yoktur."
+    },
+    {
+     "domain": "presstv.ir",
+     "reason": "İran Radyo Televizyon Kurumu'na (IRIB) bağlı devlet güdümlü uluslararası propaganda kanalıdır."
     }
    ]
   },
@@ -78,17 +98,43 @@
    "code": "jp",
    "added": [
     {
-     "name": "Japan Today",
-     "url": "https://japantoday.com/feed",
+     "name": "Cinema Today",
+     "url": "https://www.cinematoday.jp/index.xml",
+     "use": "daily",
+     "topic": "kultur",
+     "reason": "Japonya'nın bağımsız ve popüler sinema ve kültür-sanat haber portalıdır."
+    },
+    {
+     "name": "Toyo Keizai Online",
+     "url": "https://toyokeizai.net/list/feed/rss",
+     "use": "daily",
+     "topic": "ekonomi",
+     "reason": "Japonya'nın en saygın ve köklü bağımsız iş dünyası ve ekonomi yayınlarından biridir."
+    },
+    {
+     "name": "BBC News Japan",
+     "url": "https://feeds.bbci.co.uk/japanese/rss.xml",
      "use": "both",
-     "reason": "Japonya odaklı bağımsız haber ve toplum portalıdır."
+     "reason": "BBC'nin Japonca servisi, bağımsız uluslararası kamu yayıncılığı standartlarında tarafsız haber sunar."
     }
    ],
    "removed": [],
    "avoid": [
     {
-     "domain": "sputniknews.vn",
-     "reason": "Rus devlet kontrolündeki medya kuruluşudur, bağımsız değildir."
+     "domain": "jp.sputniknews.com",
+     "reason": "Rusya devletine doğrudan bağlı propaganda ve dezenformasyon ağı olan Rossiya Segodnya tarafından yönetilmektedir."
+    },
+    {
+     "domain": "japanese.cri.cn",
+     "reason": "Çin Komünist Partisi denetimindeki devlet medya organı China Media Group'a aittir."
+    },
+    {
+     "domain": "chosonsinbo.com",
+     "reason": "Kuzey Kore rejimi güdümündeki Chongryon örgütünün Japonya'daki resmi yayın organıdır."
+    },
+    {
+     "domain": "the-liberty.com",
+     "reason": "Happy Science (Kofuku no Kagaku) dini hareketi/tarikatı tarafından yönetilen siyasi propaganda platformudur."
     }
    ]
   }

@@ -415,6 +415,23 @@
      "name": "Japan Today",
      "url": "https://japantoday.com/feed",
      "use": "both"
+    },
+    {
+     "name": "Cinema Today",
+     "url": "https://www.cinematoday.jp/index.xml",
+     "use": "daily",
+     "topic": "kultur"
+    },
+    {
+     "name": "Toyo Keizai Online",
+     "url": "https://toyokeizai.net/list/feed/rss",
+     "use": "daily",
+     "topic": "ekonomi"
+    },
+    {
+     "name": "BBC News Japan",
+     "url": "https://feeds.bbci.co.uk/japanese/rss.xml",
+     "use": "both"
     }
    ],
    "addedBy": "app",
@@ -427,6 +444,6 @@
    "reason": "Kayyum atandı; bağımsız habercilik yapamıyor"
   }
  ],
- "sourcesReviewedAt": "2026-12-10T00:36+01:00",
+ "sourcesReviewedAt": "2026-12-16T20:02+01:00",
  "topicApi": "https://app.newsbyfocus.workers.dev"
 }
