@@ -1,6 +1,6 @@
 {
  "since": "2026-12-17T05:15+01:00",
- "updatedAt": "2026-12-18T03:45+01:00",
+ "updatedAt": "2026-12-18T04:46+01:00",
  "countries": {
   "world": [
    {
@@ -108,6 +108,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-18T12:25:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5'e yükselterek son 31 yılın en yüksek seviyesine çıkardı.",
+     "de": "Die Bank von Japan hat ihren Leitzins auf 1,5 Prozent angehoben und damit den höchsten Stand seit 31 Jahren erreicht."
+    }
+   },
+   {
     "time": "2026-12-18T11:32:45+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93515",
@@ -125,16 +135,6 @@
     "text": {
      "tr": "Lise beyzbolunun yıldız atıcısı Shoki Oda, ABD ligi yerine Japonya'nın Yomiuri Giants takımına katılacağını açıkladı.",
      "de": "Baseball-Nachwuchstalent Shoki Oda hat angekündigt, statt in die US-Profiliga zu wechseln bei den Yomiuri Giants zu unterschreiben."
-    }
-   },
-   {
-    "time": "2026-12-18T10:06:02+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261218/k00/00m/100/020000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'da hükümet, sosyal medya platformlarına çocukların kullanımına yönelik güvenlik tedbirlerini zorunlu kılmaya hazırlanıyor.",
-     "de": "Japan plant eine gesetzliche Pflicht für Betreiber sozialer Netzwerke, Maßnahmen zum Schutz minderjähriger Nutzer umzusetzen."
     }
    },
    {
@@ -615,6 +615,16 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-18T12:25:00+09:00",
+    "source": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5'e yükselterek son 31 yılın en yüksek seviyesine çıkardı.",
+     "de": "Die Bank von Japan hat ihren Leitzins auf 1,5 Prozent angehoben und damit den höchsten Stand seit 31 Jahren erreicht."
+    }
+   },
    {
     "time": "2026-12-18T11:32:45+09:00",
     "source": "NHK News",
@@ -1584,6 +1594,7 @@
   "https://japantoday.com/category/sports/new-zealand-bats-first-as-injuries-force-a-bowling-overhaul-for-both-sides-in-2nd-cricket-test",
   "https://japantoday.com/category/tech/eu-hits-tiktok-hit-with-record-1.9-billion-euro-fine-for-breaching-its-digital-rules",
   "https://japantoday.com/category/world/%27not-my-finest-moment%27-new-zealand-mayor-sorry-for-threat-to-kill-journalist",
+  "https://japantoday.com/category/world/australia%27s-bondi-inquiry-says-attack-may-not-have-been-preventable",
   "https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin",
   "https://japantoday.com/category/world/law-requiring-release-of-epstein-files-takes-effect-at-midnight-without-trump-action",
   "https://japantoday.com/category/world/the-uk-plans-to-charge-every-household-to-fund-the-bbc",
@@ -1682,13 +1693,18 @@
   "https://mainichi.jp/articles/20261218/k00/00m/010/022000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/029000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/044000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/007000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/003000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/014000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/040/095000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/040/096000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/005000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/037000c",
   "https://mainichi.jp/articles/20261218/k00/00m/100/020000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/025000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/028000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/031000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/067000c",
   "https://news.web.nhk/newsweb/na/nd-20261217de92761",
   "https://news.web.nhk/newsweb/na/nd-20261217de92764",
   "https://news.web.nhk/newsweb/na/nd-20261217de92770",
@@ -1723,8 +1739,12 @@
   "https://news.web.nhk/newsweb/na/nd-20261218de93462",
   "https://news.web.nhk/newsweb/na/nd-20261218de93464",
   "https://news.web.nhk/newsweb/na/nd-20261218de93475",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93481",
   "https://news.web.nhk/newsweb/na/nd-20261218de93487",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93504",
   "https://news.web.nhk/newsweb/na/nd-20261218de93515",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93517",
   "https://tr.euronews.com/2026/12/17/2027nin-en-populer-25-ada-destinasyonu-10u-avrupada",
   "https://tr.euronews.com/2026/12/17/ab-liderleri-hernandez-de-cosun-bce-baskanligina-atamasi-onaylandi",
   "https://tr.euronews.com/2026/12/17/ab-tiktoka-191-milyar-avro-ceza-kesti-bagimlilik-ozellikleri-yenilenecek",
@@ -2063,6 +2083,9 @@
   "https://www.evrensel.net/haber/6014441/bankalardaki-sigortali-mevduat-tutari-1-milyon-600-bin-liraya-yukseltildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014442/varto-da-jeotermal-projesine-karsi-mucadele-suruyor-halktan-bilirkisi-raporuna-tepki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014443/netflix-2030-ve-2034-dunya-kupasi-nin-yayin-haklarini-4-milyar-dolara-aldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014444/corum-da-apartman-yangini-mahsur-kalanlar-kurtarildi-5-kisi-hastaneye-kaldirildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014445/eskisehir-de-siddet-ihbarina-giden-polisi-gorunce-esini-bicakla-rehin-aldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014446/elzig-da-3-bolgede-tasimali-egitime-ara-verildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/ausstellung-ueber-mascha-kalekos-berlin-201778767.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/koenigin-kristina-von-schweden-androgyn-bisexuell-und-kriegstuechtig-201733089.html",
   "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/von-monroe-zu-trump-von-stefan-rinke-201733389.html",
@@ -2099,6 +2122,7 @@
   "https://www.faz.net/aktuell/politik/ausland/kann-ursula-von-der-leyen-in-belgrad-vertrauen-zurueckgewinnen-201784118.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-abermals-ausschreitungen-bei-protesten-gegen-regierung-faz-200583539.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-beschiesst-versehentlich-un-einrichtung-in-syrien-faz-200583539.html",
+  "https://www.faz.net/aktuell/politik/ausland/ramush-haradinaj-festnahme-nach-ohrfeige-im-kosovo-parlament-loest-proteste-aus-accg-201787185.html",
   "https://www.faz.net/aktuell/politik/ausland/schweden-gilt-als-rauchfrei-doch-jugendliche-werden-nikotinabhaengig-accg-201780985.html",
   "https://www.faz.net/aktuell/politik/ausland/vizepraesidentin-der-philippinen-sara-duterte-des-amts-enthoben-accg-201784004.html",
   "https://www.faz.net/aktuell/politik/inland/abstiegserzaehlung-afd-was-die-mitte-dagegen-tun-kann-201270651.html",
@@ -2239,6 +2263,10 @@
   "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside",
   "https://www.japantimes.co.jp/business/2026/12/17/companies/confectionery-cola-india-school-food/",
   "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-rejects-third-bid/",
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/japan-listed-companies-decline/",
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+  "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+  "https://www.japantimes.co.jp/business/2026/12/18/economy/cpi-boj-inflation-electricity-november/",
   "https://www.japantimes.co.jp/commentary/2026/12/18/world/g20-us-china-detente/",
   "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
   "https://www.japantimes.co.jp/life/2026/12/17/style-design/stationery-japan-notebooks-convention/",
@@ -2263,10 +2291,17 @@
   "https://www.japantimes.co.jp/news/2026/12/17/world/saudi-nuclear-deal-trump/",
   "https://www.japantimes.co.jp/news/2026/12/17/world/society/eu-interpreter-ai-rise/",
   "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+  "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+  "https://www.japantimes.co.jp/news/2026/12/18/japan/crime-legal/student-lawsuit-police-nagasaki/",
+  "https://www.japantimes.co.jp/news/2026/12/18/japan/society/conspiracy-youtuber-inappropriate-survey/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/",
   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/israel-protests-turn-violent/",
   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/politics/uk-house-of-lords/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/",
   "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
   "https://www.japantimes.co.jp/sports/2026/12/17/soccer/liverpool-league-cup-semifinals/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/bmw-crashgefahr-der-riskante-rettungsplan-des-autobauers-a-4ce6e324-b6c5-45a9-84db-02c6055f60e6#ref=rss",
@@ -2310,6 +2345,7 @@
   "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
   "https://www.spiegel.de/panorama/sachsen-anhalt-nach-siegmund-wahl-in-dieser-dorfkneipe-sitzen-afd-waehler-und-ihre-kritiker-am-selben-tresen-a-fb816ad1-099a-400d-ae37-ec1236b8dd3e#ref=rss",
   "https://www.spiegel.de/panorama/schwaebische-alb-21-menschen-erleiden-kohlenmonoxid-vergiftung-bei-weihnachtsfeier-a-53ac68cb-2f3c-4c4d-b9b1-1c40c8464370#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/afd-pistorius-kritisiert-weidels-aussagen-zu-juedischem-leben-scharf-a-db2cb51c-1790-4d51-802c-1bcec2015b43#ref=rss",
   "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10#ref=rss",
   "https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss",
   "https://www.spiegel.de/politik/deutschland/frankreich-evp-chef-weber-wirft-gruenen-doppelmoral-im-umgang-mit-le-pen-vor-a-b86c1df1-c909-42fc-be50-b6520885cf92#ref=rss",
@@ -2331,6 +2367,7 @@
   "https://www.spiegel.de/sport/handball-wm-franzoesische-nationalspielerinnen-fordern-verzicht-auf-weisse-shorts-a-9038ba6a-aa8c-4df6-aad8-5c0751b46ebe#ref=rss",
   "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-bundestrainer-markus-gaugisch-kritisiert-mini-kulisse-in-den-arenen-a-7bb6c708-9c58-4728-8058-5f1fefbe183a#ref=rss",
   "https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss",
+  "https://www.spiegel.de/wirtschaft/hohe-energiepreise-wirtschaftsweise-schnitzer-warnt-vor-neuen-gasheizungen-a-4a1ef5dc-a731-4102-a70d-5e3a4b084086#ref=rss",
   "https://www.spiegel.de/wirtschaft/inflation-in-europa-zentralbank-ezb-hebt-leitzins-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss",
   "https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss",
   "https://www.spiegel.de/wirtschaft/service/teilkrankschreibung-richtlinien-fuer-arbeitsunfaehigkeit-beschlossen-a-ff18ebf8-3d38-436b-b266-a3f80efea7e8#ref=rss",
@@ -2389,6 +2426,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
   "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
   "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
   "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
@@ -2426,12 +2464,14 @@
   "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
   "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
   "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+  "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
   "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
   "https://www.theguardian.com/uk-news/2026/dec/17/luke-favaloro-inquest-drugs-nhs-doctor-relationship",
   "https://www.theguardian.com/uk-news/2026/dec/17/man-found-guilty-of-murdering-woman-and-hiding-her-remains-in-wheelie-bins",
   "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
   "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
   "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+  "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
   "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
   "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
   "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
@@ -2467,6 +2507,7 @@
   "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
   "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
   "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+  "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
   "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
   "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
   "https://www.welt.de/debatte/plus6b043920172877701c06ff6b/karriere-teuer-und-ineffizient-das-elend-der-massenuniversitaet.html",
@@ -2483,6 +2524,8 @@
   "https://www.welt.de/kultur/plus6b193f6fdc60c704fe70b6c4/was-vororte-aus-frauen-machen-ceo-ehemann-vier-kinder-seit-ueber-zehn-jahren-aus-dem-beruf-raus.html",
   "https://www.welt.de/kultur/plus6b20f15a04944194581bd527/staaten-ueberleben-im-schnitt-326-jahre-grossreiche-nur-155.html",
   "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b22a2082f70ce7336a302aa/autotest-cupra-leon-vz-hybrid-kann-man-gruensein-und-mannsein-verbinden.html",
+  "https://www.welt.de/politik/article6b247b20c07b4235d0164f95/ricarda-lang-kirche-sollte-politisch-sein-gruenen-politikerin-ist-wieder-in-die-kirche-eingetreten.html",
+  "https://www.welt.de/politik/article6b249e08c07b4235d0165022/zutiefst-niedertraechtig-pistorius-attackiert-weidel-fuer-aeusserungen-zu-juedischem-leben.html",
   "https://www.welt.de/politik/ausland/article6b2299f32f70ce7336a3015d/internationale-spannungen-liebesgruesse-aus-london-die-harte-linie-die-burnham-und-mi6-gegen-putin-fahren.html",
   "https://www.welt.de/politik/ausland/article6b2310d32f70ce7336a30a91/ukraine-krieg-gefaehrliche-signale-selenskyj-wirft-trump-vor-auf-putins-seite-zu-stehen.html",
   "https://www.welt.de/politik/ausland/article6b236d032f70ce7336a30c9e/jeffrey-epstein-trump-blockiert-gesetz-zur-aufarbeitung-mit-veto-trotz-ueberparteilicher-mehrheit.html",
@@ -2513,6 +2556,7 @@
   "https://www.welt.de/politik/deutschland/article6b242bf2c07b4235d0164c76/dobrindt-legt-gegenplan-zum-afd-verbot-vor-und-will-sechs-richter-einsetzen.html",
   "https://www.welt.de/politik/deutschland/article6b244261c07b4235d0164dc7/sachsen-anhalt-hells-angels-chef-umarmt-afd-politiker-sebastian-koch-auf-wahlparty.html",
   "https://www.welt.de/politik/deutschland/article6b247941c07b4235d0164f8a/fehlzeiten-im-parlament-linke-abgeordnete-fehlen-im-bundestag-am-haeufigsten-dicht-gefolgt-von-der-afd.html",
+  "https://www.welt.de/politik/deutschland/article6b24a387c696b5361dcb329f/sachsen-anhalt-fehlende-sicherheitsueberpruefung-afd-staatssekretaere-teils-ohne-zugang-zu-geheimen-unterlagen.html",
   "https://www.welt.de/politik/deutschland/plus6b1fe4a5f68742fe093ee98c/umgang-mit-der-afd-cl-tow-ab-oh-habe-sorge-dass-immer-mehr-politiker-zu-aktivisten-werden.html",
   "https://www.welt.de/politik/deutschland/plus6b1fe4a5f68742fe093ee98c/umgang-mit-der-afd-da-habe-ich-mich-echt-gefragt-seid-ihr-noch-bei-sinnen.html",
   "https://www.welt.de/politik/deutschland/plus6b1fe4c90a225cf940a8106a/ankuendigung-der-regierung-merz-was-wurde-eigentlich-aus-dem-versprochenen-stellenabbau-in-den-bundesministerien.html",
