@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-18",
+ "updatedAt": "2026-12-18T05:15+01:00",
+ "lang": "de",
+ "countries": [
+  {
+   "code": "de",
+   "key": "a2414c5d732e99a5",
+   "overview": "Im Zentrum der deutschen Nachrichten stehen heute innenpolitische Weichenstellungen sowie sicherheitspolitische Entscheidungen. Der Bundestag hat die Verpflichtung zu Wehrübungen für Reservisten beschlossen und einen milliardenschweren Rüstungsdeal mit Israel besiegelt. Gleichzeitig prägen die Zinsentscheidung der EZB und neue gesetzliche Vorgaben für den Digital- und Medienbereich das wirtschaftliche und technologische Geschehen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Bundestag beschließt verpflichtende Wehrübungen für Reservisten",
+     "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden, wie der Bundestag mit einem neuen Gesetz zur Stärkung der Reserve beschloss. Bis 2033 soll die Personalstärke der Reserve auf mindestens 200.000 Menschen aufgestockt werden.",
+     "category": "Verteidigung",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+     "time": "2026-12-18T01:07:46+01:00"
+    },
+    {
+     "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+     "summary": "Die Bundeswehr soll im Rahmen eines rund 4,3 Milliarden Euro schweren Rüstungsgeschäfts Raketen aus Israel erhalten, die später auch in Deutschland produziert werden sollen. Es handelt sich um eines der größten Exportgeschäfte dieser Art für Israel.",
+     "category": "Verteidigung",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+     "time": "2026-12-17T17:56:20+01:00"
+    },
+    {
+     "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
+     "summary": "Eine bisherige Lücke beim Rentenausgleich zwischen geschiedenen Ehepaaren wurde vom Bundestag durch eine neue Regelung geschlossen. Künftig fließen auch nachträgliche Korrekturen ein, um vor allem Altersarmut bei Frauen entgegenzuwirken.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
+     "time": "2026-12-18T04:51:55+01:00"
+    },
+    {
+     "title": "Bundesrat berät über AfD-Prüfverfahren auf Initiative von zehn Ländern",
+     "summary": "Der Bundesrat diskutiert über eine Initiative von zehn Bundesländern zur Prüfung der Voraussetzungen für ein Verbot der AfD. Dabei soll unter anderem ausgelotet werden, ob eine gemeinsame Arbeitsgruppe mit dem Bund eingerichtet wird.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+     "time": "2026-12-18T03:03:27+01:00"
+    },
+    {
+     "title": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
+     "summary": "Das Landgericht Frankfurt hat den Betreiber einer einst weltweit führenden Drogenplattform im Darknet zu einer langjährigen Haftstrafe verurteilt. Über die Plattform waren im großen Stil illegale Substanzen gehandelt worden.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
+     "time": "2026-12-17T16:42:58+01:00"
+    },
+    {
+     "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+     "summary": "Um dem anhaltenden Preisdruck im Euroraum entgegenzuwirken, hat die Europäische Zentralbank ihren Leitzins zum dritten Mal in diesem Jahr angehoben. Die Währungshüter gehen von einer weiterhin höheren Inflation aus.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "tagesschau Wirtschaft",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+     "time": "2026-12-17T15:40:59+01:00"
+    },
+    {
+     "title": "Rüstungsfirma Helsing plant Lieferung von 6000 Kampfdrohnen an die Ukraine",
+     "summary": "Der deutsche Rüstungs- und KI-Spezialist Helsing will der ukrainischen Nationalgarde Tausende HX-2-Kampfdrohnen zur Verfügung stellen. Es handelt sich um den ersten größeren Auslandsauftrag des Unternehmens, finanziert durch die Bundesregierung.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/helsing-will-6000-kampfdrohnen-an-die-ukraine-lieferna-0d2b17e9-f39a-451b-b69a-3bdfb954f29e#ref=rss",
+     "time": "2026-12-17T13:27:00+01:00"
+    },
+    {
+     "title": "Bundestag beschließt strengere Regeln für Mieterschutz",
+     "summary": "Mit einem beschlossenen Reformpaket hat der Bundestag den Mieterschutz in Deutschland verschärft. Die neuen Vorgaben betreffen unter anderem Indexmieten, Kurzzeitmietverträge sowie die Vermietung möblierter Wohnraumangebote.",
+     "category": "Immobilien",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+     "time": "2026-12-17T13:52:34+01:00"
+    },
+    {
+     "title": "Wirecard-Prozess: Verteidigerin plädiert auf Opferrolle für Markus Braun",
+     "summary": "Im Großverfahren um den Wirecard-Betrug hat die Verteidigung des früheren Vorstandschefs Markus Braun argumentiert, dieser sei selbst Opfer eines kriminellen Netzwerks gewesen. Die Staatsanwaltschaft fordert hingegen eine Haftstrafe von 13 Jahren.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss",
+     "time": "2026-12-17T18:09:00+01:00"
+    },
+    {
+     "title": "CDU-Politiker Lechner fordert VW-Aktionäre zum Dividendenverzicht auf",
+     "summary": "Angesichts der tiefen Krise bei Volkswagen und drohender Einschnitte für die Beschäftigten hat der niedersächsische CDU-Chef Sebastian Lechner die Aktionäre zu einem Verzicht auf Dividenden aufgefordert, um Sparwillen zu demonstrieren.",
+     "category": "Unternehmen",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Spiegel Wirtschaft",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-sebastian-lechner-cdu-fordert-vw-aktionaere-zu-dividendenverzicht-auf-a-e3440c21-4a79-48d5-b560-60c4bf3c2266#ref=rss",
+     "time": "2026-12-17T14:13:00+01:00"
+    },
+    {
+     "title": "Bundestag beschließt Reform zur Beschleunigung des Glasfaserausbaus",
+     "summary": "Um die Digitalisierung voranzutreiben, hat der Bundestag eine Reform zur Beschleunigung des Glasfaser- und Mobilfunkausbaus beschlossen. Durch verkürzte Genehmigungsverfahren und weniger Bürokratie soll der Netzausbau zügiger vorankommen.",
+     "category": "Telekommunikation",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
+     "time": "2026-12-17T13:48:15+01:00"
+    },
+    {
+     "title": "BGH-Urteil: Auch Cookie-Drittanbieter können für Tracking haften",
+     "summary": "Der Bundesgerichtshof hat entschieden, dass nicht nur Webseitenbetreiber, sondern auch Cookie-Drittanbieter für das Speichern von Tracking-Daten ohne Einwilligung haftbar gemacht werden können. Das Urteil stärkt den Schutz der Nutzer privatsphäre.",
+     "category": "Recht",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+     "time": "2026-12-17T18:52:20+01:00"
+    },
+    {
+     "title": "Wegen süchtig machendem Design: EU verhängt Rekordstrafe gegen TikTok",
+     "summary": "Wegen designbedingter Suchteffekte bei Jugendlichen hat die EU-Kommission eine Geldstrafe von knapp zwei Milliarden Euro gegen TikTok verhängt. Die Plattform muss bis zum Frühjahr einen entsprechenden Aktionsplan vorlegen.",
+     "category": "Internet",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einer-klick-wegwischen-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
+     "time": "2026-12-17T19:14:00+01:00"
+    },
+    {
+     "title": "SC Freiburg zieht direkt ins Achtelfinale der Conference League ein",
+     "summary": "Durch einen souveränen 3:0-Auswärtssieg bei FK Kauno Zalgiris hat sich der SC Freiburg den zweiten Tabellenplatz gesichert und springt direkt in das Achtelfinale der Conference League, womit eine Zwischenrunde vermieden wird.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "kicker",
+     "url": "https://www.kicker.de/ajax-und-zwei-meister-freiburg-drohen-knifflige-aufgaben-im-achtelfinale-1282138/artikel#omrss",
+     "time": "2026-12-17T23:15:32+00:00"
+    },
+    {
+     "title": "Dietmar Hopp gibt seine verbliebenen Anteile an der TSG Hoffenheim zurück",
+     "summary": "Eine Ära geht zu Ende: Der langjährige Mäzen Dietmar Hopp hat bekannt gegeben, dass er sämtliche verbleibenden Geschäftsanteile an der TSG Hoffenheim an den Stammverein zurückgeben wird.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/swr/swr-dietmar-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-100.html",
+     "time": "2026-12-17T18:57:21+01:00"
+    },
+    {
+     "title": "SG Flensburg-Handewitt wirft Göppingen aus dem DHB-Pokal und erreicht Final Four",
+     "summary": "Mit einem 32:27-Erfolg gegen den Ligakonkurrenten Frisch Auf Göppingen hat sich die SG Flensburg-Handewitt erfolgreich für das Final Four im DHB-Pokal qualifiziert. Emil Jakobsen glänzte als treffsicherster Werfer.",
+     "category": "Handball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "sportschau",
+     "url": "https://www.sportschau.de/regional/ndr/Handball-SG-Flensburg-Handewitt,flensburg-handewitt-448.html",
+     "time": "2026-12-17T20:44:33+01:00"
+    },
+    {
+     "title": "Sensation bei der Darts-WM: Mitfavorit Gerwyn Price scheitert in erster Runde",
+     "summary": "Überraschendes Aus bei der Darts-WM im Londoner Alexandra Palace: Der frühere Weltmeister und an Position drei gesetzte Gerwyn Price verlor sein Auftaktmatch gegen den Australier Raymond Smith mit 2:3 Sätzen.",
+     "category": "Darts",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/sensation-bei-der-darts-wm-mitfavorit-price-scheitert-in-erster-runde-1282137/artikel#omrss",
+     "time": "2026-12-17T23:13:56+00:00"
+    },
+    {
+     "title": "Kölner Haie kassieren nach frühem Gegentor-Blitzstart herbe Pleite in Ingolstadt",
+     "summary": "Bereits im ersten Drittel stellte der ERC Ingolstadt in der DEL die Weichen auf Sieg und schlug die Kölner Haie deutlich. Vier Gegentore innerhalb von weniger als sechs Minuten besiegelten die schwere Auswärtsniederlage.",
+     "category": "Eishockey",
+     "topic": "spor",
+     "importance": 1,
+     "source": "kicker",
+     "url": "https://www.kicker.de/vier-tore-in-weniger-als-sechs-minuten-haie-kassierten-herbe-pleite-1282140/video#omrss",
+     "time": "2026-12-17T22:35:33+00:00"
+    },
+    {
+     "title": "Bundestag beschließt milliardenschwere Investitionspflicht für Streamingdienste",
+     "summary": "Um deutsche Film- und Serienproduktionen zu stärken, hat der Bundestag eine gesetzliche Investitionspflicht für große Streaming-Anbieter wie Netflix oder Amazon Prime beschlossen. Damit fließen künftig erhebliche Mittel in den hiesigen Markt.",
+     "category": "Medienpolitik",
+     "topic": "kultur",
+     "importance": 3,
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
+     "time": "2026-12-17T19:31:39+01:00"
+    },
+    {
+     "title": "Überraschungscoup: Rapper Haftbefehl veröffentlicht unvermittelt zwei neue Alben",
+     "summary": "Nach einer monatelangen gesundheitsbedingten Auszeit hat der bekannte Rapper Haftbefehl völlig überraschend gleich zwei neue Alben samt 28 neuen Songs und einem Animationsfilm veröffentlicht.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/kultur/musik/haftbefehl-rapper-veroeffentlicht-ueberraschend-zwei-neue-alben-a-f8145b71-8443-4e04-b3a6-a8516844b71b#ref=rss",
+     "time": "2026-12-17T23:01:00+01:00"
+    },
+    {
+     "title": "Renommierter Steidl-Verlag beantragt zum dritten Mal Insolvenz",
+     "summary": "Der traditionsreiche Göttinger Steidl-Verlag durchläuft zum dritten Mal innerhalb weniger Monate ein Insolvenzverfahren. Der Schritt soll nach Angaben des Verlags als Chance für eine zukunftsfähige Restrukturierung dienen.",
+     "category": "Literatur",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/literatur/steidl-beantragt-zum-dritten-mal-insolvenz-a-d06abf17-2116-47a2-a0ce-fa0501e47632#ref=rss",
+     "time": "2026-12-17T15:05:00+01:00"
+    },
+    {
+     "title": "Kraftwerk-Rekordprozess: Moses Pelham zieht vor den Gerichtshof nach Strassburg",
+     "summary": "Der jahrelange Sample-Rechtsstreit zwischen Musikproduzent Moses Pelham und der Band Kraftwerk geht in die nächste Instanz. Nach zahlreichen Urteilen deutscher Gerichte über 27 Jahre hinweg wird nun der Gang nach Strassburg vorbereitet.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Spiegel Kultur",
+     "url": "https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss",
+     "time": "2026-12-17T16:58:00+01:00"
+    }
+   ]
+  },
+  {
+   "code": "tr",
+   "key": "9d4fe6e39c037313",
+   "overview": "Türkiye steht vor intensiven Entwicklungen in der internationalen Diplomatie und im Außenhandel. Der Acht-Gipfel in Berlin und die Beschlüsse des Europäischen Parlaments zur Automobilregulierung prägen unmittelbar die Außenpolitik und die Wirtschaftsbeziehungen Ankaras. Innenpolitisch halten die Debatten um Justiz und Meinungsfreiheit an, während im wirtschaftlichen Bereich Neuregelungen zu Kreditkarten und Fonds im Vordergrund stehen.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Achter-Diplomatie in Berlin: Außenminister Fidan nimmt am Gipfel teil",
+     "summary": "Ein diplomatischer Mechanismus, der acht Länder aus dem Nahen Osten und Europa zusammenführt, ist in Berlin zu Gesprächen zusammengekommen. Bei den Beratungen, an denen auch Außenminister Hakan Fidan teilnimmt, standen die Kriege in Gaza, im Iran, in Syrien und in der Ukraine auf der Tagesordnung.",
+     "category": "Diplomatie",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/berlin-de-sekizli-diplomasi-fidan-ın-gündeminde-ne-var/a-80247923",
+     "time": "2026-12-17T10:06:00+00:00"
+    },
+    {
+     "title": "Paşinyan zur Türkei: Einigung über Fahrplan erzielt",
+     "summary": "Der armenische Premierminister Nikol Paschinjan hat sich zur Teilnahme der Türkei an der TRIPP-Vereinigungsdeklaration geäußert. Paschinjan erklärte, dass über einen Fahrplan zur Öffnung der Grenze zwischen den beiden Ländern bereits Einigung erzielt worden sei.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/turkiye-ile-sinirin-acilmasina-dair-yol-haritasi-uzerinde-coktan-uzlasildigi-belli-42872",
+     "time": "2026-12-17T15:10:00+03:00"
+    },
+    {
+     "title": "Imamoğlu betont Unabhängigkeit der Justiz",
+     "summary": "Der inhaftierte Istanbuler Großstadtbürgermeister Ekrem Imamoğlu äußerte sich in einem Interview zu den Diskussionen über Diplomannullierungen und Justizunabhängigkeit. Imamoğlu erklärte, ihre Hauptaufgabe sei es nicht, die Waffe der Justiz zu übernehmen, sondern sie auszubauen.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/imamoglu-bizim-gorevimiz-yargi-silahini-devralmak-degil-sokup-atmak-42870",
+     "time": "2026-12-17T13:37:00+03:00"
+    },
+    {
+     "title": "Immunitätsdossier zu Sarıgül auf der Tagesordnung des Parlaments",
+     "summary": "Das Immunitätsdossier zu den Vorwürfen der sexuellen Nötigung gegen Mustafa Sarıgül wird voraussichtlich nach den Haushaltsberatungen auf die Tagesordnung der TBMM gesetzt. Innerhalb der AKP gibt es unterschiedliche Ansichten darüber, ob auch andere Dossiers behandelt werden sollen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/cqvg2290j9zzo",
+     "time": "2026-12-17T12:00:52+00:00"
+    },
+    {
+     "title": "US-Gesetzentwurf zum östlichen Mittelmeer: Türkei nicht berücksichtigt",
+     "summary": "Das US-Repräsentantenhaus hat einen Gesetzentwurf angenommen, der das östliche Mittelmeer zu einer dauerhaften Priorität der US-Außenpolitik machen soll. In dem Entwurf wird die Türkei nicht unter den Ländern des östlichen Mittelmeers aufgeführt.",
+     "category": "Außenpolitik",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/abd-den-doğu-akdeniz-hamlesi-türkiye-kapsam-dışı/a-80251960",
+     "time": "2026-12-17T11:58:00+00:00"
+    },
+    {
+     "title": "Europäisches Parlament billigt Verhandlungen zu „Made in Europe“",
+     "summary": "Das Europäische Parlament hat die Aufnahme von Verhandlungen über die „Made in Europe“-Regelung gebilligt, die die Türkei im Automobilsektor ausschließt. Die Tatsache, dass die türkische Industrie trotz der Zollunion von den Vergünstigungen ausgenommen wird, birgt neue Risiken für die Handelsdiplomatie.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/bakan-bolat-iki-taraf-icin-de-kazan-kazan-demisti-avrupa-parlamentosu-made-in-europe-muzakerelerinin-baslanmasina-onay-verdi-2565807",
+     "time": "2026-12-17T17:45:00+03:00"
+    },
+    {
+     "title": "TMSF erhöht Einlagensicherungslimit",
+     "summary": "Der Türkische Einlagensicherungsfonds (TMSF) hat den Betrag der versicherbaren Einlagen und Beteiligungsfonds ab Anfang 2027 auf 1,6 Millionen Türkische Lira angehoben. Die Entscheidung wurde im Amtsblatt veröffentlicht.",
+     "category": "Banken",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/tmsf-nin-mevduat-sigortasi-limitini-yukseltme-karari-resmi-gazete-de-2565904",
+     "time": "2026-12-18T00:27:00+03:00"
+    },
+    {
+     "title": "Kreditkartenschulden-Grenzwerte und Zinsschwellen geändert",
+     "summary": "Die Zentralbank der Republik Türkei (TCMB) hat die Schwellenwerte für Salden angehoben, nach denen die Höchstzinssätze für Kreditkarten festgelegt werden. Mit der Regelung, die ab dem 1. Januar 2027 gilt, wird der monatliche Referenzzinssatz die Obergrenze bei Umschuldungen bilden.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-kredi-karti-borc-limitleri-degisti-2565896",
+     "time": "2026-12-18T00:20:00+03:00"
+    },
+    {
+     "title": "Ermäßigung für monatliche Studentenfahrkarten in Istanbul",
+     "summary": "Mit einem im Stadtrat von Istanbul einstimmig angenommenen Vorschlag wurde der Preis für die monatliche Studentenfahrkarte gesenkt. Durch die Entscheidung wurden die Tarife des öffentlichen Nahverkehrs für Studierende neu geregelt.",
+     "category": "Verkehr",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Euronews Türkçe İş",
+     "url": "https://tr.euronews.com/2026/12/17/istanbulda-aylik-ogrenci-abonman-ucretinde-indirime-gidildi",
+     "time": "2026-12-17T18:38:08+01:00"
+    },
+    {
+     "title": "Daten des Arbeitslosenversicherungsfonds veröffentlicht",
+     "summary": "Während das Vermögen des Arbeitslosenversicherungsfonds 947 Milliarden TL erreicht hat, wurde in den ersten elf Monaten des Jahres nur ein kleiner Teil der Ausgaben direkt für Arbeitslosengeld aufgewendet. Amtlichen Daten zufolge erhielten nur 17 von 100 Arbeitslosen Unterstützungszahlungen.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "Cumhuriyet Ekonomi",
+     "url": "https://www.cumhuriyet.com.tr/ekonomi/947-milyar-tl-lik-fondan-her-100-issizden-yalnizca-17-si-odenek-alabiliyor-milyarlik-fondan-issize-kirinti-2565734",
+     "time": "2026-12-17T13:58:00+03:00"
+    },
+    {
+     "title": "Globaler KI-Bereitschaftsindex veröffentlicht: Türkei auf Platz 51",
+     "summary": "Im von Oxford Insights veröffentlichten Index zur KI-Bereitschaft der Staaten für 2026 belegt die Türkei den 51. Platz unter 196 Ländern. Dem Bericht zufolge ist der stärkste Bereich der Türkei die Politik im Bereich der künstlichen Intelligenz.",
+     "category": "KI",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/12/17/kuresel-yapay-zeka-hazirlik-endeksi-aciklandi-turkiye-196-ulke-arasinda-51inci",
+     "time": "2026-12-17T20:42:31+01:00"
+    },
+    {
+     "title": "WhatsApp kündigt spezielle Design-Updates zum Jahreswechsel an",
+     "summary": "WhatsApp hat damit begonnen, speziell für 2027 vorbereitete Neujahrs-Chat-Themen mit iPhone-Nutzern zu testen. Im Rahmen einer Zusammenarbeit mit HBO wurden auch Farboptionen im Harry-Potter-Stil in den Testprozess aufgenommen.",
+     "category": "Software",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/whatsapp-ios-beta-2027-yeni-yil-sohmet-temalari-h230836.html",
+     "time": "2026-12-17T18:13:24+03:00"
+    },
+    {
+     "title": "OpenAI behauptet, KI habe mathematische Hypothese mit 1 Million Dollar Preisgeld bewiesen",
+     "summary": "Das in den USA ansässige Unternehmen OpenAI hat erklärt, dass sein entwickeltes KI-Modell eine mathematische Hypothese bewiesen habe, auf die ein Preisgeld von 1 Million Dollar ausgesetzt war. Die Ankündigung stieß in der Tech-Welt auf großes Echo.",
+     "category": "Wissenschaft",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/openai-yapay-zekasinin-1-milyon-dolar-odullu-matematiksel-varsayimi-ispatladigini-one-surdu-2565823",
+     "time": "2026-12-17T18:43:00+03:00"
+    },
+    {
+     "title": "Historische Galaxientdeckung durch Astronomen",
+     "summary": "Astronomen haben mit Hilfe des Gemini-Süd-Teleskops zufällig UMP-DLA-1 entdeckt, die reinste und primitivste Galaxie, die nach dem Urknall entstanden ist. Die gewonnenen Erkenntnisse beleuchten die Evolution des Universums.",
+     "category": "Raumfahrt",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/gokbilimciler-tesadufen-tarihi-bir-kesif-yapti-h230851.html",
+     "time": "2026-12-17T18:12:57+03:00"
+    },
+    {
+     "title": "Rekordstrafe der Europäischen Union für TikTok",
+     "summary": "Die Europäische Kommission hat TikTok wegen Verstößen gegen das Gesetz über digitale Dienste (DSA) mit einer Geldbuße von 1,91 Milliarden Euro belegt. Als Grund für die Entscheidung wurden suchterzeugende Designmerkmale der Plattform genannt.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Cumhuriyet Bilim-Teknoloji",
+     "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/tiktok-a-bagimlilik-yaratan-tasarimi-sebebiyle-1-91-milyar-euro-ceza-2565836",
+     "time": "2026-12-17T19:48:00+03:00"
+    },
+    {
+     "title": "Trabzonspor zieht in die Runde der letzten 16 der UEFA Conference League ein",
+     "summary": "Trabzonspor hat die Ligaphase der UEFA Conference League auf dem 7. Platz beendet und sich für das Achtelfinale qualifiziert. Nach der 1:2-Niederlage gegen Roter Stern Belgrad betonte Trainer Thomas Reis, dass man das Ziel erreicht habe.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 3,
+     "source": "Karar",
+     "url": "https://www.karar.com/spor-haberleri/reis-kaybettik-ama-hedefimize-ulastik-2091012",
+     "time": "2026-12-18T02:33:46+03:00"
+    },
+    {
+     "title": "Fenerbahçe Medicana kassiert erste Niederlage in der Champions League",
+     "summary": "Das Frauen-Volleyballteam von Fenerbahçe Medicana hat am 3. Spieltag der CEV Champions League auswärts gegen Numia Vero Volley mit 0:3 verloren. Die Gelb-Marineblauen erlitten damit ihre erste Niederlage im laufenden Turnier.",
+     "category": "Volleyball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-cev-sampiyonlar-llgi-nde-ilk-kez-kaybetti-2565915",
+     "time": "2026-12-18T01:13:00+03:00"
+    },
+    {
+     "title": "Eczacıbaşı setzt Siegesserie in Europa fort",
+     "summary": "Eczacıbaşı Peron İstanbul besiegte Savino Del Bene am 3. Spieltag der CEV Champions League im Heimspiel mit 3:1. Mit diesem Sieg baut der türkische Vertreter seine ungeschlagene Serie im Turnier aus.",
+     "category": "Volleyball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/eczacibasi-peron-istanbul-cev-sampiyonlar-ligi-nde-namaglup-2565903",
+     "time": "2026-12-18T00:26:00+03:00"
+    },
+    {
+     "title": "Fenerbahçe Tarfin feiert fünften Sieg in Folge",
+     "summary": "Fenerbahçe Tarfin hat Maccabi Tel Aviv am 18. Spieltag der EuroLeague in Deutschland mit 98:85 geschlagen. Das Basketballteam der Gelb-Marineblauen feierte damit den fünften Sieg in Serie.",
+     "category": "Basketball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-tarfin-maccabi-tel-aviv-e-gecit-vermedi-ust-uste-5-galibiyet-2565892",
+     "time": "2026-12-18T00:13:00+03:00"
+    },
+    {
+     "title": "Fenerbahçe dementiert Berichte über Schlägerei",
+     "summary": "Der Sportverein Fenerbahçe hat die Behauptungen über einen Streit und eine Handgreiflichkeit zwischen Matteo Guendouzi und Kerem Aktürkoğlu in einer offiziellen Erklärung entschieden dementiert.",
+     "category": "Fußball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Cumhuriyet Spor",
+     "url": "https://www.cumhuriyet.com.tr/spor/matteo-guendouzi-ile-kerem-akturkoglu-fenerbahce-den-kavga-iddiasina-yanit-2565863",
+     "time": "2026-12-17T22:34:00+03:00"
+    },
+    {
+     "title": "Zukunft des Filmfestivals Türkei-Deutschland ungewiss",
+     "summary": "Die Entscheidung der Stadt Nürnberg, ihre finanzielle Unterstützung zu streichen, hat das Filmfestival Türkei-Deutschland in eine ungewisse Lage gebracht. Die Festivalleitung kündigte an, das Event im kommenden März trotz der Risiken in verkleinertem Rahmen stattfinden zu lassen.",
+     "category": "Film",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/turkiye-almanya-film-festivali-nin-gelecegi-tartisiliyor-sag-partilerin-guclendigi-bir-ortamda-var-olma-mucadelesi-veriyoruz-2565634",
+     "time": "2026-12-17T09:15:00+03:00"
+    },
+    {
+     "title": "Neue Ausstellung im Arter: Werke von Jawshing Arthur Liou",
+     "summary": "Arter präsentiert in seiner letzten Ausstellung des Jahres die Werke des Künstlers Jawshing Arthur Liou. Die Schau vereint die Projekte „Kora“, das aus einer Tibet-Reise hervorgegangen ist, und „Jigoku“, das sich auf geothermische Formationen in Japan konzentriert.",
+     "category": "Ausstellung",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/aci-dan-dogan-sanat-jawshing-arthur-2565928",
+     "time": "2026-12-18T04:00:00+03:00"
+    },
+    {
+     "title": "New York Times lobt den türkischen Stand-up-Comedian Deniz Göktaş",
+     "summary": "Die US-amerikanische Zeitung The New York Times hat den Stand-up-Comedian Deniz Göktaş zu den Namen gezählt, die die Comedy-Welt im Jahr 2026 geprägt haben. Das Blatt würdigte dabei insbesondere Göktaş' Verteidigungsrede vor Gericht.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Agos",
+     "url": "https://www.agos.com.tr/tr/haber/turkiye-ile-sinirin-acilmasina-dair-yol-haritasi-uzerinde-coktan-uzlasildigi-belli-42868",
+     "time": "2026-12-17T11:38:00+03:00"
+    },
+    {
+     "title": "Archäologisches Symposium in Balıkesir hat begonnen",
+     "summary": "Das Archäologie-Treffen in Balıkesir hat unter dem Leitthema „Kontinuität und Wandel“ in Havran begonnen. An der Veranstaltung, an der 49 Wissenschaftler teilnehmen, werden zahlreiche wissenschaftliche Vorträge gehalten.",
+     "category": "Archäologie",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/balikesir-de-bugun-baslayacak-sempozyuma-49-bilim-insani-katiliyor-arkeolojinin-ustalari-bir-arada-2565603",
+     "time": "2026-12-17T04:00:00+03:00"
+    },
+    {
+     "title": "Großes Kinotreffen diese Woche: Zwei Blockbuster starten",
+     "summary": "In dieser Woche kommen die Filme „Avengers: Doomsday“ und „Dune: Part Three“ in die Kinos. Die beiden am meisten erwarteten Großproduktionen des Jahres laufen in derselben Woche an.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Cumhuriyet Kültür-Sanat",
+     "url": "https://www.cumhuriyet.com.tr/kultur-sanat/sinemalarda-dev-bulusma-avengers-doomsday-ve-dune-col-gezegeni-bolum-uc-bu-hafta-vizyonda-2565859",
+     "time": "2026-12-17T22:06:00+03:00"
+    }
+   ]
+  },
+  {
+   "code": "world",
+   "key": "648a5ee22e506f86",
+   "overview": "Auf internationaler Ebene prägen harte Krisen in den Bereichen Diplomatie, Handel und Technologie das Geschehen. Der US-Kongress hat mit der Überstimmung des Vetos von Präsident Donald Trump gegen den Epstein-Gesetzentwurf ein historisches Zeichen gesetzt, während Handelsminister Howard Lutnick im Senat wegen des Abflusses von Nvidia-Chips nach China scharf verhört wurde. Die Europäische Union belegte TikTok wegen süsslicher Designmerkmale mit einer Rekordstrafe, und eine australische Untersuchungskommission stellte fest, dass es beim Anschlag am Bondi Beach kein Geheimdienstversagen gegeben hatte.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "US-Kongress überstimmt Trump-Veto bei Epstein-Gesetz",
+     "summary": "Das Repräsentantenhaus und der Senat der Vereinigten Staaten haben das Veto von Präsident Donald Trump gegen ein Gesetz zur Offenlegung von Akten im Fall Jeffrey Epstein überwunden. Dieser seltene Schritt gilt als scharfer politischer Dämpfer für den Präsidenten durch den von seiner eigenen Partei kontrollierten Kongress.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 3,
+     "source": "BBC News World",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+     "time": "2026-12-17T23:57:19+00:00"
+    },
+    {
+     "title": "Australische Untersuchung findet kein Geheimdienstversagen vor Bondi-Anschlag",
+     "summary": "Die australische Untersuchungskommission hat festgestellt, dass es vor dem Massaker am Bondi Beach im Dezember 2025 kein verhinderndes Geheimdienstversagen gab. Das Gremium empfahl weitreichende Maßnahmen gegen Antisemitismus, darunter Reformen bei Waffenlizenzen und der Erfassung von Hasskriminalität.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+     "time": "2026-12-18T04:16:03+00:00"
+    },
+    {
+     "title": "Philippinischer Senat spricht Vizepräsidentin Duterte wegen unerklärlichen Vermögens schuldig",
+     "summary": "Philippinische Senatoren haben die Vizepräsidentin Sara Duterte in einem Amtsenthebungsverfahren der Anhäufung unerklärlichen Vermögens schuldig gesprochen. Das Urteil sieht ihren Ausschluss aus dem Amt und ein dauerhaftes Verbot der Ausübung öffentlicher Ämter vor.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NPR World",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "time": "2026-12-17T05:22:33-05:00"
+    },
+    {
+     "title": "Britischer Premierminister Burnham will 700 Jahre altes House of Lords abschaffen",
+     "summary": "Der britische Premierminister Andy Burnham hat einen Zehnjahresplan zur Neugestaltung des Landes vorgestellt. Das Vorhaben sieht vor, das House of Lords mit seinen auf Lebenszeit ernannten Mitgliedern durch ein gewähltes Gremium zu ersetzen.",
+     "category": "Politik",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "time": "2026-12-17T20:51:33+00:00"
+    },
+    {
+     "title": "Spanische Polizei durchsucht Zentrale der rechtspopulistischen Vox-Partei bei EU-Betrugsermittlung",
+     "summary": "Die spanische Polizei hat im Rahmen einer EU-Untersuchung wegen mutmaßlichen Missbrauchs europäischer Gelder die Zentrale der rechtspopulistischen Partei Vox in Madrid durchsucht. Die Razzia erfolgte zeitgleich mit den Regierungsverhandlungen der Partei.",
+     "category": "Justiz",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+     "time": "2026-12-17T22:24:15+00:00"
+    },
+    {
+     "title": "US-Handelsminister Lutnick gerät im Senat wegen Nvidia-Chips für China unter schweren Druck",
+     "summary": "US-Handelsminister Howard Lutnick hat sich in einer hitzigen Senatsanhörung scharfer Kritik von Abgeordneten beider Parteien wegen der Lieferung fortschrittlicher Nvidia-KI-Chips nach China ausgesetzt gesehen. Lutnick verteidigte die Exportpolitik seines Ministeriums und wies Vorwürfe persönlicher Interessenkonflikte zurück.",
+     "category": "Handel",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+     "time": "2026-12-17T19:15:50+00:00"
+    },
+    {
+     "title": "Rettung für Poundland im letzten Moment sichert über 10.000 Arbeitsplätze",
+     "summary": "Der Disthopper Poundland ist nach wochenlanger Ungewissheit durch eine Einigung in letzter Minute gerettet worden. Damit bleiben mehr als 10.000 Arbeitsplätze in rund 600 Filialen in Großbritannien und Irland erhalten.",
+     "category": "Arbeitsmarkt",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+     "time": "2026-12-17T14:04:59+00:00"
+    },
+    {
+     "title": "Bank of England belässt Zinssatz in knapper Abstimmung bei 4 Prozent",
+     "summary": "Die Bank of England hat die Zinsen überraschend bei 4 Prozent belassen, obwohl viele Analysten angesichts der steigenden Preise eine Erhöhung erwartet hatten. Die Entscheidung fiel knapp aus, wobei eine Anhebung im Februar weiterhin möglich bleibt.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+     "time": "2026-12-17T15:34:08+00:00"
+    },
+    {
+     "title": "EZB erhöht Zinsen wegen Energieinflation infolge des Iran-Krieges erneut",
+     "summary": "Die Europäische Europäische Zentralbank hat die Leitzinsen für die Eurozone im Jahr 2026 zum dritten Mal angehoben und verwies dabei auf den Energieschock durch den Konflikt zwischen den USA und dem Iran.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "DW World",
+     "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
+     "time": "2026-12-17T14:54:00+00:00"
+    },
+    {
+     "title": "Krypto-Diebstähle steigen laut Forschern auf Rekordwert von über 9 Milliarden Dollar",
+     "summary": "Forscher berichten von einem sprunghaften Anstieg der Krypto-Diebstähle auf ein neues Allzeit hoch. Ein Großteil davon stand im Zusammenhang mit einem beispiellosen Raubzug in Höhe von 6,3 Milliarden Dollar an der Börse Binance.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 1,
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+     "time": "2026-12-18T02:13:28+00:00"
+    },
+    {
+     "title": "Europäische Kommission verhängt Rekordstrafe gegen TikTok wegen süchtig machenden Designs",
+     "summary": "Die Europäische Kommission hat TikTok wegen des Vorwurfs eines „spielautomatenähnlichen“ süchtig machenden Designs mit einer Rekordstrafe von 1,91 Milliarden Euro belegt. Die EU forderte das Unternehmen auf, Funktionen wie den unendlichen Bildlauf zu ändern.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 3,
+     "source": "Guardian Business",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+     "time": "2026-12-17T13:16:11+00:00"
+    },
+    {
+     "title": "Anthropic präsentiert Hunderte potenzielle biologische KI-Entdeckungen",
+     "summary": "Der Tech-Konzern Anthropic hat Hunderte mögliche biologische Entdeckungen vorgestellt, die mithilfe von Künstlicher Intelligenz gemacht wurden. Das Unternehmen stellt Forschern bis zu 100 Millionen Dollar an Fördermitteln zur Verfügung, um die Ergebnisse zu untersuchen.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+     "time": "2026-12-18T03:17:44+00:00"
+    },
+    {
+     "title": "Kalifornische Polizei verhaftet Frachtdiebe nach Diebstahl von Nvidia-Chips im Wert von 200 Millionen Dollar",
+     "summary": "Die Polizei in Kalifornien hat Frachtdiebe festgenommen, die Nvidia-Chips im Wert von 200 Millionen Dollar entwendet haben sollen. Die Komponenten wurden sichergestellt, während die US-Schmuggeluntersuchungen intensiv fortgesetzt werden.",
+     "category": "Cybersicherheit",
+     "topic": "teknoloji",
+     "importance": 2,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+     "time": "2026-12-17T16:51:38+00:00"
+    },
+    {
+     "title": "Apple und Micron verkünden 8,5-Milliarden-Dollar-Abkommen für in den USA gefertigte Speicherchips",
+     "summary": "Apple und Micron haben eine Vereinbarung im Wert von 8,5 Milliarden डॉलर über in den USA produzierte Speicherkomponenten getroffen. Die Produktion für Apples hauseigene Modems soll im Jahr 2028 anlaufen.",
+     "category": "Hardware",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+     "time": "2026-12-17T19:51:27+00:00"
+    },
+    {
+     "title": "OpenAI verschiebt offenbar Pläne für intelligenten Lautsprecher zugunsten geschäftlicher Nutzung",
+     "summary": "OpenAI hat Berichten zufolge die Pläne zur Vorstellung eines eigenen intelligenten Lautsprechers in diesem Jahr verschoben. Das Unternehmen erwägt stattdessen potenzielle kommerzielle Einsatzmöglichkeiten für das Gerät.",
+     "category": "Künstliche Intelligenz",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "time": "2026-12-17T21:45:45+00:00"
+    },
+    {
+     "title": "Darts-Weltmeisterschaft: Nummer-3-Gesetzter Gerwyn Price scheidet überraschend aus",
+     "summary": "Gerwyn Price hat bei der PDC World Darts Championship eine herbe Erstrundenniederlage hinnehmen müssen. Der als Nummer 135 der Weltrangliste geführte Australier Raymond Smith setzte sich sensationell mit 3-2 gegen den Turnierfavoriten durch.",
+     "category": "Darts",
+     "topic": "spor",
+     "importance": 2,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+     "time": "2026-12-17T23:00:34+00:00"
+    },
+    {
+     "title": "Ligapokal-Halbfinale ausgelost: Titelverteidiger Manchester City trifft auf Everton",
+     "summary": "Nach dem Viertelfinale des englischen Ligapokals stehen die Paarungen der nächsten Runde fest. Titelverteidiger Manchester City bekommt es mit Everton zu tun, während Liverpool gegen Crystal Palace antreten muss.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+     "time": "2026-12-17T22:30:26+00:00"
+    },
+    {
+     "title": "Wimbledon-Siegerin Vondrousova wegen Dopingstrafe auch als Fan von Australian Open ausgeschlossen",
+     "summary": "Die bis 2030 gesperrte ehemalige Wimbledon-Gewinnerin Marketa Vondrousova darf den kommenden Australian Open nicht einmal als Zuschauerin beiwohnen. Die Tschechin kritisierte die Entscheidung der zuständigen Doping-Wächter scharf.",
+     "category": "Tennis",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+     "time": "2026-12-17T23:15:41+00:00"
+    },
+    {
+     "title": "Netflix sichert sich US-Rechte für Fussball-Weltmeisterschaften 2030 und 2034",
+     "summary": "Der Streaming-Dienst Netflix hat die Übertragungsrechte für die Fussball-Weltmeisterschaften der Männer in den Jahren 2030 und 2034 für die Vereinigten Staaten erworben. Damit baut das Unternehmen sein Engagement im Live-Sport aus.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+     "time": "2026-12-17T23:09:32+00:00"
+    },
+    {
+     "title": "Polizeieinsatz nach Eindringen eines maskierten Mannes auf Bayern-München-Trainingsgelände",
+     "summary": "Ein maskierter und barfüßiger Mann ist auf das Trainingsgelände des FC Bayern München eingedrungen und auf einen Flutlichtmast geklettert, um mit Joshua Kimmich zu sprechen. Polizei, Feuerwehr und Rettungskräfte rückten aus.",
+     "category": "Fussball",
+     "topic": "spor",
+     "importance": 1,
+     "source": "Guardian Sport",
+     "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+     "time": "2026-12-17T18:33:56+00:00"
+    },
+    {
+     "title": "Konzertpromoter und Live-Aid-Mitinitiator Harvey Goldsmith mit 80 Jahren gestorben",
+     "summary": "Der britische Konzertveranstalter Harvey Goldsmith, der hinter Megakonzerten wie Live Aid stand, ist nach kurzer Krankheit im Alter von 80 Jahren gestorben. Weggefährten würdigten ihn als echten Giganten der Musikbranche.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+     "time": "2026-12-17T13:58:14+00:00"
+    },
+    {
+     "title": "Justin Timberlake enthüllt in Dokumentarserie Missbrauch in früher Kindheit",
+     "summary": "Der US-Popsänger und Schauspieler Justin Timberlake hat in einer Apple-TV-Dokumentarserie geäußert, dass er als Kleinkind von einem Pastor missbraucht wurde. Die Enthüllung sorgte in der Öffentlichkeit für großes Aufsehen.",
+     "category": "Musik",
+     "topic": "kultur",
+     "importance": 2,
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+     "time": "2026-12-18T02:00:54+00:00"
+    },
+    {
+     "title": "Regisseur Denis Villeneuve nennt Robert Pattinson einen „Rockstar-James-Bond“",
+     "summary": "Regisseur Denis Villeneuve hat den Schauspieler Robert Pattinson für seine kommende Rolle als Geheimagent 007 gelobt. Pattinson bringe die nötige innere Tiefe und den feinen Humor für die legendäre Filmreihe mit.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+     "time": "2026-12-17T13:08:11+00:00"
+    },
+    {
+     "title": "KI-generiertes Abbild von Clark Gable soll in Online-Miniserie auftreten",
+     "summary": "Das von Künstlicher Intelligenz generierte Aussehen der Hollywood-Legende Clark Gable wird in einer 20-teiligen Miniserie verwendet. Der Sohn des 1960 verstorbenen Schauspielers hatte die Bildrechte für das Projekt freigegeben.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Guardian Culture",
+     "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+     "time": "2026-12-17T12:02:40+00:00"
+    },
+    {
+     "title": "Komiker Rhod Gilbert genießt nach Krebsbehandlung das Leben in vollen Zügen",
+     "summary": "Der 58-jährige Komiker Rhod Gilbert hat nach überstandener Krebserkrankung betont, dass er sein Leben neu ausrichtet und dankbar in die Zukunft blickt.",
+     "category": "Medien",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "BBC Entertainment & Arts",
+     "url": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o",
+     "time": "2026-12-17T18:31:52+00:00"
+    }
+   ]
+  },
+  {
+   "code": "jp",
+   "key": "e44a68c9b22ab076",
+   "overview": "Im Zentrum der Berichterstattung in Japan standen die Wirtschaft und die Geldpolitik. Die Bank of Japan (BOJ) hob den Leitzins auf 1,5 Prozent an, den höchsten Stand seit der Blasenwirtschafts-Ära, was weitreichende Auswirkungen auf die Finanzmärkte hatte. Parallel dazu trieb die Regierung ihre Haushalts- und Sicherheitspolitik voran, während in der Sportwelt vielversprechende Transfers junger Nachwuchstalente für Schlagzeilen sorgten.",
+   "topics": [
+    "gundem",
+    "ekonomi",
+    "teknoloji",
+    "spor",
+    "kultur"
+   ],
+   "items": [
+    {
+     "title": "Regierung bereitet Kabinettsbeschluss zu Sicherheitsdokumenten vor",
+     "summary": "Die japanische Regierung plant, die drei zentralen sicherheitspolitischen Dokumente nach Abschluss der parteiinternen Beratungen der Koalitionspartner noch am Abend im Kabinett zu beschließen. Diese Maßnahme markiert einen wichtigen Schritt in der künftigen Verteidigungspolitik des Landes.",
+     "category": "Sicherheit",
+     "topic": "gundem",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93517",
+     "time": "2026-12-18T11:52:00+09:00"
+    },
+    {
+     "title": "Schlechtes Wetter und Schneefall in Teilen Japans erwartet",
+     "summary": "Aufgrund winterlicher Druckverhältnisse weht in Nordjapan ein starker Wind, weshalb vor heftigen Stürmen gewarnt wird. Zudem wird für das Gebiet Kanto-Koshin von Sonntag bis Montag Schneefall prognostiziert, ausgelöst durch ein Tiefdruckgebiet im Süden der Hauptinsel Honshu.",
+     "category": "Wetter",
+     "topic": "gundem",
+     "importance": 1,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93602",
+     "time": "2026-12-18T12:36:00+09:00"
+    },
+    {
+     "title": "Bank of Japan erhöht Leitzins auf 1,5 Prozent",
+     "summary": "Die Bank of Japan (BOJ) hat beschlossen, den Leitzins auf etwa 1,5 Prozent anzuheben. Es ist das dritte Mal in diesem Jahr, dass die Zentralbank die Zinsen erhöht – ein solcher Schritt in einem Kalenderjahr kam zuletzt während der Blasenwirtschaft im Jahr 1989 vor.",
+     "category": "Geldpolitik",
+     "topic": "ekonomi",
+     "importance": 3,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+     "time": "2026-12-18T13:15:46+09:00"
+    },
+    {
+     "title": "Tokioer Börse: Nikkei erholt sich über die Marke von 60.000 Yen",
+     "summary": "An der Tokioer Börse sorgten am Donnerstag starke Käufe von Aktien aus den Bereichen Künstliche Intelligenz und Halbleiter für kräftige Kursgewinne. Der Nikkei-Index stieg zeitweise um mehr als 1.100 Yen und eroberte damit die Marke von 60.000 Yen zurück.",
+     "category": "Märkte",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93577",
+     "time": "2026-12-18T12:12:03+09:00"
+    },
+    {
+     "title": "Sony Life: Weitere unrechtmäßige Geldannahmen von Kunden aufgedeckt",
+     "summary": "Im Zuge interner Ermittlungen zu unrechtmäßigen Geldannahmen durch einen Mitarbeiter bei Sony Life wurden weitere Schäden in Höhe von über 50 Millionen Yen bekannt. Die Gesamtschadenssumme beläuft sich damit auf mehr als 2 Milliarden Yen, während das Unternehmen Entschädigungsmaßnahmen prüft.",
+     "category": "Wirtschaft",
+     "topic": "ekonomi",
+     "importance": 2,
+     "source": "NHK Business News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93633",
+     "time": "2026-12-18T13:17:00+09:00"
+    },
+    {
+     "title": "Kinder- und Familienbehörde plant strengere Auflagen für soziale Medien",
+     "summary": "Ein Expertengremium der japanischen Kinder- und Familienbehörde hat einen Berichtsentwurf vorgelegt, der Betreiber von sozialen Medien dazu verpflichten soll, Risikobewertungen und Sicherheitsmaßnahmen im Umgang mit Minderjährigen offenzulegen. Bei schweren Verstößen drohen finanzielle Sanktionen.",
+     "category": "Digitalpolitik",
+     "topic": "teknoloji",
+     "importance": 1,
+     "source": "ITmedia All News",
+     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004176/",
+     "time": "2026-12-18T12:02:38+09:00"
+    },
+    {
+     "title": "Nachwuchstalent Shoki Oda wechselt zu den Yomiuri Giants",
+     "summary": "Der von der Yokohama High School stammende Pitcher Shoki Oda hat auf einer Pressekonferenz bekannt gegeben, dass er sich für einen Wechsel zu den Yomiuri Giants entscheidet. Der junge Baseballspieler war von dem Profiteam als Nummer-1-Pick im Draft ausgewählt worden.",
+     "category": "Baseball",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK News",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93475",
+     "time": "2026-12-18T12:30:35+09:00"
+    },
+    {
+     "title": "Japan Professional Sports Awards für Eiskunstlauf-Duo",
+     "summary": "Die prestigeträchtigen Japan Professional Sports Awards für die herausragendsten Sportler des Jahres gehen an das Eiskunstlauf-Paar Riku Miura und Ryuichi Kihara. Die beiden hatten bei den Olympischen Spielen in Mailand-Cortina die erste historische Goldmedaille in ihrer Disziplin für Japan gewonnen.",
+     "category": "Eiskunstlauf",
+     "topic": "spor",
+     "importance": 2,
+     "source": "NHK Sports",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93326",
+     "time": "2026-12-17T20:22:05+09:00"
+    },
+    {
+     "title": "Rechtliche Grauzonen beim Handel mit Spielwährung und Items in Yokohama",
+     "summary": "Der verbotene Handel mit virtueller Spielwährung und In-Game-Gegenständen sorgt in Yokohama weiterhin für juristische Auseinandersetzungen. Jüngste Freisprüche vor Gericht werfen neue Fragen bezüglich der rechtlichen Einordnung solcher digitalen Transaktionen auf.",
+     "category": "Recht",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVDK3VS6VDKULOB003M.html?ref=rss",
+     "time": "2026-12-18T11:00:00+09:00"
+    },
+    {
+     "title": "Neuer Anime-Film von Regisseur Makoto Shinkai für 2027 angekündigt",
+     "summary": "Der gefeierte Regisseur Makoto Shinkai hat seinen neuesten Film mit dem Titel 'Mado' für das Jahr 2027 angekündigt. Zudem wurde bekannt gegeben, dass die junge Nachwuchsdarstellerin Kuraumi Inagaki der Hauptfigur ihre Stimme leihen wird.",
+     "category": "Kino",
+     "topic": "kultur",
+     "importance": 1,
+     "source": "Asahi Shimbun Culture",
+     "url": "https://www.asahi.com/articles/ASVDK3J85VDKUCVL02NM.html?ref=rss",
+     "time": "2026-12-17T20:11:09+09:00"
+    }
+   ]
+  }
+ ]
+}
