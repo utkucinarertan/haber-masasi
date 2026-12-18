@@ -1,8 +1,28 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-18T05:23+01:00",
+ "updatedAt": "2026-12-18T06:23+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-18T06:07:24+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+    "importance": 2,
+    "text": {
+     "tr": "Karayip Denizi'nde uyuşturucu kaçakçılığı yaptığı iddia edilen teknelere düzenlenen ABD askeri saldırısında üç kişi öldü.",
+     "de": "Bei einem neuerlichen US-Militärangriff auf ein mutmaßliches Drogenboot in der Karibik wurden drei Menschen getötet."
+    }
+   },
+   {
+    "time": "2026-12-18T05:51:53+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+    "importance": 3,
+    "text": {
+     "tr": "ABD Kongresi, Epstein dosyalarının gizliliğinin kaldırılmasını engelleyen Başkanlık vetosunu neredeyse oy birliğiyle geçersiz kıldı.",
+     "de": "Der US-Kongress hat das Präsidentenveto gegen die Freigabe weiterer Epstein-Akten mit fast einstimmiger Mehrheit überstimmt."
+    }
+   },
    {
     "time": "2026-12-18T04:16:03+00:00",
     "source": "France 24",
@@ -14,8 +34,69 @@
     }
    }
   ],
-  "tr": [],
+  "tr": [
+   {
+    "time": "2026-12-18T07:43:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014452/taksi-tasimaciliginda-vergi-duzenlemesi-hasilatin-yuzde-10-u-kazanc-sayilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Resmi Gazete'de yayımlanan tebliğe göre taksi taşımacılığında hasılatın yüzde 10'u vergiye tabi kazanç sayılacak.",
+     "de": "Laut einer Veröffentlichung im Amtsblatt werden künftig zehn Prozent des Umsatzes von Taxifahrern als steuerpflichtiger Gewinn angerechnet."
+    }
+   },
+   {
+    "time": "2026-12-18T07:33:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014451/brent-petrol-90-dolarin-altina-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Uluslararası piyasalarda Brent petrolün varil fiyatı 90 doların altına gerileyerek 87,51 dolara düştü.",
+     "de": "Der Preis für ein Barrel Brent-Öl ist auf den internationalen Märkten unter 90 US-Dollar auf 87,51 Dollar gesunken."
+    }
+   },
+   {
+    "time": "2026-12-18T06:00:24+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/abdde-net-goc-72-yil-sonra-eksiye-dondu-nufus-artisi-rekor-duzeyde-yavasladi",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de net göç 72 yıl sonra eksiye dönerken, nüfus artışı rekor düzeyde yavaşladı.",
+     "de": "In den USA ist die Netto-Migration nach 72 Jahren erstmals wieder negativ geworden und das Bevölkerungswachstum hat sich stark verlangsamt."
+    }
+   }
+  ],
   "jp": [
+   {
+    "time": "2026-12-18T14:03:16+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/310/128000c",
+    "importance": 2,
+    "text": {
+     "tr": "Nagasaki Valisi, Ishiki Barajı'nın inşasına devam edileceğini ve mevcut planda değişiklik yapılmayacağını açıkladı.",
+     "de": "Der Gouverneur von Nagasaki hat erklärt, dass der Bau des Ishiki-Staudamms ohne Änderungen am aktuellen Plan fortgesetzt wird."
+    }
+   },
+   {
+    "time": "2026-12-18T14:02:00+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da iktidar partileri vergi reformu taslağını onaylayarak şirket vergi indirimlerini gözden geçirme ve elektrikli araç vergilerini güçlendirme kararı aldı.",
+     "de": "Die Regierungsparteien in Japan haben das Steuerreformkonzept gebilligt, das eine Überprüfung der Unternehmensbesteuerung und verschärfte Steuern auf Elektrofahrzeuge vorsieht."
+    }
+   },
+   {
+    "time": "2026-12-18T13:43:35+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da vergi reformu kapsamında, Tokyo ile diğer bölgeler arasındaki vergi geliri eşitsizliğini gidermek için yerel kurumsal vergi yeniden dağıtım oranı yaklaşık yüzde 52'ye çıkarıldı.",
+     "de": "Zur Beseitigung des Steuereinnahmengefälles zwischen Tokio und den Regionen wurde in Japan im Rahmen der Steuerreform der Umverteilungsanteil der Unternehmenssteuer auf rund 52 Prozent erhöht."
+    }
+   },
    {
     "time": "2026-12-18T13:15:46+09:00",
     "source": "NHK News",
@@ -32,6 +113,26 @@
  "archive": {
   "world": [
    {
+    "time": "2026-12-18T06:07:24+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+    "importance": 2,
+    "text": {
+     "tr": "Karayip Denizi'nde uyuşturucu kaçakçılığı yaptığı iddia edilen teknelere düzenlenen ABD askeri saldırısında üç kişi öldü.",
+     "de": "Bei einem neuerlichen US-Militärangriff auf ein mutmaßliches Drogenboot in der Karibik wurden drei Menschen getötet."
+    }
+   },
+   {
+    "time": "2026-12-18T05:51:53+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+    "importance": 3,
+    "text": {
+     "tr": "ABD Kongresi, Epstein dosyalarının gizliliğinin kaldırılmasını engelleyen Başkanlık vetosunu neredeyse oy birliğiyle geçersiz kıldı.",
+     "de": "Der US-Kongress hat das Präsidentenveto gegen die Freigabe weiterer Epstein-Akten mit fast einstimmiger Mehrheit überstimmt."
+    }
+   },
+   {
     "time": "2026-12-18T04:16:03+00:00",
     "source": "France 24",
     "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
@@ -44,6 +145,36 @@
   ],
   "jp": [
    {
+    "time": "2026-12-18T14:03:16+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/310/128000c",
+    "importance": 2,
+    "text": {
+     "tr": "Nagasaki Valisi, Ishiki Barajı'nın inşasına devam edileceğini ve mevcut planda değişiklik yapılmayacağını açıkladı.",
+     "de": "Der Gouverneur von Nagasaki hat erklärt, dass der Bau des Ishiki-Staudamms ohne Änderungen am aktuellen Plan fortgesetzt wird."
+    }
+   },
+   {
+    "time": "2026-12-18T14:02:00+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da iktidar partileri vergi reformu taslağını onaylayarak şirket vergi indirimlerini gözden geçirme ve elektrikli araç vergilerini güçlendirme kararı aldı.",
+     "de": "Die Regierungsparteien in Japan haben das Steuerreformkonzept gebilligt, das eine Überprüfung der Unternehmensbesteuerung und verschärfte Steuern auf Elektrofahrzeuge vorsieht."
+    }
+   },
+   {
+    "time": "2026-12-18T13:43:35+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da vergi reformu kapsamında, Tokyo ile diğer bölgeler arasındaki vergi geliri eşitsizliğini gidermek için yerel kurumsal vergi yeniden dağıtım oranı yaklaşık yüzde 52'ye çıkarıldı.",
+     "de": "Zur Beseitigung des Steuereinnahmengefälles zwischen Tokio und den Regionen wurde in Japan im Rahmen der Steuerreform der Umverteilungsanteil der Unternehmenssteuer auf rund 52 Prozent erhöht."
+    }
+   },
+   {
     "time": "2026-12-18T13:15:46+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
@@ -53,10 +184,77 @@
      "de": "Die Bank von Japan hat den Leitzins auf etwa 1,5 Prozent angehoben und damit zum dritten Mal in diesem Jahr die Zinsen erhöht."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-18T07:43:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014452/taksi-tasimaciliginda-vergi-duzenlemesi-hasilatin-yuzde-10-u-kazanc-sayilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 1,
+    "text": {
+     "tr": "Resmi Gazete'de yayımlanan tebliğe göre taksi taşımacılığında hasılatın yüzde 10'u vergiye tabi kazanç sayılacak.",
+     "de": "Laut einer Veröffentlichung im Amtsblatt werden künftig zehn Prozent des Umsatzes von Taxifahrern als steuerpflichtiger Gewinn angerechnet."
+    }
+   },
+   {
+    "time": "2026-12-18T07:33:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014451/brent-petrol-90-dolarin-altina-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Uluslararası piyasalarda Brent petrolün varil fiyatı 90 doların altına gerileyerek 87,51 dolara düştü.",
+     "de": "Der Preis für ein Barrel Brent-Öl ist auf den internationalen Märkten unter 90 US-Dollar auf 87,51 Dollar gesunken."
+    }
+   },
+   {
+    "time": "2026-12-18T06:00:24+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/abdde-net-goc-72-yil-sonra-eksiye-dondu-nufus-artisi-rekor-duzeyde-yavasladi",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de net göç 72 yıl sonra eksiye dönerken, nüfus artışı rekor düzeyde yavaşladı.",
+     "de": "In den USA ist die Netto-Migration nach 72 Jahren erstmals wieder negativ geworden und das Bevölkerungswachstum hat sich stark verlangsamt."
+    }
+   }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261218/k00/00m/010/099000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/119000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/030/106000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/030/107000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/030/109000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/067000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/102000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/128000c",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93423",
   "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-  "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
+  "https://news.web.nhk/newsweb/na/nd-20261218de93481",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93602",
+  "https://tr.euronews.com/2026/12/18/abd-eyaletleri-ve-avrupa-ucretleri-yillik-gelir-farki-buyuk-saatlik-ucretler-yakin",
+  "https://tr.euronews.com/2026/12/18/abdde-net-goc-72-yil-sonra-eksiye-dondu-nufus-artisi-rekor-duzeyde-yavasladi",
+  "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+  "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
+  "https://www.evrensel.net/haber/6014450/izmir-de-benzin-ve-motorin-daha-pahali-uc-buyuksehirde-akaryakit-fiyatlari-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014451/brent-petrol-90-dolarin-altina-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014452/taksi-tasimaciliginda-vergi-duzenlemesi-hasilatin-yuzde-10-u-kazanc-sayilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/manuela-schwesig-bei-maybrit-illner-sanfte-toene-als-designierte-neue-spd-vorsitzende-accg-201787116.html",
+  "https://www.faz.net/aktuell/rhein-main/frankfurt/trotz-klimawandel-zahl-der-baeume-in-grossstaedten-sinkt-accg-201746165.html",
+  "https://www.faz.net/aktuell/rhein-main/region-und-hessen/mainz-konzern-der-stadt-setzt-auf-e-busse-und-pv-anlagen-accg-201783872.html",
+  "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/probiotika-helfen-nur-unter-bestimmten-bedingungen-accg-201784305.html",
+  "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/welche-strafe-erhaelt-todesschuetze-luigi-mangione-faz-fruehdenker-201786971.html",
+  "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+  "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
+  "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
+  "https://www.spiegel.de/kultur/ulrich-siegmund-lacht-und-lacht-und-lacht-wie-ernst-muss-man-das-nehmen-a-3c8620d4-91db-4d88-9c4e-07882f10ffcb#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-geisteszustand-von-donald-trump-moegliche-afd-klage-gegen-bundeshaushalt-debatte-um-boellerverbot-a-2b363991-eccf-4af1-8767-0672911ef4ed#ref=rss",
+  "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+  "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+  "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+  "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
+  "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+  "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding"
  ]
 }
