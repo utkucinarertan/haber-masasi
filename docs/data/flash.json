@@ -1,7 +1,59 @@
 {
  "since": "2026-12-17T05:15+01:00",
- "updatedAt": "2026-12-18T01:45+01:00",
+ "updatedAt": "2026-12-18T02:45+01:00",
  "countries": {
+  "world": [
+   {
+    "time": "2026-12-18T10:22:51+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93457",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, FED Başkanı Warsh'tan hayal kırıklığı duyduğunu belirterek merkez bankasına faiz indirme çağrısında bulundu.",
+     "de": "US-Präsident Trump äußerte sich enttäuscht über Fed-Chef Warsh und forderte von der Notenbank Zinssenkungen."
+    }
+   },
+   {
+    "time": "2026-12-18T01:34:24+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de iki İranlı, Devrim Muhafızları adına Londra merkezli gazetecileri gözetledikleri gerekçesiyle hapis cezasına çarptırıldı.",
+     "de": "In Großbritannien wurden zwei Iraner wegen Spionage gegen Exiljournalisten im Auftrag der Revolutionsgarden zu Haftstrafen verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-18T00:55:20+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
+    "importance": 1,
+    "text": {
+     "tr": "Birleşmiş Milletler, iklim değişikliğinin yol açtığı kayıp ve zararları telafi etmek amacıyla beş ülkeye mali desteği onayladı.",
+     "de": "Die Vereinten Nationen haben Finanzhilfen für fünf Länder zur Bewältigung von Schäden durch den Klimawandel bewilligt."
+    }
+   },
+   {
+    "time": "2026-12-17T23:09:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014433/abd-kongresi-epstein-belgelerinin-aciklanmasina-iliskin-trump-in-veto-kararini-gecersiz-kildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 3,
+    "text": {
+     "tr": "ABD Kongresi, Epstein belgelerinin açıklanmasını öngören yasaya yönelik Başkan Trump'ın vetosunu geçersiz kıldı.",
+     "de": "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Gesetz zur Offenlegung der Epstein-Akten überstimmt."
+    }
+   },
+   {
+    "time": "2026-12-17T18:22:22+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/news/audio/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
+    "importance": 3,
+    "text": {
+     "tr": "ABD Kongresi, Başkan Donald Trump'ın Epstein belgelerinin açıklanmasını engelleyen vetosunu 415'e karşı 5 oyla geçersiz kıldı.",
+     "de": "Der US-Kongress hat das Veto von Präsident Donald Trump gegen den Gesetzentwurf zur Offenlegung der Epstein-Akten mit 415 zu 5 Stimmen überstimmt."
+    }
+   }
+  ],
   "tr": [
    {
     "time": "2026-12-18T02:23:00+03:00",
@@ -51,6 +103,58 @@
     "text": {
      "tr": "Trabzonspor, UEFA Konferans Ligi'nde Kızılyıldız'a 2-1 yenilmesine rağmen son 16 turuna yükseldi.",
      "de": "Trabzonspor hat sich in der UEFA Conference League trotz einer 1:2-Niederlage gegen Roter Stern Belgrad für das Achtelfinale qualifiziert."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-18T10:37:05+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93475",
+    "importance": 1,
+    "text": {
+     "tr": "Lise beyzbolunun yıldız atıcısı Shoki Oda, ABD ligi yerine Japonya'nın Yomiuri Giants takımına katılacağını açıkladı.",
+     "de": "Baseball-Nachwuchstalent Shoki Oda hat angekündigt, statt in die US-Profiliga zu wechseln bei den Yomiuri Giants zu unterschreiben."
+    }
+   },
+   {
+    "time": "2026-12-18T10:06:02+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/100/020000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da hükümet, sosyal medya platformlarına çocukların kullanımına yönelik güvenlik tedbirlerini zorunlu kılmaya hazırlanıyor.",
+     "de": "Japan plant eine gesetzliche Pflicht für Betreiber sozialer Netzwerke, Maßnahmen zum Schutz minderjähriger Nutzer umzusetzen."
+    }
+   },
+   {
+    "time": "2026-12-18T08:44:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da taze gıda hariç tutulduğunda tüketici fiyat endeksi kasım ayında geçen yılın aynı ayına göre yüzde 2,6 arttı.",
+     "de": "Der japanische Verbraucherpreisindex ohne frische Lebensmittel stieg im November um 2,6 Prozent im Vergleich zum Vorjahresmonat."
+    }
+   },
+   {
+    "time": "2026-12-18T05:11:15+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5 seviyesine yükseltme kararı aldı.",
+     "de": "Die japanische Zentralbank hat eine Erhöhung des Leitzinses auf rund 1,5 Prozent beschlossen."
+    }
+   },
+   {
+    "time": "2026-12-17T15:24:31+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya'da iktidar koalisyonu, üç kritik güvenlik belgesinde yapılacak değişiklikleri onayladı.",
+     "de": "Die japanische Regierungskoalition hat Änderungen an den drei wichtigsten Sicherheitsdokumenten gebilligt."
     }
    }
   ],
@@ -105,114 +209,60 @@
      "de": "US-Präsident Donald Trump hat ein Gesetz zur Freigabe weiterer Epstein-Akten per Veto blockiert."
     }
    }
-  ],
-  "world": [
-   {
-    "time": "2026-12-17T23:59:05+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-    "importance": 2,
-    "text": {
-     "tr": "Avustralya'daki bir kraliyet komisyonu, Bondi Plajı'ndaki terör saldırısına polisin silah ruhsatı sürecindeki ihmallerin zemin hazırladığını açıkladı.",
-     "de": "Eine australische Untersuchungskommission stellte fest, dass Fehler der Polizei bei der Lizenzvergabe zur Bewaffnung des Attentats am Bondi Beach beitrugen."
-    }
-   },
-   {
-    "time": "2026-12-17T23:09:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6014433/abd-kongresi-epstein-belgelerinin-aciklanmasina-iliskin-trump-in-veto-kararini-gecersiz-kildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 3,
-    "text": {
-     "tr": "ABD Kongresi, Epstein belgelerinin açıklanmasını öngören yasaya yönelik Başkan Trump'ın vetosunu geçersiz kıldı.",
-     "de": "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Gesetz zur Offenlegung der Epstein-Akten überstimmt."
-    }
-   },
-   {
-    "time": "2026-12-17T22:51:33+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-    "importance": 2,
-    "text": {
-     "tr": "Çinli askeri pilotları eğitmekle suçlanan eski ABD Deniz Piyadesi Daniel Duggan, Avustralya'dan ABD'ye iade edildi.",
-     "de": "Der wegen illegalen Trainings chinesischer Militärpiloten angeklagte frühere US-Marinepilot Daniel Duggan ist von Australien an die USA ausgeliefert worden."
-    }
-   },
-   {
-    "time": "2026-12-17T22:46:56+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
-    "importance": 2,
-    "text": {
-     "tr": "ABD'li bir yetkili, Küba hükümetinden bazı yetkililerin ülkeden güvenli çıkış sağlamak için Washington'dan yardım istediğini açıkladı.",
-     "de": "Laut einem US-Beamten haben Mitglieder der kubanischen Regierung Washington um Unterstützung für eine sichere Ausreise gebeten."
-    }
-   },
-   {
-    "time": "2026-12-17T18:22:22+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/news/audio/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
-    "importance": 3,
-    "text": {
-     "tr": "ABD Kongresi, Başkan Donald Trump'ın Epstein belgelerinin açıklanmasını engelleyen vetosunu 415'e karşı 5 oyla geçersiz kıldı.",
-     "de": "Der US-Kongress hat das Veto von Präsident Donald Trump gegen den Gesetzentwurf zur Offenlegung der Epstein-Akten mit 415 zu 5 Stimmen überstimmt."
-    }
-   }
-  ],
-  "jp": [
-   {
-    "time": "2026-12-18T08:44:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'da taze gıda hariç tutulduğunda tüketici fiyat endeksi kasım ayında geçen yılın aynı ayına göre yüzde 2,6 arttı.",
-     "de": "Der japanische Verbraucherpreisindex ohne frische Lebensmittel stieg im November um 2,6 Prozent im Vergleich zum Vorjahresmonat."
-    }
-   },
-   {
-    "time": "2026-12-18T05:13:16+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya'da vergi reformu kapsamında yerel yönetimlere yeniden dağıtılacak kurumsal işletme vergisi oranı yüzde 52'ye çıkarıldı.",
-     "de": "Japan hat im Rahmen einer Steuerreform den Anteil der an die Regionen umverteilten Körperschaftsteuer auf rund 52 Prozent erhöht."
-    }
-   },
-   {
-    "time": "2026-12-18T05:11:15+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
-    "importance": 3,
-    "text": {
-     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5 seviyesine yükseltme kararı aldı.",
-     "de": "Die japanische Zentralbank hat eine Erhöhung des Leitzinses auf rund 1,5 Prozent beschlossen."
-    }
-   },
-   {
-    "time": "2026-12-18T04:46:27+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93428",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail'in yeni Başbakanı Eisenkot'un 22 Aralık'ta ABD Başkanı Trump ile görüşeceği bildirildi.",
-     "de": "Der israelische Premierminister Eisenkot wird am 22. Dezember mit US-Präsident Donald Trump zusammentreffen."
-    }
-   },
-   {
-    "time": "2026-12-17T15:24:31+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
-    "importance": 3,
-    "text": {
-     "tr": "Japonya'da iktidar koalisyonu, üç kritik güvenlik belgesinde yapılacak değişiklikleri onayladı.",
-     "de": "Die japanische Regierungskoalition hat Änderungen an den drei wichtigsten Sicherheitsdokumenten gebilligt."
-    }
-   }
   ]
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-18T10:22:51+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93457",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Trump, FED Başkanı Warsh'tan hayal kırıklığı duyduğunu belirterek merkez bankasına faiz indirme çağrısında bulundu.",
+     "de": "US-Präsident Trump äußerte sich enttäuscht über Fed-Chef Warsh und forderte von der Notenbank Zinssenkungen."
+    }
+   },
+   {
+    "time": "2026-12-18T01:34:24+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+    "importance": 2,
+    "text": {
+     "tr": "İngiltere'de iki İranlı, Devrim Muhafızları adına Londra merkezli gazetecileri gözetledikleri gerekçesiyle hapis cezasına çarptırıldı.",
+     "de": "In Großbritannien wurden zwei Iraner wegen Spionage gegen Exiljournalisten im Auftrag der Revolutionsgarden zu Haftstrafen verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-18T00:55:20+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
+    "importance": 1,
+    "text": {
+     "tr": "Birleşmiş Milletler, iklim değişikliğinin yol açtığı kayıp ve zararları telafi etmek amacıyla beş ülkeye mali desteği onayladı.",
+     "de": "Die Vereinten Nationen haben Finanzhilfen für fünf Länder zur Bewältigung von Schäden durch den Klimawandel bewilligt."
+    }
+   },
+   {
+    "time": "2026-12-18T00:44:03+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Kongresi, Çin, Rusya, İran ve Kuzey Kore menşeili araçların satışını en az 2042'ye kadar yasaklayan tasarıyı onayladı.",
+     "de": "Der US-Kongress hat ein Gesetz beschlossen, das den Verkauf von Autos aus China, Russland, Iran und Nordkorea bis mindestens 2042 verbietet."
+    }
+   },
+   {
+    "time": "2026-12-18T00:43:57+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+    "importance": 2,
+    "text": {
+     "tr": "Kaliforniya Valisi Gavin Newsom, eyaletteki 166 idam cezasını şartlı tahliyesiz ömür boyu hapse dönüştüreceğini açıkladı.",
+     "de": "Kaliforniens Gouverneur Gavin Newsom wandelt 166 Todesurteile in lebenslange Haftstrafen ohne Aussicht auf Bewährung um."
+    }
+   },
    {
     "time": "2026-12-17T23:59:05+00:00",
     "source": "The Guardian World",
@@ -562,59 +612,29 @@
      "tr": "İsrail hükümeti, Batı Şeria'da 3 bin yeni yerleşim birimi inşası planını ilerletme kararı aldı.",
      "de": "Die israelische Regierung treibt Pläne für den Bau von 3000 neuen Siedlerwohnungen im Westjordanland voran."
     }
-   },
-   {
-    "time": "2026-12-17T13:21:33+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
-    "importance": 2,
-    "text": {
-     "tr": "İsrail'in eski başbakanı Binyamin Netanyahu, Başbakan Gadi Eisenkot hükümetine karşı kitlesel protesto çağrısında bulundu.",
-     "de": "Israels früherer Regierungschef Netanjahu hat zu Massenprotesten gegen die Regierung von Ministerpräsident Eisenkot aufgerufen."
-    }
-   },
-   {
-    "time": "2026-12-17T12:34:06+00:00",
-    "source": "FAZ Nachrichten",
-    "url": "https://www.faz.net/video/mindestens-acht-tote-bei-russischen-angriffen-201785080.html",
-    "importance": 2,
-    "text": {
-     "tr": "Ukrayna'nın Zaporijya ve çevre bölgelerine düzenlenen Rus hava saldırılarında aralarında bir çocuğun da bulunduğu en az sekiz kişi öldü.",
-     "de": "Bei russischen Angriffen auf die ukrainische Region Saporischschja und weitere Gebiete sind mindestens acht Menschen getötet worden."
-    }
-   },
-   {
-    "time": "2026-12-17T12:00:49+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-    "importance": 2,
-    "text": {
-     "tr": "İngiltere Merkez Bankası, piyasa beklentilerinin aksine politika faizini yüzde 4 seviyesinde sabit tuttu.",
-     "de": "Die Bank of England hat ihren Leitzins überraschend unverändert bei 4 Prozent belassen."
-    }
-   },
-   {
-    "time": "2026-12-17T12:00:11+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Komisyonu, dijital hizmetler yasasını ihlal ettiği ve bağımlılık yapıcı tasarım kullandığı gerekçesiyle TikTok'a 1,9 milyar euro ceza kesti.",
-     "de": "Die EU-Kommission hat gegen TikTok wegen suchtfördernden Designs und Verstößen gegen das Gesetz über digitale Dienste eine Strafe von 1,9 Milliarden Euro verhängt."
-    }
-   },
-   {
-    "time": "2026-12-17T11:55:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6014323/kuresel-isinmada-2-derece-siniri-ilk-kez-geride-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Kasım 2026'da küresel ortalama sıcaklık, sanayi öncesi dönemin 2,05 derece üzerine çıkarak ilk kez 2 derece sınırını aştı.",
-     "de": "Im November 2026 lag die globale Durchschnittstemperatur erstmals in einem Monat um mehr als 2 Grad über dem vorindustriellen Niveau."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-18T10:37:05+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93475",
+    "importance": 1,
+    "text": {
+     "tr": "Lise beyzbolunun yıldız atıcısı Shoki Oda, ABD ligi yerine Japonya'nın Yomiuri Giants takımına katılacağını açıkladı.",
+     "de": "Baseball-Nachwuchstalent Shoki Oda hat angekündigt, statt in die US-Profiliga zu wechseln bei den Yomiuri Giants zu unterschreiben."
+    }
+   },
+   {
+    "time": "2026-12-18T10:06:02+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/100/020000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya'da hükümet, sosyal medya platformlarına çocukların kullanımına yönelik güvenlik tedbirlerini zorunlu kılmaya hazırlanıyor.",
+     "de": "Japan plant eine gesetzliche Pflicht für Betreiber sozialer Netzwerke, Maßnahmen zum Schutz minderjähriger Nutzer umzusetzen."
+    }
+   },
    {
     "time": "2026-12-18T08:44:00+09:00",
     "source": "NHK News",
@@ -1534,6 +1554,7 @@
  "seen": [
   "https://japantoday.com/category/business/boj-set-for-3rd-rate-hike-this-year-to-1.5-amid-inflation-concerns",
   "https://japantoday.com/category/business/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years.-it%27s-a-boon-for-us-automakers",
+  "https://japantoday.com/category/business/new-york-passes-%27landmark%27-bill-on-rules-for-amazon-deliveries",
   "https://japantoday.com/category/crime/5th-anniversary-of-deadly-arson-attack-at-osaka-clinic-observed",
   "https://japantoday.com/category/crime/infant%27s-dismembered-body-found-at-tokyo-house-shared-by-nepalese",
   "https://japantoday.com/category/crime/japan-police-panel-proposes-gps-tracking-of-high-risk-stalkers",
@@ -1547,6 +1568,7 @@
   "https://japantoday.com/category/politics/update2-japan%27s-fy2027-budget-to-hit-record-high-above-140-tril.-yen-sources",
   "https://japantoday.com/category/sports/bears-face-bills-in-busy-week-for-nfl-playoff-contenders",
   "https://japantoday.com/category/sports/england-wins-the-toss-elects-to-bat-in-the-1st-cricket-test-against-south-africa",
+  "https://japantoday.com/category/sports/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men%27s-world-cups",
   "https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton",
   "https://japantoday.com/category/sports/mlb-union-don%27t-discuss-key-salary-cap-proposal-in-final-bargaining-of-2026",
   "https://japantoday.com/category/sports/new-zealand-bats-first-as-injuries-force-a-bowling-overhaul-for-both-sides-in-2nd-cricket-test",
@@ -1643,7 +1665,14 @@
   "https://mainichi.jp/articles/20261217/k00/00m/310/235000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/238000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/282000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/316000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/022000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/029000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/003000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/005000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/100/020000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/025000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/028000c",
   "https://news.web.nhk/newsweb/na/nd-20261217de92761",
   "https://news.web.nhk/newsweb/na/nd-20261217de92764",
   "https://news.web.nhk/newsweb/na/nd-20261217de92770",
@@ -1674,7 +1703,10 @@
   "https://news.web.nhk/newsweb/na/nd-20261218de93428",
   "https://news.web.nhk/newsweb/na/nd-20261218de93435",
   "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93457",
   "https://news.web.nhk/newsweb/na/nd-20261218de93462",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93464",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93475",
   "https://tr.euronews.com/2026/12/17/2027nin-en-populer-25-ada-destinasyonu-10u-avrupada",
   "https://tr.euronews.com/2026/12/17/ab-liderleri-hernandez-de-cosun-bce-baskanligina-atamasi-onaylandi",
   "https://tr.euronews.com/2026/12/17/ab-tiktoka-191-milyar-avro-ceza-kesti-bagimlilik-ozellikleri-yenilenecek",
@@ -1764,10 +1796,12 @@
   "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
   "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
   "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+  "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
   "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
   "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
   "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
   "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+  "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
   "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
@@ -1782,6 +1816,7 @@
   "https://www.bbc.com/japanese/articles/cwlyllq0j004o",
   "https://www.bbc.com/japanese/watch/c6j4rr58zd4jo",
   "https://www.bbc.com/japanese/watch/cqkg77eje90xo",
+  "https://www.bbc.com/turkce/articles/c3pw44jnxknvo",
   "https://www.bbc.com/turkce/articles/c539ggn1n2d1o",
   "https://www.bbc.com/turkce/articles/c64gnnrwnyxzo",
   "https://www.bbc.com/turkce/articles/c65y114jl85vo",
@@ -1791,6 +1826,7 @@
   "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo",
   "https://www.bbc.com/turkce/articles/cm9300kekq8po",
   "https://www.bbc.com/turkce/articles/cmj6lj468plpo",
+  "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
   "https://www.bbc.com/turkce/articles/cqvg2290j9zzo",
   "https://www.bbc.com/turkce/articles/cv5y11rw5j9ro",
   "https://www.bbc.com/turkce/articles/cwe8551k5d2go",
@@ -2140,6 +2176,7 @@
   "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
   "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
   "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
+  "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
   "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
   "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
   "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
@@ -2206,6 +2243,8 @@
   "https://www.japantimes.co.jp/news/2026/12/17/world/society/eu-interpreter-ai-rise/",
   "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
   "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+  "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/",
   "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
   "https://www.japantimes.co.jp/sports/2026/12/17/soccer/liverpool-league-cup-semifinals/",
   "https://www.manager-magazin.de/unternehmen/mobilitaet/bmw-crashgefahr-der-riskante-rettungsplan-des-autobauers-a-4ce6e324-b6c5-45a9-84db-02c6055f60e6#ref=rss",
@@ -2218,6 +2257,7 @@
   "https://www.spiegel.de/ausland/grossbritanniens-premier-andy-burnham-will-house-of-lords-abschaffen-a-067376af-00dd-4d10-b92b-401c6d3088d1#ref=rss",
   "https://www.spiegel.de/ausland/jahrespass-fuer-us-nationalparks-ab-2027-wieder-ohne-donald-trump-portraet-a-851590ce-8826-4793-9558-ac8b48eca921#ref=rss",
   "https://www.spiegel.de/ausland/jeffrey-epstein-donald-trump-verhindert-gesetz-zur-veroeffentlichung-weiterer-akten-a-a72964e1-1c66-40a4-89ce-d84c0f76fe53#ref=rss",
+  "https://www.spiegel.de/ausland/kuba-beklagt-zunahme-von-us-aufklaerungsfluegen-a-d722daca-ed46-4878-b4b0-1df0bbd443a8#ref=rss",
   "https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss",
   "https://www.spiegel.de/ausland/nvidia-affaere-handelsminister-howard-lutnick-muss-im-us-senat-antworten-liefern-a-b03f86de-b433-4aa3-a381-f53a64808a14#ref=rss",
   "https://www.spiegel.de/ausland/schmuggel-von-nvidia-chips-howard-lutnick-hat-jensen-huang-hofiert-kostet-ihm-das-seinen-job-a-e36ec950-ad5d-459e-9345-b044e639bfa6#ref=rss",
@@ -2369,6 +2409,7 @@
   "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
   "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
   "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
+  "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
   "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
   "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
   "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
@@ -2399,6 +2440,8 @@
   "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
   "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
   "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+  "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+  "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
   "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
   "https://www.welt.de/debatte/plus6b043920172877701c06ff6b/karriere-teuer-und-ineffizient-das-elend-der-massenuniversitaet.html",
   "https://www.welt.de/finanzen/plus6b2250690a225cf940a83dd7/altersvorsorgedepot-jetzt-broeckeln-die-gebuehren-die-neue-54-000-euro-chance-fuer-rentensparer.html",
