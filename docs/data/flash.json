@@ -1,8 +1,38 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-18T23:26+01:00",
+ "updatedAt": "2026-12-19T00:26+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-19T07:32:21+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/030/030000c",
+    "importance": 2,
+    "text": {
+     "tr": "BM Güvenlik Konseyi yeni genel sekreteri yıl sonuna kadar seçemeyerek geçici bir lider belirleme kararı aldı.",
+     "de": "Der UN-Sicherheitsrat konnte vor Jahresende keinen neuen Generalsekretär wählen und setzt vorerst auf eine Übergangsführung."
+    }
+   },
+   {
+    "time": "2026-12-19T01:44:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014613/romanya-nin-karadeniz-kiyisinda-en-az-2-gemi-iha-saldirisina-ugradi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Romanya'nın Karadeniz kıyısı açıklarında en az iki yük gemisi insansız hava aracı saldırısına uğradı.",
+     "de": "Vor der rumänischen Schwarzmeerküste sind mindestens zwei Frachtschiffe durch Drohnen angegriffen worden."
+    }
+   },
+   {
+    "time": "2026-12-18T22:38:28+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "importance": 1,
+    "text": {
+     "tr": "Bilim insanları, ABD'nin Colorado eyaletinde 88 yıl sonra ilk kez yeni bir memeli türü keşfetti.",
+     "de": "Wissenschaftler haben im US-Bundesstaat Colorado erstmals seit 88 Jahren eine neue Landsäugetierart entdeckt."
+    }
+   },
    {
     "time": "2026-12-18T21:44:35+00:00",
     "source": "BBC Türkçe",
@@ -21,36 +51,6 @@
     "text": {
      "tr": "New York'ta bir mahkeme, sigorta şirketi CEO'su Brian Thompson'ı öldüren Luigi Mangione'yi 35 yılı aşkın hapis cezasına çarptırdı.",
      "de": "Ein Gericht in New York hat Luigi Mangione für den Mord an Krankenversicherungschef Brian Thompson zu über 35 Jahren Haft verurteilt."
-    }
-   },
-   {
-    "time": "2026-12-18T21:35:59+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
-    "importance": 2,
-    "text": {
-     "tr": "ABD Başkanı Donald Trump, Jeffrey Epstein dosyalarının kamuoyuna açıklanmasını zorunlu kılan yasa tasarısını veto etti.",
-     "de": "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz zur Offenlegung der Jeffrey-Epstein-Akten eingelegt."
-    }
-   },
-   {
-    "time": "2026-12-18T21:18:24+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
-    "importance": 2,
-    "text": {
-     "tr": "Şili'de 2024'te 138 kişinin öldüğü yangınları çıkaran 7 sanık 20 ila 38 yıl hapse mahkûm edildi.",
-     "de": "In Chile wurden sieben Angeklagte wegen Brandstiftung mit 138 Toten im Jahr 2024 zu langen Haftstrafen verurteilt."
-    }
-   },
-   {
-    "time": "2026-12-18T21:00:00+01:00",
-    "source": "Der Spiegel",
-    "url": "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
-    "importance": 2,
-    "text": {
-     "tr": "ABD askeri yetkililerinin Küba'ya olası bir müdahaleyi görüştüğü, Havana'nın ise savunma tedbirlerini artırdığı bildirildi.",
-     "de": "US-Militärs beraten Berichten zufolge über eine mögliche Kuba-Intervention, während Havanna seine Verteidigungsmaßnahmen verstärkt."
     }
    }
   ],
@@ -213,6 +213,36 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-19T07:32:21+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/030/030000c",
+    "importance": 2,
+    "text": {
+     "tr": "BM Güvenlik Konseyi yeni genel sekreteri yıl sonuna kadar seçemeyerek geçici bir lider belirleme kararı aldı.",
+     "de": "Der UN-Sicherheitsrat konnte vor Jahresende keinen neuen Generalsekretär wählen und setzt vorerst auf eine Übergangsführung."
+    }
+   },
+   {
+    "time": "2026-12-19T01:44:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014613/romanya-nin-karadeniz-kiyisinda-en-az-2-gemi-iha-saldirisina-ugradi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Romanya'nın Karadeniz kıyısı açıklarında en az iki yük gemisi insansız hava aracı saldırısına uğradı.",
+     "de": "Vor der rumänischen Schwarzmeerküste sind mindestens zwei Frachtschiffe durch Drohnen angegriffen worden."
+    }
+   },
+   {
+    "time": "2026-12-18T22:38:28+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "importance": 1,
+    "text": {
+     "tr": "Bilim insanları, ABD'nin Colorado eyaletinde 88 yıl sonra ilk kez yeni bir memeli türü keşfetti.",
+     "de": "Wissenschaftler haben im US-Bundesstaat Colorado erstmals seit 88 Jahren eine neue Landsäugetierart entdeckt."
+    }
+   },
    {
     "time": "2026-12-18T21:44:35+00:00",
     "source": "BBC Türkçe",
@@ -581,36 +611,6 @@
     "text": {
      "tr": "Peru'da şiddetli yağışların yol açtığı toprak kaymasında en az 19 kişi hayatını kaybetti.",
      "de": "Bei einem Erdrutsch nach schweren Regenfällen sind in Peru mindestens 19 Menschen ums Leben gekommen."
-    }
-   },
-   {
-    "time": "2026-12-18T08:52:43+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-    "importance": 2,
-    "text": {
-     "tr": "İngiltere Başbakanı, Lordlar Kamarası'nın yerine 400 üyeli dolaylı seçilmiş bir senato kurulmasını planladıklarını açıkladı.",
-     "de": "Der britische Premierminister will das Oberhaus durch einen indirekt gewählten Senat mit 400 Sitzen ersetzen."
-    }
-   },
-   {
-    "time": "2026-12-18T07:59:58+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
-    "importance": 2,
-    "text": {
-     "tr": "Ukrayna güçleri Kırım Köprüsü'ne yeni bir saldırı düzenlerken, işgal altındaki bölgede üç kişinin öldüğü bildirildi.",
-     "de": "Ukrainische Streitkräfte haben die Krim-Brücke erneut angegriffen; in besetzten Gebieten kamen drei Menschen ums Leben."
-    }
-   },
-   {
-    "time": "2026-12-18T07:37:08+00:00",
-    "source": "BBC Türkçe",
-    "url": "https://www.bbc.com/turkce/articles/cx7v224qydd7o",
-    "importance": 2,
-    "text": {
-     "tr": "Mısır, Gazze'de görev yapacak yeni Filistin sivil polis gücünü eğitmek üzere anlaşma imzaladı.",
-     "de": "Ägypten hat ein Abkommen unterzeichnet, um neue palästinensische Zivilpolizisten für den Gazastreifen auszubilden."
     }
    }
   ],
@@ -1215,10 +1215,14 @@
   "https://mainichi.jp/articles/20261216/k00/00m/050/196000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/062000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/133000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/050/102000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/050/237000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/100/060000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/053000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/097000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/106000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/132000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/157000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/323000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/099000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/181000c",
@@ -1277,9 +1281,13 @@
   "https://mainichi.jp/articles/20261218/k00/00m/040/352000c",
   "https://mainichi.jp/articles/20261218/k00/00m/040/366000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/129000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/145000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/188000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/197000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/199000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/204000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/206000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/217000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/221000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/295000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/356000c",
@@ -1293,9 +1301,12 @@
   "https://mainichi.jp/articles/20261218/k00/00m/310/211000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/239000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/256000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/259000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/275000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/349000c",
   "https://mainichi.jp/articles/20261219/k00/00m/030/006000c",
+  "https://mainichi.jp/articles/20261219/k00/00m/030/030000c",
+  "https://mainichi.jp/articles/20261219/k00/00m/030/033000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/001000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/003000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/004000c",
@@ -1386,6 +1397,7 @@
   "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
   "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
   "https://www.bbc.co.uk/news/articles/ck053336011zo",
+  "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
   "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
   "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
@@ -1395,9 +1407,11 @@
   "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+  "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
   "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
   "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
   "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+  "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
   "https://www.bbc.co.uk/news/articles/cx053352qemdo",
   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
   "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o",
@@ -1410,6 +1424,7 @@
   "https://www.bbc.com/turkce/articles/c6wy4y3vydxvo",
   "https://www.bbc.com/turkce/articles/cgq4jeepvwqo",
   "https://www.bbc.com/turkce/articles/cjg4669qw3rqo",
+  "https://www.bbc.com/turkce/articles/cknv4vzry8pmo",
   "https://www.bbc.com/turkce/articles/ckx28qv33z8qo",
   "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo",
   "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
@@ -1618,6 +1633,8 @@
   "https://www.evrensel.net/haber/6014609/acun-ilicali-nin-sahibi-oldugu-hull-city-ye-55-milyon-sterlinlik-kredi-sorusturmasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014610/unitedhealthcare-ceo-sunu-olduren-luigi-mangione-ye-35-yil-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014611/fas-ta-israil-e-buyukelci-atanmasina-tepki-eylemi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014612/rusya-ukrayna-da-gecici-ateskes-barisi-getirmez?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014613/romanya-nin-karadeniz-kiyisinda-en-az-2-gemi-iha-saldirisina-ugradi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/allen-levis-roman-theo-in-golden-201655462.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/auschwitz-ueberlebende-ginette-kolinka-streit-um-rassemblement-national-201787885.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/historiker-martin-sabrow-ueber-ausstellung-100-jahre-gesolei-in-duesseldorf-201788365.html",
@@ -1774,12 +1791,14 @@
   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
   "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
   "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
+  "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/",
   "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/",
+  "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
@@ -1867,6 +1886,7 @@
   "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
   "https://www.tagesschau.de/inland/regional/brandenburg/rbb-afd-antrag-brandenburg-stimmt-gegen-kuendigung-rundfunkstaatsvertrags-100.html",
   "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
   "https://www.tagesschau.de/kommentar/afd-sachsen-anhalt-rechtstaat-100.html",
@@ -1884,6 +1904,7 @@
   "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
   "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
   "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+  "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
   "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
   "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
   "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
@@ -1892,6 +1913,7 @@
   "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
   "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
   "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+  "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
   "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
   "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
   "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
@@ -1992,6 +2014,7 @@
   "https://www.welt.de/politik/deutschland/video6b2426e3c696b5361dcb2f14/krieg-in-der-ukraine-warte-darauf-dass-luisa-neubauer-aus-ihrem-versteck-auftaucht-und-sagt-russen-so-geht-das-nicht.html",
   "https://www.welt.de/politik/deutschland/video6b2552e68046f03a1d38c8cc/aussenministertreffen-es-ist-offenkundig-dass-die-moeglichkeiten-der-deutschen-marine-heute-sehr-begrenzt-sind.html",
   "https://www.welt.de/sport/article6b239d332864999b0c269cd9/lindsey-vonn-das-rennen-laeuft-noch-immer-in-meinem-kopf-in-dauerschleife.html",
+  "https://www.welt.de/sport/darts/article6b25b96d27544939c2f0ef7c/darts-wm-schlechtester-zeitpunkt-des-jahres-michael-van-gerwen-siegt-mit-augenentzuendung.html",
   "https://www.welt.de/sport/fussball/article6b24de05c696b5361dcb354e/fussball-thomas-mueller-greift-nach-dem-mls-titel-doch-seinem-klub-droht-das-aus.html",
   "https://www.welt.de/sport/fussball/article6b24e5066ec86d15206c5021/conference-league-drama-bei-freiburger-sieg-spieler-bilden-sichtschutz-um-verletzten-torwart.html",
   "https://www.welt.de/sport/fussball/article6b250b986c464769a4e83bd6/regionalliga-nach-14-jahren-streit-historische-reform-im-deutschen-fussball-beschlossen.html",
