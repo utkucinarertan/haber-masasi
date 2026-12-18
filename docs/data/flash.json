@@ -1,60 +1,38 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-18T22:26+01:00",
+ "updatedAt": "2026-12-18T23:26+01:00",
  "countries": {
-  "jp": [
-   {
-    "time": "2026-12-19T05:00:14+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261218/k00/00m/010/288000c",
-    "importance": 2,
-    "text": {
-     "tr": "Japonya, yerli savunma sanayisini güçlendirmek amacıyla savunma teçhizatı ihracatını 18 kat artırmayı hedefliyor.",
-     "de": "Japan will seine Rüstungsexporte zur Stärkung der heimischen Verteidigungsindustrie um das 18-Fache steigern."
-    }
-   },
-   {
-    "time": "2026-12-19T01:38:19+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261219/k00/00m/030/006000c",
-    "importance": 2,
-    "text": {
-     "tr": "Çin, Japonya hükümetinin savunma ve güvenlik belgelerinde yaptığı son revizyonları sert biçimde kınayarak protesto etti.",
-     "de": "China hat scharf gegen Japans Überarbeitung der drei nationalen Sicherheitsdokumente protestiert."
-    }
-   },
-   {
-    "time": "2026-12-18T22:09:57+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261218/k00/00m/040/352000c",
-    "importance": 3,
-    "text": {
-     "tr": "Japonya'nın Hokkaido açıklarında meydana gelen 7,2 büyüklüğündeki depremde sarsıntı 5 üstü şiddetinde hissedildi.",
-     "de": "Ein Erdbeben der Stärke 7,2 vor Hokkaido hat im Norden Japans Erschütterungen bis zur Stärke 5+ ausgelöst."
-    }
-   },
-   {
-    "time": "2026-12-18T17:06:00+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
-    "importance": 3,
-    "text": {
-     "tr": "Japon hükümeti, gelecek beş yılda 66,3 trilyon yenlik savunma bütçesi öngören yeni güvenlik belgelerini onayladı.",
-     "de": "Japans Kabinett hat neue Sicherheitsdokumente mit einem Verteidigungsbudget von 66,3 Billionen Yen für fünf Jahre beschlossen."
-    }
-   },
-   {
-    "time": "2026-12-18T13:15:46+09:00",
-    "source": "NHK News",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
-    "importance": 3,
-    "text": {
-     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5'e yükselterek bu yıl üçüncü faiz artırımını gerçekleştirdi.",
-     "de": "Die Bank von Japan hat den Leitzins auf etwa 1,5 Prozent angehoben und damit zum dritten Mal in diesem Jahr die Zinsen erhöht."
-    }
-   }
-  ],
   "world": [
+   {
+    "time": "2026-12-18T21:44:35+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna, işgal altındaki Kırım'ı Rusya ana karasına bağlayan stratejik Kerç Köprüsü'ne yeni bir saldırı düzenledi.",
+     "de": "Die Ukraine hat die strategisch wichtige Kertsch-Brücke angegriffen, die das russische Festland mit der besetzten Krim verbindet."
+    }
+   },
+   {
+    "time": "2026-12-18T21:37:37+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+    "importance": 2,
+    "text": {
+     "tr": "New York'ta bir mahkeme, sigorta şirketi CEO'su Brian Thompson'ı öldüren Luigi Mangione'yi 35 yılı aşkın hapis cezasına çarptırdı.",
+     "de": "Ein Gericht in New York hat Luigi Mangione für den Mord an Krankenversicherungschef Brian Thompson zu über 35 Jahren Haft verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-18T21:35:59+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, Jeffrey Epstein dosyalarının kamuoyuna açıklanmasını zorunlu kılan yasa tasarısını veto etti.",
+     "de": "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz zur Offenlegung der Jeffrey-Epstein-Akten eingelegt."
+    }
+   },
    {
     "time": "2026-12-18T21:18:24+00:00",
     "source": "BBC News World",
@@ -73,36 +51,6 @@
     "text": {
      "tr": "ABD askeri yetkililerinin Küba'ya olası bir müdahaleyi görüştüğü, Havana'nın ise savunma tedbirlerini artırdığı bildirildi.",
      "de": "US-Militärs beraten Berichten zufolge über eine mögliche Kuba-Intervention, während Havanna seine Verteidigungsmaßnahmen verstärkt."
-    }
-   },
-   {
-    "time": "2026-12-18T20:50:07+00:00",
-    "source": "France 24",
-    "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-    "importance": 2,
-    "text": {
-     "tr": "Fransa Başbakanı Lecornu hükümeti dört gensoru önergesini atlatarak 2027 bütçesinin meclisten geçmesini sağladı.",
-     "de": "Die französische Regierung von Sébastien Lecornu überstand vier Misstrauensvoten und brachte den Haushalt 2027 durch."
-    }
-   },
-   {
-    "time": "2026-12-18T20:30:41+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
-    "importance": 2,
-    "text": {
-     "tr": "ABD'de iki donanma çalışanının binden fazla kişiye yüksek düzeyli güvenlik yetkisi sattığı gerekçesiyle dava açıldı.",
-     "de": "In den USA wurden fünf Personen wegen des mutmaßlichen Verkaufs von Sicherheitsfreigaben an über 1.000 Menschen angeklagt."
-    }
-   },
-   {
-    "time": "2026-12-18T19:57:35+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-    "importance": 2,
-    "text": {
-     "tr": "Birleşmiş Milletler Güvenlik Konseyi, Lübnan'daki barış gücü misyonunun çekilme sürecini önümüzdeki yıla yayan kararı kabul etti.",
-     "de": "Der UN-Sicherheitsrat hat eine Resolution verabschiedet, die den Abzug der Friedenstruppe im Libanon über das nächste Jahr streckt."
     }
    }
   ],
@@ -155,6 +103,58 @@
     "text": {
      "tr": "TBMM, dijital platformların kullandıkları haber içerikleri için telif ödemesini zorunlu kılacak yasal düzenleme üzerinde çalışıyor.",
      "de": "Das türkische Parlament bereitet ein Gesetz vor, das digitale Plattformen zur Zahlung von Urheberrechten für Nachrichteninhalte verpflichtet."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-19T06:38:50+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Başbakanı Takaiçi, bir askerin gayriresmî eğitimde ölümünün ardından Kara Öz Savunma Kuvvetlerinde benzer olayların önlenmesi için talimat verdi.",
+     "de": "Japans Premierministerin Takaichi hat nach dem Tod eines Soldaten bei inoffiziellen Übungen Maßnahmen zur Verhinderung künftiger Fälle angeordnet."
+    }
+   },
+   {
+    "time": "2026-12-19T05:00:14+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/010/288000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya, yerli savunma sanayisini güçlendirmek amacıyla savunma teçhizatı ihracatını 18 kat artırmayı hedefliyor.",
+     "de": "Japan will seine Rüstungsexporte zur Stärkung der heimischen Verteidigungsindustrie um das 18-Fache steigern."
+    }
+   },
+   {
+    "time": "2026-12-18T22:09:57+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/040/352000c",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya'nın Hokkaido açıklarında meydana gelen 7,2 büyüklüğündeki depremde sarsıntı 5 üstü şiddetinde hissedildi.",
+     "de": "Ein Erdbeben der Stärke 7,2 vor Hokkaido hat im Norden Japans Erschütterungen bis zur Stärke 5+ ausgelöst."
+    }
+   },
+   {
+    "time": "2026-12-18T17:06:00+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
+    "importance": 3,
+    "text": {
+     "tr": "Japon hükümeti, gelecek beş yılda 66,3 trilyon yenlik savunma bütçesi öngören yeni güvenlik belgelerini onayladı.",
+     "de": "Japans Kabinett hat neue Sicherheitsdokumente mit einem Verteidigungsbudget von 66,3 Billionen Yen für fünf Jahre beschlossen."
+    }
+   },
+   {
+    "time": "2026-12-18T13:15:46+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya Merkez Bankası, politika faizini yüzde 1,5'e yükselterek bu yıl üçüncü faiz artırımını gerçekleştirdi.",
+     "de": "Die Bank von Japan hat den Leitzins auf etwa 1,5 Prozent angehoben und damit zum dritten Mal in diesem Jahr die Zinsen erhöht."
     }
    }
   ],
@@ -213,6 +213,36 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-18T21:44:35+00:00",
+    "source": "BBC Türkçe",
+    "url": "https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo",
+    "importance": 2,
+    "text": {
+     "tr": "Ukrayna, işgal altındaki Kırım'ı Rusya ana karasına bağlayan stratejik Kerç Köprüsü'ne yeni bir saldırı düzenledi.",
+     "de": "Die Ukraine hat die strategisch wichtige Kertsch-Brücke angegriffen, die das russische Festland mit der besetzten Krim verbindet."
+    }
+   },
+   {
+    "time": "2026-12-18T21:37:37+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+    "importance": 2,
+    "text": {
+     "tr": "New York'ta bir mahkeme, sigorta şirketi CEO'su Brian Thompson'ı öldüren Luigi Mangione'yi 35 yılı aşkın hapis cezasına çarptırdı.",
+     "de": "Ein Gericht in New York hat Luigi Mangione für den Mord an Krankenversicherungschef Brian Thompson zu über 35 Jahren Haft verurteilt."
+    }
+   },
+   {
+    "time": "2026-12-18T21:35:59+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Başkanı Donald Trump, Jeffrey Epstein dosyalarının kamuoyuna açıklanmasını zorunlu kılan yasa tasarısını veto etti.",
+     "de": "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz zur Offenlegung der Jeffrey-Epstein-Akten eingelegt."
+    }
+   },
    {
     "time": "2026-12-18T21:18:24+00:00",
     "source": "BBC News World",
@@ -582,39 +612,19 @@
      "tr": "Mısır, Gazze'de görev yapacak yeni Filistin sivil polis gücünü eğitmek üzere anlaşma imzaladı.",
      "de": "Ägypten hat ein Abkommen unterzeichnet, um neue palästinensische Zivilpolizisten für den Gazastreifen auszubilden."
     }
-   },
-   {
-    "time": "2026-12-18T07:05:36+00:00",
-    "source": "BBC News World",
-    "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
-    "importance": 2,
-    "text": {
-     "tr": "Filipinler'de görevden alınan Başkan Yardımcısı Sara Duterte, 2028 başkanlık yarışından men edilmesine yol açan kararı kabul etti.",
-     "de": "Die abgesetzte philippinische Vizepräsidentin Sara Duterte akzeptiert ihr Amtsenthebungsurteil, das sie auch von der Wahl 2028 ausschließt."
-    }
-   },
-   {
-    "time": "2026-12-18T06:53:20+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
-    "importance": 2,
-    "text": {
-     "tr": "Avrupa Birliği, Ukrayna'ya sağlanacak 90 milyar euroluk yeni mali desteğin reform şartlarına bağlı olduğunu hatırlattı.",
-     "de": "Die Europäische Union hat die Auszahlung des geplanten 90-Milliarden-Euro-Hilfspakets für die Ukraine an Reformauflagen geknüpft."
-    }
-   },
-   {
-    "time": "2026-12-18T06:48:14+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/ausland/article6b24cf00c07b4235d01651e4/sicherheitswarnung-rumaeniens-geheimdienst-meldet-zahlreiche-sabotageversuche-russlands.html",
-    "importance": 2,
-    "text": {
-     "tr": "Romanya istihbaratı, bir NATO hava üssü ve enerji tesislerine yönelik Rusya koordineli sabotaj girişimlerini engellediğini bildirdi.",
-     "de": "Rumäniens Geheimdienst meldet die Vereitelung russisch koordinierter Sabotageversuche auf eine Nato-Basis und Energieanlagen."
-    }
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-19T06:38:50+09:00",
+    "source": "NHK News",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+    "importance": 2,
+    "text": {
+     "tr": "Japonya Başbakanı Takaiçi, bir askerin gayriresmî eğitimde ölümünün ardından Kara Öz Savunma Kuvvetlerinde benzer olayların önlenmesi için talimat verdi.",
+     "de": "Japans Premierministerin Takaichi hat nach dem Tod eines Soldaten bei inoffiziellen Übungen Maßnahmen zur Verhinderung künftiger Fälle angeordnet."
+    }
+   },
    {
     "time": "2026-12-19T05:00:14+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -1202,11 +1212,14 @@
   "https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin",
   "https://mainichi.jp/articles/20261210/k00/00m/200/233000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/173000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/050/196000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/062000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/133000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/053000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/097000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/106000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/132000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/323000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/099000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/181000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/195000c",
@@ -1229,6 +1242,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/119000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/138000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/185000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/226000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/267000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/278000c",
@@ -1310,6 +1324,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261218de94086",
   "https://news.web.nhk/newsweb/na/nd-20261218de94093",
   "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94105",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94110",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94142",
   "https://news.web.nhk/newsweb/na/nd-20261219de94146",
   "https://tr.euronews.com/2026/12/18/1-milyon-veri-noktasi-incelendi-insani-gercekten-mutlu-eden-sey-nedir",
   "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
@@ -1397,6 +1414,7 @@
   "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo",
   "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo",
   "https://www.bbc.com/turkce/articles/crjeqqq9wv90o",
+  "https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo",
   "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo",
   "https://www.bbc.com/turkce/articles/cw62pp2rge67o",
   "https://www.bbc.com/turkce/articles/cx7v224qydd7o",
@@ -1561,6 +1579,7 @@
   "https://www.evrensel.net/haber/6014570/bodrum-da-27-gundur-kayip-olarak-araniyordu-mehmet-ceyhan-in-cansiz-bedeni-ormanlik-alanda-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014571/rusya-aciklarinda-7-1-buyuklugunde-deprem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014572/uefa-da-yilin-hakemi-heyecani-kadin-ve-erkek-kategorilerinde-adaylar-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014573/iscinin-hayati-duzeni-calisma-sartlari-istedikleri-gibi-degismesin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014574/cukurova-belediyesi-ne-ikinci-dalga-operasyon-3-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014575/ibb-burs-basvuru-sonuclari-2026-20-bin-tl-egitim-destegi-ne-zaman-yatacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014576/trabzonspor-un-uefa-konferans-ligi-sampiyonluk-ihtimali-aciklandi-yuzde-kac?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1596,6 +1615,9 @@
   "https://www.evrensel.net/haber/6014606/anadolu-efes-sahasinda-olimpia-milano-ya-77-72-maglup-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014607/turkiye-dahil-8-ulkeden-karadeniz-de-tahil-ihracati-icin-derhal-ateskes-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014608/barrack-tan-abd-politikasina-uygun-hareket-edenlere-takdir-bagdat-i-iran-sam-i-israil-politikasi-sebebiyle-ovdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014609/acun-ilicali-nin-sahibi-oldugu-hull-city-ye-55-milyon-sterlinlik-kredi-sorusturmasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014610/unitedhealthcare-ceo-sunu-olduren-luigi-mangione-ye-35-yil-hapis-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014611/fas-ta-israil-e-buyukelci-atanmasina-tepki-eylemi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/allen-levis-roman-theo-in-golden-201655462.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/auschwitz-ueberlebende-ginette-kolinka-streit-um-rassemblement-national-201787885.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/historiker-martin-sabrow-ueber-ausstellung-100-jahre-gesolei-in-duesseldorf-201788365.html",
@@ -1618,6 +1640,7 @@
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegales-autorennen-in-hamburg-teenager-vor-dem-haftrichter-accg-201787624.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/internationales-kunstfaelscher-netzwerk-tausende-gemaelde-beschlagnahmt-201789760.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/jonbenet-ramsey-dna-spur-koennte-moerder-nach-fast-30-jahren-entlarven-201781296.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/luigi-mangione-nach-mord-an-brian-thompson-verurteilt-201789751.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/polizisten-in-katzenelnbogen-von-auto-angefahren-und-schwer-verletzt-accg-201787677.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/remscheid-zehnjaehriger-nach-vermisstensuche-gefunden-verurteilter-sexualstraftaeter-festgenommen-accg-201787586.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/schifferstadt-toter-saeugling-entdeckt-polizei-ermittelt-accg-201789077.html",
@@ -1668,6 +1691,7 @@
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wandertipps/der-wandertipp-fuehrt-nach-wertheim-in-die-historische-altstadt-accg-201785826.html",
   "https://www.faz.net/aktuell/rhein-main/sober-rave-kassel-lounara-engel-zeigt-wie-feiern-ohne-alkohol-funktioniert-201781546.html",
   "https://www.faz.net/aktuell/rhein-main/zoll-findet-literweise-sexdrogen-in-frankfurter-kiosk-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+  "https://www.faz.net/aktuell/sport/fussball/bundesliga/der-fc-bayern-muenchen-besiegt-werder-bremen-in-der-bundesliga-201723676.html",
   "https://www.faz.net/aktuell/sport/fussball/bundesliga/ergebniskrise-des-1-fc-nuernberg-setzt-sich-in-2-bundesliga-fort-201712213.html",
   "https://www.faz.net/aktuell/sport/fussball/rettet-der-mls-titel-thomas-muellers-vancouver-whitecaps-die-zukunft-accg-201783827.html",
   "https://www.faz.net/aktuell/sport/mehr-sport/handball-em-2026-der-frauen-deutschland-im-halbfinale-gegen-ungarn-accg-201784693.html",
@@ -1708,6 +1732,7 @@
   "https://www.faz.net/podcasts/wirtschaftspodcast/leica-tradition-ist-kein-geschaeftsmodell-201790228.html",
   "https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html",
   "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
+  "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
   "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
   "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
   "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
@@ -1732,6 +1757,7 @@
   "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
   "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
   "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+  "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
   "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
   "https://www.france24.com/en/video/20261218-france-24-speaks-to-prajakta-koli-on-the-end-of-emily-in-paris",
   "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas",
@@ -1760,6 +1786,7 @@
   "https://www.manager-magazin.de/unternehmen/tech/ralf-duemmel-und-der-absturz-der-social-chain-blenden-und-die-eigenen-millionen-sichern-a-9d09210e-e372-40e0-bbb1-8f51e531cb0f#ref=rss",
   "https://www.spiegel.de/ausland/afd-wie-bekaempft-man-rechtspopulisten-polen-hat-es-vorgemacht-a-6703906d-7eb8-40d3-8411-8998156c83dd#ref=rss",
   "https://www.spiegel.de/ausland/donald-trump-die-usa-spekulieren-ueber-seinen-geisteszustand-a-7d7dd463-e097-4269-9382-e1202120c0d9#ref=rss",
+  "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
   "https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss",
   "https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss",
   "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
@@ -1780,6 +1807,7 @@
   "https://www.spiegel.de/netzwelt/web/google-wer-mehr-als-drei-ergebnisseiten-sehen-will-braucht-jetzt-einen-account-a-232f5b9b-56a5-45c1-a645-c565ead9efa5#ref=rss",
   "https://www.spiegel.de/panorama/justiz/anschlag-auf-den-breitscheidplatz-vor-zehn-jahren-nach-dem-schock-kommt-die-angst-a-7cb54816-6730-4ed6-8428-736fe075fd3d#ref=rss",
   "https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss",
+  "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss",
   "https://www.spiegel.de/panorama/justiz/schifferstadt-getoeteter-saeugling-polizei-erhaelt-viele-hinweise-a-3858f993-bf6d-4df8-a286-ea2ac94c522a#ref=rss",
   "https://www.spiegel.de/panorama/leute/jan-hofer-sagt-geplante-tour-aus-gesundheitlichen-gruenden-ab-a-09efd3c8-37a7-4708-943c-d68d9c352227#ref=rss",
   "https://www.spiegel.de/panorama/leute/justin-timberlake-saenger-spricht-ueber-sexuellen-missbrauch-als-kind-a-f5eae7d3-c2f8-4cfb-95a3-ab7619ef8d55#ref=rss",
@@ -1801,6 +1829,7 @@
   "https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss",
   "https://www.spiegel.de/sport/darts-wm-gerwyn-price-scheidet-ueberraschend-in-runde-eins-gegen-raymond-smith-aus-a-7681fb1f-0cfe-4e63-81ca-c0d7c229c2f2#ref=rss",
   "https://www.spiegel.de/sport/fussball/conference-league-sc-freiburg-nach-schockmoment-um-gegnerischen-torwart-im-achtelfinale-a-08eabbdf-a77d-4071-91ca-7ae65874c5af#ref=rss",
+  "https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-das-jahr-mit-heimsieg-gegen-werder-bremen-a-6c802711-2897-4c4f-8543-229f4afb25dc#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-regionalliga-kompassmodell-beschlossen-meister-steigen-sicher-auf-a-3c8745ad-522c-435c-8383-32b618268496#ref=rss",
   "https://www.spiegel.de/sport/fussball/tsg-hoffenheim-dietmar-hopp-gibt-alle-anteile-zurueck-und-zahlt-noch-70-millionen-euro-a-f70c40d6-1483-4723-8fe7-21500726da1c#ref=rss",
   "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-siegt-ueber-ungarn-und-steht-im-finale-a-389976a1-a58b-4d36-86de-b5a1db333274#ref=rss",
@@ -1887,6 +1916,7 @@
   "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
   "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
   "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
+  "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
   "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
   "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
   "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
@@ -1894,6 +1924,7 @@
   "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
   "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
   "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
+  "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
   "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
@@ -1969,6 +2000,7 @@
   "https://www.welt.de/vermischtes/article6b24d06ac58451b35dc58012/rheinland-pfalz-verkehrskontrolle-eskaliert-autofahrer-faehrt-zwei-polizisten-an-und-flieht.html",
   "https://www.welt.de/vermischtes/article6b24df0ec696b5361dcb356c/collien-fernandes-verliert-gegen-christian-ulmen-doch-richter-sehen-anzeichen-fuer-instrumentalisierung.html",
   "https://www.welt.de/vermischtes/article6b24e9f9c07b4235d016543a/justin-timberlake-berichtet-von-missbrauch-in-der-kindheit-ich-habe-eine-menge-schmerz-verdraengt.html",
+  "https://www.welt.de/vermischtes/article6b25aa948046f03a1d38ce98/new-york-usversicherungschef-auf-der-strasse-erschossen-mangione-muss-35-jahre-ins-gefaengnis.html",
   "https://www.welt.de/vermischtes/kriminalitaet/article6b24f3fe6c464769a4e8381f/nrw-lka-erfasst-mehr-straftaten-in-der-clankriminalitaet-schwere-delikte-gehen-zurueck.html",
   "https://www.welt.de/vermischtes/kriminalitaet/article6b25180c6ec86d15206c5781/verstoss-gegen-aussenwirtschaftsgesetz-saechsischer-landtag-hebt-immunitaet-von-zwei-afd-abgeordneten-auf.html",
   "https://www.welt.de/wirtschaft/plus6b0ec40039eb86163fa2dfc7/auswandern-mehr-netto-mehr-rente-oesterreichs-verblueffender-vorsprung-vor-deutschland.html",
