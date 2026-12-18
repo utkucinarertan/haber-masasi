@@ -1,6 +1,6 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-18T21:26+01:00",
+ "updatedAt": "2026-12-18T22:26+01:00",
  "countries": {
   "jp": [
    {
@@ -56,6 +56,16 @@
   ],
   "world": [
    {
+    "time": "2026-12-18T21:18:24+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+    "importance": 2,
+    "text": {
+     "tr": "Şili'de 2024'te 138 kişinin öldüğü yangınları çıkaran 7 sanık 20 ila 38 yıl hapse mahkûm edildi.",
+     "de": "In Chile wurden sieben Angeklagte wegen Brandstiftung mit 138 Toten im Jahr 2024 zu langen Haftstrafen verurteilt."
+    }
+   },
+   {
     "time": "2026-12-18T21:00:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
@@ -63,6 +73,26 @@
     "text": {
      "tr": "ABD askeri yetkililerinin Küba'ya olası bir müdahaleyi görüştüğü, Havana'nın ise savunma tedbirlerini artırdığı bildirildi.",
      "de": "US-Militärs beraten Berichten zufolge über eine mögliche Kuba-Intervention, während Havanna seine Verteidigungsmaßnahmen verstärkt."
+    }
+   },
+   {
+    "time": "2026-12-18T20:50:07+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Başbakanı Lecornu hükümeti dört gensoru önergesini atlatarak 2027 bütçesinin meclisten geçmesini sağladı.",
+     "de": "Die französische Regierung von Sébastien Lecornu überstand vier Misstrauensvoten und brachte den Haushalt 2027 durch."
+    }
+   },
+   {
+    "time": "2026-12-18T20:30:41+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de iki donanma çalışanının binden fazla kişiye yüksek düzeyli güvenlik yetkisi sattığı gerekçesiyle dava açıldı.",
+     "de": "In den USA wurden fünf Personen wegen des mutmaßlichen Verkaufs von Sicherheitsfreigaben an über 1.000 Menschen angeklagt."
     }
    },
    {
@@ -74,39 +104,19 @@
      "tr": "Birleşmiş Milletler Güvenlik Konseyi, Lübnan'daki barış gücü misyonunun çekilme sürecini önümüzdeki yıla yayan kararı kabul etti.",
      "de": "Der UN-Sicherheitsrat hat eine Resolution verabschiedet, die den Abzug der Friedenstruppe im Libanon über das nächste Jahr streckt."
     }
-   },
-   {
-    "time": "2026-12-18T19:37:05+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-    "importance": 1,
-    "text": {
-     "tr": "Google DeepMind'ın önde gelen araştırmacılarından Neel Nanda, yapay zekanın kontrolsüz ilerlemesine dikkat çekerek istifa etti.",
-     "de": "Der führende Google-DeepMind-Forscher Neel Nanda ist aus Protest gegen das rasante KI-Entwicklungstempo zurückgetreten."
-    }
-   },
-   {
-    "time": "2026-12-18T19:23:13+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "importance": 2,
-    "text": {
-     "tr": "El Niño kaynaklı afetlerde Peru'da heyelan nedeniyle en az 21 kişi öldü, Paraguay'da 30 binden fazla hane tahliye edildi.",
-     "de": "Durch das Wetterphänomen El Niño starben in Peru 21 Menschen bei einem Erdrutsch, in Paraguay wurden 30.000 Haushalte vertrieben."
-    }
-   },
-   {
-    "time": "2026-12-18T05:51:53+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
-    "importance": 3,
-    "text": {
-     "tr": "ABD Kongresi, Epstein dosyalarının gizliliğinin kaldırılmasını engelleyen Başkanlık vetosunu neredeyse oy birliğiyle geçersiz kıldı.",
-     "de": "Der US-Kongress hat das Präsidentenveto gegen die Freigabe weiterer Epstein-Akten mit fast einstimmiger Mehrheit überstimmt."
-    }
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-18T23:35:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014607/turkiye-dahil-8-ulkeden-karadeniz-de-tahil-ihracati-icin-derhal-ateskes-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye dahil 8 ülkenin dışişleri bakanları Berlin'de Karadeniz tahıl ihracatı için derhal ateşkes çağrısı yaptı.",
+     "de": "Acht Länder, darunter die Türkei, haben in Berlin eine sofortige Waffenruhe für Getreideexporte im Schwarzen Meer gefordert."
+    }
+   },
    {
     "time": "2026-12-18T17:35:00+03:00",
     "source": "Evrensel",
@@ -145,16 +155,6 @@
     "text": {
      "tr": "TBMM, dijital platformların kullandıkları haber içerikleri için telif ödemesini zorunlu kılacak yasal düzenleme üzerinde çalışıyor.",
      "de": "Das türkische Parlament bereitet ein Gesetz vor, das digitale Plattformen zur Zahlung von Urheberrechten für Nachrichteninhalte verpflichtet."
-    }
-   },
-   {
-    "time": "2026-12-18T14:44:00+03:00",
-    "source": "Evrensel",
-    "url": "https://www.evrensel.net/haber/6014545/iki-hak-ihlali-kararina-ragmen-tayfun-kahraman-icin-tutukluluga-devam-talebi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-    "importance": 2,
-    "text": {
-     "tr": "Savcılık, Anayasa Mahkemesinin iki ihlal kararına rağmen Gezi davası tutuklusu Tayfun Kahraman'ın tutukluluğunun devamını istedi.",
-     "de": "Die Staatsanwaltschaft forderte trotz zweier Entscheidungen des Verfassungsgerichts die Fortsetzung der Haft von Gezi-Häftling Tayfun Kahraman."
     }
    }
   ],
@@ -214,6 +214,16 @@
  "archive": {
   "world": [
    {
+    "time": "2026-12-18T21:18:24+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+    "importance": 2,
+    "text": {
+     "tr": "Şili'de 2024'te 138 kişinin öldüğü yangınları çıkaran 7 sanık 20 ila 38 yıl hapse mahkûm edildi.",
+     "de": "In Chile wurden sieben Angeklagte wegen Brandstiftung mit 138 Toten im Jahr 2024 zu langen Haftstrafen verurteilt."
+    }
+   },
+   {
     "time": "2026-12-18T21:00:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss",
@@ -221,6 +231,26 @@
     "text": {
      "tr": "ABD askeri yetkililerinin Küba'ya olası bir müdahaleyi görüştüğü, Havana'nın ise savunma tedbirlerini artırdığı bildirildi.",
      "de": "US-Militärs beraten Berichten zufolge über eine mögliche Kuba-Intervention, während Havanna seine Verteidigungsmaßnahmen verstärkt."
+    }
+   },
+   {
+    "time": "2026-12-18T20:50:07+00:00",
+    "source": "France 24",
+    "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+    "importance": 2,
+    "text": {
+     "tr": "Fransa Başbakanı Lecornu hükümeti dört gensoru önergesini atlatarak 2027 bütçesinin meclisten geçmesini sağladı.",
+     "de": "Die französische Regierung von Sébastien Lecornu überstand vier Misstrauensvoten und brachte den Haushalt 2027 durch."
+    }
+   },
+   {
+    "time": "2026-12-18T20:30:41+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
+    "importance": 2,
+    "text": {
+     "tr": "ABD'de iki donanma çalışanının binden fazla kişiye yüksek düzeyli güvenlik yetkisi sattığı gerekçesiyle dava açıldı.",
+     "de": "In den USA wurden fünf Personen wegen des mutmaßlichen Verkaufs von Sicherheitsfreigaben an über 1.000 Menschen angeklagt."
     }
    },
    {
@@ -582,36 +612,6 @@
      "tr": "Romanya istihbaratı, bir NATO hava üssü ve enerji tesislerine yönelik Rusya koordineli sabotaj girişimlerini engellediğini bildirdi.",
      "de": "Rumäniens Geheimdienst meldet die Vereitelung russisch koordinierter Sabotageversuche auf eine Nato-Basis und Energieanlagen."
     }
-   },
-   {
-    "time": "2026-12-18T06:07:24+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-    "importance": 2,
-    "text": {
-     "tr": "Karayip Denizi'nde uyuşturucu kaçakçılığı yaptığı iddia edilen teknelere düzenlenen ABD askeri saldırısında üç kişi öldü.",
-     "de": "Bei einem neuerlichen US-Militärangriff auf ein mutmaßliches Drogenboot in der Karibik wurden drei Menschen getötet."
-    }
-   },
-   {
-    "time": "2026-12-18T05:51:53+01:00",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
-    "importance": 3,
-    "text": {
-     "tr": "ABD Kongresi, Epstein dosyalarının gizliliğinin kaldırılmasını engelleyen Başkanlık vetosunu neredeyse oy birliğiyle geçersiz kıldı.",
-     "de": "Der US-Kongress hat das Präsidentenveto gegen die Freigabe weiterer Epstein-Akten mit fast einstimmiger Mehrheit überstimmt."
-    }
-   },
-   {
-    "time": "2026-12-18T05:33:27+00:00",
-    "source": "The Guardian World",
-    "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-    "importance": 2,
-    "text": {
-     "tr": "Hindistan'ın doğusundaki bir kömür madeninde meydana gelen patlamada en az 42 işçi hayatını kaybetti.",
-     "de": "Bei einer Explosion in einem unterirdischen Kohlebergwerk im Osten Indiens sind mindestens 42 Bergleute ums Leben gekommen."
-    }
    }
   ],
   "jp": [
@@ -673,6 +673,16 @@
     "text": {
      "tr": "Japonya Başbakanı Takaiçi, ülkesinin güvenlik belgeleri kapsamında nükleer denizaltı edinme seçeneğini ön yargısız inceleyeceğini açıkladı.",
      "de": "Japans Premierministerin Takaichi kündigte eine ergebnisoffene Prüfung zur möglichen Anschaffung von Atom-U-Booten an."
+    }
+   },
+   {
+    "time": "2026-12-18T20:59:29+00:00",
+    "source": "Japan Today",
+    "url": "https://japantoday.com/category/entertainment/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us",
+    "importance": 1,
+    "text": {
+     "tr": "Japon anime yönetmeni Makoto Shinkai, yeni filmi 'Window Between Us'ı duyurdu.",
+     "de": "Anime-Regisseur Makoto Shinkai hat seinen neuen Film 'Window Between Us' angekündigt."
     }
    },
    {
@@ -807,6 +817,16 @@
    }
   ],
   "tr": [
+   {
+    "time": "2026-12-18T23:35:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014607/turkiye-dahil-8-ulkeden-karadeniz-de-tahil-ihracati-icin-derhal-ateskes-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Türkiye dahil 8 ülkenin dışişleri bakanları Berlin'de Karadeniz tahıl ihracatı için derhal ateşkes çağrısı yaptı.",
+     "de": "Acht Länder, darunter die Türkei, haben in Berlin eine sofortige Waffenruhe für Getreideexporte im Schwarzen Meer gefordert."
+    }
+   },
    {
     "time": "2026-12-18T17:35:00+03:00",
     "source": "Evrensel",
@@ -1163,15 +1183,30 @@
  },
  "seen": [
   "https://japantoday.com/category/business/bank-of-japan-raises-rates-to-31-year-high-to-counter-inflation",
+  "https://japantoday.com/category/business/new-york-passes-%27landmark%27-bill-on-rules-for-amazon-deliveries",
+  "https://japantoday.com/category/crime/man-gets-28-yrs-for-fatal-car-ramming-naked-cram-school-trespass",
   "https://japantoday.com/category/crime/man-gets-3-year-suspended-sentence-over-death-of-2-year-old-son-who-fell-into-washing-machine",
   "https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop",
+  "https://japantoday.com/category/entertainment/james-bond-game-%27007-first-light%27-to-get-sequel",
+  "https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3",
+  "https://japantoday.com/category/entertainment/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us",
+  "https://japantoday.com/category/national/a-quake-recording-magnitude-7.2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japan%E2%80%99s-weather-agency",
+  "https://japantoday.com/category/national/heavy-snow-forecast-in-east-japan-around-tokyo-early-next-week",
+  "https://japantoday.com/category/politics/a-bomb-survivors-demand-japan-uphold-nonnuclear-policy-after-strategy-review",
+  "https://japantoday.com/category/politics/japan%27s-biggest-postwar-military-buildup-reaches-factories-and-homes1",
+  "https://japantoday.com/category/politics/north-korea-says-japan-readying-to-become-%27war-state%27-with-nuclear-powered-subs",
+  "https://japantoday.com/category/sports/england-pacers-grab-four-quick-wickets-to-leave-south-africa-still-trailing-by-328-runs",
   "https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton",
   "https://japantoday.com/category/sports/shoki-oda-is-the-next-big-thing-in-japanese-baseball.-he-heads-to-yomiuri-giants-with-mlb-in-view",
   "https://japantoday.com/category/world/defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
   "https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin",
   "https://mainichi.jp/articles/20261210/k00/00m/200/233000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/040/173000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/200/062000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/133000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/053000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/097000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/106000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/099000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/181000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/195000c",
@@ -1230,6 +1265,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/050/129000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/188000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/197000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/050/199000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/221000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/295000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/356000c",
@@ -1272,7 +1308,9 @@
   "https://news.web.nhk/newsweb/na/nd-20261218de94066",
   "https://news.web.nhk/newsweb/na/nd-20261218de94083",
   "https://news.web.nhk/newsweb/na/nd-20261218de94086",
+  "https://news.web.nhk/newsweb/na/nd-20261218de94093",
   "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94146",
   "https://tr.euronews.com/2026/12/18/1-milyon-veri-noktasi-incelendi-insani-gercekten-mutlu-eden-sey-nedir",
   "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
   "https://tr.euronews.com/2026/12/18/abd-disisleri-bakanligi-veri-ihlali-suphesiyle-bazi-sistemlerini-cevrimdisi-birakti",
@@ -1291,6 +1329,7 @@
   "https://tr.euronews.com/2026/12/18/bohemia-kristalinden-osmanli-saraylarina-uzanan-miras-sehver-koleksiyonu",
   "https://tr.euronews.com/2026/12/18/cocuklarin-bademcikleri-her-ornekte-mikroplastik-parcacik-bulundu",
   "https://tr.euronews.com/2026/12/18/conde-nast-traveller-gold-list-2027-dunyanin-en-iyi-13-kruvaziyer-gemisi-secildi",
+  "https://tr.euronews.com/2026/12/18/danimarka-afganistana-zorla-geri-gondermeler-icin-taliban-yetkilileriyle-gorusuyor",
   "https://tr.euronews.com/2026/12/18/disney-ve-marvele-doomsday-jenerik-sonrasi-sahne-tepkisi-sadece-infinity-vision-salonlari",
   "https://tr.euronews.com/2026/12/18/dunyanin-en-buyuk-golge-kutuphanelerinden-annas-archive-neden-kapandi",
   "https://tr.euronews.com/2026/12/18/fbiin-birlestiremedigi-parcalanmis-epstein-belgelerini-yapay-zeka-birlestirdi",
@@ -1332,6 +1371,7 @@
   "https://www.bbc.co.uk/news/articles/ck053336011zo",
   "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
   "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+  "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
   "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
   "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
   "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
@@ -1340,6 +1380,7 @@
   "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
   "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
   "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
+  "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
   "https://www.bbc.co.uk/news/articles/cx053352qemdo",
   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
   "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o",
@@ -1374,6 +1415,7 @@
   "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783",
   "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884",
   "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201",
+  "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884",
   "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026",
   "https://www.dw.com/tr/alman-istihbaratında-yeni-dönem-yüzyılın-reformu-onaylandı/a-80264705",
   "https://www.dw.com/tr/almanya-da-cumhurbaşkanlığına-türk-aday/a-80260671",
@@ -1513,6 +1555,8 @@
   "https://www.evrensel.net/haber/6014563/kirmizi-bultenle-polonyali-uyusturucu-taciri-antalya-da-yakalandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014564/tff-1-baskanvekili-ibrahim-ozbay-hastaneye-kaldirildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014566/egitim-is-mersin-sube-baskani-tekin-den-taciz-tepkisi-mudur-yardimcisinin-gorev-yeri-degistirilsin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014567/sirnak-tan-konya-ya-gonul-ve-hikmet-koprusu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014568/temelli-deki-askeri-sanayi-iscileri-calisma-kosullarini-ve-zam-beklentilerini-anlatti-ulke-genelinde-neyse-size-de-o-olacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014569/trabzon-da-saglikta-siddet-doktoru-darbeden-kisi-gozaltina-alindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014570/bodrum-da-27-gundur-kayip-olarak-araniyordu-mehmet-ceyhan-in-cansiz-bedeni-ormanlik-alanda-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014571/rusya-aciklarinda-7-1-buyuklugunde-deprem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1521,6 +1565,7 @@
   "https://www.evrensel.net/haber/6014575/ibb-burs-basvuru-sonuclari-2026-20-bin-tl-egitim-destegi-ne-zaman-yatacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014576/trabzonspor-un-uefa-konferans-ligi-sampiyonluk-ihtimali-aciklandi-yuzde-kac?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014577/topraklarimizi-yok-edecek-ges-projesi-iptal-edilmeli?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014578/yerlerine-kayyim-atanan-batman-ve-halfeti-belediye-es-baskanlari-demokrasi-parca-parca-olmaz-irade-gasbi-butunuyle-son-bulmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014579/diyarbakir-otobusune-yonelik-irkci-saldiri-meclis-gundeminde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014580/ahmet-sik-tan-osman-dundar-ciftci-aciklamasi-babasi-1-milyar-tl-ile-fona-girdi-bunun-kaynagi-ne?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014581/milas-belediye-baskani-fevzi-topuz-un-tutukluluguna-devam-karari?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1537,7 +1582,9 @@
   "https://www.evrensel.net/haber/6014592/gebze-sendikalar-birligi-disk-e-nakliyat-is-hakkindaki-ihrac-kararini-geri-alma-cagrisi-yapti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014593/ses-genel-kurulu-nda-sinif-sendikaciliginin-guclendirilmesi-ve-isyerlerinde-orgutlenme-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014594/federal-eyaletler-meclisi-afd-nin-yasaklanmasi-icin-calisma-grubu-kurulmasini-talep-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014595/adana-da-pazarda-memleket-manzaralari-tezgahlar-dolu-cuzdanlar-bos?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014596/aydin-ve-soke-de-emekliler-meydanlara-cikti-yoksullugu-paylasmak-istemiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014597/dogal-gaz-ve-kaya-gazi-arayisi-golgesinde-trakya-su-toprak-ve-yasam-alarm-veriyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014598/super-lig-ekibi-gaziantep-fk-nin-baskani-memik-yilmaz-istifa-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014599/ferdi-zeyrek-in-de-korunmasi-icin-mucadele-ettigi-beyaz-fil-binasinin-tarihi-belgelendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014600/amedspor-un-acelesi-var-goztepe-yi-ilk-14-dakikada-buldugu-uc-golle-yendi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -1546,12 +1593,16 @@
   "https://www.evrensel.net/haber/6014603/gebze-emek-ve-demokrasi-gucleri-vesuvius-iscileri-yalniz-degildir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014604/kerkuk-te-eski-itc-baskani-hasan-turan-in-oglu-arabasinda-olu-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014605/comez-den-fon-vurgunu-iddialari-16-eylul-aksami-tera-dan-kimler-para-cekti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014606/anadolu-efes-sahasinda-olimpia-milano-ya-77-72-maglup-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014607/turkiye-dahil-8-ulkeden-karadeniz-de-tahil-ihracati-icin-derhal-ateskes-cagrisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014608/barrack-tan-abd-politikasina-uygun-hareket-edenlere-takdir-bagdat-i-iran-sam-i-israil-politikasi-sebebiyle-ovdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/buecher/literatur/allen-levis-roman-theo-in-golden-201655462.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/auschwitz-ueberlebende-ginette-kolinka-streit-um-rassemblement-national-201787885.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/historiker-martin-sabrow-ueber-ausstellung-100-jahre-gesolei-in-duesseldorf-201788365.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/jocahim-bessing-ueber-die-angst-des-autors-vor-der-ki-accg-201742039.html",
   "https://www.faz.net/aktuell/feuilleton/debatten/wenn-washington-osteuropa-opfert-eine-unruehmliche-tradition-accg-201633743.html",
   "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/die-besten-ausstellungen-2026-von-jan-van-eyck-bis-bjoerk-accg-201783656.html",
+  "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/amazon-spielt-minigolf-holey-moley-mit-kerner-und-schmitz-201789333.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/nach-alexander-helds-tod-bernadette-heerwagen-und-marcus-mittermeier-zu-muenchen-mord-201721747.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/steven-spielberg-wird-80-hollywoods-erfolgreichster-regisseur-aller-zeiten-accg-201781751.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/brandenburg-lehnt-kuendigung-der-rundfunkstaatsvertraege-ab-accg-201789065.html",
@@ -1578,6 +1629,7 @@
   "https://www.faz.net/aktuell/politik/ausland/abschaffung-des-oberhauses-burnhams-suendenbock-201789677.html",
   "https://www.faz.net/aktuell/politik/ausland/afd-politiker-warum-hoecke-und-krah-nach-prag-und-moskau-reisen-accg-201783700.html",
   "https://www.faz.net/aktuell/politik/ausland/andy-burnham-will-das-house-of-lords-abschaffen-charles-iii-meldet-bedenken-an-accg-201788174.html",
+  "https://www.faz.net/aktuell/politik/ausland/bootsmigranten-was-senegals-jugend-nach-europa-treibt-201767609.html",
   "https://www.faz.net/aktuell/politik/ausland/iran-schliesst-wegen-gasmangel-seine-universitaeten-201787970.html",
   "https://www.faz.net/aktuell/politik/ausland/justiz-wie-unabhaengig-sind-oesterreichs-staatsanwaelte-accg-201784826.html",
   "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-deutschland-und-andere-laender-bereit-fuer-gespraeche-mit-iran-faz-200583539.html",
@@ -1663,6 +1715,8 @@
   "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
   "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
   "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+  "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+  "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
   "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
   "https://www.france24.com/en/live-news/20261218-israel-vows-to-protect-media-after-attacks-in-right-wing-protests",
   "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
@@ -1729,6 +1783,7 @@
   "https://www.spiegel.de/panorama/justiz/schifferstadt-getoeteter-saeugling-polizei-erhaelt-viele-hinweise-a-3858f993-bf6d-4df8-a286-ea2ac94c522a#ref=rss",
   "https://www.spiegel.de/panorama/leute/jan-hofer-sagt-geplante-tour-aus-gesundheitlichen-gruenden-ab-a-09efd3c8-37a7-4708-943c-d68d9c352227#ref=rss",
   "https://www.spiegel.de/panorama/leute/justin-timberlake-saenger-spricht-ueber-sexuellen-missbrauch-als-kind-a-f5eae7d3-c2f8-4cfb-95a3-ab7619ef8d55#ref=rss",
+  "https://www.spiegel.de/panorama/leute/kirche-warum-ricarda-lang-wieder-mitglied-geworden-ist-a-27159f76-6533-40fb-9bdf-6caf829dee15#ref=rss",
   "https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette-a-751327b6-6fb6-4f20-8a4d-7465a677b184#ref=rss",
   "https://www.spiegel.de/politik/afd-verbot-was-hinter-der-neuen-bundesratsinitiative-steckt-a-8e563953-e7f9-422c-a07c-b31793443ce8#ref=rss",
   "https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss",
@@ -1743,6 +1798,7 @@
   "https://www.spiegel.de/politik/deutschland/silvester-tierschutzbeauftragte-silvia-breher-fordert-strengere-regeln-fuers-boellern-a-a7dccb4b-5d37-4308-9b2a-6738b575183a#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss",
   "https://www.spiegel.de/politik/deutschland/spd-spitze-fuenf-norddeutsche-sollen-die-partei-aus-der-krise-fuehren-a-5b288396-7d82-4bd6-a666-83bf4802e141#ref=rss",
+  "https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss",
   "https://www.spiegel.de/sport/darts-wm-gerwyn-price-scheidet-ueberraschend-in-runde-eins-gegen-raymond-smith-aus-a-7681fb1f-0cfe-4e63-81ca-c0d7c229c2f2#ref=rss",
   "https://www.spiegel.de/sport/fussball/conference-league-sc-freiburg-nach-schockmoment-um-gegnerischen-torwart-im-achtelfinale-a-08eabbdf-a77d-4071-91ca-7ae65874c5af#ref=rss",
   "https://www.spiegel.de/sport/fussball/fussball-regionalliga-kompassmodell-beschlossen-meister-steigen-sicher-auf-a-3c8745ad-522c-435c-8383-32b618268496#ref=rss",
@@ -1808,6 +1864,7 @@
   "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
   "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
   "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+  "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
   "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
   "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
   "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
@@ -1841,6 +1898,7 @@
   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
   "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
   "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+  "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
   "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
   "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
   "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
@@ -1894,6 +1952,7 @@
   "https://www.welt.de/politik/deutschland/article6b255a218046f03a1d38c9c4/nordrhein-westfalen-behoerden-dringen-gewaltsam-in-kirchenasyl-ein-abschiebung-scheitert.html",
   "https://www.welt.de/politik/deutschland/article6b2563008046f03a1d38ca74/linksextreme-in-berlin-streit-um-rigaer-strasse-94-eskaliert-anwaeltin-erhebt-vorwuerfe-gegen-wachleute-und-polizei.html",
   "https://www.welt.de/politik/deutschland/article6b256cd4cb273b7f220c5cc3/innenminister-dobrindt-blockiert-pruefverfahren-afd-kommission-vor-dem-aus.html",
+  "https://www.welt.de/politik/deutschland/article6b257d2b27544939c2f0ec51/koeln-hat-in-der-union-nichts-zu-suchen-cdu-attackiert-ju-vorsitzenden-nach-feier-mit-afd-politiker.html",
   "https://www.welt.de/politik/deutschland/plus6b2153e321942aee3d53567d/umgang-mit-der-afd-dann-spricht-siegmund-von-einem-angriff-auf-unsere-demokratie.html",
   "https://www.welt.de/politik/deutschland/plus6b2411f26ecd7f0d58d72f00/freyja-system-aus-der-ukraine-der-europaeische-plan-fuer-eine-eigene-raketenabwehr.html",
   "https://www.welt.de/politik/deutschland/plus6b241582fcdd5416d1af0389/konflikt-mit-kirchenleitung-provokative-meinungsaeusserungen-studenten-stellen-sich-hinter-umstrittenen-theologie-professor.html",
