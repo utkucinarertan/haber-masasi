@@ -1,8 +1,28 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-18T10:23+01:00",
+ "updatedAt": "2026-12-18T11:23+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-18T11:20:02+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/polonyanin-enerji-devi-orlene-siber-saldiri-3-ulkede-faaliyetler-aksadi",
+    "importance": 2,
+    "text": {
+     "tr": "Polonyalı enerji devi Orlen'e düzenlenen büyük siber saldırı, üç ülkede doğal gaz ticaretini ve operasyonları aksattı.",
+     "de": "Ein Cyberangriff auf den polnischen Energiekonzern Orlen hat den Gashandel und die Abläufe in drei Ländern gestört."
+    }
+   },
+   {
+    "time": "2026-12-18T10:36:24+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+    "importance": 2,
+    "text": {
+     "tr": "Hürmüz Boğazı ve Basra açıklarında en az altı petrol tankeri mayın ve dron saldırılarıyla vuruldu.",
+     "de": "In der Straße von Hormus und vor Basra sind mindestens sechs Öltanker durch Minen und Drohnen beschädigt worden."
+    }
+   },
    {
     "time": "2026-12-18T09:50:34+01:00",
     "source": "Euronews Türkçe",
@@ -21,26 +41,6 @@
     "text": {
      "tr": "Netflix, 2030 ve 2034 Erkekler Dünya Kupası'nın ABD yayın haklarını yaklaşık 3,8 milyar dolara aldı.",
      "de": "Netflix hat sich für rund 3,8 Milliarden Dollar die US-Übertragungsrechte der Fußball-WM der Männer 2030 und 2034 gesichert."
-    }
-   },
-   {
-    "time": "2026-12-18T08:56:09+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/video/2026/12/18/kosova-parlamentosunda-kavga-haradinajin-gozalti-karari-pristinede-protesto-edildi",
-    "importance": 2,
-    "text": {
-     "tr": "Kosova Parlamentosunda bütçe görüşmelerinde çıkan kavga, başkent Priştine'de sokak protestolarına ve çatışmalara yol açtı.",
-     "de": "Handgreiflichkeiten im Parlament des Kosovo führten in Pristina zu Straßenprotesten und Zusammenstößen mit der Polizei."
-    }
-   },
-   {
-    "time": "2026-12-18T08:53:06+01:00",
-    "source": "tagesschau",
-    "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
-    "importance": 2,
-    "text": {
-     "tr": "Peru'da şiddetli yağışların yol açtığı toprak kaymasında en az 19 kişi hayatını kaybetti.",
-     "de": "Bei einem Erdrutsch nach schweren Regenfällen sind in Peru mindestens 19 Menschen ums Leben gekommen."
     }
    },
    {
@@ -108,6 +108,16 @@
   ],
   "jp": [
    {
+    "time": "2026-12-18T19:08:02+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/010/279000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japon hükümeti, 75 yaş ve üzeri vatandaşlar için yüzde 30 sağlık kesintisi kapsamını genişletmeyi planlıyor.",
+     "de": "Japans Regierung plant, den 30-prozentigen Eigenanteil bei Gesundheitskosten für Menschen ab 75 Jahren auszuweiten."
+    }
+   },
+   {
     "time": "2026-12-18T17:24:45+09:00",
     "source": "Mainichi Shimbun Breaking",
     "url": "https://mainichi.jp/articles/20261218/k00/00m/040/171000c",
@@ -138,16 +148,6 @@
     }
    },
    {
-    "time": "2026-12-18T16:19:57+09:00",
-    "source": "Mainichi Shimbun Breaking",
-    "url": "https://mainichi.jp/articles/20261218/k00/00m/010/181000c",
-    "importance": 1,
-    "text": {
-     "tr": "Japonya Eğitim Bakanı Seki, Birleşme Kilisesi bağlantılı bir toplantıya katıldığını kabul ederek önceki beyanını düzeltti.",
-     "de": "Japans Bildungsminister Seki korrigierte seine Angaben und räumte die Teilnahme an einer Veranstaltung der Vereinigungskirche ein."
-    }
-   },
-   {
     "time": "2026-12-18T13:15:46+09:00",
     "source": "NHK News",
     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
@@ -159,6 +159,16 @@
    }
   ],
   "de": [
+   {
+    "time": "2026-12-18T10:35:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Federal Konseyi, ocak ayından itibaren akaryakıt fiyatlarına tavan fiyat uygulanmasını onayladı.",
+     "de": "Der deutsche Bundesrat hat die Einführung eines Spritpreisdeckels ab Januar beschlossen."
+    }
+   },
    {
     "time": "2026-12-18T07:21:00+01:00",
     "source": "Der Spiegel",
@@ -193,6 +203,26 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-18T11:20:02+01:00",
+    "source": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/2026/12/18/polonyanin-enerji-devi-orlene-siber-saldiri-3-ulkede-faaliyetler-aksadi",
+    "importance": 2,
+    "text": {
+     "tr": "Polonyalı enerji devi Orlen'e düzenlenen büyük siber saldırı, üç ülkede doğal gaz ticaretini ve operasyonları aksattı.",
+     "de": "Ein Cyberangriff auf den polnischen Energiekonzern Orlen hat den Gashandel und die Abläufe in drei Ländern gestört."
+    }
+   },
+   {
+    "time": "2026-12-18T10:36:24+01:00",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+    "importance": 2,
+    "text": {
+     "tr": "Hürmüz Boğazı ve Basra açıklarında en az altı petrol tankeri mayın ve dron saldırılarıyla vuruldu.",
+     "de": "In der Straße von Hormus und vor Basra sind mindestens sechs Öltanker durch Minen und Drohnen beschädigt worden."
+    }
+   },
    {
     "time": "2026-12-18T09:50:34+01:00",
     "source": "Euronews Türkçe",
@@ -335,6 +365,16 @@
    }
   ],
   "jp": [
+   {
+    "time": "2026-12-18T19:08:02+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261218/k00/00m/010/279000c",
+    "importance": 2,
+    "text": {
+     "tr": "Japon hükümeti, 75 yaş ve üzeri vatandaşlar için yüzde 30 sağlık kesintisi kapsamını genişletmeyi planlıyor.",
+     "de": "Japans Regierung plant, den 30-prozentigen Eigenanteil bei Gesundheitskosten für Menschen ab 75 Jahren auszuweiten."
+    }
+   },
    {
     "time": "2026-12-18T17:24:45+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -530,6 +570,16 @@
   ],
   "de": [
    {
+    "time": "2026-12-18T10:35:00+01:00",
+    "source": "Der Spiegel",
+    "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss",
+    "importance": 2,
+    "text": {
+     "tr": "Almanya Federal Konseyi, ocak ayından itibaren akaryakıt fiyatlarına tavan fiyat uygulanmasını onayladı.",
+     "de": "Der deutsche Bundesrat hat die Einführung eines Spritpreisdeckels ab Januar beschlossen."
+    }
+   },
+   {
     "time": "2026-12-18T07:21:00+01:00",
     "source": "Der Spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-bundestag-beschliesst-pflichtuebungen-fuer-reservisten-a-0fdace72-2e89-4514-a8ab-183e0b4554a3#ref=rss",
@@ -576,10 +626,17 @@
   "https://mainichi.jp/articles/20261218/k00/00m/010/195000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/196000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/212000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/238000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/260000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/262000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/264000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/279000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/119000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/138000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/226000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/267000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/020/278000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/106000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/107000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/109000c",
@@ -587,9 +644,13 @@
   "https://mainichi.jp/articles/20261218/k00/00m/030/200000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/203000c",
   "https://mainichi.jp/articles/20261218/k00/00m/030/246000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/030/271000c",
   "https://mainichi.jp/articles/20261218/k00/00m/040/149000c",
   "https://mainichi.jp/articles/20261218/k00/00m/040/171000c",
   "https://mainichi.jp/articles/20261218/k00/00m/040/186000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/040/261000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/040/265000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/040/270000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/129000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/188000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/197000c",
@@ -603,6 +664,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/310/211000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/239000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/256000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/275000c",
   "https://news.web.nhk/newsweb/na/nd-20261218de93423",
   "https://news.web.nhk/newsweb/na/nd-20261218de93478",
   "https://news.web.nhk/newsweb/na/nd-20261218de93481",
@@ -612,22 +674,30 @@
   "https://news.web.nhk/newsweb/na/nd-20261218de93685",
   "https://news.web.nhk/newsweb/na/nd-20261218de93694",
   "https://news.web.nhk/newsweb/na/nd-20261218de93742",
+  "https://news.web.nhk/newsweb/na/nd-20261218de93929",
   "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
   "https://tr.euronews.com/2026/12/18/abd-eyaletleri-ve-avrupa-ucretleri-yillik-gelir-farki-buyuk-saatlik-ucretler-yakin",
   "https://tr.euronews.com/2026/12/18/abd-kongresi-trumpin-epstein-dosyalarini-engelleyen-vetosunu-ezici-cogunlukla-asti",
+  "https://tr.euronews.com/2026/12/18/abd-uc-kez-infazin-esiginden-donen-idam-mahkumu-richard-glossip-serbest-kaldi",
   "https://tr.euronews.com/2026/12/18/abdde-net-goc-72-yil-sonra-eksiye-dondu-nufus-artisi-rekor-duzeyde-yavasladi",
   "https://tr.euronews.com/2026/12/18/abdden-karayiplerde-uyusturucu-kacakciligiyla-suclanan-tekneye-saldiri-3-olu",
+  "https://tr.euronews.com/2026/12/18/cocuklarin-bademcikleri-her-ornekte-mikroplastik-parcacik-bulundu",
   "https://tr.euronews.com/2026/12/18/conde-nast-traveller-gold-list-2027-dunyanin-en-iyi-13-kruvaziyer-gemisi-secildi",
   "https://tr.euronews.com/2026/12/18/finlandiya-rus-istihbarati-hukumet-yetkililerinin-signal-hesaplarini-ele-gecirmeye-calisti",
+  "https://tr.euronews.com/2026/12/18/hurmuz-cevresinde-en-az-alti-tanker-vuruldu-devrim-muhafizlari-denetimi-artiriyor",
   "https://tr.euronews.com/2026/12/18/japonya-merkez-bankasi-faizi-yuzde-15e-cikararak-31-yilin-zirvesine-tasidi",
   "https://tr.euronews.com/2026/12/18/jawshing-arthur-liounun-kora-sergisi-arterde-ziyarete-acildi",
+  "https://tr.euronews.com/2026/12/18/mercedes-benz-abdnin-cinli-araclara-15-yillik-yasagindan-muaf-kalabilir",
   "https://tr.euronews.com/2026/12/18/netflix-2030-ve-2034-erkek-dunya-kupasinin-abd-yayin-haklarini-aldi",
   "https://tr.euronews.com/2026/12/18/netflix-2030-ve-2034-erkekler-dunya-kupasinin-abd-yayin-haklarini-aldi",
   "https://tr.euronews.com/2026/12/18/operation-thunder-2026-dunyada-60-binden-fazla-yaban-hayati-urunu-ele-gecirildi",
+  "https://tr.euronews.com/2026/12/18/polonyanin-enerji-devi-orlene-siber-saldiri-3-ulkede-faaliyetler-aksadi",
+  "https://tr.euronews.com/2026/12/18/polonyanin-koklu-sanat-toplulugu-mazowszeden-ilk-turkiye-turnesi",
   "https://tr.euronews.com/2026/12/18/sebastian-stan-rus-isgalinin-ilk-gunlerini-anlatan-zelenskiy-biyografisinde-basrolde-olaca",
   "https://tr.euronews.com/2026/12/18/ukraynadan-luhanska-saldiri-3-kisi-oldu-kirim-koprusu-hedef-alindi",
   "https://tr.euronews.com/2026/12/18/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi",
   "https://tr.euronews.com/video/2026/12/18/kosova-parlamentosunda-kavga-haradinajin-gozalti-karari-pristinede-protesto-edildi",
+  "https://tr.euronews.com/video/2026/12/18/kubadaki-san-lazaro-yillik-hac-ziyaretinde-binlerce-haci-surunerek-ilerledi",
   "https://tr.euronews.com/video/2026/12/18/perunun-huancavelica-bolgesinde-heyelan-en-az-13-kisi-hayatini-kaybetti",
   "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
   "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
@@ -647,12 +717,16 @@
   "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo",
   "https://www.bbc.com/turkce/articles/cx7v224qydd7o",
   "https://www.dw.com/de/news-kompakt-deutschland-und-israel-schließen-raketen-deal/a-80260481",
+  "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711",
   "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135",
   "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026",
   "https://www.dw.com/tr/almanya-da-cumhurbaşkanlığına-türk-aday/a-80260671",
   "https://www.dw.com/tr/anlaşma-imzalandı-gazze-nin-yeni-polislerini-mısır-eğitecek/a-80260548",
   "https://www.dw.com/tr/made-in-eu-i̇ngiltere-ye-ayrıcalık-var-türkiye-ye-neden-yok/a-80260482",
   "https://www.dw.com/tr/sosyal-korumaya-bir-yılda-6-8-trilyon-lira-harcandı/a-80260628",
+  "https://www.euronews.com/2026/12/18/at-least-19-people-killed-after-mudslide-in-peruvian-andes",
+  "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+  "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
   "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
   "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
   "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
@@ -661,6 +735,7 @@
   "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
   "https://www.euronews.com/video/2026/12/18/kosovo-parliament-scuffle-triggers-protests-in-the-capital",
   "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-morning",
+  "https://www.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-san-lazaro-shrine",
   "https://www.evrensel.net/haber/6014450/izmir-de-benzin-ve-motorin-daha-pahali-uc-buyuksehirde-akaryakit-fiyatlari-belli-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014451/brent-petrol-90-dolarin-altina-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014452/taksi-tasimaciliginda-vergi-duzenlemesi-hasilatin-yuzde-10-u-kazanc-sayilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
@@ -713,13 +788,32 @@
   "https://www.evrensel.net/haber/6014511/canakkale-de-kirazli-ve-kuscayir-toplantilari-ayni-saate-konuldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014512/tihek-ten-gorme-engelli-ogrenciye-sinavda-uygun-kosul-saglamayan-universiteye-ayrimcilik-cezasi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.evrensel.net/haber/6014513/arhavili-muhtarlardan-tasacak-bu-deniz-dizisine-madencilik-tepkisi-karadeniz-in-gercekleri-kurgu-senaryolarina-feda-edilemez?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014514/sari-yelekliler-paris-teki-eylem-rotasinin-yasaklanmasini-savas-ilani-olarak-niteledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014517/deva-partisi-genel-baskani-ali-babacan-3-partinin-ittifak-icinde-olma-ihtimali-oldukca-yuksek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014518/asensio-gidiyor-iki-yildiz-geliyor-fenerbahce-nin-transfer-plani?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014520/kayseri-de-bir-kisi-otel-odasinda-olu-bulundu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014521/ingiltere-de-lordlar-kamarasi-nin-yerine-secimle-olusturulacak-senato-plani?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014522/sivas-ta-okulun-camindan-dusmustu-agir-yaralanan-lise-ogrencisi-ankara-ya-sevk-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014523/fon-vurgununda-adi-gecen-erisah-arican-in-oglunun-sirketine-halkbank-kiyagi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014524/imo-adana-subesi-nden-istinat-duvari-uyarisi-risk-yalnizca-coken-duvarlarda-degil?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014525/98-yasinda-aftan-faydalanarak-ogrenci-oldu-443-bin-869-kisi-universiteye-dondu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014526/amasya-daki-yaban-domuzu-davasinda-valilik-kararina-itiraz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014527/depremzede-esnafin-karsilanmayan-isyeri-haklari-meclis-gundeminde?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014528/2027-yokdil1-ve-yokdil2-sinav-tarihleri-aciklandi-basvurular-ne-zaman?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014529/egitim-sen-torbali-temsilciligi-mesai-disi-toplantilara-katilan-tum-ogretmenlere-ek-ders-ucreti-odenmeli?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014530/kocaeli-emek-gencligi-iscinin-cebinden-ogrencinin-bursundan-tasarruf-olmaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014531/ses-in-12-olagan-genel-kurulu-ankara-da-basladi-bu-genel-kurul-gelecegimizi-birlikte-kuracagimiz-bir-mucadele-zeminidir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/feuilleton/debatten/jocahim-bessing-ueber-die-angst-des-autors-vor-der-ki-accg-201742039.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/steven-spielberg-wird-80-hollywoods-erfolgreichster-regisseur-aller-zeiten-accg-201781751.html",
   "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/manuela-schwesig-bei-maybrit-illner-sanfte-toene-als-designierte-neue-spd-vorsitzende-accg-201787116.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/illegales-autorennen-in-hamburg-teenager-vor-dem-haftrichter-accg-201787624.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/polizisten-in-katzenelnbogen-von-auto-angefahren-und-schwer-verletzt-accg-201787677.html",
+  "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/remscheid-zehnjaehriger-nach-vermisstensuche-gefunden-verurteilter-sexualstraftaeter-festgenommen-accg-201787586.html",
+  "https://www.faz.net/aktuell/gesellschaft/menschen/elizabeth-debicki-die-film-ohrfeige-fuer-brad-pitt-war-nicht-meine-erste-accg-201784559.html",
   "https://www.faz.net/aktuell/politik/ausland/afd-politiker-warum-hoecke-und-krah-nach-prag-und-moskau-reisen-accg-201783700.html",
+  "https://www.faz.net/aktuell/politik/ausland/justiz-wie-unabhaengig-sind-oesterreichs-staatsanwaelte-accg-201784826.html",
   "https://www.faz.net/aktuell/politik/inland/clankriminalitaet-in-nrw-neues-lagebild-zeigt-grosse-gefahr-accg-201785275.html",
+  "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-im-bundesrat-knoepft-schwesig-sich-siegmund-vor-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-reiche-zu-gasversorgung-werden-ueber-den-winter-kommen-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-siegmund-kritisiert-moegliche-pruefung-eines-afd-verbots-faz-110093143.html",
   "https://www.faz.net/aktuell/politik/inland/russische-schattenflotte-dobrindt-kuendigt-boarding-bei-fehlender-kooperation-an-accg-201784205.html",
@@ -728,6 +822,7 @@
   "https://www.faz.net/aktuell/politik/usa-unter-trump/trumps-schwere-niederlage-kongress-ueberstimmt-veto-im-fall-epstein-accg-201786979.html",
   "https://www.faz.net/aktuell/rhein-main/feuerwehr-rettet-trio-aus-brennendem-haus-in-ruedesheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/trotz-klimawandel-zahl-der-baeume-in-grossstaedten-sinkt-accg-201746165.html",
+  "https://www.faz.net/aktuell/rhein-main/lastwagenfahrer-starb-nach-medizinischem-notfall-in-weiterstadt-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/buergerentscheid-in-kelkheim-gescheitert-debatte-um-baugebiet-geht-weiter-201784951.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/mainz-konzern-der-stadt-setzt-auf-e-busse-und-pv-anlagen-accg-201783872.html",
   "https://www.faz.net/aktuell/rhein-main/region-und-hessen/sinntal-arbeiter-stirbt-bei-verlegung-von-glasfasern-accg-201787484.html",
@@ -740,12 +835,17 @@
   "https://www.faz.net/aktuell/wirtschaft/neue-rechte-in-europa-warum-die-nationalisten-irren-201771604.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/bdli-warnt-unterfinanzierte-easa-gefaehrdet-airbus-a320-nachfolger-accg-201780504.html",
   "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-audi-will-in-weiterem-us-bundesstaat-autos-bauen-faz-200452404.html",
+  "https://www.faz.net/aktuell/wirtschaft/unternehmen/ola-kaellenius-und-carsten-spohr-vom-deutschen-markt-allein-koennen-wir-nicht-mehr-leben-accg-201779756.html",
+  "https://www.faz.net/aktuell/wissen/computer-mathematik/ki-schreibt-weihnachtspost-schreibfehler-unbedingt-einbauen-201774885.html",
   "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/probiotika-helfen-nur-unter-bestimmten-bedingungen-accg-201784305.html",
   "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/welche-strafe-erhaelt-todesschuetze-luigi-mangione-faz-fruehdenker-201786971.html",
   "https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html",
   "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
   "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
   "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+  "https://www.france24.com/en/live-news/20261218-israel-vows-to-protect-media-after-attacks-in-right-wing-protests",
+  "https://www.france24.com/en/trump-gets-a-triple-whammy-in-congress-and-loses-a-whip-grip-on-republican-party",
+  "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
   "https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16",
   "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
@@ -765,17 +865,22 @@
   "https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526#ref=rss",
   "https://www.spiegel.de/kultur/ulrich-siegmund-lacht-und-lacht-und-lacht-wie-ernst-muss-man-das-nehmen-a-3c8620d4-91db-4d88-9c4e-07882f10ffcb#ref=rss",
   "https://www.spiegel.de/mobilitaet/bus-bahn/stuttgart-21-digitaler-knoten-als-testfall-fuer-deutsche-bahn-a-22b32c7e-e82a-4b0e-9ff8-0c31a222ecb8#ref=rss",
+  "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss",
   "https://www.spiegel.de/panorama/leute/jan-hofer-sagt-geplante-tour-aus-gesundheitlichen-gruenden-ab-a-09efd3c8-37a7-4708-943c-d68d9c352227#ref=rss",
+  "https://www.spiegel.de/panorama/leute/justin-timberlake-saenger-spricht-ueber-sexuellen-missbrauch-als-kind-a-f5eae7d3-c2f8-4cfb-95a3-ab7619ef8d55#ref=rss",
   "https://www.spiegel.de/politik/afd-verbot-was-hinter-der-neuen-bundesratsinitiative-steckt-a-8e563953-e7f9-422c-a07c-b31793443ce8#ref=rss",
   "https://www.spiegel.de/politik/deutschland/bundeswehr-bundestag-beschliesst-pflichtuebungen-fuer-reservisten-a-0fdace72-2e89-4514-a8ab-183e0b4554a3#ref=rss",
   "https://www.spiegel.de/politik/deutschland/news-geisteszustand-von-donald-trump-moegliche-afd-klage-gegen-bundeshaushalt-debatte-um-boellerverbot-a-2b363991-eccf-4af1-8767-0672911ef4ed#ref=rss",
   "https://www.spiegel.de/politik/deutschland/silvester-tierschutzbeauftragte-silvia-breher-fordert-strengere-regeln-fuers-boellern-a-a7dccb4b-5d37-4308-9b2a-6738b575183a#ref=rss",
   "https://www.spiegel.de/sport/darts-wm-gerwyn-price-scheidet-ueberraschend-in-runde-eins-gegen-raymond-smith-aus-a-7681fb1f-0cfe-4e63-81ca-c0d7c229c2f2#ref=rss",
   "https://www.spiegel.de/sport/fussball/conference-league-sc-freiburg-nach-schockmoment-um-gegnerischen-torwart-im-achtelfinale-a-08eabbdf-a77d-4071-91ca-7ae65874c5af#ref=rss",
+  "https://www.spiegel.de/wirtschaft/service/rente-clemens-fuest-kritisiert-friedrich-merz-und-spd-fuer-kurs-in-der-alterssicherung-a-cf24ebc7-a95d-48d3-8dec-60882c499734#ref=rss",
   "https://www.spiegel.de/wirtschaft/service/weihnachten-teure-energie-und-lebensmittelpreise-druecken-konsumlaune-der-deutschen-a-ed004198-f6ae-45f6-af8f-0700a1e18671#ref=rss",
   "https://www.spiegel.de/wirtschaft/unternehmen/unternehmer-martin-herrenknecht-hausverbot-fuer-cem-oezdemir-wegen-wahlkampfvideo-a-ce1916a4-7e9c-406e-843b-7ba1a08bb399#ref=rss",
   "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+  "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
   "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+  "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
@@ -801,9 +906,11 @@
   "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
   "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
   "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
+  "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
   "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
   "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
   "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+  "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
   "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
   "https://www.welt.de/debatte/plus6b202e5e3ac23b09761a5030/gaza-krieg-die-verhaengnisvolle-bbc-connection-zur-hamas.html",
   "https://www.welt.de/debatte/plus6b23f8d013d9c2a4b2c3ff66/weihnachten-tatsaechlich-liebe.html",
@@ -811,6 +918,7 @@
   "https://www.welt.de/kultur/plus6b214bcbf68742fe093f070e/dad-noises-kein-witz-es-gibt-geraeusche-die-nur-vaeter-machen.html",
   "https://www.welt.de/kultur/plus6b22ac3e03a87499c1e43d03/meinungsfreiheit-das-menetekel-von-heidelberg.html",
   "https://www.welt.de/politik/ausland/article6b24cf00c07b4235d01651e4/sicherheitswarnung-rumaeniens-geheimdienst-meldet-zahlreiche-sabotageversuche-russlands.html",
+  "https://www.welt.de/politik/ausland/article6b24e81dc07b4235d0165415/westjordanland-eu-parlament-fordert-importverbot-fuer-waren-aus-israelischen-siedlungen-aerger-in-der-fdp.html",
   "https://www.welt.de/politik/deutschland/article6b23a359551c32674851ea10/karin-prien-jetzt-soll-der-mutterschutz-fuer-selbststaendige-kommen.html",
   "https://www.welt.de/politik/deutschland/article6b24cdcf6c464769a4e83516/bundeswehr-doppelte-freiwilligkeit-gestrichen-reservisten-koennen-kuenftig-zu-wehruebungen-verpflichtet-werden.html",
   "https://www.welt.de/politik/deutschland/article6b24d14ec58451b35dc5802f/linke-schlaegt-nsu-opfer-anwaeltin-basay-yildiz-als-bundespraesidentin-vor.html",
@@ -824,6 +932,8 @@
   "https://www.welt.de/sport/fussball/article6b24e5066ec86d15206c5021/conference-league-drama-bei-freiburger-sieg-spieler-bilden-sichtschutz-um-verletzten-torwart.html",
   "https://www.welt.de/vermischtes/article6b24d06ac58451b35dc58012/rheinland-pfalz-verkehrskontrolle-eskaliert-autofahrer-faehrt-zwei-polizisten-an-und-flieht.html",
   "https://www.welt.de/vermischtes/article6b24df0ec696b5361dcb356c/collien-fernandes-verliert-gegen-christian-ulmen-doch-richter-sehen-anzeichen-fuer-instrumentalisierung.html",
+  "https://www.welt.de/vermischtes/article6b24e9f9c07b4235d016543a/justin-timberlake-berichtet-von-missbrauch-in-der-kindheit-ich-habe-eine-menge-schmerz-verdraengt.html",
+  "https://www.welt.de/vermischtes/kriminalitaet/article6b24f3fe6c464769a4e8381f/nrw-lka-erfasst-mehr-straftaten-in-der-clankriminalitaet-schwere-delikte-gehen-zurueck.html",
   "https://www.welt.de/wirtschaft/plus6b0ec40039eb86163fa2dfc7/auswandern-mehr-netto-mehr-rente-oesterreichs-verblueffender-vorsprung-vor-deutschland.html",
   "https://www.welt.de/wirtschaft/plus6b22bafa03a87499c1e43ed2/das-ende-von-cash-only-deutschlands-restaurants-stehen-vor-einer-zeitenwende.html",
   "https://www.welt.de/wirtschaft/plus6b24d67b6c464769a4e83567/beratungsunternehmen-jetzt-steht-der-bonus-fuer-hunderte-pwc-partner-in-deutschland-auf-der-kippe.html"
