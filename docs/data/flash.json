@@ -1,9 +1,60 @@
 {
  "since": "2026-12-19T05:15+01:00",
- "updatedAt": "2026-12-19T05:34+01:00",
+ "updatedAt": "2026-12-19T06:34+01:00",
  "countries": {
-  "jp": [],
+  "jp": [
+   {
+    "time": "2026-12-19T14:05:32+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/030/106000c",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Ticaret Bakanlığı, ileri düzey yarı iletkenlerin sızdırılmasına karıştıkları gerekçesiyle üç Japon şirketine ambargo kararı aldı.",
+     "de": "Das US-Handelsministerium hat wegen angeblicher Verwicklung in den Export von Halbleitern Handelssanktionen gegen drei japanische Unternehmen verhängt."
+    }
+   },
+   {
+    "time": "2026-12-19T05:24:15+00:00",
+    "source": "BBC News Japan",
+    "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya hükümeti, önümüzdeki 5 yıl için savunma bütçesini 66,3 trilyon yene çıkaran yeni güvenlik belgelerini onayladı.",
+     "de": "Die japanische Regierung hat neue Sicherheitsdokumente gebilligt, die das Verteidigungsbudget für die nächsten fünf Jahre auf 66,3 Billionen Yen erhöhen."
+    }
+   }
+  ],
   "world": [
+   {
+    "time": "2026-12-19T05:13:33+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, Ukrayna'nın Kırım köprüsüne saldırı düzenlediğini ve tren seferlerinin geçici olarak durdurulduğunu açıkladı.",
+     "de": "Russland hat mitgeteilt, dass die Ukraine die Krim-Brücke angegriffen hat und der Zugverkehr vorübergehend ausgesetzt wurde."
+    }
+   },
+   {
+    "time": "2026-12-19T05:08:46+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "importance": 3,
+    "text": {
+     "tr": "Latin Amerika'da etkili olan El Nino hava olayı Peru'da toprak kaymasına yol açarak 21 kişinin ölümüne neden oldu.",
+     "de": "Ein durch das El-Niño-Phänomen ausgelöster Erdrutsch hat in Peru 21 Menschen das Leben gekostet."
+    }
+   },
+   {
+    "time": "2026-12-19T04:47:47+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+    "importance": 1,
+    "text": {
+     "tr": "Fiji, El Nino'nun neden olduğu şiddetli kuraklık nedeniyle afet durumunu uzattı.",
+     "de": "Fiji hat den Katastrophenzustand verlängert, da das El-Niño-Phänomen eine schwere Dürre auslöst."
+    }
+   },
    {
     "time": "2026-12-19T04:27:42+00:00",
     "source": "FAZ Nachrichten",
@@ -15,7 +66,18 @@
     }
    }
   ],
-  "tr": [],
+  "tr": [
+   {
+    "time": "2026-12-19T07:53:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014616/lubnan-da-hizbullah-eylemlerinin-18-gununde-de-olaylar-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'a yönelik politikaları protesto eden gösterilerin 18. gününde polis ile eylemciler arasında çatışma çıktı.",
+     "de": "In Beirut sind am 18. Tag der Proteste gegen die Entwaffnungspolitik der Hisbollah Zusammenstöße zwischen Demonstranten und Polizei ausgebrochen."
+    }
+   }
+  ],
   "de": [
    {
     "time": "2026-12-19T05:16:00+01:00",
@@ -25,6 +87,26 @@
     "text": {
      "tr": "Alman aile hekimleri, yeni çıkarılan kısmi rapor kurallarını gerçek dışı bularak eleştirdi.",
      "de": "Hausärzte in Deutschland kritisieren die neuen Regeln zur Teilkrankschreibung als realitätsfern."
+    }
+   },
+   {
+    "time": "2026-12-19T05:12:38+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/article6b260dd78046f03a1d38d0c1/bayern-legende-36-titel-seiner-karriere-thomas-mueller-gewinnt-mit-vancouver-den-mls-cup.html",
+    "importance": 2,
+    "text": {
+     "tr": "Thomas Müller, Vancouver formasıyla MLS Kupası'nı kazanarak kariyerindeki 36. şampiyonluğunu elde etti.",
+     "de": "Thomas Müller hat mit Vancouver den MLS Cup gewonnen und damit den 36. Titel seiner Karriere geholt."
+    }
+   },
+   {
+    "time": "2026-12-19T05:02:55+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/un-sicherheitsrat-plant-offenbar-einsetzung-von-uebergangschefin-accg-201791050.html",
+    "importance": 2,
+    "text": {
+     "tr": "BM Güvenlik Konseyi, António Guterres'in ardından geçici olarak bir kadın genel sekreter atamayı planlıyor.",
+     "de": "Der UN-Sicherheitsrat plant offenbar erstmals eine kommissarische Übergangschefin an die Spitze der Vereinten Nationen zu berufen."
     }
    }
   ]
@@ -40,9 +122,59 @@
      "tr": "Alman aile hekimleri, yeni çıkarılan kısmi rapor kurallarını gerçek dışı bularak eleştirdi.",
      "de": "Hausärzte in Deutschland kritisieren die neuen Regeln zur Teilkrankschreibung als realitätsfern."
     }
+   },
+   {
+    "time": "2026-12-19T05:12:38+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/sport/article6b260dd78046f03a1d38d0c1/bayern-legende-36-titel-seiner-karriere-thomas-mueller-gewinnt-mit-vancouver-den-mls-cup.html",
+    "importance": 2,
+    "text": {
+     "tr": "Thomas Müller, Vancouver formasıyla MLS Kupası'nı kazanarak kariyerindeki 36. şampiyonluğunu elde etti.",
+     "de": "Thomas Müller hat mit Vancouver den MLS Cup gewonnen und damit den 36. Titel seiner Karriere geholt."
+    }
+   },
+   {
+    "time": "2026-12-19T05:02:55+00:00",
+    "source": "FAZ Nachrichten",
+    "url": "https://www.faz.net/aktuell/politik/ausland/un-sicherheitsrat-plant-offenbar-einsetzung-von-uebergangschefin-accg-201791050.html",
+    "importance": 2,
+    "text": {
+     "tr": "BM Güvenlik Konseyi, António Guterres'in ardından geçici olarak bir kadın genel sekreter atamayı planlıyor.",
+     "de": "Der UN-Sicherheitsrat plant offenbar erstmals eine kommissarische Übergangschefin an die Spitze der Vereinten Nationen zu berufen."
+    }
    }
   ],
   "world": [
+   {
+    "time": "2026-12-19T05:13:33+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "importance": 2,
+    "text": {
+     "tr": "Rusya, Ukrayna'nın Kırım köprüsüne saldırı düzenlediğini ve tren seferlerinin geçici olarak durdurulduğunu açıkladı.",
+     "de": "Russland hat mitgeteilt, dass die Ukraine die Krim-Brücke angegriffen hat und der Zugverkehr vorübergehend ausgesetzt wurde."
+    }
+   },
+   {
+    "time": "2026-12-19T05:08:46+00:00",
+    "source": "The Guardian World",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "importance": 3,
+    "text": {
+     "tr": "Latin Amerika'da etkili olan El Nino hava olayı Peru'da toprak kaymasına yol açarak 21 kişinin ölümüne neden oldu.",
+     "de": "Ein durch das El-Niño-Phänomen ausgelöster Erdrutsch hat in Peru 21 Menschen das Leben gekostet."
+    }
+   },
+   {
+    "time": "2026-12-19T04:47:47+00:00",
+    "source": "BBC News World",
+    "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+    "importance": 1,
+    "text": {
+     "tr": "Fiji, El Nino'nun neden olduğu şiddetli kuraklık nedeniyle afet durumunu uzattı.",
+     "de": "Fiji hat den Katastrophenzustand verlängert, da das El-Niño-Phänomen eine schwere Dürre auslöst."
+    }
+   },
    {
     "time": "2026-12-19T04:27:42+00:00",
     "source": "FAZ Nachrichten",
@@ -53,13 +185,66 @@
      "de": "Der französische Premierminister Sébastien Lecornu hat den umstrittenen Sparhaushalt für 2027 nach gewonnenen Misstrauensvoten durchgesetzt."
     }
    }
+  ],
+  "tr": [
+   {
+    "time": "2026-12-19T07:53:00+03:00",
+    "source": "Evrensel",
+    "url": "https://www.evrensel.net/haber/6014616/lubnan-da-hizbullah-eylemlerinin-18-gununde-de-olaylar-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "importance": 2,
+    "text": {
+     "tr": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'a yönelik politikaları protesto eden gösterilerin 18. gününde polis ile eylemciler arasında çatışma çıktı.",
+     "de": "In Beirut sind am 18. Tag der Proteste gegen die Entwaffnungspolitik der Hisbollah Zusammenstöße zwischen Demonstranten und Polizei ausgebrochen."
+    }
+   }
+  ],
+  "jp": [
+   {
+    "time": "2026-12-19T14:05:32+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/030/106000c",
+    "importance": 2,
+    "text": {
+     "tr": "ABD Ticaret Bakanlığı, ileri düzey yarı iletkenlerin sızdırılmasına karıştıkları gerekçesiyle üç Japon şirketine ambargo kararı aldı.",
+     "de": "Das US-Handelsministerium hat wegen angeblicher Verwicklung in den Export von Halbleitern Handelssanktionen gegen drei japanische Unternehmen verhängt."
+    }
+   },
+   {
+    "time": "2026-12-19T05:24:15+00:00",
+    "source": "BBC News Japan",
+    "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo",
+    "importance": 3,
+    "text": {
+     "tr": "Japonya hükümeti, önümüzdeki 5 yıl için savunma bütçesini 66,3 trilyon yene çıkaran yeni güvenlik belgelerini onayladı.",
+     "de": "Die japanische Regierung hat neue Sicherheitsdokumente gebilligt, die das Verteidigungsbudget für die nächsten fünf Jahre auf 66,3 Billionen Yen erhöhen."
+    }
+   }
   ]
  },
  "seen": [
+  "https://mainichi.jp/articles/20261219/k00/00m/030/106000c",
   "https://mainichi.jp/articles/20261219/k00/00m/050/097000c",
   "https://mainichi.jp/articles/20261219/k00/00m/310/050000c",
   "https://mainichi.jp/articles/20261219/k00/00m/310/100000c",
+  "https://mainichi.jp/articles/20261219/k00/00m/310/102000c",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94259",
+  "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+  "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+  "https://www.bbc.com/japanese/articles/cm9303yzn59lo",
+  "https://www.evrensel.net/haber/6014615/hava-sicakliklari-2-ila-4-derece-artacak-meteoroljiden-il-il-hava-durumu-uyarisi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014616/lubnan-da-hizbullah-eylemlerinin-18-gununde-de-olaylar-cikti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014617/trump-kuba-yi-tehdide-devam-ediyor-iki-yil-dolmadan-cok-carpici-ve-olumlu-bir-gelisme-yasanacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+  "https://www.evrensel.net/haber/6014618/kurtce-paylasim-yapan-tb-ye-irkci-saldiri-ve-gozalti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
   "https://www.faz.net/aktuell/politik/ausland/frankreich-setzt-umstrittenen-sparhaushalt-fuer-2027-durch-accg-201791033.html",
-  "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss"
+  "https://www.faz.net/aktuell/politik/ausland/un-sicherheitsrat-plant-offenbar-einsetzung-von-uebergangschefin-accg-201791050.html",
+  "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+  "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+  "https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss",
+  "https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss",
+  "https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss",
+  "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
+  "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+  "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+  "https://www.welt.de/sport/article6b260dd78046f03a1d38d0c1/bayern-legende-36-titel-seiner-karriere-thomas-mueller-gewinnt-mit-vancouver-den-mls-cup.html"
  ]
 }
