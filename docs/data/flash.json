@@ -1,8 +1,18 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-19T01:26+01:00",
+ "updatedAt": "2026-12-19T02:26+01:00",
  "countries": {
   "world": [
+   {
+    "time": "2026-12-19T09:32:48+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/020/039000c",
+    "importance": 1,
+    "text": {
+     "tr": "Tayvan'da bir şirketin çalışanları, Nvidia üretimi gelişmiş çipleri yasa dışı yollarla Çin'e aktardıkları şüphesiyle gözaltına alındı.",
+     "de": "In Taiwan wurden Mitarbeiter eines Unternehmens wegen des Verdachts festgenommen, Nvidia-Chips illegal nach China weitergeleitet zu haben."
+    }
+   },
    {
     "time": "2026-12-19T07:32:21+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -41,16 +51,6 @@
     "text": {
      "tr": "Bilim insanları, ABD'nin Colorado eyaletinde 88 yıl sonra ilk kez yeni bir memeli türü keşfetti.",
      "de": "Wissenschaftler haben im US-Bundesstaat Colorado erstmals seit 88 Jahren eine neue Landsäugetierart entdeckt."
-    }
-   },
-   {
-    "time": "2026-12-18T21:44:35+00:00",
-    "source": "BBC Türkçe",
-    "url": "https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo",
-    "importance": 2,
-    "text": {
-     "tr": "Ukrayna, işgal altındaki Kırım'ı Rusya ana karasına bağlayan stratejik Kerç Köprüsü'ne yeni bir saldırı düzenledi.",
-     "de": "Die Ukraine hat die strategisch wichtige Kertsch-Brücke angegriffen, die das russische Festland mit der besetzten Krim verbindet."
     }
    }
   ],
@@ -213,6 +213,16 @@
  },
  "archive": {
   "world": [
+   {
+    "time": "2026-12-19T09:32:48+09:00",
+    "source": "Mainichi Shimbun Breaking",
+    "url": "https://mainichi.jp/articles/20261219/k00/00m/020/039000c",
+    "importance": 1,
+    "text": {
+     "tr": "Tayvan'da bir şirketin çalışanları, Nvidia üretimi gelişmiş çipleri yasa dışı yollarla Çin'e aktardıkları şüphesiyle gözaltına alındı.",
+     "de": "In Taiwan wurden Mitarbeiter eines Unternehmens wegen des Verdachts festgenommen, Nvidia-Chips illegal nach China weitergeleitet zu haben."
+    }
+   },
    {
     "time": "2026-12-19T07:32:21+09:00",
     "source": "Mainichi Shimbun Breaking",
@@ -601,16 +611,6 @@
     "text": {
      "tr": "Netflix, 2030 ve 2034 Erkekler Dünya Kupası'nın ABD yayın haklarını yaklaşık 3,8 milyar dolara aldı.",
      "de": "Netflix hat sich für rund 3,8 Milliarden Dollar die US-Übertragungsrechte der Fußball-WM der Männer 2030 und 2034 gesichert."
-    }
-   },
-   {
-    "time": "2026-12-18T08:56:09+01:00",
-    "source": "Euronews Türkçe",
-    "url": "https://tr.euronews.com/video/2026/12/18/kosova-parlamentosunda-kavga-haradinajin-gozalti-karari-pristinede-protesto-edildi",
-    "importance": 2,
-    "text": {
-     "tr": "Kosova Parlamentosunda bütçe görüşmelerinde çıkan kavga, başkent Priştine'de sokak protestolarına ve çatışmalara yol açtı.",
-     "de": "Handgreiflichkeiten im Parlament des Kosovo führten in Pristina zu Straßenprotesten und Zusammenstößen mit der Polizei."
     }
    }
   ],
@@ -1207,6 +1207,7 @@
   "https://japantoday.com/category/crime/man-gets-28-yrs-for-fatal-car-ramming-naked-cram-school-trespass",
   "https://japantoday.com/category/crime/man-gets-3-year-suspended-sentence-over-death-of-2-year-old-son-who-fell-into-washing-machine",
   "https://japantoday.com/category/crime/two-men-flee-with-gold-worth-%C2%A540-mil-from-tokyo-coffee-shop",
+  "https://japantoday.com/category/entertainment/%27dunesday%27-fans-throng-theaters-for-biggest-movie-day-of-the-year",
   "https://japantoday.com/category/entertainment/james-bond-game-%27007-first-light%27-to-get-sequel",
   "https://japantoday.com/category/entertainment/justin-timberlake-reveals-he-was-sexually-abused-at-age-3",
   "https://japantoday.com/category/entertainment/your-name-director-makoto-shinkai-reveals-new-anime-movie-window-between-us",
@@ -1219,11 +1220,16 @@
   "https://japantoday.com/category/sports/fleetwood-town%27s-unlikely-cup-run-brought-to-an-by-premier-league-team-everton",
   "https://japantoday.com/category/sports/shoki-oda-is-the-next-big-thing-in-japanese-baseball.-he-heads-to-yomiuri-giants-with-mlb-in-view",
   "https://japantoday.com/category/world/defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
+  "https://japantoday.com/category/world/eisenkot-says-israel-won%27t-leave-gaza-for-%27foreseeable-future%27",
   "https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin",
+  "https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2",
+  "https://japantoday.com/category/world/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
   "https://mainichi.jp/articles/20261210/k00/00m/200/233000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/173000c",
+  "https://mainichi.jp/articles/20261215/k00/00m/050/073000c",
   "https://mainichi.jp/articles/20261216/k00/00m/040/191000c",
   "https://mainichi.jp/articles/20261216/k00/00m/050/196000c",
+  "https://mainichi.jp/articles/20261216/k00/00m/050/199000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/062000c",
   "https://mainichi.jp/articles/20261216/k00/00m/200/133000c",
   "https://mainichi.jp/articles/20261217/k00/00m/040/286000c",
@@ -1236,6 +1242,7 @@
   "https://mainichi.jp/articles/20261217/k00/00m/310/132000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/157000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/323000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/310/324000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/099000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/181000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/195000c",
@@ -1305,6 +1312,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/050/221000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/295000c",
   "https://mainichi.jp/articles/20261218/k00/00m/050/356000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/100/148000c",
   "https://mainichi.jp/articles/20261218/k00/00m/200/144000c",
   "https://mainichi.jp/articles/20261218/k00/00m/200/306000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/006000c",
@@ -1321,9 +1329,11 @@
   "https://mainichi.jp/articles/20261218/k00/00m/310/349000c",
   "https://mainichi.jp/articles/20261219/k00/00m/010/036000c",
   "https://mainichi.jp/articles/20261219/k00/00m/010/037000c",
+  "https://mainichi.jp/articles/20261219/k00/00m/020/039000c",
   "https://mainichi.jp/articles/20261219/k00/00m/030/006000c",
   "https://mainichi.jp/articles/20261219/k00/00m/030/030000c",
   "https://mainichi.jp/articles/20261219/k00/00m/030/033000c",
+  "https://mainichi.jp/articles/20261219/k00/00m/030/040000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/001000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/003000c",
   "https://mainichi.jp/articles/20261219/k00/00m/040/004000c",
@@ -1358,6 +1368,7 @@
   "https://news.web.nhk/newsweb/na/nd-20261219de94142",
   "https://news.web.nhk/newsweb/na/nd-20261219de94146",
   "https://news.web.nhk/newsweb/na/nd-20261219de94165",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94179",
   "https://tr.euronews.com/2026/12/18/1-milyon-veri-noktasi-incelendi-insani-gercekten-mutlu-eden-sey-nedir",
   "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
   "https://tr.euronews.com/2026/12/18/abd-disisleri-bakanligi-veri-ihlali-suphesiyle-bazi-sistemlerini-cevrimdisi-birakti",
@@ -1421,6 +1432,8 @@
   "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
   "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+  "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+  "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
   "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
   "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
   "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
@@ -1432,6 +1445,7 @@
   "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
   "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
   "https://www.bbc.co.uk/news/articles/cx053352qemdo",
+  "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
   "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o",
   "https://www.bbc.com/japanese/articles/cm2l55w4l1kjo",
@@ -1685,6 +1699,7 @@
   "https://www.faz.net/aktuell/gesellschaft/menschen/justin-timberlake-offenbart-sexuellen-missbrauch-als-kleinkind-accg-201789053.html",
   "https://www.faz.net/aktuell/gesellschaft/sachsen-anhalt-frauenhaeuser-erhalten-2027-weiter-geld-vom-land-accg-201788717.html",
   "https://www.faz.net/aktuell/gesellschaft/trends-nischen/weihnachten-allein-muss-das-traurig-sein-201773985.html",
+  "https://www.faz.net/aktuell/gesellschaft/ungluecke/zwei-tote-bei-ice-unfall-in-brandenburg-accg-201790912.html",
   "https://www.faz.net/aktuell/meinung/krank-aber-nicht-arbeitsunfaehig-warum-die-teilkrankschreibung-ueberfaellig-ist-201788632.html",
   "https://www.faz.net/aktuell/politik/ausland/abschaffung-des-oberhauses-burnhams-suendenbock-201789677.html",
   "https://www.faz.net/aktuell/politik/ausland/afd-politiker-warum-hoecke-und-krah-nach-prag-und-moskau-reisen-accg-201783700.html",
@@ -1710,6 +1725,7 @@
   "https://www.faz.net/aktuell/politik/ukraine/russlands-schattenflotte-warum-deutschland-mehr-tun-muss-201785317.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-faz-110683325.html",
   "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-schroeder-verlaesst-aufsichtsrat-in-russland-wegen-sanktionen-faz-110683325.html",
+  "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kongress-ueberstimmt-trumps-epstein-veto-faz-19444916.html",
   "https://www.faz.net/aktuell/politik/usa-unter-trump/trumps-schwere-niederlage-kongress-ueberstimmt-veto-im-fall-epstein-accg-201786979.html",
   "https://www.faz.net/aktuell/rhein-main/feuerwehr-rettet-trio-aus-brennendem-haus-in-ruedesheim-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
   "https://www.faz.net/aktuell/rhein-main/frankfurt/bahnuebergang-in-frankfurt-nied-unterfuehrung-fuer-fussgaenger-eroeffnet-201788953.html",
@@ -1790,6 +1806,7 @@
   "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
   "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
   "https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16",
+  "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
   "https://www.france24.com/en/tv-shows/talking-europe/20261218-click-smart-stay-safe-how-the-eu-is-protecting-consumers",
   "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
   "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
@@ -1808,6 +1825,8 @@
   "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
   "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
   "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
+  "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/",
+  "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
   "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
   "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
@@ -1819,6 +1838,8 @@
   "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/",
   "https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/",
   "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+  "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
+  "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
@@ -1970,6 +1991,7 @@
   "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
   "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
   "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
+  "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
   "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
@@ -1990,12 +2012,14 @@
   "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
   "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
   "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
   "https://www.welt.de/debatte/plus6b202e5e3ac23b09761a5030/gaza-krieg-die-verhaengnisvolle-bbc-connection-zur-hamas.html",
   "https://www.welt.de/debatte/plus6b23f8d013d9c2a4b2c3ff66/weihnachten-tatsaechlich-liebe.html",
   "https://www.welt.de/debatte/plus6b2507c8c07b4235d01658b8/kampf-gegen-die-afd-akte-der-verzweiflung.html",
   "https://www.welt.de/finanzen/plus6b2155f104944194581be492/der-unterschaetzte-reichtum-der-generation-z.html",
   "https://www.welt.de/gesundheit/article6b20f9e221942aee3d5348df/peptide-rindertalg-parasiten-kur-forscher-stellen-verrueckteste-gesundheitstrends-2026-vor.html",
   "https://www.welt.de/iconist/service/plus6b23a8d213d9c2a4b2c3f1f8/abnehmspritze-das-absetzen-von-mounjaro-war-wahnsinn-der-hunger-war-nicht-zu-baendigen.html",
+  "https://www.welt.de/iconist/trends/article6b2584426d3321d2411f9ec8/finale-von-zdf-magazin-royale-ich-jan-boehmermann-bin-das-groesste-arschloch-der-welt.html",
   "https://www.welt.de/kultur/article6b191c7373041aae5831efed/ard-serie-charite-1831-in-berlin-grassiert-die-cholera-auch-philosophen-unter-den-opfern.html",
   "https://www.welt.de/kultur/article6b24ff66c696b5361dcb393b/rocknroll-mythen-am-haeufigsten-und-schnellsten-sterben-nicht-die-schlagzeuger.html",
   "https://www.welt.de/kultur/article6b2533aa8046f03a1d38c47e/zwei-neue-alben-licht-und-gottlos-dafuer-haben-wir-zu-viel-von-haftbefehl-gesehen.html",
@@ -2031,6 +2055,7 @@
   "https://www.welt.de/politik/deutschland/article6b2563008046f03a1d38ca74/linksextreme-in-berlin-streit-um-rigaer-strasse-94-eskaliert-anwaeltin-erhebt-vorwuerfe-gegen-wachleute-und-polizei.html",
   "https://www.welt.de/politik/deutschland/article6b256cd4cb273b7f220c5cc3/innenminister-dobrindt-blockiert-pruefverfahren-afd-kommission-vor-dem-aus.html",
   "https://www.welt.de/politik/deutschland/article6b257d2b27544939c2f0ec51/koeln-hat-in-der-union-nichts-zu-suchen-cdu-attackiert-ju-vorsitzenden-nach-feier-mit-afd-politiker.html",
+  "https://www.welt.de/politik/deutschland/article6b25cfe08046f03a1d38cf6a/arbeitsunfaehigkeit-buerokratie-und-formular-wahnsinn-hausaerzte-kritisieren-regeln-zur-teilkrankschreibung.html",
   "https://www.welt.de/politik/deutschland/plus6b2153e321942aee3d53567d/umgang-mit-der-afd-dann-spricht-siegmund-von-einem-angriff-auf-unsere-demokratie.html",
   "https://www.welt.de/politik/deutschland/plus6b2411f26ecd7f0d58d72f00/freyja-system-aus-der-ukraine-der-europaeische-plan-fuer-eine-eigene-raketenabwehr.html",
   "https://www.welt.de/politik/deutschland/plus6b241582fcdd5416d1af0389/konflikt-mit-kirchenleitung-provokative-meinungsaeusserungen-studenten-stellen-sich-hinter-umstrittenen-theologie-professor.html",
@@ -2039,6 +2064,7 @@
   "https://www.welt.de/politik/deutschland/video6b2426e3c696b5361dcb2f14/krieg-in-der-ukraine-warte-darauf-dass-luisa-neubauer-aus-ihrem-versteck-auftaucht-und-sagt-russen-so-geht-das-nicht.html",
   "https://www.welt.de/politik/deutschland/video6b2552e68046f03a1d38c8cc/aussenministertreffen-es-ist-offenkundig-dass-die-moeglichkeiten-der-deutschen-marine-heute-sehr-begrenzt-sind.html",
   "https://www.welt.de/sport/article6b239d332864999b0c269cd9/lindsey-vonn-das-rennen-laeuft-noch-immer-in-meinem-kopf-in-dauerschleife.html",
+  "https://www.welt.de/sport/darts/article6b2580fa81f85c8f5647118f/darts-wm-13-jaehrigem-wird-geldregen-verwehrt-unternehmen-lenkt-nach-grossem-aerger-ein.html",
   "https://www.welt.de/sport/darts/article6b25b96d27544939c2f0ef7c/darts-wm-schlechtester-zeitpunkt-des-jahres-michael-van-gerwen-siegt-mit-augenentzuendung.html",
   "https://www.welt.de/sport/fussball/article6b24de05c696b5361dcb354e/fussball-thomas-mueller-greift-nach-dem-mls-titel-doch-seinem-klub-droht-das-aus.html",
   "https://www.welt.de/sport/fussball/article6b24e5066ec86d15206c5021/conference-league-drama-bei-freiburger-sieg-spieler-bilden-sichtschutz-um-verletzten-torwart.html",
