@@ -1,6 +1,6 @@
 {
  "since": "2026-12-18T05:15+01:00",
- "updatedAt": "2026-12-19T03:26+01:00",
+ "updatedAt": "2026-12-19T04:26+01:00",
  "countries": {
   "world": [
    {
@@ -160,6 +160,26 @@
   ],
   "de": [
    {
+    "time": "2026-12-19T04:13:19+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Brandenburg'da bir hemzemin geçitte ICE treni ile otomobilin çarpışması sonucu iki kişi hayatını kaybetti.",
+     "de": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-19T02:47:55+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b25e63a27544939c2f0f084/bundeskriminalamt-zahl-der-islamistischen-gefaehrder-in-deutschland-weiter-mit-abstand-am-hoechsten.html",
+    "importance": 2,
+    "text": {
+     "tr": "Berlin'deki Breitscheidplatz saldırısının üzerinden on yıl geçmesine rağmen, BKA kayıtlarındaki tehlikeli kişilerin çoğunluğunu İslamcılar oluşturuyor.",
+     "de": "Zehn Jahre nach dem Anschlag am Breitscheidplatz sind die meisten vom BKA registrierten Gefährder in Deutschland weiterhin Islamisten."
+    }
+   },
+   {
     "time": "2026-12-18T19:53:05+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
@@ -187,26 +207,6 @@
     "text": {
      "tr": "Alman hükümeti, Fransız-Alman savunma sanayi devi tank üreticisi KNDS'nin yüzde 50 hissesini satın alarak şirkete ortak oldu.",
      "de": "Der Bund ist mit einer 50-prozentigen Beteiligung beim deutsch-französischen Panzerbauer KNDS eingestiegen."
-    }
-   },
-   {
-    "time": "2026-12-18T17:42:23+00:00",
-    "source": "Die Welt",
-    "url": "https://www.welt.de/politik/deutschland/article6b256cd4cb273b7f220c5cc3/innenminister-dobrindt-blockiert-pruefverfahren-afd-kommission-vor-dem-aus.html",
-    "importance": 2,
-    "text": {
-     "tr": "İçişleri Bakanı Dobrindt, Federal Konseyin talep ettiği AfD kapatma inceleme komisyonunu kurmayı reddetti.",
-     "de": "Innenminister Dobrindt lehnt die vom Bundesrat geforderte Bund-Länder-Kommission zur Prüfung eines AfD-Verbots ab."
-    }
-   },
-   {
-    "time": "2026-12-18T17:23:00+00:00",
-    "source": "DW Türkçe",
-    "url": "https://www.dw.com/tr/alman-istihbaratında-yeni-dönem-yüzyılın-reformu-onaylandı/a-80264705",
-    "importance": 2,
-    "text": {
-     "tr": "Almanya Federal Konseyi, istihbarat teşkilatlarının yetkilerini genişleten kapsamlı güvenlik reformunu onayladı.",
-     "de": "Der Bundesrat hat die weitreichende Reform zur Befugniserweiterung der deutschen Geheimdienste gebilligt."
     }
    }
   ]
@@ -1030,6 +1030,26 @@
   ],
   "de": [
    {
+    "time": "2026-12-19T04:13:19+01:00",
+    "source": "tagesschau",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+    "importance": 2,
+    "text": {
+     "tr": "Brandenburg'da bir hemzemin geçitte ICE treni ile otomobilin çarpışması sonucu iki kişi hayatını kaybetti.",
+     "de": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen."
+    }
+   },
+   {
+    "time": "2026-12-19T02:47:55+00:00",
+    "source": "Die Welt",
+    "url": "https://www.welt.de/politik/deutschland/article6b25e63a27544939c2f0f084/bundeskriminalamt-zahl-der-islamistischen-gefaehrder-in-deutschland-weiter-mit-abstand-am-hoechsten.html",
+    "importance": 2,
+    "text": {
+     "tr": "Berlin'deki Breitscheidplatz saldırısının üzerinden on yıl geçmesine rağmen, BKA kayıtlarındaki tehlikeli kişilerin çoğunluğunu İslamcılar oluşturuyor.",
+     "de": "Zehn Jahre nach dem Anschlag am Breitscheidplatz sind die meisten vom BKA registrierten Gefährder in Deutschland weiterhin Islamisten."
+    }
+   },
+   {
     "time": "2026-12-18T19:53:05+01:00",
     "source": "tagesschau",
     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
@@ -1223,6 +1243,7 @@
   "https://japantoday.com/category/world/eisenkot-says-israel-won%27t-leave-gaza-for-%27foreseeable-future%27",
   "https://japantoday.com/category/world/european-union-leaders-rally-behind-zelenskyy-as-the-us-moves-closer-to-putin",
   "https://japantoday.com/category/world/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo2",
+  "https://japantoday.com/category/world/trump-says-a-meeting-will-be-scheduled-%E2%80%98sometime-next-year%E2%80%99-with-north-korea%E2%80%99s-kim-jong-un",
   "https://japantoday.com/category/world/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
   "https://mainichi.jp/articles/20261210/k00/00m/200/233000c",
   "https://mainichi.jp/articles/20261215/k00/00m/040/173000c",
@@ -1236,6 +1257,7 @@
   "https://mainichi.jp/articles/20261217/k00/00m/050/102000c",
   "https://mainichi.jp/articles/20261217/k00/00m/050/237000c",
   "https://mainichi.jp/articles/20261217/k00/00m/100/060000c",
+  "https://mainichi.jp/articles/20261217/k00/00m/100/241000c",
   "https://mainichi.jp/articles/20261217/k00/00m/200/205000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/053000c",
   "https://mainichi.jp/articles/20261217/k00/00m/310/097000c",
@@ -1263,6 +1285,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/010/311000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/312000c",
   "https://mainichi.jp/articles/20261218/k00/00m/010/315000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/010/358000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/100000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/119000c",
   "https://mainichi.jp/articles/20261218/k00/00m/020/138000c",
@@ -1328,6 +1351,7 @@
   "https://mainichi.jp/articles/20261218/k00/00m/310/256000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/259000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/275000c",
+  "https://mainichi.jp/articles/20261218/k00/00m/310/299000c",
   "https://mainichi.jp/articles/20261218/k00/00m/310/349000c",
   "https://mainichi.jp/articles/20261219/k00/00m/010/036000c",
   "https://mainichi.jp/articles/20261219/k00/00m/010/037000c",
@@ -1374,6 +1398,10 @@
   "https://news.web.nhk/newsweb/na/nd-20261219de94146",
   "https://news.web.nhk/newsweb/na/nd-20261219de94165",
   "https://news.web.nhk/newsweb/na/nd-20261219de94179",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94188",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+  "https://news.web.nhk/newsweb/na/nd-20261219de94213",
   "https://tr.euronews.com/2026/12/18/1-milyon-veri-noktasi-incelendi-insani-gercekten-mutlu-eden-sey-nedir",
   "https://tr.euronews.com/2026/12/18/ab-ukraynaya-90-milyar-euroluk-destek-icin-reform-sartini-hatirlatti",
   "https://tr.euronews.com/2026/12/18/abd-disisleri-bakanligi-veri-ihlali-suphesiyle-bazi-sistemlerini-cevrimdisi-birakti",
@@ -1430,6 +1458,7 @@
   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
   "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
   "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+  "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
   "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
   "https://www.bbc.co.uk/news/articles/ck053336011zo",
   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
@@ -1452,8 +1481,10 @@
   "https://www.bbc.co.uk/news/articles/cx053352qemdo",
   "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
+  "https://www.bbc.com/japanese/articles/c6jrer7v937qo",
   "https://www.bbc.com/japanese/articles/ck0jxx38y5g6o",
   "https://www.bbc.com/japanese/articles/cm2l55w4l1kjo",
+  "https://www.bbc.com/japanese/articles/cm7828jg7443o",
   "https://www.bbc.com/japanese/articles/cmg4669qnw6xo",
   "https://www.bbc.com/japanese/articles/cqm2550n2555o",
   "https://www.bbc.com/japanese/articles/cw7727nry5ddo",
@@ -1693,6 +1724,7 @@
   "https://www.faz.net/aktuell/finanzen/finanzmarkt/us-boersen-schnaeppchenjaeger-treiben-wall-street-zum-dritten-gewinntag-accg-201790926.html",
   "https://www.faz.net/aktuell/finanzen/msci-world-hat-nvidia-stresstest-bestanden-accg-201788425.html",
   "https://www.faz.net/aktuell/fotografie/warum-man-sich-im-dunkeln-fuerchtet-die-raunaechte-im-fichtelgebirge-201782902.html",
+  "https://www.faz.net/aktuell/gesellschaft/gesundheit/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-accg-201790971.html",
   "https://www.faz.net/aktuell/gesellschaft/gesundheit/ptbs-bei-aerzten-warum-das-auch-fuer-patienten-gefaehrlich-werden-kann-accg-201673175.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/falscher-staatsanwalt-in-muenchen-zufall-rettet-seniorin-vor-70-000-euro-betrug-accg-201789292.html",
   "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/hat-block-die-mutmasslichen-entfuehrer-getroffen-richter-geben-signal-accg-201788680.html",
@@ -1835,6 +1867,8 @@
   "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
   "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/",
   "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+  "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/",
+  "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/",
   "https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/",
   "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
   "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
@@ -1848,12 +1882,16 @@
   "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
   "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/",
   "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
+  "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+  "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+  "https://www.japantimes.co.jp/news/2026/12/19/world/politics/us-progressives-presidential-candidate/",
   "https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/",
   "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
   "https://www.manager-magazin.de/unternehmen/tech/ralf-duemmel-und-der-absturz-der-social-chain-blenden-und-die-eigenen-millionen-sichern-a-9d09210e-e372-40e0-bbb1-8f51e531cb0f#ref=rss",
   "https://www.spiegel.de/ausland/afd-wie-bekaempft-man-rechtspopulisten-polen-hat-es-vorgemacht-a-6703906d-7eb8-40d3-8411-8998156c83dd#ref=rss",
   "https://www.spiegel.de/ausland/donald-trump-die-usa-spekulieren-ueber-seinen-geisteszustand-a-7d7dd463-e097-4269-9382-e1202120c0d9#ref=rss",
+  "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
   "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
   "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
   "https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss",
@@ -1927,6 +1965,7 @@
   "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
+  "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
   "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
@@ -2066,6 +2105,7 @@
   "https://www.welt.de/politik/deutschland/article6b257d2b27544939c2f0ec51/koeln-hat-in-der-union-nichts-zu-suchen-cdu-attackiert-ju-vorsitzenden-nach-feier-mit-afd-politiker.html",
   "https://www.welt.de/politik/deutschland/article6b25cfe08046f03a1d38cf6a/arbeitsunfaehigkeit-buerokratie-und-formular-wahnsinn-hausaerzte-kritisieren-regeln-zur-teilkrankschreibung.html",
   "https://www.welt.de/politik/deutschland/article6b25da1e27544939c2f0f049/rentenreform-juengere-zahlen-die-zeche-wirtschaftsweise-kritisiert-schwesig-bei-rente-mit-63.html",
+  "https://www.welt.de/politik/deutschland/article6b25e63a27544939c2f0f084/bundeskriminalamt-zahl-der-islamistischen-gefaehrder-in-deutschland-weiter-mit-abstand-am-hoechsten.html",
   "https://www.welt.de/politik/deutschland/plus6b2153e321942aee3d53567d/umgang-mit-der-afd-dann-spricht-siegmund-von-einem-angriff-auf-unsere-demokratie.html",
   "https://www.welt.de/politik/deutschland/plus6b2411f26ecd7f0d58d72f00/freyja-system-aus-der-ukraine-der-europaeische-plan-fuer-eine-eigene-raketenabwehr.html",
   "https://www.welt.de/politik/deutschland/plus6b241582fcdd5416d1af0389/konflikt-mit-kirchenleitung-provokative-meinungsaeusserungen-studenten-stellen-sich-hinter-umstrittenen-theologie-professor.html",
